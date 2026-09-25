@@ -1,0 +1,17 @@
+# Moi truong
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.env
+# Du lieu sinh ra va mo hinh (khong dua len Git)
+data/interim/*
+!data/interim/.gitkeep
+models/*
+!models/.gitkeep
+*.faiss
+*.bin
+*.safetensors
+*.pt
+vncorenlp/
+neo4j/
