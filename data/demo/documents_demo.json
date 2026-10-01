@@ -1,0 +1,66 @@
+[
+  {
+    "doc_id": "L91_2025",
+    "title": "Luật Bảo vệ dữ liệu cá nhân",
+    "short_title": "Luật BVDLCN 2025",
+    "number": "91/2025/QH15",
+    "status": "con_hieu_luc",
+    "effective_from": "2026-01-01",
+    "expected_articles": 39,
+    "layer": "chinh",
+    "replaces": [],
+    "replaced_by": [],
+    "guides": [],
+    "guided_by": [
+      "ND356_2025"
+    ],
+    "preamble_bases": [
+      "Căn cứ Hiến pháp nước Cộng hòa xã hội chủ nghĩa Việt Nam đã được sửa đổi, bổ sung một số điều theo Nghị quyết số 203/2025/QH15;"
+    ],
+    "closing": [
+      "Luật này được Quốc hội nước Cộng hòa xã hội chủ nghĩa Việt Nam khóa XV, kỳ họp thứ 9 thông qua ngày 26 tháng 6 năm 2025.",
+      "CHỦ TỊCH QUỐC HỘI",
+      "Trần Thanh Mẫn"
+    ],
+    "issuer": "Quốc hội",
+    "type": "Luật",
+    "issued": "2025-06-26"
+  },
+  {
+    "doc_id": "ND356_2025",
+    "title": "Nghị định quy định chi tiết một số điều và biện pháp thi hành Luật Bảo vệ dữ liệu cá nhân",
+    "short_title": "NĐ 356/2025",
+    "number": "356/2025/NĐ-CP",
+    "type": "Nghị định",
+    "issuer": "Chính phủ",
+    "status": "chua_xac_nhan",
+    "layer": "chinh",
+    "replaces": [
+      "ND13_2023"
+    ],
+    "replaced_by": [],
+    "guides": [
+      "L91_2025"
+    ],
+    "guided_by": [],
+    "expected_articles": 42,
+    "notes": "Chưa có văn bản trong corpus demo"
+  },
+  {
+    "doc_id": "ND13_2023",
+    "title": "Nghị định về bảo vệ dữ liệu cá nhân",
+    "short_title": "NĐ 13/2023",
+    "number": "13/2023/NĐ-CP",
+    "type": "Nghị định",
+    "issuer": "Chính phủ",
+    "status": "het_hieu_luc",
+    "layer": "lich_su",
+    "replaces": [],
+    "replaced_by": [
+      "ND356_2025"
+    ],
+    "guides": [],
+    "guided_by": [],
+    "notes": "Chưa có văn bản trong corpus demo"
+  }
+]

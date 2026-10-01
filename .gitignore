@@ -1,9 +1,26 @@
 # Moi truong
 .venv/
+venv/
+env/
 __pycache__/
 *.pyc
+*.pyo
 .ipynb_checkpoints/
 .env
+.env.local
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+build/
+dist/
+
+# IDE / OS
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+
 # Du lieu sinh ra va mo hinh (khong dua len Git)
 data/interim/*
 !data/interim/.gitkeep
@@ -13,5 +30,11 @@ models/*
 *.bin
 *.safetensors
 *.pt
+*.pth
+*.ckpt
 vncorenlp/
 neo4j/
+logs/
+data/runs/
+data/index/
+*.log

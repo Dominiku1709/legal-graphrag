@@ -1,0 +1,10 @@
+<View>
+  <Labels name="label" toName="text">
+    <Label value="CHU_THE" background="#1D9E75"/>
+    <Label value="CO_QUAN" background="#D85A30"/>
+    <Label value="KHAI_NIEM" background="#534AB7"/>
+    <Label value="THOI_HAN" background="#BA7517"/>
+    <Label value="MUC_PHAT" background="#A32D2D"/>
+  </Labels>
+  <Text name="text" value="$text"/>
+</View>

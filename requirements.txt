@@ -22,3 +22,10 @@ pytesseract>=0.3.10
 # Tien ich
 python-dotenv>=1.0
 pytest>=8.0
+pyyaml
+seqeval
+# label-studio   (cai rieng: pip install label-studio)
+scikit-learn
+datasets
+anthropic   # tuy chon: sinh cau hoi bang LLM (Chuong 14)
+streamlit   # giao dien chatbot (Chuong 20)
