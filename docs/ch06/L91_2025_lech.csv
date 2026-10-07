@@ -1,0 +1,455 @@
+﻿vi_tri,trang_pdf,loai,ban_text,ban_ocr,ngu_canh,j,ket_luan,can_cu
+23-24,1,thay,dữ,đữ,"1. Luật này quy định về [...] liệu cá nhân, bảo vệ dữ",93-94,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+42-43,1,thay,tổ,tô,"vụ, trách nhiệm của cơ quan, [...] chức, cá nhân có liên quan.",112-113,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+127-128,1,thay,cấp,câp,sống tại Việt Nam đã được [...] giấy chứng nhận căn cước. Điều,197-198,ocr_sai,OCR lại vùng chữ (legacy/x3_nguong190) đọc đúng nguyên văn bản text 'cấp'
+176-177,1,thay,"thể,","thê,",xác định một con người cụ [...] bao gồm: dữ liệu cá nhân,246-247,ocr_sai,Soát ảnh PDF trang 1 (Claude): chữ in giống bản text
+178-180,1,thay,gồm: dữ,gôm: đữ,"một con người cụ thể, bao [...] liệu cá nhân cơ bản và",248-250,ocr_sai,OCR lại vùng chữ (best/x2) đọc đúng nguyên văn bản text 'gồm: dữ'
+281-284,1,thay,"tiếp đến quyền,","tiêp đên quyên,",phạm sẽ gây ảnh hưởng trực [...] lợi ích hợp pháp của cơ,351-354,ocr_sai,Soát ảnh PDF trang 1 (Claude): chữ in giống bản text
+291-292,1,thay,tổ,tô,"ích hợp pháp của cơ quan, [...] chức, cá nhân, thuộc danh mục",361-362,ocr_sai,Soát ảnh PDF trang 1 (Claude): chữ in giống bản text
+303-303,2,thua_trong_ocr,,*¿,mục do Chính phủ ban hành. [...] 4. Bảo vệ dữ liệu cá,373-374,trinh_bay,"Soát ảnh PDF trang 2 (Claude): không phải nội dung (số trang, dấu, lề) – số trang 2"
+326-327,2,thay,để,đề,"lực lượng, phương tiện, biện pháp [...] phòng, chống hoạt động xâm phạm",397-398,ocr_sai,Soát ảnh PDF trang 2 (Claude): chữ in giống bản text
+328-329,2,thay,chống,chông,"phương tiện, biện pháp để phòng, [...] hoạt động xâm phạm dữ liệu",399-400,ocr_sai,OCR lại vùng chữ (legacy/x3) đọc đúng nguyên văn bản text 'chống'
+356-357,2,thay,dữ,đữ,nhân phản ánh. 6. Xử lý [...] liệu cá nhân là hoạt động,427-428,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+359-360,2,thay,nhân,nhán,6. Xử lý dữ liệu cá [...] là hoạt động tác động đến,430-431,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+374-375,2,thay,nhiều,nhiêu,"cá nhân, bao gồm một hoặc [...] hoạt động như sau: thu thập,",445-446,ocr_sai,OCR lại vùng chữ (legacy/x2) đọc đúng nguyên văn bản text 'nhiều'
+383-384,2,thay,tổng,tông,"như sau: thu thập, phân tích, [...] hợp, mã hóa, giải mã, chỉnh",454-455,ocr_sai,Soát ảnh PDF trang 2 (Claude): chữ in giống bản text
+397-398,2,thay,"cấp,","câp,","xóa, hủy, khử nhận dạng, cung [...] công khai, chuyển giao dữ liệu",468-469,ocr_sai,"OCR lại vùng chữ (best/x2) đọc đúng nguyên văn bản text 'cấp,'"
+400-401,2,thay,chuyển,chuyên,"nhận dạng, cung cấp, công khai, [...] giao dữ liệu cá nhân và",471-472,ocr_sai,Soát ảnh PDF trang 2 (Claude): chữ in giống bản text
+412-413,2,thay,đến,đên,và hoạt động khác tác động [...] dữ liệu cá nhân. 7. Bên,483-484,ocr_sai,OCR lại vùng chữ (legacy/x3) đọc đúng nguyên văn bản text 'đến'
+419-420,2,thay,kiểm,kiêm,dữ liệu cá nhân. 7. Bên [...] soát dữ liệu cá nhân là,490-491,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+421-422,2,thay,dữ,đữ,"cá nhân. 7. Bên kiểm soát [...] liệu cá nhân là cơ quan,",492-493,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+424-425,2,thay,nhân,nhán,"Bên kiểm soát dữ liệu cá [...] là cơ quan, tổ chức, cá",495-496,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+428-429,2,thay,tổ,tô,"liệu cá nhân là cơ quan, [...] chức, cá nhân quyết định mục",499-500,ocr_sai,Soát ảnh PDF trang 2 (Claude): chữ in giống bản text
+432-433,2,thay,quyết,quyêt,"cơ quan, tổ chức, cá nhân [...] định mục đích và phương tiện",503-504,ocr_sai,OCR lại vùng chữ (legacy/x3) đọc đúng nguyên văn bản text 'quyết'
+445-446,2,thay,8.,§.,xử lý dữ liệu cá nhân. [...] Bên xử lý dữ liệu cá,516-517,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+449-450,2,thay,dữ,đữ,"cá nhân. 8. Bên xử lý [...] liệu cá nhân là cơ quan,",520-521,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+452-453,2,thay,nhân,nhán,"Bên xử lý dữ liệu cá [...] là cơ quan, tổ chức, cá",523-524,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+471-472,2,thay,cầu,câu,dữ liệu cá nhân theo yêu [...] của bên kiểm soát dữ liệu,542-543,ocr_sai,OCR lại vùng chữ (fast/x3) đọc đúng nguyên văn bản text 'cầu'
+474-475,2,thay,kiểm,kiêm,nhân theo yêu cầu của bên [...] soát dữ liệu cá nhân hoặc,545-546,ocr_sai,Soát ảnh PDF trang 2 (Claude): chữ in giống bản text
+482-483,2,thay,kiểm,kiêm,dữ liệu cá nhân hoặc bên [...] soát và xử lý dữ liệu,553-554,ocr_sai,OCR lại vùng chữ (best/x2) đọc đúng nguyên văn bản text 'kiểm'
+521-522,2,thay,tiếp,tiêp,"mục đích, phương tiện và trực [...] xử lý dữ liệu cá nhân.",592-593,ocr_sai,OCR lại vùng chữ (legacy/x3) đọc đúng nguyên văn bản text 'tiếp'
+533-534,2,thay,tổ,tỗ,"nhân. 10. Bên thứ ba là [...] chức, cá nhân ngoài chủ thể",604-605,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+552-553,2,thay,kiểm,kiêm,"soát dữ liệu cá nhân, bên [...] soát và xử lý dữ liệu",623-624,ocr_sai,Soát ảnh PDF trang 2 (Claude): chữ in giống bản text
+584-585,2,thay,11.,L1.,theo quy định của pháp luật. [...] Khử nhận dạng dữ liệu cá,655-656,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+588-589,2,thay,dữ,đữ,pháp luật. 11. Khử nhận dạng [...] liệu cá nhân là quá trình,659-660,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+596-597,2,thay,đổi,đôi,cá nhân là quá trình thay [...] hoặc xóa thông tin để tạo,667-668,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+601-602,2,thay,để,đê,thay đổi hoặc xóa thông tin [...] tạo ra dữ liệu mới không,672-673,ocr_sai,Soát ảnh PDF trang 2 (Claude): chữ in giống bản text
+608-609,2,thay,thể,thê,tạo ra dữ liệu mới không [...] xác định hoặc không thể giúp,679-680,ocr_sai,Soát ảnh PDF trang 2 (Claude): chữ in giống bản text
+613-614,2,thay,thể,thê,không thể xác định hoặc không [...] giúp xác định được một con,684-685,ocr_sai,Soát ảnh PDF trang 2 (Claude): chữ in giống bản text
+622-623,2,thay,thể.,thê.,định được một con người cụ [...] 12. Đánh giá tác động xử,693-694,ocr_sai,Soát ảnh PDF trang 2 (Claude): chữ in giống bản text
+630-631,2,thay,dữ,đữ,Đánh giá tác động xử lý [...] liệu cá nhân là việc phân,701-702,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+643-644,2,thay,thể,thê,"tích, đánh giá rủi ro có [...] xảy ra trong quá trình xử",714-715,ocr_sai,Soát ảnh PDF trang 2 (Claude): chữ in giống bản text
+655-656,2,thay,để,đê,xử lý dữ liệu cá nhân [...] áp dụng các biện pháp giảm,726-727,ocr_sai,Soát ảnh PDF trang 2 (Claude): chữ in giống bản text
+662-663,2,thay,thiểu,thiêu,"áp dụng các biện pháp giảm [...] rủi ro, bảo vệ dữ liệu",733-734,ocr_sai,OCR lại vùng chữ (best/x3_nguong190) đọc đúng nguyên văn bản text 'thiểu'
+733-733,2,thua_trong_ocr,,:,thủ quy định của pháp luật. [...] 3. Bảo đảm tính chính xác,804-805,trinh_bay,"OCR thêm số trang / ký hiệu lề trang, không phải nội dung"
+750-751,2,thay,bổ,bô,"và được chỉnh sửa, cập nhật, [...] sung khi cần thiết; được lưu",822-823,ocr_sai,Soát ảnh PDF trang 2 (Claude): chữ in giống bản text
+753-755,2,thay,cần thiết;,cân thiêt;,"sửa, cập nhật, bổ sung khi [...] được lưu trữ trong khoảng thời",825-827,ocr_sai,Soát ảnh PDF trang 2 (Claude): chữ in giống bản text
+804-805,2,thay,để,đê,"kỹ thuật, con người phù hợp [...] bảo vệ dữ liệu cá nhân.",876-877,ocr_sai,Soát ảnh PDF trang 2 (Claude): chữ in giống bản text
+807-808,2,thay,dữ,dỡ,người phù hợp để bảo vệ [...] liệu cá nhân. 5. Chủ động,879-880,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+835-836,2,thay,về,vê,hành vi vi phạm pháp luật [...] bảo vệ dữ liệu cá nhân.,907-908,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+849-850,2,thay,gắn,sắn,Bảo vệ dữ liệu cá nhân [...] với bảo vệ lợi ích quốc,921-922,ocr_sai,OCR lại vùng chữ (best/x3) đọc đúng nguyên văn bản text 'gắn'
+992-993,3,thay,đối,đôi,cá nhân; gửi yêu cầu phản [...] xử lý dữ liệu cá nhân;,1064-1065,ocr_sai,OCR lại vùng chữ (legacy/x3_nguong190) đọc đúng nguyên văn bản text 'đối'
+1024-1025,3,thay,thẩm,thâm,"e) Yêu cầu cơ quan có [...] quyền hoặc cơ quan, tổ chức,",1096-1097,ocr_sai,Soát ảnh PDF trang 3 (Claude): chữ in giống bản text
+1035-1036,3,thay,đến,đên,"tổ chức, cá nhân liên quan [...] xử lý dữ liệu cá nhân",1107-1108,ocr_sai,OCR lại vùng chữ (legacy/x3) đọc đúng nguyên văn bản text 'đến'
+1097-1098,3,thay,c),e),"liệu cá nhân của người khác; [...] Cung cấp đầy đủ, chính xác",1169-1170,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+1118-1119,3,thay,đồng,đông,"định của pháp luật, theo hợp [...] hoặc khi đồng ý cho phép",1190-1191,ocr_sai,OCR lại vùng chữ (legacy/x3) đọc đúng nguyên văn bản text 'đồng'
+1121-1122,3,thay,đồng,đông,"luật, theo hợp đồng hoặc khi [...] ý cho phép xử lý dữ",1193-1194,ocr_sai,OCR lại vùng chữ (best/x3_nguong190) đọc đúng nguyên văn bản text 'đồng'
+1141-1142,3,thay,dữ,đữ,hành pháp luật về bảo vệ [...] liệu cá nhân và tham gia,1213-1214,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+1177-1178,3,thay,đầy,đây,vụ của mình phải tuân thủ [...] đủ các nguyên tắc sau đây:,1249-1250,ocr_sai,Soát ảnh PDF trang 3 (Claude): chữ in giống bản text
+1199-1200,3,thay,thể,thê,tuân thủ nghĩa vụ của chủ [...] dữ liệu cá nhân theo hợp,1271-1272,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+1210-1211,3,thay,quyền,quyên,theo hợp đồng. Việc thực hiện [...] và nghĩa vụ của chủ thể,1282-1283,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+1252-1253,3,thay,"quyền,","quyên,","khăn, cản trở việc thực hiện [...] nghĩa vụ pháp lý của bên",1324-1325,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+1259-1260,3,thay,kiểm,kiêm,"nghĩa vụ pháp lý của bên [...] soát dữ liệu cá nhân, bên",1331-1332,ocr_sai,Soát ảnh PDF trang 3 (Claude): chữ in giống bản text
+1266-1267,3,thay,kiểm,kiêm,"soát dữ liệu cá nhân, bên [...] soát và xử lý dữ liệu",1338-1339,ocr_sai,Soát ảnh PDF trang 3 (Claude): chữ in giống bản text
+1298-1299,3,thay,tổ,tô,"pháp của Nhà nước, cơ quan, [...] chức, cá nhân khác. 4. Cơ",1370-1371,ocr_sai,Soát ảnh PDF trang 3 (Claude): chữ in giống bản text
+1328-1329,3,thay,quyền,quyên,"khăn, cản trở việc thực hiện [...] và nghĩa vụ của chủ thể",1400-1401,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+1334-1335,3,thay,thể,thê,quyền và nghĩa vụ của chủ [...] dữ liệu cá nhân theo quy,1406-1407,ocr_sai,Soát ảnh PDF trang 3 (Claude): chữ in giống bản text
+1358-1359,3,thay,để,đề,chủ thể dữ liệu cá nhân [...] thực hiện quyền của chủ thể,1430-1431,ocr_sai,OCR lại vùng chữ (fast/x3) đọc đúng nguyên văn bản text 'để'
+1364-1365,3,thay,thể,thê,để thực hiện quyền của chủ [...] dữ liệu cá nhân quy định,1436-1437,ocr_sai,Soát ảnh PDF trang 3 (Claude): chữ in giống bản text
+1373-1375,3,thay,1 Điều,I Điêu,"cá nhân quy định tại khoản [...] này, bên kiểm soát dữ liệu",1445-1447,ocr_sai,OCR lại vùng chữ (legacy/x3_nguong190) đọc đúng nguyên văn bản text '1 Điều'
+1377-1378,3,thay,kiểm,kiêm,"tại khoản 1 Điều này, bên [...] soát dữ liệu cá nhân, bên",1449-1450,ocr_sai,Soát ảnh PDF trang 3 (Claude): chữ in giống bản text
+1411-1412,4,thay,chi,chỉ,pháp luật. Chính phủ quy định [...] tiết khoản này. Điều 5. Áp,1483-1484,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+1439-1440,4,thay,thổ,thô,dữ liệu cá nhân trên lãnh [...] nước Cộng hòa xã hội chủ,1511-1512,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+1491-1493,4,thay,thể về,thê vê,thi hành có quy định cụ [...] bảo vệ dữ liệu cá nhân,1563-1565,ocr_sai,Soát ảnh PDF trang 4 (Claude): chữ in giống bản text
+1504-1505,4,thay,tắc,tặc,nhân mà không trái với nguyên [...] bảo vệ dữ liệu cá nhân,1576-1577,ocr_sai,Soát ảnh PDF trang 4 (Claude): chữ in giống bản text
+1525-1526,4,thay,quyết,quyêt,"dụng quy định của luật, nghị [...] đó. 3. Trường hợp luật, nghị",1597-1598,ocr_sai,OCR lại vùng chữ (legacy/x3) đọc đúng nguyên văn bản text 'quyết'
+1622-1623,4,thay,chuyển,chuyên,"cá nhân, đánh giá tác động [...] dữ liệu cá nhân xuyên biên",1694-1695,ocr_sai,Soát ảnh PDF trang 4 (Claude): chữ in giống bản text
+1655-1656,4,thay,chuyển,chuyên,"cá nhân, đánh giá tác động [...] dữ liệu cá nhân xuyên biên",1727-1728,ocr_sai,Soát ảnh PDF trang 4 (Claude): chữ in giống bản text
+1669-1670,4,thay,về,vê,theo quy định của pháp luật [...] dữ liệu. Điều 6. Hợp tác,1741-1742,ocr_sai,OCR lại vùng chữ (legacy/x3_nguong190) đọc đúng nguyên văn bản text 'về'
+1712-1715,4,thay,quốc tế về,quôc tê vê,là thành viên và thỏa thuận [...] bảo vệ dữ liệu cá nhân,1784-1787,ocr_sai,Soát ảnh PDF trang 4 (Claude): chữ in giống bản text
+1725-1726,4,thay,"đẳng,","đăng,","cá nhân trên cơ sở bình [...] cùng có lợi, tôn trọng độc",1797-1798,ocr_sai,Soát ảnh PDF trang 4 (Claude): chữ in giống bản text
+1734-1735,4,thay,quyền,quyên,"lợi, tôn trọng độc lập, chủ [...] và toàn vẹn lãnh thổ. 2.",1806-1807,ocr_sai,OCR lại vùng chữ (legacy/x3) đọc đúng nguyên văn bản text 'quyền'
+1739-1740,4,thay,thổ.,thô.,chủ quyền và toàn vẹn lãnh [...] 2. Nội dung hợp tác quốc,1811-1812,ocr_sai,Soát ảnh PDF trang 4 (Claude): chữ in giống bản text
+1778-1779,4,thay,về,vê,thi có hiệu quả pháp luật [...] bảo vệ dữ liệu cá nhân;,1850-1851,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+1929-1930,5,thay,quốc,quôc,"hưởng đến quốc phòng, an ninh [...] gia, trật tự, an toàn xã",2001-2002,ocr_sai,OCR lại vùng chữ (legacy/x3) đọc đúng nguyên văn bản text 'quốc'
+1937-1938,5,thay,"quyền,","quyên,","trật tự, an toàn xã hội, [...] lợi ích hợp pháp của cơ",2009-2010,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+2014-2015,5,thay,để,đê,dữ liệu cá nhân của mình [...] thực hiện hành vi trái quy,2086-2087,ocr_sai,Soát ảnh PDF trang 5 (Claude): chữ in giống bản text
+2048-2049,5,thay,mất,mắt,"đoạt, cố ý làm lộ, làm [...] dữ liệu cá nhân. Điều 8.",2120-2121,ocr_sai,OCR lại vùng chữ (legacy/x2) đọc đúng nguyên văn bản text 'mất'
+2093-2094,5,thay,đến,đên,của pháp luật có liên quan [...] bảo vệ dữ liệu cá nhân,2165-2166,ocr_sai,Soát ảnh PDF trang 5 (Claude): chữ in giống bản text
+2104-2105,5,thay,"chất,","chât,","cá nhân thì tùy theo tính [...] mức độ, hậu quả của hành",2176-2177,ocr_sai,"OCR lại vùng chữ (legacy/x3_nguong190) đọc đúng nguyên văn bản text 'chất,'"
+2111-2112,5,thay,vi,vì,"mức độ, hậu quả của hành [...] vi phạm có thể bị xử",2183-2184,ocr_sai,OCR lại vùng chữ (best/x2) đọc đúng nguyên văn bản text 'vi'
+2115-2116,5,thay,thể,thê,của hành vi vi phạm có [...] bị xử phạt hành chính hoặc,2187-2188,ocr_sai,Soát ảnh PDF trang 5 (Claude): chữ in giống bản text
+2129-2130,5,thay,nếu,nêu,truy cứu trách nhiệm hình sự; [...] gây thiệt hại thì phải bồi,2201-2202,ocr_sai,Soát ảnh PDF trang 5 (Claude): chữ in giống bản text
+2135-2136,5,thay,bồi,bôi,nếu gây thiệt hại thì phải [...] thường theo quy định của pháp,2207-2208,ocr_sai,OCR lại vùng chữ (legacy/x3_nguong190) đọc đúng nguyên văn bản text 'bồi'
+2174-2175,5,thay,Điều,Điêu,"3, 4, 5, 6 và 7 [...] này và pháp luật về xử",2246-2247,ocr_sai,OCR lại vùng chữ (legacy/x3_nguong190) đọc đúng nguyên văn bản text 'Điều'
+2313-2314,5,thay,liền,liên,5% doanh thu của năm trước [...] kề của tổ chức đó; trường,2385-2386,ocr_sai,OCR lại vùng chữ (best/x3) đọc đúng nguyên văn bản text 'liền'
+2316-2317,5,thay,tổ,tô,của năm trước liền kề của [...] chức đó; trường hợp không có,2388-2389,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+2399-2400,5,thay,đồng.,đông.,liệu cá nhân là 03 tỷ [...] 6. Mức phạt tiền tối đa,2471-2472,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+2422-2423,5,thay,tổ,tô,này được áp dụng đối với [...] chức; cá nhân thực hiện cùng,2494-2495,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+2472-2473,5,thay,về,vê,hành vi vi phạm pháp luật [...] bảo vệ dữ liệu cá nhân.,2544-2545,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+2480-2481,6,thieu_trong_ocr,II,,vệ dữ liệu cá nhân. Chương [...] BẢO VỆ DỮ LIỆU CÁ NHÂN,2552-2552,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+2488-2489,6,thay,1.,1,VỆ DỮ LIỆU CÁ NHÂN Mục [...] BẢO VỆ DỮ LIỆU CÁ NHÂN,2559-2560,trinh_bay,"Soát ảnh PDF trang 6 (Claude): không phải nội dung (số trang, dấu, lề) – tiêu đề – bản gốc in 'Mục 1' rồi xuống dòng tên Mục; bản text ghi 'Mục 1.' (chỉ khác dấu chấm sau số Mục)"
+2554-2556,6,thay,2. Sự,2x DỰ,pháp luật có quy định khác. [...] đồng ý của chủ thể dữ,2625-2627,ocr_sai,OCR lại vùng chữ (legacy/x2) đọc đúng nguyên văn bản text '2. Sự'
+2576-2577,6,thay,biết,biêt,dựa trên sự tự nguyện và [...] rõ các thông tin sau đây:,2647-2648,ocr_sai,OCR lại vùng chữ (legacy/x2) đọc đúng nguyên văn bản text 'biết'
+2638-2639,6,thay,dữ,đữ,Sự đồng ý của chủ thể [...] liệu cá nhân được thể hiện,2709-2710,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+2679-2680,6,thay,thể,thê,4. Sự đồng ý của chủ [...] dữ liệu cá nhân phải bảo,2750-2751,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+2774-2775,6,thay,chi,chỉ,ý. 5. Chính phủ quy định [...] tiết khoản 3 Điều này. Điều,2845-2846,ocr_sai,OCR lại vùng chữ (best/x3) đọc đúng nguyên văn bản text 'chi'
+2801-2802,6,thay,thể,thê,dữ liệu cá nhân 1. Chủ [...] dữ liệu cá nhân có quyền,2872-2873,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+2905-2906,6,thay,thể,thê,"dữ liệu cá nhân phải được [...] hiện bằng văn bản, bao gồm",2976-2977,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+2983-2983,7,thua_trong_ocr,,Ỷ,theo thỏa thuận giữa các bên. [...] 3. Bên kiểm soát dữ liệu,3054-3055,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+3001-3002,7,thay,tiếp,tiêp,"xử lý dữ liệu cá nhân [...] nhận, thực hiện và yêu cầu",3073-3074,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+3007-3008,7,thay,cầu,câu,"tiếp nhận, thực hiện và yêu [...] bên xử lý dữ liệu cá",3079-3080,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+3018-3019,7,thay,cầu,câu,"liệu cá nhân thực hiện yêu [...] rút lại sự đồng ý, hạn",3090-3091,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+3022-3023,7,thay,đồng,đông,"hiện yêu cầu rút lại sự [...] ý, hạn chế xử lý dữ",3094-3095,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+3025-3026,7,thay,chế,chê,"rút lại sự đồng ý, hạn [...] xử lý dữ liệu cá nhân",3097-3098,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+3034-3035,7,thay,thể,thê,dữ liệu cá nhân của chủ [...] dữ liệu cá nhân trong thời,3106-3107,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+3072-3073,7,thay,đối,đôi,liệu cá nhân không áp dụng [...] với hoạt động xử lý dữ,3144-3145,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+3084-3085,7,thay,điểm,điêm,dữ liệu cá nhân trước thời [...] chủ thể dữ liệu cá nhân,3156-3157,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+3086-3087,7,thay,thể,thê,cá nhân trước thời điểm chủ [...] dữ liệu cá nhân yêu cầu,3158-3159,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+3092-3093,7,thay,cầu,câu,thể dữ liệu cá nhân yêu [...] rút lại sự đồng ý hoặc,3164-3165,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+3096-3097,7,thay,đồng,đông,nhân yêu cầu rút lại sự [...] ý hoặc yêu cầu hạn chế,3168-3169,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+3100-3101,7,thay,cầu,câu,lại sự đồng ý hoặc yêu [...] hạn chế xử lý dữ liệu,3172-3173,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+3102-3103,7,thay,chế,chê,đồng ý hoặc yêu cầu hạn [...] xử lý dữ liệu cá nhân.,3174-3175,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+3161-3162,7,thay,thẩm,thâm,"Cơ quan Đảng, Nhà nước có [...] quyền được phân tích, tổng hợp",3233-3234,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+3173-3174,7,thay,nguồn,nguôn,hợp dữ liệu cá nhân từ [...] dữ liệu tự thu thập hoặc,3245-3246,ocr_sai,OCR lại vùng chữ (legacy/x3) đọc đúng nguyên văn bản text 'nguồn'
+3184-3185,7,thay,"cấp,","câp,","thập hoặc được chia sẻ, cung [...] chuyển giao, khai thác, sử dụng",3256-3257,ocr_sai,"OCR lại vùng chữ (legacy/x3_nguong190) đọc đúng nguyên văn bản text 'cấp,'"
+3205-3206,7,thay,triển,triên,"đạo, quản lý nhà nước, phát [...] kinh tế - xã hội theo",3277-3278,ocr_sai,OCR lại vùng chữ (best/x3) đọc đúng nguyên văn bản text 'triển'
+3207-3208,7,thay,tế,tê,"lý nhà nước, phát triển kinh [...] - xã hội theo quy định",3279-3280,ocr_sai,Soát ảnh PDF trang 7 (Claude): chữ in giống bản text
+3236-3237,7,thay,tổng,tông,"2 Điều này được phân tích, [...] hợp dữ liệu cá nhân từ",3308-3309,ocr_sai,Soát ảnh PDF trang 7 (Claude): chữ in giống bản text
+3243-3244,7,thay,nguồn,nguôn,hợp dữ liệu cá nhân từ [...] dữ liệu cá nhân được phép,3315-3316,ocr_sai,OCR lại vùng chữ (legacy/x3) đọc đúng nguyên văn bản text 'nguồn'
+3287-3288,7,thay,biết,biêt,cá nhân sang dạng không nhận [...] được dữ liệu cá nhân nếu,3359-3360,ocr_sai,Soát ảnh PDF trang 7 (Claude): chữ in giống bản text
+3293-3294,7,thay,nếu,nêu,biết được dữ liệu cá nhân [...] không được giải mã; dữ liệu,3365-3366,ocr_sai,Soát ảnh PDF trang 7 (Claude): chữ in giống bản text
+3307-3308,7,thay,vẫn,vần,nhân sau khi được mã hóa [...] là dữ liệu cá nhân. 2.,3379-3380,ocr_sai,OCR lại vùng chữ (legacy/x3) đọc đúng nguyên văn bản text 'vẫn'
+3377-3378,7,thay,Điều,".À - > ~ .^ , ˆ Điêu",xử lý dữ liệu cá nhân. [...] 13. Chỉnh sửa dữ liệu cá,3449-3457,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+3384-3385,7,thay,nhân,nhần,13. Chỉnh sửa dữ liệu cá [...] 1. Chủ thể dữ liệu cá,3463-3464,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+3387-3388,7,thay,thể,thê,dữ liệu cá nhân 1. Chủ [...] dữ liệu cá nhân được tự,3466-3467,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+3403-3404,7,thay,đối,đôi,dữ liệu cá nhân của mình [...] với một số loại dữ liệu,3482-3483,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+3406-3407,7,thay,số,sô,nhân của mình đối với một [...] loại dữ liệu cá nhân theo,3485-3486,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+3417-3418,7,thay,kiểm,kiêm,"nhân theo thỏa thuận với bên [...] soát dữ liệu cá nhân, bên",3496-3497,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+3424-3425,7,thay,kiểm,kiêm,"soát dữ liệu cá nhân, bên [...] soát và xử lý dữ liệu",3503-3504,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+3433-3434,7,thay,đề,đê,xử lý dữ liệu cá nhân; [...] nghị bên kiểm soát dữ liệu,3512-3513,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+3436-3437,7,thay,kiểm,kiêm,"liệu cá nhân; đề nghị bên [...] soát dữ liệu cá nhân, bên",3515-3516,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+3443-3444,7,thay,kiểm,kiêm,"soát dữ liệu cá nhân, bên [...] soát và xử lý dữ liệu",3522-3523,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+3487-3488,7,thay,thể,thê,liệu cá nhân sau khi chủ [...] dữ liệu cá nhân yêu cầu,3566-3567,ocr_sai,Soát ảnh PDF trang 7 (Claude): chữ in giống bản text
+3493-3494,7,thay,cầu,câu,thể dữ liệu cá nhân yêu [...] hoặc chỉnh sửa dữ liệu cá,3572-3573,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+3508-3509,7,thay,cầu,câu,quy định của pháp luật; yêu [...] bên xử lý dữ liệu cá,3587-3588,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+3527-3528,7,thay,thể,thê,dữ liệu cá nhân của chủ [...] dữ liệu cá nhân. 3. Việc,3606-3607,ocr_sai,Soát ảnh PDF trang 7 (Claude): chữ in giống bản text
+3549-3550,7,thay,thể,thê,tính chính xác. Trường hợp không [...] chỉnh sửa dữ liệu cá nhân,3628-3629,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+3562-3563,7,thay,kiểm,kiêm,"vì lý do chính đáng, bên [...] soát dữ liệu cá nhân, bên",3641-3642,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+3569-3570,7,thay,kiểm,kiêm,"soát dữ liệu cá nhân, bên [...] soát và xử lý dữ liệu",3648-3649,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+3581-3582,7,thay,để,đê,"liệu cá nhân phải thông báo [...] cơ quan, tổ chức, cá nhân",3660-3661,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+3584-3585,7,thay,tổ,tô,"phải thông báo để cơ quan, [...] chức, cá nhân yêu cầu biết.",3663-3664,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+3589-3591,7,thay,cầu biết.,câu biệt. §,"quan, tổ chức, cá nhân yêu [...] Điều 14. Xóa, hủy, khử nhận",3668-3671,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+3621-3622,8,thay,thể,thê,trường hợp sau đây: a) Chủ [...] dữ liệu cá nhân có yêu,3701-3702,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+3638-3639,8,thay,thể,thê,"các rủi ro, thiệt hại có [...] xảy ra đối với mình. Yêu",3718-3719,ocr_sai,Soát ảnh PDF trang 8 (Claude): chữ in giống bản text
+3641-3642,8,thay,đối,đôi,thiệt hại có thể xảy ra [...] với mình. Yêu cầu của chủ,3721-3722,ocr_sai,Soát ảnh PDF trang 8 (Claude): chữ in giống bản text
+3645-3646,8,thay,cầu,câu,xảy ra đối với mình. Yêu [...] của chủ thể dữ liệu cá,3725-3726,ocr_sai,OCR lại vùng chữ (fast/x2) đọc đúng nguyên văn bản text 'cầu'
+3648-3649,8,thay,thể,thê,với mình. Yêu cầu của chủ [...] dữ liệu cá nhân trong trường,3728-3729,ocr_sai,Soát ảnh PDF trang 8 (Claude): chữ in giống bản text
+3660-3661,8,thay,đầy,đây,trường hợp này phải tuân thủ [...] đủ các nguyên tắc quy định,3740-3741,ocr_sai,Soát ảnh PDF trang 8 (Claude): chữ in giống bản text
+3670-3671,8,thay,Điều,Điêu,tắc quy định tại khoản 3 [...] 4 của Luật này; b) Đã,3750-3751,ocr_sai,OCR lại vùng chữ (legacy/x3_nguong190) đọc đúng nguyên văn bản text 'Điều'
+3711-3712,8,thay,thẩm,thâm,của cơ quan nhà nước có [...] quyền; đ) Thực hiện theo thỏa,3791-3792,ocr_sai,OCR lại vùng chữ (legacy/x3) đọc đúng nguyên văn bản text 'thẩm'
+3757-3758,8,thay,Điều,Điêu,các trường hợp quy định tại [...] 19 của Luật này hoặc việc,3837-3838,ocr_sai,OCR lại vùng chữ (legacy/x2) đọc đúng nguyên văn bản text 'Điều'
+3777-3778,8,thay,Điều,Điêu,phạm quy định tại khoản 3 [...] 4 của Luật này. 3. Bên,3857-3858,ocr_sai,OCR lại vùng chữ (legacy/x3) đọc đúng nguyên văn bản text 'Điều'
+3815-3816,8,thay,Điều,Điêu,hợp quy định tại khoản 1 [...] này hoặc yêu cầu bên xử,3895-3896,ocr_sai,OCR lại vùng chữ (legacy/x2) đọc đúng nguyên văn bản text 'Điều'
+3819-3820,8,thay,cầu,câu,khoản 1 Điều này hoặc yêu [...] bên xử lý dữ liệu cá,3899-3900,ocr_sai,OCR lại vùng chữ (fast/x3) đọc đúng nguyên văn bản text 'cầu'
+3838-3839,8,thay,thể,thê,"dữ liệu cá nhân của chủ [...] dữ liệu cá nhân. Việc xóa,",3918-3919,ocr_sai,Soát ảnh PDF trang 8 (Claude): chữ in giống bản text
+3854-3855,8,thay,bằng,băng,cá nhân phải được thực hiện [...] các biện pháp an toàn; ngăn,3934-3935,ocr_sai,OCR lại vùng chữ (legacy/x3) đọc đúng nguyên văn bản text 'bằng'
+3940-3941,8,thay,thể,thê,"của Luật này. Trường hợp không [...] xóa, hủy dữ liệu cá nhân",4020-4021,ocr_sai,Soát ảnh PDF trang 8 (Claude): chữ in giống bản text
+3957-3958,8,thay,cầu,câu,đáng sau khi nhận được yêu [...] của chủ thể dữ liệu cá,4037-4038,ocr_sai,OCR lại vùng chữ (best/x3_nguong190) đọc đúng nguyên văn bản text 'cầu'
+3960-3961,8,thay,thể,thê,"nhận được yêu cầu của chủ [...] dữ liệu cá nhân, bên kiểm",4040-4041,ocr_sai,Soát ảnh PDF trang 8 (Claude): chữ in giống bản text
+3966-3967,8,thay,kiểm,kiêm,"thể dữ liệu cá nhân, bên [...] soát dữ liệu cá nhân, bên",4046-4047,ocr_sai,Soát ảnh PDF trang 8 (Claude): chữ in giống bản text
+3973-3974,8,thay,kiểm,kiêm,"soát dữ liệu cá nhân, bên [...] soát và xử lý dữ liệu",4053-4054,ocr_sai,Soát ảnh PDF trang 8 (Claude): chữ in giống bản text
+3985-3986,8,thay,để,đê,liệu cá nhân phải thông báo [...] chủ thể dữ liệu cá nhân,4065-4066,ocr_sai,Soát ảnh PDF trang 8 (Claude): chữ in giống bản text
+3987-3988,8,thay,thể,thê,nhân phải thông báo để chủ [...] dữ liệu cá nhân biết. 6.,4067-4068,ocr_sai,Soát ảnh PDF trang 8 (Claude): chữ in giống bản text
+4054-4055,8,thay,mất,mắt,"chép, chiếm đoạt, làm lộ, làm [...] dữ liệu cá nhân trong quá",4134-4135,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+4064-4065,8,thay,dạng;,dạng:,nhân trong quá trình khử nhận [...] b) Không được tái nhận dạng,4144-4145,ocr_sai,OCR lại vùng chữ (legacy/x3) đọc đúng nguyên văn bản text 'dạng;'
+4158-4159,9,thay,tổ,tô,"theo thỏa thuận với cơ quan, [...] chức, cá nhân đó. 2. Bên",4238-4239,ocr_sai,Soát ảnh PDF trang 9 (Claude): chữ in giống bản text
+4182-4183,9,thay,cấp,câp,lý dữ liệu cá nhân cung [...] dữ liệu cá nhân trong các,4262-4263,ocr_sai,OCR lại vùng chữ (legacy/x2) đọc đúng nguyên văn bản text 'cấp'
+4208-4209,9,thay,thể,thê,nhân theo yêu cầu của chủ [...] dữ liệu cá nhân phù hợp,4288-4289,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+4224-4225,9,thay,thể,thê,"pháp luật, thỏa thuận với chủ [...] dữ liệu, trừ trường hợp việc",4304-4305,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+4232-4233,9,thay,cấp,câp,"liệu, trừ trường hợp việc cung [...] đó có thể gây tổn hại",4312-4313,ocr_sai,OCR lại vùng chữ (legacy/x2) đọc đúng nguyên văn bản text 'cấp'
+4235-4236,9,thay,thể,thê,"hợp việc cung cấp đó có [...] gây tổn hại đến quốc phòng,",4315-4316,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+4237-4238,9,thay,tổn,tôn,"cung cấp đó có thể gây [...] hại đến quốc phòng, an ninh",4317-4318,ocr_sai,OCR lại vùng chữ (best/x2) đọc đúng nguyên văn bản text 'tổn'
+4348-4350,9,thay,"đến quyền,","đên quyên,",cá nhân không được xâm phạm [...] lợi ích hợp pháp của chủ,4428-4430,ocr_sai,Soát ảnh PDF trang 9 (Claude): chữ in giống bản text
+4356-4357,9,thay,thể,thê,lợi ích hợp pháp của chủ [...] dữ liệu cá nhân. 2. Dữ,4436-4437,ocr_sai,Soát ảnh PDF trang 9 (Claude): chữ in giống bản text
+4442-4443,9,thay,gốc,gôc,cá nhân từ nguồn dữ liệu [...] và tạo thuận lợi cho cơ,4522-4523,ocr_sai,OCR lại vùng chữ (legacy/x3) đọc đúng nguyên văn bản text 'gốc'
+4450-4451,9,thay,tổ,tô,"tạo thuận lợi cho cơ quan, [...] chức, cá nhân trong việc tiếp",4530-4531,ocr_sai,Soát ảnh PDF trang 9 (Claude): chữ in giống bản text
+4456-4457,9,thay,tiếp,tiêp,"tổ chức, cá nhân trong việc [...] cận, khai thác, sử dụng. 4.",4536-4537,ocr_sai,OCR lại vùng chữ (legacy/x3) đọc đúng nguyên văn bản text 'tiếp'
+4483-4484,9,thay,cổng,công,"trên trang thông tin điện tử, [...] thông tin điện tử, phương tiện",4563-4564,ocr_sai,Soát ảnh PDF trang 9 (Claude): chữ in giống bản text
+4533-4534,9,thay,để,đê,công khai dữ liệu cá nhân [...] bảo đảm tuân thủ đúng mục,4613-4614,ocr_sai,Soát ảnh PDF trang 9 (Claude): chữ in giống bản text
+4556-4557,9,thay,tiết,tiêt,"chặn việc truy cập, sử dụng, [...] lộ, sao chép, sửa đổi, xóa,",4636-4637,ocr_sai,Soát ảnh PDF trang 9 (Claude): chữ in giống bản text
+4561-4562,9,thay,"đổi,","đôi,","dụng, tiết lộ, sao chép, sửa [...] xóa, hủy hoặc các hành vi",4641-4642,ocr_sai,Soát ảnh PDF trang 9 (Claude): chữ in giống bản text
+4573-4574,9,thay,đối,đôi,vi xử lý trái phép khác [...] với dữ liệu cá nhân đã,4653-4654,ocr_sai,OCR lại vùng chữ (legacy/x3_nguong190) đọc đúng nguyên văn bản text 'đối'
+4585-4586,9,thay,điều,điêu,"đã công khai trong khả năng, [...] kiện của mình. Điều 17. Chuyển",4665-4666,ocr_sai,OCR lại vùng chữ (legacy/x3_nguong190) đọc đúng nguyên văn bản text 'điều'
+4599-4600,9,thay,chuyển,chuyền,dữ liệu cá nhân 1. Việc [...] giao dữ liệu cá nhân được,4679-4680,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+4615-4616,9,thay,Chuyển,Chuyền,các trường hợp sau đây: a) [...] giao dữ liệu cá nhân khi,4695-4696,ocr_sai,Soát ảnh PDF trang 9 (Claude): chữ in giống bản text
+4651-4652,10,thay,để,đê,"cùng một cơ quan, tổ chức [...] xử lý dữ liệu cá nhân",4731-4732,ocr_sai,OCR lại vùng chữ (legacy/x3_nguong190) đọc đúng nguyên văn bản text 'để'
+4693-4694,10,thay,tổ,tô,"chia, tách, sáp nhập cơ quan, [...] chức, đơn vị hành chính và",4773-4774,ocr_sai,Soát ảnh PDF trang 10 (Claude): chữ in giống bản text
+4700-4701,10,thay,tổ,tô,"chức, đơn vị hành chính và [...] chức lại, chuyển đổi hình thức",4780-4781,ocr_sai,OCR lại vùng chữ (best/x2) đọc đúng nguyên văn bản text 'tổ'
+4703-4705,10,thay,chuyển đổi,chuyên đôi,"hành chính và tổ chức lại, [...] hình thức sở hữu doanh nghiệp",4783-4785,ocr_sai,Soát ảnh PDF trang 10 (Claude): chữ in giống bản text
+4718-4720,10,thay,"nhất, kết","nhât, kêt","nước; chia, tách, sáp nhập, hợp [...] thúc hoạt động đơn vị, tổ",4798-4800,ocr_sai,Soát ảnh PDF trang 10 (Claude): chữ in giống bản text
+4725-4726,10,thay,tổ,tô,"kết thúc hoạt động đơn vị, [...] chức; đơn vị, tổ chức được",4805-4806,ocr_sai,Soát ảnh PDF trang 10 (Claude): chữ in giống bản text
+4729-4730,10,thay,tổ,tô,"đơn vị, tổ chức; đơn vị, [...] chức được thành lập trên cơ",4809-4810,ocr_sai,Soát ảnh PDF trang 10 (Claude): chữ in giống bản text
+4737-4738,10,thay,kết,kêt,"được thành lập trên cơ sở [...] thúc hoạt động của đơn vị,",4817-4818,ocr_sai,OCR lại vùng chữ (legacy/x2) đọc đúng nguyên văn bản text 'kết'
+4744-4745,10,thay,tổ,tô,"thúc hoạt động của đơn vị, [...] chức khác; d) Bên kiểm soát",4824-4825,ocr_sai,Soát ảnh PDF trang 10 (Claude): chữ in giống bản text
+4765-4766,10,thay,chuyển,chuyên,xử lý dữ liệu cá nhân [...] giao dữ liệu cá nhân cho,4845-4846,ocr_sai,Soát ảnh PDF trang 10 (Claude): chữ in giống bản text
+4782-4783,10,thay,để,đê,"liệu cá nhân, bên thứ ba [...] xử lý dữ liệu cá nhân",4862-4863,ocr_sai,Soát ảnh PDF trang 10 (Claude): chữ in giống bản text
+4808-4809,10,thay,thẩm,thâm,của cơ quan nhà nước có [...] quyền; e) Chuyển giao dữ liệu,4888-4889,ocr_sai,Soát ảnh PDF trang 10 (Claude): chữ in giống bản text
+4826-4827,10,thay,Điều,Điêu,hợp quy định tại khoản 1 [...] 19 của Luật này. 2. Việc,4906-4907,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+4833-4834,10,thay,chuyển,chuyền,19 của Luật này. 2. Việc [...] giao dữ liệu cá nhân trong,4913-4914,ocr_sai,OCR lại vùng chữ (legacy/x3) đọc đúng nguyên văn bản text 'chuyển'
+4847-4849,10,thay,1 Điều,I Điêu,trường hợp quy định tại khoản [...] này có thu phí hoặc không,4927-4929,ocr_sai,OCR lại vùng chữ (legacy/x3_nguong190) đọc đúng nguyên văn bản text '1 Điều'
+4874-4875,10,thay,chi,chỉ,nhân. 3. Chính phủ quy định [...] tiết Điều này. Điều 18. Các,4954-4955,ocr_sai,OCR lại vùng chữ (best/x3) đọc đúng nguyên văn bản text 'chi'
+5058-5059,10,thay,biệt,"""biệt","số cơ chế, chính sách đặc [...] tạo đột phá phát triển khoa",5138-5139,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+5073-5074,10,thay,chuyển,chuyên,"nghệ, đổi mới sáng tạo và [...] đổi số quốc gia. Điều 19.",5153-5154,ocr_sai,OCR lại vùng chữ (legacy/x3) đọc đúng nguyên văn bản text 'chuyển'
+5118-5119,10,thay,thể,thê,cần sự đồng ý của chủ [...] dữ liệu cá nhân bao gồm:,5198-5199,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+5193-5193,11,thua_trong_ocr,,lỗi,vi xâm phạm lợi ích nói [...] trên. Bên kiểm soát dữ liệu,5273-5274,trinh_bay,"Soát ảnh PDF trang 11 (Claude): không phải nội dung (số trang, dấu, lề) – số trang 11"
+5292-5293,11,thay,d),đ),theo quy định của pháp luật; [...] Thực hiện thỏa thuận của chủ,5373-5374,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+5358-5359,11,thay,cần,cân,cá nhân trong trường hợp không [...] sự đồng ý của chủ thể,5439-5440,ocr_sai,OCR lại vùng chữ (best/x2) đọc đúng nguyên văn bản text 'cần'
+5364-5365,11,thay,thể,thê,cần sự đồng ý của chủ [...] dữ liệu cá nhân bao gồm:,5445-5446,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+5392-5393,11,thay,tổ,tô,"định trách nhiệm của cơ quan, [...] chức, cá nhân trong quá trình",5473-5474,ocr_sai,Soát ảnh PDF trang 11 (Claude): chữ in giống bản text
+5426-5427,11,thay,thể,thê,xuyên đánh giá rủi ro có [...] xảy ra trong quá trình xử,5507-5508,ocr_sai,Soát ảnh PDF trang 11 (Claude): chữ in giống bản text
+5468-5470,11,thay,chế tiếp,chê tiêp,"liệu cá nhân; d) Có cơ [...] nhận và xử lý phản ánh,",5549-5551,ocr_sai,OCR lại vùng chữ (legacy/x3) đọc đúng nguyên văn bản text 'chế tiếp'
+5476-5477,11,thay,kiến,kiên,"nhận và xử lý phản ánh, [...] nghị từ cơ quan, tổ chức,",5557-5558,ocr_sai,Soát ảnh PDF trang 11 (Claude): chữ in giống bản text
+5481-5482,11,thay,tổ,tô,"ánh, kiến nghị từ cơ quan, [...] chức, cá nhân có liên quan.",5562-5563,ocr_sai,Soát ảnh PDF trang 11 (Claude): chữ in giống bản text
+5502-5503,11,thay,chuyển,chuyền,biên giới 1. Các trường hợp [...] dữ liệu cá nhân xuyên biên,5583-5584,ocr_sai,OCR lại vùng chữ (legacy/x3) đọc đúng nguyên văn bản text 'chuyển'
+5529-5530,11,thay,dữ,đỡ,Nam đến hệ thống lưu trữ [...] liệu đặt ngoài lãnh thổ nước,5610-5611,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+5534-5535,11,thay,thổ,thô,trữ dữ liệu đặt ngoài lãnh [...] nước Cộng hòa xã hội chủ,5615-5616,ocr_sai,OCR lại vùng chữ (legacy/x3_nguong190) đọc đúng nguyên văn bản text 'thổ'
+5567-5568,11,thay,c),e),"chức, cá nhân ở nước ngoài; [...] Cơ quan, tổ chức, cá nhân",5648-5649,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+5570-5571,11,thay,tổ,tô,"ở nước ngoài; c) Cơ quan, [...] chức, cá nhân tại Việt Nam",5651-5652,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+5618-5619,11,thay,chuyển,chuyên,"Cơ quan, tổ chức, cá nhân [...] dữ liệu cá nhân xuyên biên",5699-5700,ocr_sai,OCR lại vùng chữ (legacy/x3) đọc đúng nguyên văn bản text 'chuyển'
+5646-5647,11,thay,chuyển,chuyên,hồ sơ đánh giá tác động [...] dữ liệu cá nhân xuyên biên,5727-5728,ocr_sai,OCR lại vùng chữ (legacy/x3) đọc đúng nguyên văn bản text 'chuyển'
+5715-5716,11,thay,lần,lân,biên giới được thực hiện 01 [...] cho suốt thời gian hoạt động,5796-5797,ocr_sai,OCR lại vùng chữ (fast/x2) đọc đúng nguyên văn bản text 'lần'
+5717-5718,11,thay,suốt,suôt,được thực hiện 01 lần cho [...] thời gian hoạt động của cơ,5798-5799,ocr_sai,OCR lại vùng chữ (legacy/x3) đọc đúng nguyên văn bản text 'suốt'
+5725-5726,11,thay,tổ,tô,"gian hoạt động của cơ quan, [...] chức, cá nhân đó và được",5806-5807,ocr_sai,Soát ảnh PDF trang 11 (Claude): chữ in giống bản text
+5738-5739,11,thay,Điều,Điêu,cập nhật theo quy định tại [...] 22 của Luật này. 4. Cơ,5819-5820,ocr_sai,OCR lại vùng chữ (legacy/x2) đọc đúng nguyên văn bản text 'Điều'
+5759-5760,12,thay,chuyển,chuyên,nhân quyết định việc kiểm tra [...] dữ liệu cá nhân xuyên biên,5840-5841,ocr_sai,OCR lại vùng chữ (fast/x2) đọc đúng nguyên văn bản text 'chuyển'
+5835-5836,12,thay,của,Của,"liệu cá nhân xuyên biên giới [...] cơ quan, tổ chức, cá nhân",5916-5917,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+5850-5851,12,thay,chuyển,chuyền,hiện dữ liệu cá nhân được [...] để sử dụng vào hoạt động,5931-5932,ocr_sai,OCR lại vùng chữ (best/x3) đọc đúng nguyên văn bản text 'chuyển'
+5884-5886,12,thay,chuyển dữ,chuyền đữ,định về đánh giá tác động [...] liệu cá nhân xuyên biên giới,5965-5967,ocr_sai,Soát ảnh PDF trang 12 (Claude): chữ in giống bản text
+5896-5897,12,thay,chuyển,chuyền,biên giới bao gồm: a) Việc [...] dữ liệu cá nhân xuyên biên,5977-5978,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+5910-5912,12,thay,thẩm quyền;,thâm quyên;,"của cơ quan nhà nước có [...] b) Cơ quan, tổ chức lưu",5991-5993,ocr_sai,Soát ảnh PDF trang 12 (Claude): chữ in giống bản text
+5915-5916,12,thay,tổ,tô,"có thẩm quyền; b) Cơ quan, [...] chức lưu trữ dữ liệu cá",5996-5997,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+5930-5931,12,thay,tổ,tô,"người lao động thuộc cơ quan, [...] chức đó trên dịch vụ điện",6011-6012,ocr_sai,Soát ảnh PDF trang 12 (Claude): chữ in giống bản text
+5958-5959,12,thay,d),đ),nhân của mình xuyên biên giới; [...] Các trường hợp khác theo quy,6039-6040,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+5974-5975,12,thay,chi,chỉ,"phủ. 7. Chính phủ quy định [...] tiết các khoản 1, 5 và",6055-6056,ocr_sai,OCR lại vùng chữ (best/x3) đọc đúng nguyên văn bản text 'chi'
+5987-5989,12,thay,phần hồ,phân hô,"6 Điều này; quy định thành [...] sơ, điều kiện, trình tự, thủ",6068-6070,ocr_sai,Soát ảnh PDF trang 12 (Claude): chữ in giống bản text
+5990-5991,12,thay,điều,điêu,"quy định thành phần hồ sơ, [...] kiện, trình tự, thủ tục đánh",6071-6072,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+6000-6001,12,thay,chuyển,chuyền,thủ tục đánh giá tác động [...] dữ liệu cá nhân xuyên biên,6081-6082,ocr_sai,Soát ảnh PDF trang 12 (Claude): chữ in giống bản text
+6119-6120,12,thay,kiểm,kiêm,"thời gian hoạt động của bên [...] soát dữ liệu cá nhân, bên",6200-6201,ocr_sai,OCR lại vùng chữ (best/x3) đọc đúng nguyên văn bản text 'kiểm'
+6126-6127,12,thay,kiểm,kiêm,"soát dữ liệu cá nhân, bên [...] soát và xử lý dữ liệu",6207-6208,ocr_sai,Soát ảnh PDF trang 12 (Claude): chữ in giống bản text
+6143-6144,12,thay,Điều,Điêu,cập nhật theo quy định tại [...] 22 của Luật này. 3. Bên,6224-6225,ocr_sai,OCR lại vùng chữ (legacy/x2) đọc đúng nguyên văn bản text 'Điều'
+6295-6296,12,thay,bổ,bố,"dữ liệu cá nhân cập nhật, [...] sung hồ sơ đánh giá tác",6376-6377,ocr_sai,OCR lại vùng chữ (best/x2) đọc đúng nguyên văn bản text 'bổ'
+6338-6339,13,thay,thẩm,thâm,6. Cơ quan nhà nước có [...] quyền không phải thực hiện quy,6419-6420,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+6360-6361,13,thay,Điều,Điêu,liệu cá nhân quy định tại [...] này. 7. Chính phủ quy định,6441-6442,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+6410-6411,13,thay,chuyển,chuyên,hồ sơ đánh giá tác động [...] dữ liệu cá nhân xuyên biên,6491-6492,ocr_sai,OCR lại vùng chữ (legacy/x3_nguong190) đọc đúng nguyên văn bản text 'chuyển'
+6438-6439,13,thay,chuyển,chuyền,hồ sơ đánh giá tác động [...] dữ liệu cá nhân xuyên biên,6519-6520,ocr_sai,Soát ảnh PDF trang 13 (Claude): chữ in giống bản text
+6502-6503,13,thay,"thể,","thê,","lại, chấm dứt hoạt động, giải [...] phá sản theo quy định của",6583-6584,ocr_sai,Soát ảnh PDF trang 13 (Claude): chữ in giống bản text
+6516-6517,13,thay,đổi,đôi,"luật; b) Khi có sự thay [...] thông tin về tổ chức, cá",6597-6598,ocr_sai,OCR lại vùng chữ (legacy/x3) đọc đúng nguyên văn bản text 'đổi'
+6549-6550,13,thay,đến,đên,dịch vụ kinh doanh liên quan [...] xử lý dữ liệu cá nhân,6630-6631,ocr_sai,OCR lại vùng chữ (best/x2) đọc đúng nguyên văn bản text 'đến'
+6560-6561,13,thay,hồ,hô,cá nhân đã đăng ký trong [...] sơ đánh giá tác động xử,6641-6642,ocr_sai,Soát ảnh PDF trang 13 (Claude): chữ in giống bản text
+6572-6573,13,thay,hồ,hô,"xử lý dữ liệu cá nhân, [...] sơ đánh giá tác động chuyển",6653-6654,ocr_sai,Soát ảnh PDF trang 13 (Claude): chữ in giống bản text
+6578-6579,13,thay,chuyển,chuyên,hồ sơ đánh giá tác động [...] dữ liệu cá nhân xuyên biên,6659-6660,ocr_sai,Soát ảnh PDF trang 13 (Claude): chữ in giống bản text
+6609-6610,13,thay,chuyển,chuyên,hồ sơ đánh giá tác động [...] dữ liệu cá nhân xuyên biên,6690-6691,ocr_sai,Soát ảnh PDF trang 13 (Claude): chữ in giống bản text
+6621-6622,13,thay,Cổng,Công,biên giới được thực hiện trên [...] thông tin quốc gia về bảo,6702-6703,ocr_sai,Soát ảnh PDF trang 13 (Claude): chữ in giống bản text
+6624-6625,13,thay,quốc,quôc,thực hiện trên Cổng thông tin [...] gia về bảo vệ dữ liệu,6705-6706,ocr_sai,OCR lại vùng chữ (legacy/x3) đọc đúng nguyên văn bản text 'quốc'
+6650-6651,13,thay,chi,chỉ,nhân. 4. Chính phủ quy định [...] tiết Điều này. Điều 23. Thông,6731-6732,ocr_sai,OCR lại vùng chữ (best/x3) đọc đúng nguyên văn bản text 'chi'
+6737-6738,13,thay,thể,thê,"nhân phẩm, tài sản của chủ [...] dữ liệu cá nhân thì phải",6818-6819,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+6758-6759,13,thay,nhất,nhật,vệ dữ liệu cá nhân chậm [...] là 72 giờ kể từ khi,6839-6840,ocr_sai,Soát ảnh PDF trang 13 (Claude): chữ in giống bản text
+6762-6763,13,thay,kể,kê,nhân chậm nhất là 72 giờ [...] từ khi phát hiện hành vi,6843-6844,ocr_sai,Soát ảnh PDF trang 13 (Claude): chữ in giống bản text
+6793-6794,13,thay,kiểm,kiêm,thông báo kịp thời cho bên [...] soát dữ liệu cá nhân hoặc,6874-6875,ocr_sai,Soát ảnh PDF trang 13 (Claude): chữ in giống bản text
+6801-6802,13,thay,kiểm,kiêm,dữ liệu cá nhân hoặc bên [...] soát và xử lý dữ liệu,6882-6883,ocr_sai,Soát ảnh PDF trang 13 (Claude): chữ in giống bản text
+6851-6852,13,thay,phối,phôi,"bảo vệ dữ liệu cá nhân, [...] hợp với cơ quan chuyên trách",6932-6933,ocr_sai,OCR lại vùng chữ (legacy/x3) đọc đúng nguyên văn bản text 'phối'
+6930-6931,14,thay,dữ,đữ,đúng thỏa thuận giữa chủ thể [...] liệu cá nhân với bên kiểm,7011-7012,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+6962-6963,14,thay,quyền,quyên,quyền hoặc thực hiện không đúng [...] của chủ thể dữ liệu cá,7043-7044,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+6970-6971,14,thay,d),đ),chủ thể dữ liệu cá nhân; [...] Trường hợp khác theo quy định,7051-7052,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+7087-7088,14,thay,5.,"5,",bảo vệ dữ liệu cá nhân. [...] Chính phủ quy định nội dung,7168-7169,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+7108-7109,14,thay,2.,2,vệ dữ liệu cá nhân. Mục [...] BẢO VỆ DỮ LIỆU CÁ NHÂN,7189-7190,ocr_sai,OCR lại vùng chữ (legacy/x3) đọc đúng nguyên văn bản text '2'
+7117-7118,14,thay,SỐ,SÓ,DỮ LIỆU CÁ NHÂN TRONG MỘT [...] HOẠT ĐỘNG Điều 24. Bảo vệ,7198-7199,ocr_sai,OCR lại vùng chữ (legacy/x3_nguong190) đọc đúng nguyên văn bản text 'SỐ'
+7120-7121,14,thay,Điều,sÀ s ˆ ~ .ˆA Lá ˆ vá x4 .s ° Ẩ - F4 Điêu,NHÂN TRONG MỘT SỐ HOẠT ĐỘNG [...] 24. Bảo vệ dữ liệu cá,7201-7216,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+7133-7134,14,thay,mất,mât,"nhân của trẻ em, người bị [...] hoặc hạn chế năng lực hành",7228-7229,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+7136-7137,14,thay,chế,chê,"em, người bị mất hoặc hạn [...] năng lực hành vi dân sự,",7231-7232,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+7151-7152,14,thay,chủ,chú,"khó khăn trong nhận thức, làm [...] hành vi 1. Bảo vệ dữ",7246-7247,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+7252-7253,14,thay,1,],trường hợp quy định tại khoản [...] Điều 19 của Luật này. Việc,7347-7348,ocr_sai,Soát ảnh PDF trang 14 (Claude): chữ in giống bản text
+7313-7314,14,thay,dữ,đữ,"pháp luật. 3. Ngừng xử lý [...] liệu cá nhân của trẻ em,",7408-7409,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+7416-7417,14,thay,thẩm,thâm,yêu cầu của cơ quan có [...] quyền khi có đủ căn cứ,7511-7512,ocr_sai,Soát ảnh PDF trang 14 (Claude): chữ in giống bản text
+7495-7496,15,thay,1.,"-1,","lý, sử dụng người lao động [...] Trách nhiệm bảo vệ dữ liệu",7590-7591,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+7512-7513,15,thay,tuyển,tuyên,"quan, tổ chức, cá nhân trong [...] dụng lao động được quy định",7607-7608,ocr_sai,Soát ảnh PDF trang 15 (Claude): chữ in giống bản text
+7608-7609,15,thay,tuyển;,tuyến;,"sự đồng ý của người dự [...] c) Phải xóa, hủy thông tin",7703-7704,ocr_sai,OCR lại vùng chữ (legacy/x3) đọc đúng nguyên văn bản text 'tuyển;'
+7810-7811,15,thay,"quyền,","quyên,",của pháp luật và bảo đảm [...] lợi ích của chủ thể dữ,7905-7906,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+7815-7816,15,thay,thể,thê,"đảm quyền, lợi ích của chủ [...] dữ liệu cá nhân, trên cơ",7910-7911,ocr_sai,Soát ảnh PDF trang 15 (Claude): chữ in giống bản text
+7826-7827,15,thay,biết,biêt,trên cơ sở người lao động [...] rõ biện pháp đó; b) Không,7921-7922,ocr_sai,OCR lại vùng chữ (legacy/x2) đọc đúng nguyên văn bản text 'biết'
+7879-7880,15,thay,hiểm,hiêm,trong hoạt động kinh doanh bảo [...] 1. Việc bảo vệ dữ liệu,7974-7975,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+7902-7903,15,thay,hiểm,hiêm,trong hoạt động kinh doanh bảo [...] được quy định như sau: a),7997-7998,ocr_sai,OCR lại vùng chữ (best/x3) đọc đúng nguyên văn bản text 'hiểm'
+7939-7941,15,thay,1 Điều,I Điêu,trường hợp quy định tại khoản [...] 19 của Luật này; b) Áp,8034-8036,ocr_sai,OCR lại vùng chữ (legacy/x3) đọc đúng nguyên văn bản text '1 Điều'
+7968-7971,15,thay,"2. Cơ quan,","__ + CØƠQuan,","của pháp luật có liên quan. [...] tổ chức, cá nhân hoạt động",8063-8066,ocr_sai,"OCR lại vùng chữ (best/x3_nguong190) đọc đúng nguyên văn bản text '"" ""2 Cơ quan,'"
+7984-7985,15,thay,cấp,câp,lĩnh vực sức khỏe không cung [...] dữ liệu cá nhân cho bên,8079-8080,ocr_sai,OCR lại vùng chữ (legacy/x2) đọc đúng nguyên văn bản text 'cấp'
+7994-7995,15,thay,tổ,tô,nhân cho bên thứ ba là [...] chức cung cấp dịch vụ chăm,8089-8090,ocr_sai,Soát ảnh PDF trang 15 (Claude): chữ in giống bản text
+7997-7998,15,thay,cấp,câp,thứ ba là tổ chức cung [...] dịch vụ chăm sóc sức khỏe,8092-8093,ocr_sai,OCR lại vùng chữ (legacy/x3) đọc đúng nguyên văn bản text 'cấp'
+8008-8009,15,thay,hiểm,hiêm,"sức khỏe hoặc dịch vụ bảo [...] sức khỏe, bảo hiểm nhân thọ,",8103-8104,ocr_sai,OCR lại vùng chữ (best/x2) đọc đúng nguyên văn bản text 'hiểm'
+8012-8013,15,thay,hiểm,hiêm,"vụ bảo hiểm sức khỏe, bảo [...] nhân thọ, trừ trường hợp có",8107-8108,ocr_sai,OCR lại vùng chữ (best/x3_nguong190) đọc đúng nguyên văn bản text 'hiểm'
+8020-8021,15,thay,cầu,câu,"thọ, trừ trường hợp có yêu [...] bằng văn bản của chủ thể",8115-8116,ocr_sai,OCR lại vùng chữ (best/x3) đọc đúng nguyên văn bản text 'cầu'
+8038-8040,16,thay,1 Điều,l Điêu,trường hợp quy định tại khoản [...] 19 của Luật này. 3. Tổ,8133-8135,ocr_sai,Soát ảnh PDF trang 16 (Claude): chữ in giống bản text
+8062-8063,16,thay,hiểm,hiêm,ứng dụng về kinh doanh bảo [...] phải tuân thủ đầy đủ quy,8157-8158,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+8066-8067,16,thay,đầy,đây,doanh bảo hiểm phải tuân thủ [...] đủ quy định về bảo vệ,8161-8162,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+8070-8071,16,thay,về,vê,tuân thủ đầy đủ quy định [...] bảo vệ dữ liệu cá nhân.,8165-8166,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+8093-8094,16,thay,chuyển,chuyên,nhượng tái bảo hiểm và có [...] dữ liệu cá nhân cho đối,8188-8189,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+8211-8212,16,thay,xếp,xêp,"liệu cá nhân để chấm điểm, [...] hạng tín dụng, đánh giá thông",8306-8307,ocr_sai,OCR lại vùng chữ (legacy/x3_nguong190) đọc đúng nguyên văn bản text 'xếp'
+8272-8273,16,thay,nguồn,nguôn,thông tin tín dụng từ các [...] phù hợp với quy định của,8367-8368,ocr_sai,OCR lại vùng chữ (legacy/x3) đọc đúng nguyên văn bản text 'nguồn'
+8306-8307,16,thay,mất,mắt,"cá nhân trong trường hợp lộ, [...] thông tin về tài khoản ngân",8401-8402,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+8362-8363,16,thay,dữ,đữ,"tiết lộ, chỉnh sửa trái phép [...] liệu cá nhân của khách hàng;",8457-8458,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+8394-8395,16,thay,"cấp,","câp,","trong quá trình thu thập, cung [...] xử lý dữ liệu cá nhân",8489-8490,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+8417-8418,16,thay,chi,chỉ,dụng. 3. Chính phủ quy định [...] tiết Điều này. Điều 28. Bảo,8512-8513,ocr_sai,OCR lại vùng chữ (best/x3) đọc đúng nguyên văn bản text 'chi'
+8449-8450,16,thay,sử,SỬ,dịch vụ quảng cáo chỉ được [...] dụng dữ liệu cá nhân của,8544-8545,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+8460-8461,16,thay,kiểm,kiêm,"nhân của khách hàng được bên [...] soát dữ liệu cá nhân, bên",8555-8556,ocr_sai,Soát ảnh PDF trang 16 (Claude): chữ in giống bản text
+8467-8468,16,thay,kiểm,kiêm,"soát dữ liệu cá nhân, bên [...] soát và xử lý dữ liệu",8562-8563,ocr_sai,OCR lại vùng chữ (best/x3_nguong190) đọc đúng nguyên văn bản text 'kiểm'
+8491-8492,16,thay,để,đề,hoạt động kinh doanh của mình [...] kinh doanh dịch vụ quảng cáo.,8586-8587,ocr_sai,Soát ảnh PDF trang 16 (Claude): chữ in giống bản text
+8503-8504,16,thay,chuyển,chuyền,"cáo. Việc thu thập, sử dụng, [...] giao dữ liệu cá nhân phải",8598-8599,ocr_sai,OCR lại vùng chữ (best/x3) đọc đúng nguyên văn bản text 'chuyển'
+8512-8513,16,thay,quyền,quyên,liệu cá nhân phải bảo đảm [...] của chủ thể dữ liệu cá,8607-8608,ocr_sai,OCR lại vùng chữ (legacy/x3_nguong190) đọc đúng nguyên văn bản text 'quyền'
+8523-8524,16,thay,Điều,Điêu,liệu cá nhân quy định tại [...] 4 của Luật này. 2. Bên,8618-8619,ocr_sai,OCR lại vùng chữ (legacy/x3_nguong190) đọc đúng nguyên văn bản text 'Điều'
+8548-8549,16,thay,chuyển,chuyên,dữ liệu cá nhân chỉ được [...] dữ liệu cá nhân cho tổ,8643-8644,ocr_sai,Soát ảnh PDF trang 16 (Claude): chữ in giống bản text
+8554-8555,16,thay,tổ,tô,"chuyển dữ liệu cá nhân cho [...] chức, cá nhân kinh doanh dịch",8649-8650,ocr_sai,Soát ảnh PDF trang 16 (Claude): chữ in giống bản text
+8655-8656,17,thay,chống,chông,"định của pháp luật về phòng, [...] tin nhắn rác, thư điện tử",8750-8751,ocr_sai,OCR lại vùng chữ (legacy/x3) đọc đúng nguyên văn bản text 'chống'
+8657-8658,17,thay,nhắn,nhăn,"pháp luật về phòng, chống tin [...] rác, thư điện tử rác, cuộc",8752-8753,ocr_sai,OCR lại vùng chữ (legacy/x3) đọc đúng nguyên văn bản text 'nhắn'
+8672-8673,17,thay,về,vê,và quy định của pháp luật [...] quảng cáo. 5. Chủ thể dữ,8767-8768,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+8695-8696,17,thay,Tổ,Tô,"tin từ dịch vụ quảng cáo. [...] chức, cá nhân kinh doanh dịch",8790-8791,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+8707-8708,17,thay,cấp,câp,dịch vụ quảng cáo phải cung [...] cơ chế và ngừng quảng cáo,8802-8803,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+8709-8710,17,thay,chế,chê,quảng cáo phải cung cấp cơ [...] và ngừng quảng cáo theo yêu,8804-8805,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+8716-8717,17,thay,cầu,câu,và ngừng quảng cáo theo yêu [...] của chủ thể dữ liệu cá,8811-8812,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+8719-8720,17,thay,thể,thê,cáo theo yêu cầu của chủ [...] dữ liệu cá nhân. 6. Tổ,8814-8815,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+8840-8841,17,thay,thể,thê,vi hoặc có mục tiêu cụ [...] hoặc cá nhân hóa quảng cáo,8935-8936,ocr_sai,Soát ảnh PDF trang 17 (Claude): chữ in giống bản text
+8853-8854,17,thay,Điều,Điêu,phải tuân thủ quy định tại [...] này và các quy định sau,8948-8949,ocr_sai,OCR lại vùng chữ (legacy/x3) đọc đúng nguyên văn bản text 'Điều'
+8880-8881,17,thay,cổng,công,"dõi trang thông tin điện tử, [...] thông tin điện tử, ứng dụng",8975-8976,ocr_sai,Soát ảnh PDF trang 17 (Claude): chữ in giống bản text
+8890-8891,17,thay,đồng,đông,"tử, ứng dụng khi có sự [...] ý của chủ thể dữ liệu",8985-8986,ocr_sai,OCR lại vùng chữ (legacy/x3) đọc đúng nguyên văn bản text 'đồng'
+8894-8895,17,thay,thể,thê,có sự đồng ý của chủ [...] dữ liệu cá nhân; b) Phải,8989-8990,ocr_sai,Soát ảnh PDF trang 17 (Claude): chữ in giống bản text
+8932-8934,17,thay,cần thiết.,cân thiệt.,hủy dữ liệu khi không còn [...] Điều 29. Bảo vệ dữ liệu,9027-9029,ocr_sai,Soát ảnh PDF trang 17 (Claude): chữ in giống bản text
+8972-8973,17,thay,tuyến,tuyên,"hội, dịch vụ truyền thông trực [...] có trách nhiệm sau đây: 1.",9067-9068,ocr_sai,Soát ảnh PDF trang 17 (Claude): chữ in giống bản text
+9011-9012,17,thay,tuyến;,tuyên;,"hội, dịch vụ truyền thông trực [...] không thu thập trái phép dữ",9106-9107,ocr_sai,OCR lại vùng chữ (legacy/x3_nguong190) đọc đúng nguyên văn bản text 'tuyến;'
+9048-9050,17,thay,phần giấy,phân giây,nội dung đầy đủ hoặc một [...] tờ tùy thân làm yếu tố,9143-9145,ocr_sai,Soát ảnh PDF trang 17 (Claude): chữ in giống bản text
+9054-9056,17,thay,yếu tố,yêu tô,phần giấy tờ tùy thân làm [...] xác thực tài khoản; 3. Cung,9149-9151,ocr_sai,Soát ảnh PDF trang 17 (Claude): chữ in giống bản text
+9081-9082,17,thay,cookies);,cookles);,"sẻ tệp dữ liệu (gọi là [...] 4. Cung cấp lựa chọn ""không",9176-9177,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+9107-9108,17,thay,tuyến,tuyên,"hội, dịch vụ truyền thông trực [...] khi có sự đồng ý của",9202-9203,ocr_sai,Soát ảnh PDF trang 17 (Claude): chữ in giống bản text
+9111-9112,17,thay,đồng,đông,thông trực tuyến khi có sự [...] ý của người sử dụng; 5.,9206-9207,ocr_sai,OCR lại vùng chữ (best/x3_nguong190) đọc đúng nguyên văn bản text 'đồng'
+9142-9143,18,thay,thể,thê,"có sự đồng ý của chủ [...] dữ liệu cá nhân, trừ trường",9237-9238,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+9191-9192,18,thay,dữ,đữ,"chế truy cập, chỉnh sửa, xóa [...] liệu và thiết lập quyền riêng",9286-9287,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+9254-9255,18,thay,Điều,Điêu,nhân nhanh chóng và hiệu quả. [...] 30. Bảo vệ dữ liệu cá,9349-9350,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+9271-9271,18,thua_trong_ocr,,Ấ‹ Ấs ~ v4 .^A £ z ˆ,"dữ liệu lớn, trí tuệ nhân [...] tạo, chuỗi khối, vũ trụ ảo,",9366-9374,ocr_sai,"Soát ảnh PDF trang 18 (Claude): chữ in giống bản text – nhiễu OCR giữa 2 dòng tên Điều 30, không có chữ thừa"
+9272-9274,18,thay,"chuỗi khối,","chuôi khôi,","liệu lớn, trí tuệ nhân tạo, [...] vũ trụ ảo, điện toán đám",9375-9377,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+9319-9321,18,thay,"cần thiết,","cân thiệt,","và giới hạn trong phạm vi [...] bảo đảm quyền, lợi ích hợp",9422-9424,ocr_sai,Soát ảnh PDF trang 18 (Claude): chữ in giống bản text
+9323-9324,18,thay,"quyền,","quyên,","phạm vi cần thiết, bảo đảm [...] lợi ích hợp pháp của chủ",9426-9427,ocr_sai,"OCR lại vùng chữ (legacy/x3_nguong190) đọc đúng nguyên văn bản text 'quyền,'"
+9330-9331,18,thay,thể,thê,lợi ích hợp pháp của chủ [...] dữ liệu cá nhân. 2. Việc,9433-9434,ocr_sai,Soát ảnh PDF trang 18 (Claude): chữ in giống bản text
+9353-9355,18,thay,"chuỗi khối,","chuôi khôi,","liệu lớn, trí tuệ nhân tạo, [...] vũ trụ ảo và điện toán",9456-9458,ocr_sai,"OCR lại vùng chữ (legacy/x3_nguong190) đọc đúng nguyên văn bản text 'chuỗi khối,'"
+9384-9385,18,thay,chuẩn,chuân,"có liên quan; phù hợp với [...] mực đạo đức, thuần phong mỹ",9487-9488,ocr_sai,OCR lại vùng chữ (legacy/x3) đọc đúng nguyên văn bản text 'chuẩn'
+9388-9389,18,thay,thuần,thuân,"hợp với chuẩn mực đạo đức, [...] phong mỹ tục của Việt Nam.",9491-9492,ocr_sai,OCR lại vùng chữ (legacy/x3) đọc đúng nguyên văn bản text 'thuần'
+9448-9449,18,thay,quyền,quyên,định danh phù hợp và phân [...] truy cập để xử lý dữ,9551-9552,ocr_sai,OCR lại vùng chữ (legacy/x3) đọc đúng nguyên văn bản text 'quyền'
+9451-9452,18,thay,để,đê,hợp và phân quyền truy cập [...] xử lý dữ liệu cá nhân.,9554-9555,ocr_sai,Soát ảnh PDF trang 18 (Claude): chữ in giống bản text
+9481-9482,18,thay,để,đê,loại theo mức độ rủi ro [...] có biện pháp bảo vệ dữ,9584-9585,ocr_sai,Soát ảnh PDF trang 18 (Claude): chữ in giống bản text
+9510-9512,18,thay,"chuỗi khối,","chuối khôi,","liệu lớn, trí tuệ nhân tạo, [...] vũ trụ ảo, điện toán đám",9613-9615,ocr_sai,Soát ảnh PDF trang 18 (Claude): chữ in giống bản text
+9526-9527,18,thay,để,đê,"sử dụng dữ liệu cá nhân [...] gây tổn hại đến quốc phòng,",9629-9630,ocr_sai,Soát ảnh PDF trang 18 (Claude): chữ in giống bản text
+9528-9529,18,thay,tổn,tôn,"dữ liệu cá nhân để gây [...] hại đến quốc phòng, an ninh",9631-9632,ocr_sai,Soát ảnh PDF trang 18 (Claude): chữ in giống bản text
+9530-9532,18,thay,đến quốc,đên quôc,"cá nhân để gây tổn hại [...] phòng, an ninh quốc gia, trật",9633-9635,ocr_sai,Soát ảnh PDF trang 18 (Claude): chữ in giống bản text
+9535-9536,18,thay,quốc,quôc,"hại đến quốc phòng, an ninh [...] gia, trật tự, an toàn xã",9638-9639,ocr_sai,OCR lại vùng chữ (legacy/x3) đọc đúng nguyên văn bản text 'quốc'
+9546-9547,18,thay,đến,đên,"toàn xã hội hoặc xâm phạm [...] tính mạng, sức khỏe, danh dự,",9649-9650,ocr_sai,Soát ảnh PDF trang 18 (Claude): chữ in giống bản text
+9554-9555,18,thay,"phẩm,","phâm,","mạng, sức khỏe, danh dự, nhân [...] tài sản của người khác. 6.",9657-9658,ocr_sai,"OCR lại vùng chữ (fast/x3_nguong190) đọc đúng nguyên văn bản text 'phẩm,'"
+9565-9566,18,thay,chi,chỉ,khác. 6. Chính phủ quy định [...] tiết Điều này. Điều 31. Bảo,9668-9669,ocr_sai,OCR lại vùng chữ (best/x3) đọc đúng nguyên văn bản text 'chi'
+9609-9611,18,thay,để biết,đê biệt,thông qua công nghệ định vị [...] vị trí và giúp xác định,9712-9714,ocr_sai,Soát ảnh PDF trang 18 (Claude): chữ in giống bản text
+9620-9621,18,thay,thể.,thê.,giúp xác định con người cụ [...] 2. Dữ liệu sinh trắc học,9723-9724,ocr_sai,Soát ảnh PDF trang 18 (Claude): chữ in giống bản text
+9642-9643,18,thay,ổn,ôn,điểm sinh học cá biệt và [...] định của một người để xác,9745-9746,ocr_sai,Soát ảnh PDF trang 18 (Claude): chữ in giống bản text
+9647-9648,18,thay,để,đê,và ổn định của một người [...] xác định người đó. 3. Việc,9750-9751,ocr_sai,Soát ảnh PDF trang 18 (Claude): chữ in giống bản text
+9702-9702,19,thua_trong_ocr,,ý,trường hợp có sự đồng ý [...] của chủ thể dữ liệu cá,9805-9806,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+9719-9720,19,thay,thẩm,thâm,yêu cầu của cơ quan có [...] quyền theo quy định của pháp,9823-9824,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+9781-9782,19,thay,tổ,tô,"liệu vị trí cá nhân của [...] chức, cá nhân không liên quan;",9885-9886,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+9942-9943,19,thay,thể,thê,học phải thông báo cho chủ [...] dữ liệu cá nhân đó theo,10046-10047,ocr_sai,OCR lại vùng chữ (best/x2) đọc đúng nguyên văn bản text 'thể'
+10036-10037,19,thay,Để,Đê,"các trường hợp sau đây: a) [...] thực hiện nhiệm vụ quốc phòng,",10140-10141,ocr_sai,Soát ảnh PDF trang 19 (Claude): chữ in giống bản text
+10059-10060,19,thay,"quyền,","quyên,","an toàn xã hội, bảo vệ [...] lợi ích hợp pháp của cơ",10163-10164,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+10067-10068,19,thay,tổ,tô,"ích hợp pháp của cơ quan, [...] chức, cá nhân; b) Âm thanh,",10171-10172,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+10115-10116,19,thay,tổn,tồn,"công cộng khác mà không làm [...] hại đến danh dự, nhân phẩm,",10219-10220,ocr_sai,OCR lại vùng chữ (legacy/x3) đọc đúng nguyên văn bản text 'tổn'
+10348-10349,20,thay,1,],trường hợp quy định tại khoản [...] Điều này có trách nhiệm bảo,10452-10453,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+10377-10378,20,thay,III,IH,"pháp luật có liên quan. Chương [...] LỰC LƯỢNG, ĐIỀU KIỆN BẢO ĐẢM",10481-10482,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+10390-10391,20,thay,Điều,Điêu,BẢO VỆ DỮ LIỆU CÁ NHÂN [...] 33. Lực lượng bảo vệ dữ,10494-10495,ocr_sai,OCR lại vùng chữ (legacy/x3) đọc đúng nguyên văn bản text 'Điều'
+10440-10441,20,thay,tổ,tô,"liệu cá nhân trong cơ quan, [...] chức; c) Tổ chức, cá nhân",10544-10545,ocr_sai,Soát ảnh PDF trang 20 (Claude): chữ in giống bản text
+10443-10444,20,thay,Tổ,Tô,"trong cơ quan, tổ chức; c) [...] chức, cá nhân cung cấp dịch",10547-10548,ocr_sai,Soát ảnh PDF trang 20 (Claude): chữ in giống bản text
+10448-10449,20,thay,cấp,câp,"c) Tổ chức, cá nhân cung [...] dịch vụ bảo vệ dữ liệu",10552-10553,ocr_sai,OCR lại vùng chữ (legacy/x3_nguong190) đọc đúng nguyên văn bản text 'cấp'
+10476-10477,20,thay,tổ,tô,"liệu cá nhân. 2. Cơ quan, [...] chức có trách nhiệm chỉ định",10580-10581,ocr_sai,Soát ảnh PDF trang 20 (Claude): chữ in giống bản text
+10488-10489,20,thay,điều,điêu,"định bộ phận, nhân sự đủ [...] kiện năng lực bảo vệ dữ",10592-10593,ocr_sai,OCR lại vùng chữ (best/x3) đọc đúng nguyên văn bản text 'điều'
+10500-10501,20,thay,tổ,tô,"dữ liệu cá nhân hoặc thuê [...] chức, cá nhân cung cấp dịch",10604-10605,ocr_sai,Soát ảnh PDF trang 20 (Claude): chữ in giống bản text
+10505-10506,20,thay,cấp,câp,"thuê tổ chức, cá nhân cung [...] dịch vụ bảo vệ dữ liệu",10609-10610,ocr_sai,Soát ảnh PDF trang 20 (Claude): chữ in giống bản text
+10520-10521,20,thay,điều,điêu,"3. Chính phủ quy định về [...] kiện, nhiệm vụ của bộ phận,",10624-10625,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+10538-10539,20,thay,tổ,tô,"liệu cá nhân trong cơ quan, [...] chức; tổ chức, cá nhân cung",10642-10643,ocr_sai,Soát ảnh PDF trang 20 (Claude): chữ in giống bản text
+10540-10541,20,thay,tổ,tô,"nhân trong cơ quan, tổ chức; [...] chức, cá nhân cung cấp dịch",10644-10645,ocr_sai,Soát ảnh PDF trang 20 (Claude): chữ in giống bản text
+10545-10546,20,thay,cấp,câp,"chức; tổ chức, cá nhân cung [...] dịch vụ bảo vệ dữ liệu",10649-10650,ocr_sai,Soát ảnh PDF trang 20 (Claude): chữ in giống bản text
+10562-10563,20,thay,Điều,"VÀ .^A Ả F4 ~ ˆ À k4 ˆ ~ .^A , ˆ Điêu","xử lý dữ liệu cá nhân. [...] 34. Tiêu chuẩn, quy chuẩn kỹ",10666-10680,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+10565-10566,20,thay,"chuẩn,","chuân,",liệu cá nhân. Điều 34. Tiêu [...] quy chuẩn kỹ thuật về bảo,10682-10683,ocr_sai,"OCR lại vùng chữ (legacy/x3) đọc đúng nguyên văn bản text 'chuẩn,'"
+10567-10568,20,thay,chuẩn,chuân,"nhân. Điều 34. Tiêu chuẩn, quy [...] kỹ thuật về bảo vệ dữ",10684-10685,ocr_sai,OCR lại vùng chữ (legacy/x3) đọc đúng nguyên văn bản text 'chuẩn'
+10576-10577,20,thay,nhân,nhần,về bảo vệ dữ liệu cá [...] 1. Tiêu chuẩn về bảo vệ,10693-10694,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+10579-10580,20,thay,chuẩn,chuân,dữ liệu cá nhân 1. Tiêu [...] về bảo vệ dữ liệu cá,10696-10697,ocr_sai,OCR lại vùng chữ (legacy/x3) đọc đúng nguyên văn bản text 'chuẩn'
+10587-10588,20,thay,gồm,gôm,bảo vệ dữ liệu cá nhân [...] tiêu chuẩn đối với hệ thống,10704-10705,ocr_sai,OCR lại vùng chữ (best/x2) đọc đúng nguyên văn bản text 'gồm'
+10589-10591,20,thay,chuẩn đối,chuân đôi,"dữ liệu cá nhân gồm tiêu [...] với hệ thống thông tin, phần",10706-10708,ocr_sai,Soát ảnh PDF trang 20 (Claude): chữ in giống bản text
+10593-10594,20,thay,thống,thông,"gồm tiêu chuẩn đối với hệ [...] thông tin, phần cứng, phần mềm,",10710-10711,ocr_sai,Soát ảnh PDF trang 20 (Claude): chữ in giống bản text
+10596-10597,20,thay,phần,phân,"đối với hệ thống thông tin, [...] cứng, phần mềm, quản lý, vận",10713-10714,ocr_sai,OCR lại vùng chữ (legacy/x3) đọc đúng nguyên văn bản text 'phần'
+10598-10600,20,thay,"phần mềm,","phân mêm,","hệ thống thông tin, phần cứng, [...] quản lý, vận hành, xử lý,",10715-10717,ocr_sai,Soát ảnh PDF trang 20 (Claude): chữ in giống bản text
+10614-10615,20,thay,"bố,","bô,",dữ liệu cá nhân được công [...] thừa nhận áp dụng tại Việt,10731-10732,ocr_sai,Soát ảnh PDF trang 20 (Claude): chữ in giống bản text
+10639-10640,20,thay,đối,đôi,"nhân gồm quy chuẩn kỹ thuật [...] với hệ thống thông tin, phần",10756-10757,ocr_sai,OCR lại vùng chữ (legacy/x2) đọc đúng nguyên văn bản text 'đối'
+10642-10643,20,thay,thống,thông,"chuẩn kỹ thuật đối với hệ [...] thông tin, phần cứng, phần mềm,",10759-10760,ocr_sai,Soát ảnh PDF trang 20 (Claude): chữ in giống bản text
+10645-10646,20,thay,phần,phân,"đối với hệ thống thông tin, [...] cứng, phần mềm, quản lý, vận",10762-10763,ocr_sai,Soát ảnh PDF trang 20 (Claude): chữ in giống bản text
+10647-10649,20,thay,"phần mềm,","phân mêm,","hệ thống thông tin, phần cứng, [...] quản lý, vận hành, xử lý,",10764-10766,ocr_sai,Soát ảnh PDF trang 20 (Claude): chữ in giống bản text
+10697-10698,20,thay,về,vê,theo quy định của pháp luật [...] tiêu chuẩn và quy chuẩn kỹ,10814-10815,ocr_sai,OCR lại vùng chữ (best/x2) đọc đúng nguyên văn bản text 'về'
+10699-10700,20,thay,chuẩn,chuân,định của pháp luật về tiêu [...] và quy chuẩn kỹ thuật. Điều,10816-10817,ocr_sai,OCR lại vùng chữ (legacy/x3) đọc đúng nguyên văn bản text 'chuẩn'
+10702-10703,20,thay,chuẩn,chuân,luật về tiêu chuẩn và quy [...] kỹ thuật. Điều 35. Kiểm tra,10819-10820,ocr_sai,OCR lại vùng chữ (legacy/x3) đọc đúng nguyên văn bản text 'chuẩn'
+10751-10752,21,thay,TỔ,TỎ,"IV TRÁCH NHIỆM CỦA CƠ QUAN, [...] CHỨC, CÁ NHÂN VỀ BẢO VỆ",10868-10869,ocr_sai,Soát ảnh PDF trang 21 (Claude): chữ in giống bản text
+10755-10756,21,thay,VỀ,VÈ,"CƠ QUAN, TỔ CHỨC, CÁ NHÂN [...] BẢO VỆ DỮ LIỆU CÁ NHÂN",10872-10873,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+10833-10834,21,thay,Quốc,Quôc,phạm vi quản lý của Bộ [...] phòng. 3. Bộ Quốc phòng chịu,10950-10951,ocr_sai,Soát ảnh PDF trang 21 (Claude): chữ in giống bản text
+10887-10888,21,thay,đối,đôi,"bảo vệ dữ liệu cá nhân [...] với các ngành, lĩnh vực thuộc",11004-11005,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+10991-10992,21,thay,quyền,quyên,"sau: a) Nêu rõ trách nhiệm, [...] và nghĩa vụ phải tuân thủ",11108-11109,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+11005-11006,21,thay,đồng,đông,"các bên trong thỏa thuận, hợp [...] có liên quan đến xử lý",11122-11123,ocr_sai,OCR lại vùng chữ (legacy/x3_nguong190) đọc đúng nguyên văn bản text 'đồng'
+11009-11010,21,thay,đến,đên,"thuận, hợp đồng có liên quan [...] xử lý dữ liệu cá nhân",11126-11127,ocr_sai,OCR lại vùng chữ (legacy/x3_nguong190) đọc đúng nguyên văn bản text 'đến'
+11054-11055,21,thay,thể,thê,"văn bản, thỏa thuận với chủ [...] dữ liệu cá nhân, bảo đảm",11171-11172,ocr_sai,Soát ảnh PDF trang 21 (Claude): chữ in giống bản text
+11107-11109,21,thay,cần thiết;,cân thiệt;,nhật các biện pháp này khi [...] d) Thông báo hành vi vi,11224-11226,ocr_sai,OCR lại vùng chữ (fast/x2) đọc đúng nguyên văn bản text 'cần thiết;'
+11129-11130,21,thay,Điều,Điêu,cá nhân theo quy định tại [...] 23 của Luật này; đ) Lựa,11246-11247,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+11160-11161,21,thay,thể,thê,Bảo đảm các quyền của chủ [...] dữ liệu cá nhân theo quy,11277-11278,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+11174-11175,21,thay,g),ø),tại Điều 4 của Luật này; [...] Chịu trách nhiệm trước chủ thể,11291-11292,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+11180-11181,21,thay,thể,thê,g) Chịu trách nhiệm trước chủ [...] dữ liệu cá nhân về các,11297-11298,ocr_sai,OCR lại vùng chữ (legacy/x2) đọc đúng nguyên văn bản text 'thể'
+11217-11218,21,thay,thiết,thiêt,"trái phép từ hệ thống, trang [...] bị, dịch vụ của mình; i)",11334-11335,ocr_sai,OCR lại vùng chữ (legacy/x3) đọc đúng nguyên văn bản text 'thiết'
+11223-11224,22,thay,i),¡),"thiết bị, dịch vụ của mình; [...] Phối hợp với Bộ Công an,",11340-11341,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+11235-11237,22,thay,thẩm quyền,thâm quyên,"an, cơ quan nhà nước có [...] trong bảo vệ dữ liệu cá",11352-11354,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+11245-11246,22,thay,cấp,câp,"vệ dữ liệu cá nhân, cung [...] thông tin phục vụ điều tra,",11362-11363,ocr_sai,OCR lại vùng chữ (legacy/x3) đọc đúng nguyên văn bản text 'cấp'
+11250-11251,22,thay,điều,điêu,"cung cấp thông tin phục vụ [...] tra, xử lý hành vi vi",11367-11368,ocr_sai,OCR lại vùng chữ (best/x3) đọc đúng nguyên văn bản text 'điều'
+11328-11329,22,thay,kiểm,kiêm,"dữ liệu cá nhân với bên [...] soát dữ liệu cá nhân, bên",11445-11446,ocr_sai,OCR lại vùng chữ (best/x2) đọc đúng nguyên văn bản text 'kiểm'
+11335-11336,22,thay,kiểm,kiêm,"soát dữ liệu cá nhân, bên [...] soát và xử lý dữ liệu",11452-11453,ocr_sai,Soát ảnh PDF trang 22 (Claude): chữ in giống bản text
+11361-11362,22,thay,kiểm,kiêm,"hợp đồng ký kết với bên [...] soát dữ liệu cá nhân, bên",11478-11479,ocr_sai,OCR lại vùng chữ (best/x3) đọc đúng nguyên văn bản text 'kiểm'
+11368-11369,22,thay,kiểm,kiêm,"soát dữ liệu cá nhân, bên [...] soát và xử lý dữ liệu",11485-11486,ocr_sai,OCR lại vùng chữ (best/x3) đọc đúng nguyên văn bản text 'kiểm'
+11430-11431,22,thay,về,vê,xử lý dữ liệu cá nhân [...] thiệt hại do quá trình xử,11547-11548,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+11461-11462,22,thay,thiết,thiệt,"trái phép từ hệ thống, trang [...] bị, dịch vụ của mình; e)",11578-11579,ocr_sai,OCR lại vùng chữ (legacy/x2) đọc đúng nguyên văn bản text 'thiết'
+11479-11481,22,thay,thẩm quyền,thầm quyên,"an, cơ quan nhà nước có [...] trong bảo vệ dữ liệu cá",11596-11598,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+11489-11490,22,thay,cấp,câp,"vệ dữ liệu cá nhân, cung [...] thông tin phục vụ điều tra,",11606-11607,ocr_sai,OCR lại vùng chữ (legacy/x2) đọc đúng nguyên văn bản text 'cấp'
+11494-11495,22,thay,điều,điêu,"cung cấp thông tin phục vụ [...] tra, xử lý hành vi vi",11611-11612,ocr_sai,OCR lại vùng chữ (legacy/x3) đọc đúng nguyên văn bản text 'điều'
+11504-11505,22,thay,về,vê,hành vi vi phạm pháp luật [...] bảo vệ dữ liệu cá nhân;,11621-11622,ocr_sai,OCR lại vùng chữ (legacy/x2) đọc đúng nguyên văn bản text 'về'
+11511-11512,22,thay,g),ø),bảo vệ dữ liệu cá nhân; [...] Thực hiện các trách nhiệm khác,11628-11629,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+11561-11562,22,thay,Điều,Điêu,tại khoản 1 và khoản 2 [...] này. Chương V ĐIỀU KHOẢN THI,11678-11679,ocr_sai,OCR lại vùng chữ (legacy/x2) đọc đúng nguyên văn bản text 'Điều'
+11565-11566,22,thay,ĐIỀU,ĐIÊỀU,khoản 2 Điều này. Chương V [...] KHOẢN THI HÀNH Điều 38. Hiệu,11682-11683,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+11567-11568,22,thay,THI,THỊ,Điều này. Chương V ĐIỀU KHOẢN [...] HÀNH Điều 38. Hiệu lực thi,11684-11685,ocr_sai,OCR lại vùng chữ (legacy/x3) đọc đúng nguyên văn bản text 'THI'
+11760-11761,23,thay,chi,chỉ,nhân. 4. Chính phủ quy định [...] tiết khoản 2 và khoản 3,11877-11878,ocr_sai,OCR lại vùng chữ (best/x3) đọc đúng nguyên văn bản text 'chi'
+11773-11774,23,thay,chuyển,chuyền,Điều này. Điều 39. Quy định [...] tiếp 1. Hoạt động xử lý,11890-11891,ocr_sai,OCR lại vùng chữ (legacy/x3) đọc đúng nguyên văn bản text 'chuyển'
+11775-11775,23,thua_trong_ocr,,>,Điều 39. Quy định chuyển tiếp [...] 1. Hoạt động xử lý dữ,11892-11893,trinh_bay,"Soát ảnh PDF trang 23 (Claude): không phải nội dung (số trang, dấu, lề) – ký tự từ dấu mờ (watermark) ở lề phải trang"
+11793-11793,23,thua_trong_ocr,,Ễ,mà đã được chủ thể dữ [...] liệu cá nhân đồng ý hoặc,11911-11912,trinh_bay,"Soát ảnh PDF trang 23 (Claude): không phải nội dung (số trang, dấu, lề) – ký tự từ dấu mờ ở lề phải"
+11796-11797,23,thay,đồng,đông,chủ thể dữ liệu cá nhân [...] ý hoặc theo thỏa thuận theo,11915-11916,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+11808-11809,23,thay,số,sô =,theo quy định của Nghị định [...] 13/2023/NĐ-CP ngày 17 tháng 4 năm,11927-11929,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+11823-11823,23,thua_trong_ocr,,=>,Chính phủ trước ngày Luật này [...] có hiệu lực thi hành thì,11943-11944,trinh_bay,"Soát ảnh PDF trang 23 (Claude): không phải nội dung (số trang, dấu, lề) – ký tự từ dấu mờ ở lề phải"
+11841-11841,23,thua_trong_ocr,,E,xin đồng ý lại hoặc thỏa [...] thuận lại. 2. Hồ sơ đánh,11962-11963,trinh_bay,"Soát ảnh PDF trang 23 (Claude): không phải nội dung (số trang, dấu, lề) – ký tự từ dấu mờ ở lề phải"
+11843-11843,23,thua_trong_ocr,,=,ý lại hoặc thỏa thuận lại. [...] 2. Hồ sơ đánh giá tác,11965-11966,trinh_bay,"Soát ảnh PDF trang 23 (Claude): không phải nội dung (số trang, dấu, lề) – ký tự từ dấu mờ ở lề phải"
+11862-11862,23,thua_trong_ocr,,=,hồ sơ đánh giá tác động [...] chuyển dữ liệu cá nhân ra,11985-11986,trinh_bay,"Soát ảnh PDF trang 23 (Claude): không phải nội dung (số trang, dấu, lề) – ký tự từ dấu mờ ở lề phải"
+11876-11877,23,thay,số,sô :,theo quy định của Nghị định [...] 13/2023/NĐ-CP ngày 17 tháng 4 năm,12000-12002,ocr_sai,Soát ảnh PDF trang 23 (Claude): chữ in giống bản text – 'số' giống bản text; ':' là dấu mờ ở lề
+11909-11909,23,thua_trong_ocr,,`,Luật này có hiệu lực thi [...] hành thì tiếp tục được sử,12034-12035,trinh_bay,"OCR thêm số trang / ký hiệu lề trang, không phải nội dung"
+11928-11928,23,thua_trong_ocr,,_,"đánh giá tác động xử lý [...] dữ liệu cá nhân, hồ sơ",12054-12055,trinh_bay,"OCR thêm số trang / ký hiệu lề trang, không phải nội dung"
+11938-11939,23,thay,chuyển,chuyền,hồ sơ đánh giá tác động [...] dữ liệu cá nhân xuyên biên,12065-12066,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+11946-11946,23,thua_trong_ocr,,t2,liệu cá nhân xuyên biên giới [...] theo quy định của Luật này;,12073-12074,trinh_bay,"Soát ảnh PDF trang 23 (Claude): không phải nội dung (số trang, dấu, lề) – ký tự từ dấu mờ ở lề phải"
+11965-11965,23,thua_trong_ocr,,x,lập nêu trên sau ngày Luật [...] này có hiệu lực thi hành,12093-12094,trinh_bay,"Soát ảnh PDF trang 23 (Claude): không phải nội dung (số trang, dấu, lề) – ký tự từ dấu mờ / nét ký nháy ở lề phải"

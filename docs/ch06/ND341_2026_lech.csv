@@ -1,0 +1,147 @@
+﻿vi_tri,trang_pdf,loai,ban_text,ban_ocr,ngu_canh,j,ket_luan,can_cu
+17-18,1,thay,chi,chỉ,"chỉnh Nghị định này quy định [...] tiết điểm a khoản 1, điểm",127-128,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+42-43,1,thay,ninh,nhnh,biện pháp thi hành Luật An [...] mạng về sản phẩm mật mã,152-153,ocr_sai,OCR lại vùng chữ (best/x2) đọc đúng nguyên văn bản text 'ninh'
+46-47,1,thay,phẩm,phâm,"Luật An ninh mạng về sản [...] mật mã dân sự, dịch vụ",156-157,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+88-89,1,thay,bổ,bố,"sơ, thủ tục cấp, sửa đổi, [...] sung, tạm đình chỉ, thu hồi",198-199,ocr_sai,OCR lại vùng chữ (legacy/x3_nguong190) đọc đúng nguyên văn bản text 'bổ'
+168-169,1,thay,tổ,tô,"nhân Việt Nam. b) Cơ quan, [...] chức, cá nhân nước ngoài tại",278-279,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+205-206,1,thay,tổ,tô,"nhận căn cước. c) Cơ quan, [...] chức, cá nhân nước ngoài trực",315-316,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+234-235,1,thay,lý,lý.,Nam. 2. Bộ Quốc phòng quản [...] về an ninh mạng đối với,344-345,ocr_sai,OCR lại vùng chữ (legacy/x3_nguong190) đọc đúng nguyên văn bản text 'lý;'
+252-253,1,thay,về,vê,phòng; Bộ Công an quản lý [...] an ninh mạng đối với các,362-363,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+272-273,1,thay,quyền;,quyên;,"dân sự, kinh tế theo thẩm [...] đối với các nội dung giao",382-383,ocr_sai,OCR lại vùng chữ (best/x3) đọc đúng nguyên văn bản text 'quyền;'
+277-278,1,thay,dung,dụng,"thẩm quyền; đối với các nội [...] giao thoa (nếu có), Bộ Công",387-388,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+295-295,2,thua_trong_ocr,,-,"thống nhất quy chế phối hợp. [...] Chương II KINH DOANH SẢN PHẨM,",405-406,trinh_bay,"OCR thêm số trang / ký hiệu lề trang, không phải nội dung"
+296-297,2,thieu_trong_ocr,II,,"nhất quy chế phối hợp. Chương [...] KINH DOANH SẢN PHẨM, DỊCH VỤ",407-407,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+300-301,2,thay,"PHẨM,","PHẢM,",hợp. Chương II KINH DOANH SẢN [...] DỊCH VỤ MẬT MÃ DÂN SỰ,410-411,ocr_sai,"OCR lại vùng chữ (legacy/x2) đọc đúng nguyên văn bản text 'PHẨM,'"
+363-364,2,thay,gồm,gôm,Dịch vụ mật mã dân sự [...] dịch vụ bảo vệ thông tin,473-474,ocr_sai,OCR lại vùng chữ (best/x3_nguong190) đọc đúng nguyên văn bản text 'gồm'
+373-374,2,thay,phẩm,phâm,vệ thông tin sử dụng sản [...] mật mã dân sự; đánh giá,483-484,ocr_sai,Soát ảnh PDF trang 2 (Claude): chữ in giống bản text
+381-382,2,thay,phẩm,phâm,mã dân sự; đánh giá sản [...] mật mã dân sự; tư vấn,491-492,ocr_sai,Soát ảnh PDF trang 2 (Claude): chữ in giống bản text
+387-388,2,thay,vấn,vân,"phẩm mật mã dân sự; tư [...] bảo mật, an ninh mạng sử",497-498,ocr_sai,Soát ảnh PDF trang 2 (Claude): chữ in giống bản text
+396-397,2,thay,phẩm,phâm,an ninh mạng sử dụng sản [...] mật mã dân sự. Điều 4.,506-507,ocr_sai,Soát ảnh PDF trang 2 (Claude): chữ in giống bản text
+434-435,2,thay,"phẩm,","phâm,",dân sự khi kinh doanh sản [...] dịch vụ mật mã dân sự,544-545,ocr_sai,Soát ảnh PDF trang 2 (Claude): chữ in giống bản text
+445-446,2,thay,"phẩm,","phâm,",dân sự thuộc Danh mục sản [...] dịch vụ mật mã dân sự,555-556,ocr_sai,Soát ảnh PDF trang 2 (Claude): chữ in giống bản text
+527-528,2,thay,về,vê,theo quy định của pháp luật [...] phí và lệ phí. 5. Bộ,637-638,ocr_sai,OCR lại vùng chữ (legacy/x3) đọc đúng nguyên văn bản text 'về'
+549-551,2,thay,với sản,VỚI Sản,dịch vụ an ninh mạng đối [...] phẩm lưỡng dụng có tính năng,659-661,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+579-580,2,thay,yếu,yêu,an lấy ý kiến Ban Cơ [...] Chính phủ bằng văn bản về,689-690,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+658-659,2,thay,viễn,viên,"trong các ngành điện tử - [...] thông, công nghệ thông tin, toán",768-769,ocr_sai,OCR lại vùng chữ (legacy/x3) đọc đúng nguyên văn bản text 'viễn'
+678-679,2,thay,bằng,băng,"bộ quản lý, điều hành có [...] tốt nghiệp đại học thuộc một",788-789,ocr_sai,OCR lại vùng chữ (legacy/x3) đọc đúng nguyên văn bản text 'bằng'
+691-692,2,thay,viễn,viên,"trong các ngành điện tử - [...] thông, công nghệ thông tin, toán",801-802,ocr_sai,OCR lại vùng chữ (legacy/x3) đọc đúng nguyên văn bản text 'viễn'
+731-731,2,thua_trong_ocr,,{,"tin; b) Có hệ thống trang [...] thiết bị, cơ sở vật chất",841-842,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+771-772,3,thay,2.,Ẵ .,"tiêu chuẩn, quy chuẩn kỹ thuật. [...] Hồ sơ đề nghị cấp mới",882-884,ocr_sai,Soát ảnh PDF trang 3 (Claude): chữ in giống bản text – '2.' giống bản text; OCR lẫn số trang 3
+819-820,3,thay,này;,này:,lục III kèm theo Nghị định [...] b) Bản sao văn bằng hoặc,931-932,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+860-861,3,thay,số,sỐ,"về đặc tính kỹ thuật, tham [...] kỹ thuật của sản phẩm; tiêu",972-973,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+941-942,3,thay,cổng,Cổng,qua hệ thống bưu chính hoặc [...] dịch vụ công quốc gia đến,1053-1054,trinh_bay,Chỉ khác chữ hoa/thường (không đổi nội dung) – không sửa
+950-951,3,thay,yếu,yêu,công quốc gia đến Ban Cơ [...] Chính phủ. Hồ sơ nộp trực,1062-1063,ocr_sai,Soát ảnh PDF trang 3 (Claude): chữ in giống bản text
+1053-1054,3,thay,bổ,bô,"sơ. Trường hợp việc sửa đổi, [...] sung hồ sơ vẫn không đáp",1165-1166,ocr_sai,OCR lại vùng chữ (fast/x3) đọc đúng nguyên văn bản text 'bổ'
+1108-1109,3,thay,kể,kế,phép. Trong thời hạn 12 ngày [...] từ ngày nhận đủ hồ sơ,1220-1221,ocr_sai,OCR lại vùng chữ (fast/x2) đọc đúng nguyên văn bản text 'kể'
+1127-1128,3,thay,cấp,câp,phủ thẩm định hồ sơ và [...] mới Giấy phép kinh doanh sản,1239-1240,ocr_sai,Soát ảnh PDF trang 3 (Claude): chữ in giống bản text
+1144-1145,3,thay,chối,chôi,"mã dân sự. Trường hợp từ [...] cấp phép, Ban Cơ yếu Chính",1256-1257,ocr_sai,Soát ảnh PDF trang 3 (Claude): chữ in giống bản text
+1191-1192,3,thay,đổi,đỗi,"Nghị định này. Điều 6. Sửa [...] Giấy phép kinh doanh sản phẩm,",1303-1304,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+1230-1231,3,thay,cấp,câp,trường hợp doanh nghiệp đã được [...] Giấy phép có nhu cầu thay,1342-1343,ocr_sai,OCR lại vùng chữ (legacy/x2) đọc đúng nguyên văn bản text 'cấp'
+1311-1312,3,thay,kể,kế,"thời hạn 01 ngày làm việc [...] từ ngày tiếp nhận hồ sơ,",1423-1424,ocr_sai,Soát ảnh PDF trang 3 (Claude): chữ in giống bản text
+1314-1315,3,thay,tiếp,tiếp.,"ngày làm việc kể từ ngày [...] nhận hồ sơ, Ban Cơ yếu",1426-1427,ocr_sai,OCR lại vùng chữ (best/x3) đọc đúng nguyên văn bản text 'tiếp'
+1361-1362,3,thay,kể,kế,thời hạn 02 ngày làm việc [...] từ ngày nhận được văn bản,1473-1474,ocr_sai,OCR lại vùng chữ (legacy/x3_nguong190) đọc đúng nguyên văn bản text 'kể'
+1455-1456,4,thay,thẩm,thâm,"lệ, Ban Cơ yếu Chính phủ [...] định hồ sơ và cấp Giấy",1567-1568,ocr_sai,OCR lại vùng chữ (best/x3) đọc đúng nguyên văn bản text 'thẩm'
+1474-1475,4,thay,đổi.,đối.,"vụ mật mã dân sự sửa [...] Trường hợp từ chối cấp phép,",1586-1587,ocr_sai,OCR lại vùng chữ (legacy/x3) đọc đúng nguyên văn bản text 'đổi.'
+1529-1530,4,thay,kể,kê,thời hạn 02 ngày làm việc [...] từ ngày được cấp Giấy phép,1641-1642,ocr_sai,OCR lại vùng chữ (best/x2) đọc đúng nguyên văn bản text 'kể'
+1539-1540,4,thay,"phẩm,","phâm,",cấp Giấy phép kinh doanh sản [...] dịch vụ mật mã dân sự,1651-1652,ocr_sai,Soát ảnh PDF trang 4 (Claude): chữ in giống bản text
+1547-1548,4,thay,"đổi,","đôi,",vụ mật mã dân sự sửa [...] doanh nghiệp có trách nhiệm nộp,1659-1660,ocr_sai,Soát ảnh PDF trang 4 (Claude): chữ in giống bản text
+1557-1558,4,thay,yếu,yêu,trách nhiệm nộp lại Ban Cơ [...] Chính phủ bản chính Giấy phép,1669-1670,ocr_sai,Soát ảnh PDF trang 4 (Claude): chữ in giống bản text
+1562-1563,4,thay,Giấy,Giây,Cơ yếu Chính phủ bản chính [...] phép (bản giấy) đã được cấp,1674-1675,ocr_sai,Soát ảnh PDF trang 4 (Claude): chữ in giống bản text
+1565-1566,4,thay,giấy),giây),phủ bản chính Giấy phép (bản [...] đã được cấp trước đó. Điều,1677-1678,ocr_sai,Soát ảnh PDF trang 4 (Claude): chữ in giống bản text
+1568-1569,4,thay,cấp,câp,Giấy phép (bản giấy) đã được [...] trước đó. Điều 7. Bổ sung,1680-1681,ocr_sai,OCR lại vùng chữ (legacy/x3) đọc đúng nguyên văn bản text 'cấp'
+1573-1574,4,thay,Bổ,Bồ,được cấp trước đó. Điều 7. [...] sung Giấy phép kinh doanh sản,1685-1686,ocr_sai,Soát ảnh PDF trang 4 (Claude): chữ in giống bản text
+1613-1614,4,thay,cấp,câp,trường hợp doanh nghiệp đã được [...] Giấy phép có nhu cầu thay,1725-1726,ocr_sai,OCR lại vùng chữ (legacy/x3) đọc đúng nguyên văn bản text 'cấp'
+1662-1663,4,thay,Điều,Điêu,"theo quy định tại khoản 3 [...] 5 Nghị định này, gồm: a)",1774-1775,ocr_sai,OCR lại vùng chữ (legacy/x3_nguong190) đọc đúng nguyên văn bản text 'Điều'
+1667-1668,4,thay,gồm:,gôm:,"3 Điều 5 Nghị định này, [...] a) Đơn đề nghị bổ sung",1779-1780,ocr_sai,OCR lại vùng chữ (best/x3_nguong190) đọc đúng nguyên văn bản text 'gồm:'
+1711-1712,4,thay,Điều,Điêu,định tại điểm c khoản 2 [...] 5 Nghị định này trong trường,1823-1824,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+1721-1722,4,thay,đề,đê,"này trong trường hợp doanh nghiệp [...] nghị bổ sung sản phẩm, dịch",1833-1834,ocr_sai,Soát ảnh PDF trang 4 (Claude): chữ in giống bản text
+1723-1724,4,thay,bổ,bô,"trường hợp doanh nghiệp đề nghị [...] sung sản phẩm, dịch vụ mật",1835-1836,ocr_sai,Soát ảnh PDF trang 4 (Claude): chữ in giống bản text
+1726-1727,4,thay,"phẩm,","phâm,",nghiệp đề nghị bổ sung sản [...] dịch vụ mật mã dân sự.,1838-1839,ocr_sai,Soát ảnh PDF trang 4 (Claude): chữ in giống bản text
+1744-1745,4,thay,tiếp,tiếp.,"ngày làm việc kể từ ngày [...] nhận hồ sơ, Ban Cơ yếu",1856-1857,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+1753-1754,4,thay,kiểm,kiêm,"sơ, Ban Cơ yếu Chính phủ [...] tra tính hợp lệ của hồ",1865-1866,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+1782-1783,4,thay,bổ,bố,"về nội dung cần sửa đổi, [...] sung. Trong thời hạn 02 ngày",1894-1895,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+1814-1815,4,thay,bổ,bô,"sơ. Trường hợp việc sửa đổi, [...] sung hồ sơ vẫn không đáp",1926-1927,ocr_sai,OCR lại vùng chữ (fast/x3) đọc đúng nguyên văn bản text 'bổ'
+1882-1883,4,thay,yếu,yêu,"hồ sơ hợp lệ, Ban Cơ [...] Chính phủ thẩm định hồ sơ",1994-1995,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+1885-1886,4,thay,thẩm,thâm,"lệ, Ban Cơ yếu Chính phủ [...] định hồ sơ và cấp Giấy",1997-1998,ocr_sai,OCR lại vùng chữ (legacy/x3) đọc đúng nguyên văn bản text 'thẩm'
+1913-1914,4,thay,yếu,yêu,"từ chối cấp phép, Ban Cơ [...] Chính phủ thông báo bằng văn",2025-2026,ocr_sai,Soát ảnh PDF trang 4 (Claude): chữ in giống bản text
+1946-1947,4,thay,III,II,theo Mẫu số 04 Phụ lục [...] kèm theo Nghị định này. Điều,2058-2059,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+2098-2099,5,thay,tẩy,tây,"nghị cấp Giấy phép; sửa chữa, [...] xóa làm sai lệch nội dung",2210-2211,ocr_sai,OCR lại vùng chữ (best/x3) đọc đúng nguyên văn bản text 'tẩy'
+2126-2128,5,thay,"thẩm quyền,","thâm quyên,","dân sự được cấp không đúng [...] hồ sơ, thủ tục theo quy",2238-2240,ocr_sai,Soát ảnh PDF trang 5 (Claude): chữ in giống bản text
+2283-2284,5,thay,III,II,"doanh, cơ quan hải quan. Chương [...] XUẤT KHẨU, NHẬP KHẨU SẢN PHẨM",2395-2396,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+2289-2290,5,thay,PHẨM,PHẢM,"III XUẤT KHẨU, NHẬP KHẨU SẢN [...] MẬT MÃ DÂN SỰ Điều 9.",2401-2402,ocr_sai,OCR lại vùng chữ (legacy/x3) đọc đúng nguyên văn bản text 'PHẨM'
+2362-2363,5,thay,yếu,yêu,mã dân sự do Ban Cơ [...] Chính phủ cấp. 2. Giấy phép,2474-2475,ocr_sai,Soát ảnh PDF trang 5 (Claude): chữ in giống bản text
+2365-2366,5,thay,cấp.,câp.,"do Ban Cơ yếu Chính phủ [...] 2. Giấy phép xuất khẩu, nhập",2477-2478,ocr_sai,OCR lại vùng chữ (best/x3) đọc đúng nguyên văn bản text 'cấp.'
+2374-2375,5,thay,phẩm,phâm,"phép xuất khẩu, nhập khẩu sản [...] mật mã dân sự có thời",2486-2487,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+2384-2385,6,thay,3.,"Ẫ,",sự có thời hạn 03 năm. [...] Áp dụng Danh mục sản phẩm,2496-2497,ocr_sai,OCR lại vùng chữ (legacy/x3) đọc đúng nguyên văn bản text '3.'
+2531-2532,6,thay,Giấy,Giây,"quan. 4. Bộ Công an cấp [...] phép xuất khẩu, nhập khẩu sản",2643-2644,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+2588-2589,6,thay,phẩm,phâm,mật mã dân sự. Các sản [...] lưỡng dụng có tính năng mật,2700-2701,ocr_sai,OCR lại vùng chữ (best/x3) đọc đúng nguyên văn bản text 'phẩm'
+2635-2636,6,thay,"khẩu,","khâu,",nghiệp được cấp Giấy phép xuất [...] nhập khẩu sản phẩm mật mã,2747-2748,ocr_sai,"OCR lại vùng chữ (legacy/x3) đọc đúng nguyên văn bản text 'khẩu,'"
+2637-2638,6,thay,khẩu,khâu,"cấp Giấy phép xuất khẩu, nhập [...] sản phẩm mật mã dân sự",2749-2750,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+2649-2650,6,thay,điều,điêu,sự khi đáp ứng đủ các [...] kiện sau đây: a) Có Giấy,2761-2762,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+2684-2685,6,thay,c),e),"chứng nhận, công bố hợp quy; [...] Đối tượng và mục đích sử",2796-2797,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+2791-2792,6,thay,tiếp,tiếp.,"ngày làm việc kể từ ngày [...] nhận hồ sơ, Ban Cơ yếu",2903-2904,ocr_sai,OCR lại vùng chữ (best/x3) đọc đúng nguyên văn bản text 'tiếp.'
+2828-2829,6,thay,"đổi,","đồi,",nghiệp về nội dung cần sửa [...] bổ sung. Trong thời hạn 01,2940-2941,ocr_sai,"OCR lại vùng chữ (legacy/x3) đọc đúng nguyên văn bản text 'đổi,'"
+2861-2862,6,thay,bổ,bỗ,"sơ. Trường hợp việc sửa đổi, [...] sung hồ sơ vẫn không đáp",2973-2974,ocr_sai,OCR lại vùng chữ (best/x3) đọc đúng nguyên văn bản text 'bổ'
+2887-2888,6,thay,01,0],"thiện hồ sơ, trong thời hạn [...] ngày làm việc, Ban Cơ yếu",2999-3000,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+2917-2918,6,thay,việc,VIỆC,Trong thời hạn 06 ngày làm [...] kể từ ngày nhận đủ hồ,3029-3030,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+2932-2933,6,thay,thẩm,thâm,"lệ, Ban Cơ yếu Chính phủ [...] định hồ sơ và cấp Giấy",3044-3045,ocr_sai,OCR lại vùng chữ (legacy/x2) đọc đúng nguyên văn bản text 'thẩm'
+2958-2959,6,thay,yếu,yếu.,"từ chối cấp phép, Ban Cơ [...] Chính phủ thông báo bằng văn",3070-3071,ocr_sai,OCR lại vùng chữ (fast/x2) đọc đúng nguyên văn bản text 'yếu ''
+2978-2979,6,thay,phẩm,phâm,"phép xuất khẩu, nhập khẩu sản [...] mật mã dân sự thực hiện",3090-3091,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+3006-3007,7,thay,khẩu,khẫu,"hồi Giấy phép xuất khẩu, nhập [...] sản phẩm mật mã dân sự",3118-3119,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+3049-3050,7,thay,phép,phép.,"hồ sơ đề nghị cấp Giấy [...] xuất khẩu, nhập khẩu sản phẩm",3161-3162,ocr_sai,OCR lại vùng chữ (legacy/x2) đọc đúng nguyên văn bản text 'phép;'
+3063-3064,7,thay,tẩy,tây,"mã dân sự hoặc sửa chữa, [...] xóa làm thay đổi nội dung",3175-3176,ocr_sai,Soát ảnh PDF trang 7 (Claude): chữ in giống bản text
+3070-3071,7,thay,Giấy,Giây,"xóa làm thay đổi nội dung [...] phép; b) Giấy phép xuất khẩu,",3182-3183,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+3089-3091,7,thay,"thẩm quyền,","thâm quyên,","dân sự được cấp không đúng [...] hồ sơ, thủ tục theo quy",3201-3203,ocr_sai,"OCR lại vùng chữ (best/x3) đọc đúng nguyên văn bản text 'thẩm quyền,'"
+3128-3129,7,thay,chấm,châm,nhận đăng ký đầu tư hoặc [...] dứt hoạt động hoặc không còn,3240-3241,ocr_sai,Soát ảnh PDF trang 7 (Claude): chữ in giống bản text
+3137-3138,7,thay,quyền,quyên,động hoặc không còn được ủy [...] của chủ sở hữu hoặc nhà,3249-3250,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+3208-3209,7,thay,thẩm,thâm,"hoặc cơ quan, tổ chức có [...] quyền hoặc đang lưu hành trên",3320-3321,ocr_sai,OCR lại vùng chữ (fast/x2) đọc đúng nguyên văn bản text 'thẩm'
+3238-3239,7,thay,Giấy,Giây,"đ) Doanh nghiệp đã được cấp [...] phép xuất khẩu, nhập khẩu sản",3350-3351,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+3245-3246,7,thay,phẩm,phâm,"phép xuất khẩu, nhập khẩu sản [...] mật mã dân sự mà không",3357-3358,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+3301-3302,7,thay,khẩu,khâu,"ứng điều kiện xuất khẩu, nhập [...] quy định tại Nghị định này",3413-3414,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+3317-3318,7,thay,g),ø),"thực hiện xuất khẩu, nhập khẩu; [...] Doanh nghiệp bị thu hồi Giấy",3429-3430,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+3379-3380,7,thay,1,l,phép theo quy định tại khoản [...] Điều này. Quyết định thu hồi,3491-3492,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+3400-3401,7,thay,Giấy,Giây,"khi có Quyết định thu hồi [...] phép xuất khẩu, nhập khẩu sản",3512-3513,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+3442-3443,7,thay,phẩm,phâm,"tục xuất khẩu, nhập khẩu sản [...] đó. Chương IV TRÁCH NHIỆM CỦA",3554-3555,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+3450-3451,7,thay,"BỘ,","BỌ,","Chương IV TRÁCH NHIỆM CỦA CÁC [...] CƠ QUAN NGANG BỘ, ỦY BAN",3562-3563,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+3459-3461,7,thay,CẤP TỈNH,CÁP TÍNH,"NGANG BỘ, ỦY BAN NHÂN DÂN [...] VÀ DOANH NGHIỆP Điều 12. Trách",3571-3573,ocr_sai,Soát ảnh PDF trang 7 (Claude): chữ in giống bản text
+3471-3472,7,thay,tổ,tô,"12. Trách nhiệm của doanh nghiệp, [...] chức, cá nhân tham gia kinh",3583-3584,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+3525-3526,8,thay,xuất,xuất.,"mật mã dân sự, Giấy phép [...] khẩu, nhập khẩu sản phẩm mật",3637-3638,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+3528-3529,8,thay,khẩu,khâu,"sự, Giấy phép xuất khẩu, nhập [...] sản phẩm mật mã dân sự;",3640-3641,ocr_sai,OCR lại vùng chữ (best/x3) đọc đúng nguyên văn bản text 'khẩu'
+3530-3531,8,thay,phẩm,phâm,"phép xuất khẩu, nhập khẩu sản [...] mật mã dân sự; tuân thủ",3642-3643,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+3580-3581,8,thay,bố,bồ,"phù hợp với tiêu chuẩn công [...] áp dụng, quy chuẩn kỹ thuật",3692-3693,ocr_sai,Soát ảnh PDF trang 8 (Claude): chữ in giống bản text
+3669-3670,8,thay,cấp,câp,"của sản phẩm, hoạt động cung [...] dịch vụ theo quy định của",3781-3782,ocr_sai,OCR lại vùng chữ (legacy/x3) đọc đúng nguyên văn bản text 'cấp'
+3694-3695,8,thay,tổ,tô,"mã dân sự khi phát hiện [...] chức, cá nhân vi phạm pháp",3806-3807,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+3744-3745,8,thay,thẩm,thâm,cho cơ quan nhà nước có [...] quyền thực hiện các biện pháp,3856-3857,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+3771-3772,8,thay,31,3Ì,Cơ yếu Chính phủ trước ngày [...] tháng 12 về tình hình kinh,3883-3884,ocr_sai,OCR lại vùng chữ (legacy/x2) đọc đúng nguyên văn bản text '31'
+3790-3791,8,thay,khẩu,khâu,"mã dân sự, xuất khẩu, nhập [...] sản phẩm mật mã dân sự",3902-3903,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+3824-3825,8,thay,"phẩm,","phâm,","chức, cá nhân sử dụng sản [...] dịch vụ mật mã dân sự",3936-3937,ocr_sai,Soát ảnh PDF trang 8 (Claude): chữ in giống bản text
+3863-3864,8,thay,chuyển,chuyên,"quản lý sử dụng khóa mã, [...] nhượng, sửa chữa, bảo dưỡng, tiêu",3975-3976,ocr_sai,OCR lại vùng chữ (legacy/x3) đọc đúng nguyên văn bản text 'chuyển'
+3904-3905,8,thay,thẩm,thâm,cho cơ quan nhà nước có [...] quyền khi có yêu cầu; c),4016-4017,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+3922-3923,8,thay,thẩm,thầm,cho cơ quan nhà nước có [...] quyền thực hiện các biện pháp,4034-4035,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+3955-3956,8,thay,d),d)',"những mục đích không hợp pháp; [...] Tổ chức, cá nhân sử dụng",4067-4068,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+3984-3985,8,thay,cấp,câp,phẩm mật mã dân sự cung [...] phải khai báo với Ban Cơ,4096-4097,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+3996-3997,8,thay,số,sô,Cơ yếu Chính phủ theo Mẫu [...] 08 Phụ lục III kèm theo,4108-4109,ocr_sai,OCR lại vùng chữ (legacy/x3) đọc đúng nguyên văn bản text 'số'
+4073-4074,9,thay,1.,I.,"sự, có nhiệm vụ sau đây: [...] Xây dựng, trình cấp có thẩm",4185-4186,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+4089-4090,9,thay,về,vê,văn bản quy phạm pháp luật [...] quản lý mật mã dân sự.,4201-4202,ocr_sai,OCR lại vùng chữ (legacy/x3) đọc đúng nguyên văn bản text 'về'
+4115-4116,9,thay,thẩm,thâm,trình cơ quan nhà nước có [...] quyền công bố tiêu chuẩn quốc,4227-4228,ocr_sai,OCR lại vùng chữ (best/x3) đọc đúng nguyên văn bản text 'thẩm'
+4157-4158,9,thay,bổ,bố,"mã dân sự; cấp, sửa đổi, [...] sung, tạm đình chỉ, thu hồi",4269-4270,ocr_sai,Soát ảnh PDF trang 9 (Claude): chữ in giống bản text
+4194-4195,9,thay,thẩm,thâm,"4. Xây dựng, trình cấp có [...] quyền ban hành Danh mục sản",4306-4307,ocr_sai,OCR lại vùng chữ (legacy/x3_nguong190) đọc đúng nguyên văn bản text 'thẩm'
+4245-4246,9,thay,tổ,tô,"và quản lý hoạt động của [...] chức đánh giá, chứng nhận sự",4357-4358,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+4272-4273,9,thay,sự,Sự,đơn phương kết quả đánh giá [...] phù hợp sản phẩm mật mã,4384-4385,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+4291-4292,9,thay,tổ,tô,"giá sự phù hợp quốc tế, [...] chức đánh giá sự phù hợp",4403-4404,ocr_sai,OCR lại vùng chữ (legacy/x3) đọc đúng nguyên văn bản text 'tổ'
+4484-4485,9,thay,khẩu,khâu,"mã dân sự, xuất khẩu, nhập [...] sản phẩm mật mã dân sự.",4596-4597,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+4511-4512,10,thay,vi,vị,khi phát hiện doanh nghiệp có [...] phạm hoặc có dấu hiệu vi,4623-4624,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+4533-4534,10,thay,tổ,tô,"đơn khiếu nại, tố cáo của [...] chức hoặc cá nhân về vi",4645-4646,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+4544-4545,10,thay,quan,quan.,về vi phạm pháp luật liên [...] đến hoạt động mật mã dân,4656-4657,ocr_sai,Soát ảnh PDF trang 10 (Claude): chữ in giống bản text
+4562-4564,10,thay,thẩm quyền.,thâm quyên.,chỉ đạo của cơ quan có [...] Việc kiểm tra chuyên đề được,4674-4676,ocr_sai,Soát ảnh PDF trang 10 (Claude): chữ in giống bản text
+4585-4587,10,thay,cần thiết.,cân thiệt.,về mật mã dân sự khi [...] 2. Nội dung kiểm tra a),4697-4699,ocr_sai,Soát ảnh PDF trang 10 (Claude): chữ in giống bản text
+4624-4625,10,thay,"khẩu,","khâu,","mã dân sự, Giấy phép xuất [...] nhập khẩu sản phẩm mật mã",4736-4737,ocr_sai,"OCR lại vùng chữ (best/x3) đọc đúng nguyên văn bản text 'khẩu,'"
+4693-4694,10,thay,Thẩm,Thầm,quy định của pháp luật. 3. [...] quyền kiểm tra Trưởng ban Ban,4805-4806,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+4715-4716,10,thay,yếu,yêu,mã dân sự thuộc Ban Cơ [...] Chính phủ có thẩm quyền kiểm,4827-4828,ocr_sai,Soát ảnh PDF trang 10 (Claude): chữ in giống bản text
+4719-4720,10,thay,thẩm,thầm,Ban Cơ yếu Chính phủ có [...] quyền kiểm tra theo quy định,4831-4832,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+4728-4729,10,thay,1,l,tra theo quy định tại khoản [...] Điều này. 4. Việc kiểm tra,4840-4841,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+4776-4776,10,thua_trong_ocr,,:,theo quy định của pháp luật. [...] Chương V ĐIỀU KHOẢN THI HÀNH,4888-4889,trinh_bay,"OCR thêm số trang / ký hiệu lề trang, không phải nội dung"
+4778-4782,10,thay,ĐIỀU KHOẢN THI HÀNH,ĐIEU KHOAN THỊ HANH,định của pháp luật. Chương V [...] Điều 17. Hiệu lực thi hành,4891-4895,ocr_sai,Soát ảnh PDF trang 10 (Claude): chữ in giống bản text
+4929-4929,11,thua_trong_ocr,,II,quy định tại Nghị định này. [...] Điều 19. Trách nhiệm thi hành,5042-5043,trinh_bay,"OCR thêm một dòng ngắn đứng riêng (số trang bị đọc sai), không phải nội dung"
+4952-4953,11,thay,phố,phô,"Ủy ban nhân dân tỉnh, thành [...] và các tổ chức, cá nhân",5066-5067,ocr_sai,OCR lại vùng chữ (legacy/x3_nguong190) đọc đúng nguyên văn bản text 'phố'
+4955-4956,11,thay,tổ,tô,"dân tỉnh, thành phố và các [...] chức, cá nhân có liên quan",5069-5070,ocr_sai,Soát ảnh PDF trang 11 (Claude): chữ in giống bản text

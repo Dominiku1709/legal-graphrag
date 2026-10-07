@@ -1,0 +1,34 @@
+# Loi du lieu
+python-docx>=1.1
+pdfplumber>=0.11
+pymupdf>=1.24
+beautifulsoup4>=4.12
+pandas>=2.0
+openpyxl>=3.1
+# NLP
+pyvi>=0.1.1
+py_vncorenlp>=0.1.4
+rank_bm25>=0.2.2
+# Hoc sau (tren Colab da co san torch)
+transformers>=4.40
+sentence-transformers>=3.0
+peft>=0.11
+faiss-cpu>=1.8
+# Do thi
+networkx>=3.2
+neo4j>=5.20
+# OCR (Chuong 6)
+pytesseract>=0.3.10
+# Tien ich
+python-dotenv>=1.0
+pytest>=8.0
+pyyaml
+seqeval
+# label-studio   (cai rieng: pip install label-studio)
+scikit-learn
+datasets
+anthropic   # LLM qua API (Ch.14, Ch.19) - llm_backends.py
+openai      # OpenAI va may chu tuong thich OpenAI (vLLM, Ollama)
+google-genai  # Gemini
+scipy
+streamlit   # giao dien chatbot (Chuong 20)

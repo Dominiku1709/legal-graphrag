@@ -1,0 +1,37 @@
+digraph G {
+  graph [rankdir=TB, fontname="DejaVu Sans", fontsize=11, nodesep=0.35, ranksep=0.32, pad=0.2, newrank=true];
+  node  [shape=box, style="rounded,filled", fontname="DejaVu Sans", fontsize=10.5, fillcolor="#ffffff", color="#5b6b7b", penwidth=1.1, margin="0.14,0.07"];
+  edge  [fontname="DejaVu Sans", fontsize=9, color="#5b6b7b", arrowsize=0.7];
+
+  subgraph cluster_off {
+    label="NGOẠI TUYẾN (dựng một lần)"; labeljust=l; style="rounded,dashed"; color="#9aa7b4"; fontcolor="#44515e";
+    vb   [label="12 văn bản (.docx)\nđã đối chiếu PDF bản gốc", fillcolor="#eef2f6"];
+    cor  [label="Corpus cây 7 cấp\n4.487 đơn vị → 4.056 passage", fillcolor="#eef2f6"];
+    kg   [label="Đồ thị tri thức\n4.563 nút · 891 cạnh tham chiếu\n(THAM_CHIEU, QUY_DINH_CHI_TIET, UY_QUYEN)", fillcolor="#eef2f6"];
+    idx  [label="Chỉ mục BM25\n+ chỉ mục vector PhoBERT fine-tune", fillcolor="#eef2f6"];
+    vb -> cor; cor -> kg; cor -> idx;
+  }
+
+  q    [label="Câu hỏi q + ngày áp dụng t", shape=box, style="rounded,filled", fillcolor="#fff4d6", color="#c79a2b"];
+  s1   [label="① Tiền xử lý (Ch.17)\nchuẩn hoá · viết tắt · mã điều khoản nhắc thẳng\nvăn bản được nhắc · ngày áp dụng · loại câu hỏi", fillcolor="#e8f1fb", color="#3d6ea8"];
+  s2   [label="② Truy hồi tầng 1 (Ch.13–16)\nBM25 ∥ bi-encoder PhoBERT → RRF (k=60)\n→ lọc hiệu lực tại t → top m = 5", fillcolor="#e8f1fb", color="#3d6ea8"];
+  s3   [label="③ Mở rộng đồ thị – GraphRAG (Ch.18)\ntừ 3 hạt giống đầu, đi 1 bước theo cạnh tham chiếu\nđính kèm ≤ e = 3 passage, ghi lý do", fillcolor="#e8f1fb", color="#3d6ea8"];
+  s4   [label="④ Sinh câu trả lời (Ch.19)\nLLM: API thương mại | Qwen3-8B tự chạy\nprompt 5 quy tắc · mỗi câu kèm [mã] · được phép từ chối", fillcolor="#e8f1fb", color="#3d6ea8"];
+  s5   [label="⑤ Kiểm tra trích dẫn (tra mã, hiệu lực trên đồ thị)\nE1 mã bịa · E2 ngoài ngữ cảnh · E3 hết hiệu lực · E4 con số\nE5 phủ định · E6 nội dung không có căn cứ · E7 đổi chủ thể\n(W1–W3: cảnh báo)", fillcolor="#fde9e7", color="#b5483b"];
+  regen[label="Sinh lại 1 lần\n(prompt chặt hơn)", fillcolor="#fde9e7", color="#b5483b"];
+  fb   [label="⑥ Dự phòng\ntrích nguyên văn passage + mã", fillcolor="#fde9e7", color="#b5483b"];
+  out  [label="ĐẦU RA (JSON)\ntrạng thái: tra_loi | du_phong | tu_choi\ncâu trả lời + trích dẫn (vị trí, nguyên văn, hiệu lực)\nkết quả kiểm tra · ngữ cảnh · token · thời gian", fillcolor="#e6f4ea", color="#2f7a46", penwidth=1.4];
+
+  q -> s1 -> s2 -> s3 -> s4;
+  s4 -> s5 [label="  ~1,0–1,6 nghìn token vào\n  ~60–300 token ra"];
+  s5 -> out [label=" đạt", color="#2f7a46", fontcolor="#2f7a46"];
+  s5 -> regen [label=" không đạt", color="#b5483b", fontcolor="#b5483b"];
+  regen -> s5 [style=dashed, label=" kiểm tra lại"];
+  regen -> fb [label=" vẫn không đạt", color="#b5483b", fontcolor="#b5483b"];
+  fb -> out;
+  {rank=same; s5; regen}
+  idx -> s2 [style=dotted, arrowhead=none];
+  kg  -> s3 [style=dotted, arrowhead=none];
+  {rank=same; s2; idx}
+  {rank=same; s3; kg}
+}

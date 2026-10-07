@@ -1,0 +1,12 @@
+{
+  "name": "dem-token",
+  "private": true,
+  "type": "module",
+  "description": "Dem token cho nhieu bo tach tu (OpenAI o200k/cl100k, Qwen3, Llama 3.1, Gemma 3 ~ Gemini). Dung boi thu_nghiem/tinh_token.py",
+  "dependencies": {
+    "@lenml/tokenizer-gemma3": "3.7.2",
+    "@lenml/tokenizer-llama3_1": "3.7.2",
+    "@lenml/tokenizer-qwen3": "3.7.2",
+    "js-tiktoken": "1.0.21"
+  }
+}

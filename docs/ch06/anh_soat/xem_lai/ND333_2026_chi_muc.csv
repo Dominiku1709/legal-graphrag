@@ -1,0 +1,128 @@
+﻿stt,vi_tri,anh,trang_pdf,loai,ban_text,ban_ocr,ocr_lai,ket_luan,can_cu
+1,23-24,ND333_2026_01.jpg,1,thieu_trong_ocr,"d,",,,ocr_sai,Soát ảnh PDF trang 1 (Claude): chữ in giống bản text
+2,25-26,ND333_2026_01.jpg,1,thay,"g,","đ, ø,",,ocr_sai,Soát ảnh PDF trang 1 (Claude): chữ in giống bản text
+3,438-439,ND333_2026_01.jpg,2,thay,tế,tÊ,,ocr_sai,Soát ảnh PDF trang 2 (Claude): chữ in giống bản text
+4,446-448,ND333_2026_01.jpg,2,thay,thẩm quyền;,thâm quyên;,,ocr_sai,Soát ảnh PDF trang 2 (Claude): chữ in giống bản text
+5,532-533,ND333_2026_01.jpg,2,thay,thổ,thô,,ocr_sai,Soát ảnh PDF trang 2 (Claude): chữ in giống bản text
+6,1028-1029,ND333_2026_01.jpg,3,thay,thẩm,thắm,,ocr_sai,Soát ảnh PDF trang 3 (Claude): chữ in giống bản text
+7,1043-1045,ND333_2026_01.jpg,3,thay,không thẩm,"không, thâm",,ocr_sai,Soát ảnh PDF trang 3 (Claude): chữ in giống bản text
+8,1060-1061,ND333_2026_01.jpg,3,thay,cấp,câp,,ocr_sai,Soát ảnh PDF trang 3 (Claude): chữ in giống bản text
+9,1110-1111,ND333_2026_01.jpg,3,thay,thống,thông,,ocr_sai,Soát ảnh PDF trang 3 (Claude): chữ in giống bản text
+10,1213-1214,ND333_2026_01.jpg,3,thay,thống,thông,,ocr_sai,Soát ảnh PDF trang 3 (Claude): chữ in giống bản text
+11,1294-1295,ND333_2026_01.jpg,4,thay,thẩm,thâm,,ocr_sai,Soát ảnh PDF trang 4 (Claude): chữ in giống bản text
+12,1350-1351,ND333_2026_01.jpg,4,thay,thẩm,thâm,,ocr_sai,Soát ảnh PDF trang 4 (Claude): chữ in giống bản text
+13,1502-1503,ND333_2026_01.jpg,4,thay,thẩm,thâm,,ocr_sai,Soát ảnh PDF trang 4 (Claude): chữ in giống bản text
+14,1740-1741,ND333_2026_01.jpg,5,thay,thẩm,thâm,,ocr_sai,Soát ảnh PDF trang 5 (Claude): chữ in giống bản text
+15,1781-1783,ND333_2026_01.jpg,5,thay,thẩm quyền,thâm quyên,,ocr_sai,Soát ảnh PDF trang 5 (Claude): chữ in giống bản text
+16,1905-1906,ND333_2026_01.jpg,5,thay,thống,thông,,ocr_sai,Soát ảnh PDF trang 5 (Claude): chữ in giống bản text
+17,2288-2289,ND333_2026_01.jpg,6,thay,thống,thông,,ocr_sai,Soát ảnh PDF trang 6 (Claude): chữ in giống bản text
+18,3165-3167,ND333_2026_01.jpg,7,thay,quốc gia;,quôc g1a;,,ocr_sai,Soát ảnh PDF trang 7 (Claude): chữ in giống bản text
+19,3493-3495,ND333_2026_01.jpg,8,thay,thẩm quyền,thầm quyên,,ocr_sai,Soát ảnh PDF trang 8 (Claude): chữ in giống bản text
+20,3861-3863,ND333_2026_01.jpg,9,thay,thẩm quyền,thâm quyên,,ocr_sai,Soát ảnh PDF trang 9 (Claude): chữ in giống bản text
+21,3970-3971,ND333_2026_01.jpg,9,thay,đối,đôi,,ocr_sai,Soát ảnh PDF trang 9 (Claude): chữ in giống bản text
+22,3976-3977,ND333_2026_01.jpg,9,thay,thống,thông,,ocr_sai,Soát ảnh PDF trang 9 (Claude): chữ in giống bản text
+23,3991-3992,ND333_2026_01.jpg,9,thay,yếu,yêu,,ocr_sai,Soát ảnh PDF trang 9 (Claude): chữ in giống bản text
+24,4115-4116,ND333_2026_01.jpg,9,thay,thống,thông,,ocr_sai,Soát ảnh PDF trang 9 (Claude): chữ in giống bản text
+25,4235-4238,ND333_2026_02.jpg,9,thay,huống khẩn cấp;,huông khân câp;,,ocr_sai,Soát ảnh PDF trang 9 (Claude): chữ in giống bản text
+26,4255-4256,ND333_2026_02.jpg,9,thay,để,đê,,ocr_sai,Soát ảnh PDF trang 9 (Claude): chữ in giống bản text
+27,4277-4278,ND333_2026_02.jpg,9,thay,hổng,hông,,ocr_sai,Soát ảnh PDF trang 9 (Claude): chữ in giống bản text
+28,4760-4761,ND333_2026_02.jpg,10,thay,cố,cô,,ocr_sai,Soát ảnh PDF trang 10 (Claude): chữ in giống bản text
+29,4782-4782,ND333_2026_02.jpg,11,thua_trong_ocr,,H,,trinh_bay,"Soát ảnh PDF trang 11 (Claude): không phải nội dung (số trang, dấu, lề) – số trang 11"
+30,4823-4824,ND333_2026_02.jpg,11,thay,thống,thông,,ocr_sai,Soát ảnh PDF trang 11 (Claude): chữ in giống bản text
+31,4896-4897,ND333_2026_02.jpg,11,thay,hổng,hồng,,ocr_sai,Soát ảnh PDF trang 11 (Claude): chữ in giống bản text
+32,4903-4904,ND333_2026_02.jpg,11,thay,khuyến,khuyên,,ocr_sai,Soát ảnh PDF trang 11 (Claude): chữ in giống bản text
+33,4946-4947,ND333_2026_02.jpg,11,thay,thống,thông,,ocr_sai,Soát ảnh PDF trang 11 (Claude): chữ in giống bản text
+34,5031-5032,ND333_2026_02.jpg,11,thay,thống,thông,,ocr_sai,Soát ảnh PDF trang 11 (Claude): chữ in giống bản text
+35,5092-5093,ND333_2026_02.jpg,11,thay,c),__©),,ocr_sai,Soát ảnh PDF trang 11 (Claude): chữ in giống bản text
+36,5111-5112,ND333_2026_02.jpg,11,thay,cố,cô,,ocr_sai,Soát ảnh PDF trang 11 (Claude): chữ in giống bản text
+37,5124-5125,ND333_2026_02.jpg,11,thay,hổng,hồng,,ocr_sai,Soát ảnh PDF trang 11 (Claude): chữ in giống bản text
+38,5141-5142,ND333_2026_02.jpg,11,thay,thống,thông,,ocr_sai,Soát ảnh PDF trang 11 (Claude): chữ in giống bản text
+39,5167-5168,ND333_2026_02.jpg,12,thay,thống,thông,,ocr_sai,Soát ảnh PDF trang 12 (Claude): chữ in giống bản text
+40,5277-5278,ND333_2026_02.jpg,12,thay,kiểm,kiêm,,ocr_sai,Soát ảnh PDF trang 12 (Claude): chữ in giống bản text
+41,5423-5424,ND333_2026_02.jpg,12,thay,hổng,hông,,ocr_sai,Soát ảnh PDF trang 12 (Claude): chữ in giống bản text
+42,5640-5641,ND333_2026_02.jpg,12,thay,yếu,yêu,,ocr_sai,Soát ảnh PDF trang 12 (Claude): chữ in giống bản text
+43,5644-5645,ND333_2026_02.jpg,12,thay,yếu,yêu,,ocr_sai,Soát ảnh PDF trang 12 (Claude): chữ in giống bản text
+44,5659-5661,ND333_2026_02.jpg,12,thay,cấp để,câp đề,,ocr_sai,Soát ảnh PDF trang 12 (Claude): chữ in giống bản text
+45,5760-5761,ND333_2026_02.jpg,13,thay,kiểm,kiêm,,ocr_sai,Soát ảnh PDF trang 13 (Claude): chữ in giống bản text
+46,5763-5765,ND333_2026_02.jpg,13,thay,xuất nhằm,xuât nhắm,,ocr_sai,Soát ảnh PDF trang 13 (Claude): chữ in giống bản text
+47,5842-5845,ND333_2026_02.jpg,13,thay,cần thiết để,cân thiệt đê,,ocr_sai,Soát ảnh PDF trang 13 (Claude): chữ in giống bản text
+48,5895-5896,ND333_2026_02.jpg,13,thay,kể,kê,,ocr_sai,Soát ảnh PDF trang 13 (Claude): chữ in giống bản text
+49,5900-5901,ND333_2026_03.jpg,13,thay,kiểm,kiêm,,ocr_sai,Soát ảnh PDF trang 13 (Claude): chữ in giống bản text
+50,5923-5924,ND333_2026_03.jpg,13,thay,hổng,hông,,ocr_sai,Soát ảnh PDF trang 13 (Claude): chữ in giống bản text
+51,6036-6037,ND333_2026_03.jpg,13,thay,"yếu,","yêu,",,ocr_sai,Soát ảnh PDF trang 13 (Claude): chữ in giống bản text
+52,6088-6089,ND333_2026_03.jpg,13,thay,thống;,thông;,,ocr_sai,Soát ảnh PDF trang 13 (Claude): chữ in giống bản text
+53,6090-6092,ND333_2026_03.jpg,13,thay,"chế, điều","chê, điêu",,ocr_sai,Soát ảnh PDF trang 13 (Claude): chữ in giống bản text
+54,6102-6103,ND333_2026_03.jpg,13,thay,thống,thông,,ocr_sai,Soát ảnh PDF trang 13 (Claude): chữ in giống bản text
+55,6175-6176,ND333_2026_03.jpg,13,thay,kiểm,kiêm,,ocr_sai,Soát ảnh PDF trang 13 (Claude): chữ in giống bản text
+56,6284-6285,ND333_2026_03.jpg,14,thay,"chế,","chê,",,ocr_sai,Soát ảnh PDF trang 14 (Claude): chữ in giống bản text
+57,6303-6304,ND333_2026_03.jpg,14,thay,cố,cô,,ocr_sai,Soát ảnh PDF trang 14 (Claude): chữ in giống bản text
+58,6350-6351,ND333_2026_03.jpg,14,thay,đến,đền,,ocr_sai,Soát ảnh PDF trang 14 (Claude): chữ in giống bản text
+59,6352-6353,ND333_2026_03.jpg,14,thay,cố,cô,,ocr_sai,Soát ảnh PDF trang 14 (Claude): chữ in giống bản text
+60,6459-6460,ND333_2026_03.jpg,14,thay,thống,thông,,ocr_sai,Soát ảnh PDF trang 14 (Claude): chữ in giống bản text
+61,6491-6492,ND333_2026_03.jpg,14,thay,cố,cô,,ocr_sai,Soát ảnh PDF trang 14 (Claude): chữ in giống bản text
+62,6602-6604,ND333_2026_03.jpg,14,thay,thẩm quyền,thâm quyên,,ocr_sai,Soát ảnh PDF trang 14 (Claude): chữ in giống bản text
+63,6674-6675,ND333_2026_03.jpg,15,thay,thống,thông,,ocr_sai,Soát ảnh PDF trang 15 (Claude): chữ in giống bản text
+64,6708-6709,ND333_2026_03.jpg,15,thay,cố,cô,,ocr_sai,Soát ảnh PDF trang 15 (Claude): chữ in giống bản text
+65,6722-6724,ND333_2026_03.jpg,15,thay,thẩm quyền,thâm quyên,,ocr_sai,Soát ảnh PDF trang 15 (Claude): chữ in giống bản text
+66,6790-6792,ND333_2026_03.jpg,15,thay,thẩm quyền;,thâm quyên;,,ocr_sai,Soát ảnh PDF trang 15 (Claude): chữ in giống bản text
+67,6811-6813,ND333_2026_03.jpg,15,thay,cần thiết;,cân thiêt;,,ocr_sai,Soát ảnh PDF trang 15 (Claude): chữ in giống bản text
+68,6975-6976,ND333_2026_03.jpg,15,thay,thống,thông,,ocr_sai,Soát ảnh PDF trang 15 (Claude): chữ in giống bản text
+69,6991-6994,ND333_2026_03.jpg,15,thay,thẩm quyền; c),thâm quyên; __©),,ocr_sai,Soát ảnh PDF trang 15 (Claude): chữ in giống bản text
+70,7010-7011,ND333_2026_03.jpg,15,thay,quyết,quyêt,,ocr_sai,Soát ảnh PDF trang 15 (Claude): chữ in giống bản text
+71,7026-7028,ND333_2026_03.jpg,15,thay,thẩm quyền;,thâm quyên;,,ocr_sai,Soát ảnh PDF trang 15 (Claude): chữ in giống bản text
+72,7044-7045,ND333_2026_03.jpg,15,thay,cố,cô,,ocr_sai,Soát ảnh PDF trang 15 (Claude): chữ in giống bản text
+73,7069-7069,ND333_2026_04.jpg,16,thua_trong_ocr,,l6,,trinh_bay,"Soát ảnh PDF trang 16 (Claude): không phải nội dung (số trang, dấu, lề) – số trang 16"
+74,7099-7101,ND333_2026_04.jpg,16,thay,"điều phối,","điêu phôi,",,ocr_sai,Soát ảnh PDF trang 16 (Claude): chữ in giống bản text
+75,7106-7107,ND333_2026_04.jpg,16,thay,cố,cô,,ocr_sai,Soát ảnh PDF trang 16 (Claude): chữ in giống bản text
+76,7117-7119,ND333_2026_04.jpg,16,thay,thẩm quyền;,thâm quyên;,,ocr_sai,Soát ảnh PDF trang 16 (Claude): chữ in giống bản text
+77,7416-7417,ND333_2026_04.jpg,16,thay,để,đề,,ocr_sai,Soát ảnh PDF trang 16 (Claude): chữ in giống bản text
+78,7801-7802,ND333_2026_04.jpg,17,thay,tế;,tê;,,ocr_sai,Soát ảnh PDF trang 17 (Claude): chữ in giống bản text
+79,8007-8008,ND333_2026_04.jpg,17,thay,quyền,quyên,,ocr_sai,Soát ảnh PDF trang 17 (Claude): chữ in giống bản text
+80,8465-8466,ND333_2026_04.jpg,18,thay,thẩm,thâm,,ocr_sai,Soát ảnh PDF trang 18 (Claude): chữ in giống bản text
+81,8932-8933,ND333_2026_04.jpg,19,thay,cầu,câu,,ocr_sai,Soát ảnh PDF trang 19 (Claude): chữ in giống bản text
+82,9210-9212,ND333_2026_04.jpg,20,thay,thẩm quyền,thâm quyên,,ocr_sai,Soát ảnh PDF trang 20 (Claude): chữ in giống bản text
+83,9256-9257,ND333_2026_04.jpg,20,thay,thẩm,thầm,,ocr_sai,Soát ảnh PDF trang 20 (Claude): chữ in giống bản text
+84,9408-9409,ND333_2026_04.jpg,20,thay,tổ,tô,,ocr_sai,Soát ảnh PDF trang 20 (Claude): chữ in giống bản text
+85,9505-9506,ND333_2026_04.jpg,20,thay,thẩm,thâm,,ocr_sai,Soát ảnh PDF trang 20 (Claude): chữ in giống bản text
+86,9532-9533,ND333_2026_04.jpg,20,thay,thẩm,thâm,,ocr_sai,Soát ảnh PDF trang 20 (Claude): chữ in giống bản text
+87,9716-9717,ND333_2026_04.jpg,20,thay,bố,bô,,ocr_sai,Soát ảnh PDF trang 20 (Claude): chữ in giống bản text
+88,9726-9728,ND333_2026_04.jpg,21,thay,đầu mối,đâu môi,,ocr_sai,Soát ảnh PDF trang 21 (Claude): chữ in giống bản text
+89,9744-9745,ND333_2026_04.jpg,21,thay,III,HHI,,ocr_sai,Soát ảnh PDF trang 21 (Claude): chữ in giống bản text
+90,10076-10077,ND333_2026_04.jpg,21,thay,số,sô,,ocr_sai,Soát ảnh PDF trang 21 (Claude): chữ in giống bản text
+91,10164-10165,ND333_2026_04.jpg,21,thay,nhằm,nhăm,,ocr_sai,Soát ảnh PDF trang 21 (Claude): chữ in giống bản text
+92,10177-10179,ND333_2026_04.jpg,21,thay,bằng số,băng sô,,ocr_sai,Soát ảnh PDF trang 21 (Claude): chữ in giống bản text – phóng to riêng dòng: 'bằng số' giống bản text
+93,10189-10189,ND333_2026_04.jpg,22,thua_trong_ocr,,s27,,trinh_bay,"Soát ảnh PDF trang 22 (Claude): không phải nội dung (số trang, dấu, lề) – số trang 22"
+94,10352-10353,ND333_2026_04.jpg,22,thay,thể,thê,,ocr_sai,Soát ảnh PDF trang 22 (Claude): chữ in giống bản text
+95,10391-10393,ND333_2026_04.jpg,22,thay,khẩn cấp,khân câp,,ocr_sai,Soát ảnh PDF trang 22 (Claude): chữ in giống bản text
+96,10399-10400,ND333_2026_04.jpg,22,thay,quốc,quôc,,ocr_sai,Soát ảnh PDF trang 22 (Claude): chữ in giống bản text
+97,10652-10653,ND333_2026_05.jpg,22,thay,để,đề,,ocr_sai,Soát ảnh PDF trang 22 (Claude): chữ in giống bản text
+98,10700-10702,ND333_2026_05.jpg,22,thay,chế hiển,chê hiên,,ocr_sai,Soát ảnh PDF trang 22 (Claude): chữ in giống bản text
+99,10713-10714,ND333_2026_05.jpg,22,thay,tối,tôi,,ocr_sai,Soát ảnh PDF trang 22 (Claude): chữ in giống bản text
+100,10752-10754,ND333_2026_05.jpg,23,thay,chế hiển,chê hiên,,ocr_sai,Soát ảnh PDF trang 23 (Claude): chữ in giống bản text
+101,10884-10886,ND333_2026_05.jpg,23,thay,thẩm quyền,thắm quyên,,ocr_sai,Soát ảnh PDF trang 23 (Claude): chữ in giống bản text
+102,11017-11018,ND333_2026_05.jpg,23,thay,đổi,đôi,,ocr_sai,Soát ảnh PDF trang 23 (Claude): chữ in giống bản text
+103,11027-11029,ND333_2026_05.jpg,23,thay,thẩm quyền,thâm quyên,,ocr_sai,Soát ảnh PDF trang 23 (Claude): chữ in giống bản text
+104,11643-11644,ND333_2026_05.jpg,24,thay,tổ,tô,,ocr_sai,Soát ảnh PDF trang 24 (Claude): chữ in giống bản text
+105,11651-11652,ND333_2026_05.jpg,24,thay,để,đê,,ocr_sai,Soát ảnh PDF trang 24 (Claude): chữ in giống bản text
+106,11706-11707,ND333_2026_05.jpg,24,thay,xấu,xâu,,ocr_sai,Soát ảnh PDF trang 24 (Claude): chữ in giống bản text
+107,11872-11874,ND333_2026_05.jpg,25,thay,thẩm quyền,thâm quyên,,ocr_sai,Soát ảnh PDF trang 25 (Claude): chữ in giống bản text
+108,12127-12128,ND333_2026_05.jpg,25,thay,"cấp,","cập,",,ocr_sai,Soát ảnh PDF trang 25 (Claude): chữ in giống bản text
+109,12576-12577,ND333_2026_05.jpg,26,thay,thẩm,thâm,,ocr_sai,Soát ảnh PDF trang 26 (Claude): chữ in giống bản text
+110,13010-13012,ND333_2026_05.jpg,27,thay,Chương IV,---_ ChươngIV,,ocr_sai,Soát ảnh PDF trang 27 (Claude): chữ in giống bản text
+111,13254-13255,ND333_2026_05.jpg,27,thay,để,đề,,ocr_sai,Soát ảnh PDF trang 27 (Claude): chữ in giống bản text
+112,13267-13269,ND333_2026_05.jpg,27,thay,điểm cấp,điêm câp,,ocr_sai,Soát ảnh PDF trang 27 (Claude): chữ in giống bản text
+113,13297-13300,ND333_2026_05.jpg,27,thay,gồm tối thiểu,gôm tôi thiêu,,ocr_sai,Soát ảnh PDF trang 27 (Claude): chữ in giống bản text
+114,13305-13306,ND333_2026_05.jpg,27,thay,a),Đ_8),,ocr_sai,Soát ảnh PDF trang 27 (Claude): chữ in giống bản text
+115,13839-13841,ND333_2026_05.jpg,29,thay,HUẤN KIẾN,HUÁN KIÊN,,ocr_sai,Soát ảnh PDF trang 29 (Claude): chữ in giống bản text
+116,14332-14333,ND333_2026_05.jpg,30,thay,cố,cô,,ocr_sai,Soát ảnh PDF trang 30 (Claude): chữ in giống bản text
+117,14339-14340,ND333_2026_05.jpg,30,thay,số;,sô;,,ocr_sai,Soát ảnh PDF trang 30 (Claude): chữ in giống bản text
+118,14341-14342,ND333_2026_05.jpg,30,thay,Kiểm,Kiêm,,ocr_sai,Soát ảnh PDF trang 30 (Claude): chữ in giống bản text
+119,14345-14347,ND333_2026_05.jpg,30,thay,"điểm yếu,","điêm yêu,",,ocr_sai,Soát ảnh PDF trang 30 (Claude): chữ in giống bản text
+120,14348-14349,ND333_2026_05.jpg,30,thay,hổng,hông,,ocr_sai,Soát ảnh PDF trang 30 (Claude): chữ in giống bản text
+121,14355-14357,ND333_2026_06.jpg,30,thay,phần mềm;,phân mêm;,,ocr_sai,Soát ảnh PDF trang 30 (Claude): chữ in giống bản text
+122,14396-14398,ND333_2026_06.jpg,30,thay,mạng; g),mạng: ø),,ocr_sai,Soát ảnh PDF trang 30 (Claude): chữ in giống bản text
+123,14788-14788,ND333_2026_06.jpg,31,thua_trong_ocr,,3l,,trinh_bay,"Soát ảnh PDF trang 31 (Claude): không phải nội dung (số trang, dấu, lề) – số trang 31"
+124,15048-15049,ND333_2026_06.jpg,31,thay,kể,kê,,ocr_sai,Soát ảnh PDF trang 31 (Claude): chữ in giống bản text
+125,15488-15489,ND333_2026_06.jpg,32,thay,tổ,tô,,ocr_sai,Soát ảnh PDF trang 32 (Claude): chữ in giống bản text
+126,16216-16217,ND333_2026_06.jpg,34,thay,bồi,bôi,,ocr_sai,Soát ảnh PDF trang 34 (Claude): chữ in giống bản text
+127,16322-16324,ND333_2026_06.jpg,34,thay,thẩm quyền,thấm quyên,,ocr_sai,Soát ảnh PDF trang 34 (Claude): chữ in giống bản text

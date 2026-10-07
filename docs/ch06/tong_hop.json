@@ -1,0 +1,206 @@
+[
+ {
+  "doc_id": "L116_2025",
+  "so_tu_text": 18997,
+  "so_tu_ocr": 19014,
+  "cer": 0.009073060792992483,
+  "wer": 0.03621624467021108,
+  "so_lech": 612,
+  "trang_ocr": 37,
+  "dem": {
+   "trinh_bay": 20,
+   "ocr_sai": 589,
+   "text_sai": 3,
+   "khong_ro": 0,
+   "can_soat": 0
+  },
+  "so_lan_ocr": 2
+ },
+ {
+  "doc_id": "L91_2025",
+  "so_tu_text": 11980,
+  "so_tu_ocr": 12039,
+  "cer": 0.012131317196573335,
+  "wer": 0.044657762938230386,
+  "so_lech": 454,
+  "trang_ocr": 23,
+  "dem": {
+   "trinh_bay": 14,
+   "ocr_sai": 440,
+   "text_sai": 0,
+   "khong_ro": 0,
+   "can_soat": 0
+  },
+  "so_lan_ocr": 2
+ },
+ {
+  "doc_id": "ND327_2026",
+  "so_tu_text": 9042,
+  "so_tu_ocr": 9048,
+  "cer": 0.008422315536892622,
+  "wer": 0.034284450342844504,
+  "so_lech": 271,
+  "trang_ocr": 20,
+  "dem": {
+   "trinh_bay": 10,
+   "ocr_sai": 261,
+   "text_sai": 0,
+   "khong_ro": 0,
+   "can_soat": 0
+  },
+  "so_lan_ocr": 2
+ },
+ {
+  "doc_id": "ND329_2026",
+  "so_tu_text": 9375,
+  "so_tu_ocr": 9406,
+  "cer": 0.012452107279693486,
+  "wer": 0.050346666666666665,
+  "so_lech": 422,
+  "trang_ocr": 20,
+  "dem": {
+   "trinh_bay": 9,
+   "ocr_sai": 413,
+   "text_sai": 0,
+   "khong_ro": 0,
+   "can_soat": 0
+  },
+  "so_lan_ocr": 2
+ },
+ {
+  "doc_id": "ND330_2026",
+  "so_tu_text": 44967,
+  "so_tu_ocr": 45074,
+  "cer": 0.011360034862530703,
+  "wer": 0.04292036382235862,
+  "so_lech": 1693,
+  "trang_ocr": 104,
+  "dem": {
+   "trinh_bay": 40,
+   "ocr_sai": 1653,
+   "text_sai": 0,
+   "khong_ro": 0,
+   "can_soat": 0
+  },
+  "so_lan_ocr": 2
+ },
+ {
+  "doc_id": "ND331_2026",
+  "so_tu_text": 13291,
+  "so_tu_ocr": 13314,
+  "cer": 0.008143157039344484,
+  "wer": 0.030847942216537506,
+  "so_lech": 371,
+  "trang_ocr": 44,
+  "dem": {
+   "trinh_bay": 9,
+   "ocr_sai": 362,
+   "text_sai": 0,
+   "khong_ro": 0,
+   "can_soat": 0
+  },
+  "so_lan_ocr": 2
+ },
+ {
+  "doc_id": "ND332_2026",
+  "so_tu_text": 7501,
+  "so_tu_ocr": 7515,
+  "cer": 0.007053941908713693,
+  "wer": 0.026529796027196375,
+  "so_lech": 183,
+  "trang_ocr": 53,
+  "dem": {
+   "trinh_bay": 10,
+   "ocr_sai": 173,
+   "text_sai": 0,
+   "khong_ro": 0,
+   "can_soat": 0
+  },
+  "so_lan_ocr": 2
+ },
+ {
+  "doc_id": "ND333_2026",
+  "so_tu_text": 16414,
+  "so_tu_ocr": 16426,
+  "cer": 0.008182002295281172,
+  "wer": 0.03399536980626294,
+  "so_lech": 500,
+  "trang_ocr": 39,
+  "dem": {
+   "trinh_bay": 13,
+   "ocr_sai": 487,
+   "text_sai": 0,
+   "khong_ro": 0,
+   "can_soat": 0
+  },
+  "so_lan_ocr": 2
+ },
+ {
+  "doc_id": "ND341_2026",
+  "so_tu_text": 4970,
+  "so_tu_ocr": 4974,
+  "cer": 0.007676932860906696,
+  "wer": 0.031388329979879274,
+  "so_lech": 146,
+  "trang_ocr": 35,
+  "dem": {
+   "trinh_bay": 4,
+   "ocr_sai": 142,
+   "text_sai": 0,
+   "khong_ro": 0,
+   "can_soat": 0
+  },
+  "so_lan_ocr": 2
+ },
+ {
+  "doc_id": "ND343_2026",
+  "so_tu_text": 12539,
+  "so_tu_ocr": 12558,
+  "cer": 0.008430222347114404,
+  "wer": 0.034851264056144825,
+  "so_lech": 392,
+  "trang_ocr": 29,
+  "dem": {
+   "trinh_bay": 16,
+   "ocr_sai": 375,
+   "text_sai": 1,
+   "khong_ro": 0,
+   "can_soat": 0
+  },
+  "so_lan_ocr": 2
+ },
+ {
+  "doc_id": "ND356_2025",
+  "so_tu_text": 15217,
+  "so_tu_ocr": 15301,
+  "cer": 0.011886015383683605,
+  "wer": 0.04225537228100151,
+  "so_lech": 531,
+  "trang_ocr": 71,
+  "dem": {
+   "trinh_bay": 19,
+   "ocr_sai": 512,
+   "text_sai": 0,
+   "khong_ro": 0,
+   "can_soat": 0
+  },
+  "so_lan_ocr": 2
+ },
+ {
+  "doc_id": "TT47_2026",
+  "so_tu_text": 187,
+  "so_tu_ocr": 186,
+  "cer": 0.012971698113207548,
+  "wer": 0.026737967914438502,
+  "so_lech": 5,
+  "trang_ocr": 47,
+  "dem": {
+   "trinh_bay": 1,
+   "ocr_sai": 4,
+   "text_sai": 0,
+   "khong_ro": 0,
+   "can_soat": 0
+  },
+  "so_lan_ocr": 2
+ }
+]

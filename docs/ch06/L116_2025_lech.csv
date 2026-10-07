@@ -1,0 +1,613 @@
+﻿vi_tri,trang_pdf,loai,ban_text,ban_ocr,ngu_canh,j,ket_luan,can_cu
+1-2,1,thay,I,],Chương [...] NHỮNG QUY ĐỊNH CHUNG Điều 1.,63-64,ocr_sai,OCR lại vùng chữ (legacy/x3) đọc đúng nguyên văn bản text 'I'
+155-156,1,thay,An,Án,"đây được hiểu như sau: 1. [...] ninh mạng là sự ổn định,",217-218,ocr_sai,OCR lại vùng chữ (best/x3) đọc đúng nguyên văn bản text 'An'
+160-161,1,thay,ổn,Ôn,"1. An ninh mạng là sự [...] định, an ninh, an toàn của",222-223,ocr_sai,OCR lại vùng chữ (legacy/x2) đọc đúng nguyên văn bản text 'ổn'
+173-174,1,thay,thống,thông,không gian mạng; bảo vệ hệ [...] thông tin và bảo đảm thông,235-236,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+252-253,1,thay,đổi,đối,"cập, sử dụng, tiết lộ, sửa [...] trái phép, phá hoại hoặc hành",314-315,ocr_sai,OCR lại vùng chữ (fast/x3) đọc đúng nguyên văn bản text 'đổi'
+281-282,1,thay,dữ,đữ,toàn xã hội. 3. An ninh [...] liệu là sự bảo đảm chất,343-344,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+289-290,1,thay,dữ,đữ,là sự bảo đảm chất lượng [...] liệu và các hoạt động xử,351-352,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+314-315,1,thay,chuyển,chuyền,"triển kinh tế - xã hội, [...] đổi số quốc gia, tránh bị",376-377,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+376-377,2,thay,5.,S.,vi xâm phạm an ninh mạng. [...] Không gian mạng là môi trường,438-439,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+463-464,2,thay,"quyền,","quyên,",phần không gian mạng thuộc chủ [...] quyền tài phán và quyền kiểm,525-526,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+482-483,2,thay,7.,1.,xã hội chủ nghĩa Việt Nam. [...] Hệ thống thông tin là tập,544-545,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+507-508,2,thay,"cấp,","câp,","vụ mục đích tạo lập, cung [...] truyền đưa, thu thập, xử lý,",569-570,ocr_sai,Soát ảnh PDF trang 2 (Claude): chữ in giống bản text
+518-519,2,thay,đổi,đôi,"xử lý, lưu trữ và trao [...] thông tin trên không gian mạng.",580-581,ocr_sai,OCR lại vùng chữ (best/x3_nguong190) đọc đúng nguyên văn bản text 'đổi'
+526-527,2,thay,Chủ,Cu,tin trên không gian mạng. 8. [...] quản hệ thống thông tin là,588-589,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+529-530,2,thay,thống,thông,"gian mạng. 8. Chủ quản hệ [...] thông tin là cơ quan, tổ",591-592,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+540-541,2,thay,thẩm,thầm,"quan, tổ chức, cá nhân có [...] quyền quản lý trực tiếp đối",602-603,ocr_sai,Soát ảnh PDF trang 2 (Claude): chữ in giống bản text
+553-555,2,thay,Phần mềm,Phân mêm,với hệ thống thông tin. 9. [...] độc hại là phần mềm có,615-617,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+572-573,2,thay,phần,phân,động không bình thường cho một [...] hoặc toàn bộ hệ thống thông,634-635,ocr_sai,Soát ảnh PDF trang 2 (Claude): chữ in giống bản text
+577-578,2,thay,thống,thông,một phần hoặc toàn bộ hệ [...] thông tin hoặc thực hiện sao,639-640,ocr_sai,Soát ảnh PDF trang 2 (Claude): chữ in giống bản text
+586-587,2,thay,"đổi,","đôi,","hoặc thực hiện sao chép, sửa [...] xóa bỏ trái phép thông tin",648-649,ocr_sai,Soát ảnh PDF trang 2 (Claude): chữ in giống bản text
+597-598,2,thay,thống,thông,thông tin lưu trữ trong hệ [...] thông tin. 10. Phần cứng độc,659-660,ocr_sai,Soát ảnh PDF trang 2 (Claude): chữ in giống bản text
+601-602,2,thay,Phần,Phân,trong hệ thống thông tin. 10. [...] cứng độc hại là các bộ,663-664,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+693-694,2,thay,Tội,Tôi,và bảo mật hệ thống. 12. [...] phạm mạng là hành vi nguy,755-756,ocr_sai,OCR lại vùng chữ (legacy/x2) đọc đúng nguyên văn bản text 'Tội'
+698-699,2,thay,vi,vị,12. Tội phạm mạng là hành [...] nguy hiểm cho xã hội được,760-761,ocr_sai,OCR lại vùng chữ (best/x2) đọc đúng nguyên văn bản text 'vi'
+716-717,2,thay,tổ,tô,"Hình sự, do cá nhân hoặc [...] chức thực hiện trên không gian",778-779,ocr_sai,Soát ảnh PDF trang 2 (Claude): chữ in giống bản text
+763-764,2,thay,để,đề,"tin hoặc phương tiện điện tử [...] chiếm đoạt thông tin, gây rối",825-826,ocr_sai,OCR lại vùng chữ (best/x2) đọc đúng nguyên văn bản text 'để'
+769-770,2,thay,rối,rôi,"để chiếm đoạt thông tin, gây [...] loạn, gián đoạn, tê liệt hoạt",831-832,ocr_sai,Soát ảnh PDF trang 2 (Claude): chữ in giống bản text
+839-840,2,thay,nhằm,nhắm,tin hoặc phương tiện điện tử [...] gây hoảng sợ trong công chúng,901-902,ocr_sai,Soát ảnh PDF trang 2 (Claude): chữ in giống bản text
+848-850,2,thay,mất ổn,mât ôn,sợ trong công chúng hoặc làm [...] định chính trị. 15. Gián điệp,910-912,ocr_sai,Soát ảnh PDF trang 2 (Claude): chữ in giống bản text
+859-860,2,thay,vi,v1,15. Gián điệp mạng là hành [...] thực hiện trên không gian mạng,921-922,ocr_sai,OCR lại vùng chữ (legacy/x3) đọc đúng nguyên văn bản text 'vi'
+883-884,2,thay,để,đê b,"điện tử bí mật xâm nhập [...] chiếm đoạt, thu thập, sao chép",945-947,ocr_sai,Soát ảnh PDF trang 2 (Claude): chữ in giống bản text
+906-907,3,thay,tổ,tô,"liệu quan trọng của cơ quan, [...] chức, cá nhân nhằm mục đích",969-970,ocr_sai,Soát ảnh PDF trang 3 (Claude): chữ in giống bản text
+910-911,3,thay,nhằm,nhăm,"cơ quan, tổ chức, cá nhân [...] mục đích gây phương hại đến",973-974,ocr_sai,Soát ảnh PDF trang 3 (Claude): chữ in giống bản text
+916-917,3,thay,đến,đên,"nhằm mục đích gây phương hại [...] an ninh quốc gia, trật tự,",979-980,ocr_sai,OCR lại vùng chữ (legacy/x2) đọc đúng nguyên văn bản text 'đến'
+919-920,3,thay,quốc,quôc,"gây phương hại đến an ninh [...] gia, trật tự, an toàn xã",982-983,ocr_sai,OCR lại vùng chữ (legacy/x3) đọc đúng nguyên văn bản text 'quốc'
+951-952,3,thay,quốc,quôc,"đe dọa xâm phạm an ninh [...] gia, gây tổn hại nghiêm trọng",1014-1015,ocr_sai,OCR lại vùng chữ (legacy/x3) đọc đúng nguyên văn bản text 'quốc'
+965-966,3,thay,quyền,quyên,"trật tự, an toàn xã hội, [...] và lợi ích hợp pháp của",1028-1029,ocr_sai,OCR lại vùng chữ (legacy/x3) đọc đúng nguyên văn bản text 'quyền'
+980-981,3,thay,cố,cỗ,"tổ chức, cá nhân. 17. Sự [...] an ninh mạng là sự việc",1043-1044,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+1007-1008,3,thay,quyền,quyên,"trật tự, an toàn xã hội, [...] và lợi ích hợp pháp của",1070-1071,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+1115-1116,3,thay,Mật,Mái,vụ trên không gian mạng. 20. [...] mã dân sự là kỹ thuật,1178-1179,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+1117-1118,3,thay,dân,dán,không gian mạng. 20. Mật mã [...] sự là kỹ thuật mật mã,1180-1181,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+1126-1127,3,thay,phẩm,phâm,kỹ thuật mật mã và sản [...] mật mã được sử dụng để,1189-1190,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+1292-1293,3,thay,tổ,tô,môn nghiệp vụ cơ yếu do [...] chức cơ yếu trực tiếp quản,1355-1356,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+1336-1337,3,thay,quyền,quyên,"trật tự, an toàn xã hội, [...] và lợi ích hợp pháp của",1399-1400,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+1349-1351,3,thay,2. Ưu,2.Ưu,"cơ quan, tổ chức, cá nhân. [...] tiên bảo vệ an ninh mạng",1412-1413,ocr_sai,OCR lại vùng chữ (legacy/x3) đọc đúng nguyên văn bản text '2. Ưu'
+1492-1493,4,thay,Đẩy,Đây,"lĩnh vực an ninh mạng. 4. [...] mạnh liên kết, đầu tư theo",1554-1555,ocr_sai,Soát ảnh PDF trang 4 (Claude): chữ in giống bản text
+1516-1517,4,thay,để,đề,"mạng; khuyến khích, tạo điều kiện [...] cơ quan, tổ chức, cá nhân",1578-1579,ocr_sai,OCR lại vùng chữ (best/x2) đọc đúng nguyên văn bản text 'để'
+1539-1540,4,thay,mạng;,mạng:,"nguy cơ đe dọa an ninh [...] nghiên cứu, phát triển công nghệ,",1601-1602,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+1561-1562,4,thay,"phẩm,","phâm,",an ninh mạng; sử dụng sản [...] dịch vụ an ninh mạng của,1623-1624,ocr_sai,"OCR lại vùng chữ (best/x3) đọc đúng nguyên văn bản text 'phẩm,'"
+1606-1607,4,thay,quốc,quôc,dọa về an ninh mạng xuyên [...] gia; tiếp thu công nghệ hiện,1668-1669,ocr_sai,OCR lại vùng chữ (legacy/x3) đọc đúng nguyên văn bản text 'quốc'
+1624-1625,4,thay,quốc,quôc,lực tự chủ an ninh mạng [...] gia. Điều 4. Nguyên tắc bảo,1686-1687,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+1713-1714,4,thay,chẽ,chế,ninh mạng. 3. Kết hợp chặt [...] giữa bảo vệ an ninh mạng,1775-1776,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+1806-1807,4,thay,quyền,quyên,"trật tự, an toàn xã hội, [...] và lợi ích hợp pháp của",1868-1869,ocr_sai,OCR lại vùng chữ (legacy/x2) đọc đúng nguyên văn bản text 'quyền'
+1879-1880,4,thay,quốc,quôc,tin quan trọng về an ninh [...] gia. Điều 5. Biện pháp bảo,1941-1942,ocr_sai,OCR lại vùng chữ (legacy/x3) đọc đúng nguyên văn bản text 'quốc'
+1901-1902,4,thay,Thẩm,Thâm,an ninh mạng bao gồm: a) [...] định an ninh mạng; b) Đánh,1963-1964,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+1913-1915,4,thay,mạng; c),mạng: e),Đánh giá điều kiện an ninh [...] Kiểm tra an ninh mạng; d),1975-1977,ocr_sai,Soát ảnh PDF trang 4 (Claude): chữ in giống bản text
+1919-1921,4,thay,mạng; d),mạng: đ),mạng; c) Kiểm tra an ninh [...] Giám sát an ninh mạng; đ),1981-1983,ocr_sai,Soát ảnh PDF trang 4 (Claude): chữ in giống bản text
+1936-1937,4,thay,e),©),phục sự cố an ninh mạng; [...] Đấu tranh bảo vệ an ninh,1998-1999,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+1940-1941,4,thay,vệ,VỆ,ninh mạng; e) Đấu tranh bảo [...] an ninh mạng; g) Sử dụng,2002-2003,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+1944-1945,4,thay,g),ø),tranh bảo vệ an ninh mạng; [...] Sử dụng mật mã để bảo,2006-2007,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+1986-1987,5,thay,i),¡),"thông tin vi phạm pháp luật; [...] Ngăn chặn, yêu cầu tạm ngừng,",2048-2049,ocr_sai,OCR lại vùng chữ (legacy/x3) đọc đúng nguyên văn bản text 'i)'
+2010-2011,5,thay,cấp,câp,"các hoạt động thiết lập, cung [...] và sử dụng mạng viễn thông,",2072-2073,ocr_sai,OCR lại vùng chữ (legacy/x3_nguong190) đọc đúng nguyên văn bản text 'cấp'
+2015-2016,5,thay,viễn,viên,"cung cấp và sử dụng mạng [...] thông, mạng Internet, sản xuất và",2077-2078,ocr_sai,OCR lại vùng chữ (fast/x2) đọc đúng nguyên văn bản text 'viễn'
+2076-2077,5,thay,quyền,quyên,"trật tự, an toàn xã hội, [...] và lợi ích hợp pháp của",2138-2139,ocr_sai,Soát ảnh PDF trang 5 (Claude): chữ in giống bản text
+2122-2123,5,thay,tổ,tô,"ích hợp pháp của cơ quan, [...] chức, cá nhân trên không gian",2184-2185,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+2129-2130,5,thay,mạng;,mạng:,"chức, cá nhân trên không gian [...] m) Phong tỏa, hạn chế hoạt",2191-2192,ocr_sai,OCR lại vùng chữ (best/x3) đọc đúng nguyên văn bản text 'mạng:'
+2170-2171,5,thay,"tố,","tỐ,","định của pháp luật; n) Khởi [...] điều tra, truy tố, xét xử",2232-2233,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+2187-2188,5,thay,o),0),Bộ luật Tố tụng hình sự; [...] Biện pháp khác theo quy định,2249-2250,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+2204-2205,5,thay,về,vê,"an ninh quốc gia, pháp luật [...] xử lý vi phạm hành chính.",2266-2267,ocr_sai,OCR lại vùng chữ (legacy/x3) đọc đúng nguyên văn bản text 'về'
+2216-2217,5,thay,chi,chỉ,"chính. 2. Chính phủ quy định [...] tiết nội dung, trình tự, thủ",2278-2279,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+2280-2281,5,thay,"quyền,","quyên,","sở tôn trọng độc lập, chủ [...] toàn vẹn lãnh thổ, không can",2342-2343,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+2296-2297,5,thay,"đẳng,","đăng,","việc nội bộ của nhau, bình [...] cùng có lợi và tuân thủ",2358-2359,ocr_sai,"OCR lại vùng chữ (best/x3) đọc đúng nguyên văn bản text 'đẳng,'"
+2363-2364,5,thay,mạng;,mạng:,mạng ảnh hưởng đến an ninh [...] b) Xây dựng khuôn khổ pháp,2425-2426,ocr_sai,OCR lại vùng chữ (best/x3) đọc đúng nguyên văn bản text 'mạng:'
+2396-2397,5,thay,quốc,quôc,"tham gia thực hiện điều ước [...] tế, thỏa thuận quốc tế về",2458-2459,ocr_sai,OCR lại vùng chữ (legacy/x3) đọc đúng nguyên văn bản text 'quốc'
+2469-2470,5,thay,chuyển,chuyền,"cao; đ) Nghiên cứu, phát triển, [...] giao công nghệ, sản phẩm, giải",2531-2532,ocr_sai,OCR lại vùng chữ (legacy/x3) đọc đúng nguyên văn bản text 'chuyển'
+2474-2475,5,thay,"phẩm,","phâm,","triển, chuyển giao công nghệ, sản [...] giải pháp kỹ thuật phục vụ",2536-2537,ocr_sai,"OCR lại vùng chữ (legacy/x2) đọc đúng nguyên văn bản text 'phẩm,'"
+2487-2489,5,thay,mạng; e),mạng: ©),"công tác bảo vệ an ninh [...] Tổ chức hội nghị, hội thảo",2549-2551,ocr_sai,Soát ảnh PDF trang 5 (Claude): chữ in giống bản text
+2512-2514,5,thay,mạng; g),mạng: ø),tác quốc tế về an ninh [...] Hoạt động hợp tác quốc tế,2574-2576,ocr_sai,Soát ảnh PDF trang 5 (Claude): chữ in giống bản text – OCR đọc 'g)' thành 'ø)' ở mọi trang (10 chỗ trong văn bản); điểm sau e) là g) – giống bản text
+2590-2591,6,thay,c),©),mạng trong phạm vi quản lý; [...] Bộ Ngoại giao có trách nhiệm,2652-2653,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+2706-2707,6,thay,a),a4),dung sau trên không gian mạng: [...] Tuyên truyền chống Nhà nước Cộng,2768-2769,ocr_sai,OCR lại vùng chữ (best/x3) đọc đúng nguyên văn bản text 'a)'
+2721-2722,6,thay,gồm:,gôm:,"hội chủ nghĩa Việt Nam bao [...] tuyên truyền xuyên tạc, phỉ báng",2783-2784,ocr_sai,OCR lại vùng chữ (legacy/x3) đọc đúng nguyên văn bản text 'gồm:'
+2847-2848,6,thay,tổ,tô,"ích hợp pháp của cơ quan, [...] chức, cá nhân khác; d) Sai",2909-2910,ocr_sai,Soát ảnh PDF trang 6 (Claude): chữ in giống bản text
+2917-2918,6,thay,"phẩm,","phâm,","đặt, sai sự thật về sản [...] hàng hóa, tiền, trái phiếu, tín",2979-2980,ocr_sai,"OCR lại vùng chữ (best/x3) đọc đúng nguyên văn bản text 'phẩm,'"
+3049-3051,6,thay,"rối, chống","rôi, chỗng","kéo tụ tập đông người gây [...] người thi hành công vụ, cản",3111-3113,ocr_sai,Soát ảnh PDF trang 6 (Claude): chữ in giống bản text
+3074-3074,7,thua_trong_ocr,,Vị,"định về an ninh, trật tự; [...] c) Chiếm đoạt, mua bán, thu",3136-3137,trinh_bay,"Soát ảnh PDF trang 7 (Claude): không phải nội dung (số trang, dấu, lề) – số trang 7"
+3100-3101,7,thay,chiếm,chiêm,"công tác, bí mật kinh doanh; [...] đoạt, mua bán, thu giữ, cố",3163-3164,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+3107-3108,7,thay,ý,hãi,"đoạt, mua bán, thu giữ, cố [...] làm lộ bí mật cá nhân,",3170-3171,ocr_sai,OCR lại vùng chữ (best/x3_nguong190) đọc đúng nguyên văn bản text 'ý'
+3133-3134,7,thay,quyền,quyên,"danh dự, uy tín, nhân phẩm, [...] và lợi ích hợp pháp của",3196-3197,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+3152-3153,7,thay,ghi,_ghi,"cố ý nghe lén, ghi âm, [...] hình trái phép các cuộc đàm",3215-3216,ocr_sai,OCR lại vùng chữ (best/x2) đọc đúng nguyên văn bản text 'ghi'
+3205-3206,7,thay,d),đ),"dân sự không rõ nguồn gốc; [...] Hoạt động mại dâm, tệ nạn",3268-3269,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+3221-3222,7,thay,thể,thê,"bán người, các bộ phận cơ [...] người; tuyên truyền văn hóa phẩm",3284-3285,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+3227-3228,7,thay,phẩm,phâm,"thể người; tuyên truyền văn hóa [...] dâm ô, đồi trụy; kích động,",3290-3291,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+3269-3270,7,thay,tổ,tô,"Lừa đảo chiếm đoạt tài sản; [...] chức đánh bạc, đánh bạc qua",3332-3333,ocr_sai,Soát ảnh PDF trang 7 (Claude): chữ in giống bản text
+3301-3302,7,thay,cấm,cắm,"hóa, dịch vụ thuộc danh mục [...] theo quy định của pháp luật;",3364-3365,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+3319-3320,7,thay,gian,g1an,sở hữu trí tuệ trên không [...] mạng; e) Giả mạo trang thông,3382-3383,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+3347-3348,7,thay,đổi,đồi,"cắp, mua bán, thu thập, trao [...] trái phép thông tin thẻ tín",3410-3411,ocr_sai,OCR lại vùng chữ (best/x2) đọc đúng nguyên văn bản text 'đổi'
+3384-3385,7,thay,giấy,giây,"phương tiện thanh toán; giả mạo [...] tờ của cơ quan, tổ chức;",3447-3448,ocr_sai,Soát ảnh PDF trang 7 (Claude): chữ in giống bản text
+3391-3392,7,thay,g),ø),"tờ của cơ quan, tổ chức; [...] Sử dụng trí tuệ nhân tạo",3454-3455,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+3432-3433,7,thay,Điều,Điêu,"tin quy định tại khoản 1 [...] này; h) Thu thập, sử dụng,",3495-3496,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+3442-3443,7,thay,"đổi,","đồi,","thập, sử dụng, phát tán, trao [...] chuyển nhượng, kinh doanh trái pháp",3505-3506,ocr_sai,"OCR lại vùng chữ (legacy/x3_nguong190) đọc đúng nguyên văn bản text 'đổi,'"
+3459-3460,7,thay,i),1),"liệu cá nhân của người khác; [...] Hướng dẫn, xúi giục, lôi kéo,",3522-3523,ocr_sai,OCR lại vùng chữ (legacy/x3) đọc đúng nguyên văn bản text 'i)'
+3492-3494,7,thay,việc sử,VIỆC SỬ,"khác trên không gian mạng bằng [...] dụng công nghệ thông tin, phương",3555-3557,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+3511-3512,7,thay,quốc,quôc,"phạm pháp luật về an ninh [...] gia, trật tự, an toàn xã",3574-3575,ocr_sai,OCR lại vùng chữ (legacy/x3) đọc đúng nguyên văn bản text 'quốc'
+3549-3550,7,thay,quyền,quyên,"cố, tấn công, xâm nhập, chiếm [...] điều khiển, làm sai lệch, gián",3612-3613,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+3597-3599,7,thay,"rác, cuộc","Tác, CuỘC","phát tán thư rác, tin nhắn [...] gọi rác, chương trình tin học",3660-3662,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+3636-3636,8,thua_trong_ocr,,lò,"thông tin, phương tiện điện tử. [...] 5. Xâm nhập trái phép vào",3699-3700,trinh_bay,"OCR thêm một dòng ngắn đứng riêng (số trang bị đọc sai), không phải nội dung"
+3653-3654,8,thay,thống,thông,"tính, hệ thống thông tin, hệ [...] xử lý và điều khiển thông",3717-3718,ocr_sai,Soát ảnh PDF trang 8 (Claude): chữ in giống bản text
+3657-3659,8,thay,điều khiển,điêu khiên,"tin, hệ thống xử lý và [...] thông tin, cơ sở dữ liệu,",3721-3723,ocr_sai,Soát ảnh PDF trang 8 (Claude): chữ in giống bản text
+3697-3698,8,thay,mất,mắt,hiệu hóa trái pháp luật làm [...] tác dụng biện pháp bảo vệ,3761-3762,ocr_sai,OCR lại vùng chữ (best/x3) đọc đúng nguyên văn bản text 'mất'
+3724-3725,8,thay,"quyền,","quyên,","ninh mạng để xâm phạm chủ [...] lợi ích, an ninh quốc gia,",3788-3789,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+3729-3730,8,thay,quốc,quôc,"chủ quyền, lợi ích, an ninh [...] gia, trật tự, an toàn xã",3793-3794,ocr_sai,OCR lại vùng chữ (legacy/x3) đọc đúng nguyên văn bản text 'quốc'
+3737-3738,8,thay,quyền,quyên,"trật tự, an toàn xã hội, [...] và lợi ích hợp pháp của",3801-3802,ocr_sai,OCR lại vùng chữ (legacy/x2) đọc đúng nguyên văn bản text 'quyền'
+3754-3755,8,thay,8.,6Š.,cá nhân hoặc để trục lợi. [...] Hành vi khác vi phạm quy,3818-3819,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+3765-3767,8,thay,Chương II,Chương. H,phạm quy định của Luật này. [...] BẢO VỆ AN NINH MẠNG ĐỐI,3829-3831,ocr_sai,Soát ảnh PDF trang 8 (Claude): chữ in giống bản text
+3772-3773,8,thay,ĐỐI,ĐÓI,II BẢO VỆ AN NINH MẠNG [...] VỚI HỆ THỐNG THÔNG TIN Điều,3836-3837,ocr_sai,Soát ảnh PDF trang 8 (Claude): chữ in giống bản text
+3775-3776,8,thay,THỐNG,THÓNG,AN NINH MẠNG ĐỐI VỚI HỆ [...] THÔNG TIN Điều 8. Phân loại,3839-3840,ocr_sai,OCR lại vùng chữ (legacy/x3) đọc đúng nguyên văn bản text 'THỐNG'
+3797-3798,8,thay,5,Š,thông tin được phân loại theo [...] cấp độ căn cứ vào mức,3861-3862,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+3805-3806,8,thay,tổn,tốn,"độ căn cứ vào mức độ [...] hại tới an ninh quốc gia,",3869-3870,ocr_sai,Soát ảnh PDF trang 8 (Claude): chữ in giống bản text
+3810-3811,8,thay,quốc,quôc,"độ tổn hại tới an ninh [...] gia, trật tự, an toàn xã",3874-3875,ocr_sai,OCR lại vùng chữ (legacy/x3) đọc đúng nguyên văn bản text 'quốc'
+3818-3819,8,thay,"quyền,","quyên,","trật tự, an toàn xã hội, [...] lợi ích hợp pháp của tổ",3882-3883,ocr_sai,"OCR lại vùng chữ (legacy/x3) đọc đúng nguyên văn bản text 'quyền,'"
+3835-3836,8,thay,cố,cô,ích công cộng khi bị sự [...] hoặc có hành vi vi phạm,3899-3900,ocr_sai,OCR lại vùng chữ (legacy/x2) đọc đúng nguyên văn bản text 'cố'
+3857-3858,8,thay,tổn,tôn,Cấp độ 1 có thể làm [...] hại tới quyền và lợi ích,3921-3922,ocr_sai,OCR lại vùng chữ (legacy/x2) đọc đúng nguyên văn bản text 'tổn'
+3878-3879,8,thay,tổn,tồn,Cấp độ 2 có thể làm [...] hại nghiêm trọng tới quyền và,3942-3943,ocr_sai,Soát ảnh PDF trang 8 (Claude): chữ in giống bản text
+3928-3929,8,thay,tổn,tôn,"pháp của tổ chức, cá nhân; [...] hại nghiêm trọng tới lợi ích",3992-3993,ocr_sai,OCR lại vùng chữ (legacy/x2) đọc đúng nguyên văn bản text 'tổn-'
+3953-3954,8,thay,tổn,tồn,an toàn xã hội hoặc làm [...] hại tới an ninh quốc gia;,4017-4018,ocr_sai,OCR lại vùng chữ (fast/x2) đọc đúng nguyên văn bản text 'tổn'
+3986-3987,8,thay,tổn,tôn,an toàn xã hội hoặc làm [...] hại nghiêm trọng tới an ninh,4050-4051,ocr_sai,Soát ảnh PDF trang 8 (Claude): chữ in giống bản text
+3993-3994,8,thay,quốc,quôc,hại nghiêm trọng tới an ninh [...] gia; đ) Cấp độ 5 có,4057-4058,ocr_sai,OCR lại vùng chữ (legacy/x3) đọc đúng nguyên văn bản text 'quốc'
+4018-4019,8,thay,chi,chỉ,gia. 2. Chính phủ quy định [...] tiết tiêu chí xác định cấp,4082-4083,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+4080-4082,8,thay,1. Hệ,"L,.Hệ",trọng về an ninh quốc gia [...] thống thông tin quan trọng về,4144-4145,ocr_sai,OCR lại vùng chữ (fast/x3_nguong190) đọc đúng nguyên văn bản text '1. Hệ'
+4123-4124,8,thay,cố,cô,"tế, xã hội khi bị sự [...] hoặc có hành vi vi phạm",4186-4187,ocr_sai,Soát ảnh PDF trang 8 (Claude): chữ in giống bản text
+4137-4138,8,thay,thể,thê,luật về an ninh mạng có [...] gây tổn hại tới an ninh,4200-4201,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+4139-4140,8,thay,tổn,tôn,"an ninh mạng có thể gây [...] hại tới an ninh quốc gia,",4202-4203,ocr_sai,OCR lại vùng chữ (best/x3_nguong190) đọc đúng nguyên văn bản text 'tổn'
+4146-4147,8,thay,tổn,tôn,"hại tới an ninh quốc gia, [...] hại nghiêm trọng đến trật tự,",4209-4210,ocr_sai,OCR lại vùng chữ (legacy/x3) đọc đúng nguyên văn bản text 'tổn'
+4216-4217,9,thay,thống,thông,"bí mật nhà nước; c) Hệ [...] thông tin phục vụ lưu giữ,",4279-4280,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+4257-4258,9,thay,trường;,trường:,"hiểm đối với con người, môi [...] đ) Hệ thống thông tin phục",4320-4321,ocr_sai,OCR lại vùng chữ (best/x3) đọc đúng nguyên văn bản text 'trường:'
+4306-4307,9,thay,g),8ø),"quan, tổ chức ở trung ương; [...] Hệ thống thông tin quốc gia",4369-4370,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+4386-4387,9,thay,thẩm,thâm,"an ninh quốc gia phải được [...] định an ninh mạng, chứng nhận",4449-4450,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+4407-4408,9,thay,dụng;,dụng:,"khi đưa vào vận hành, sử [...] thường xuyên kiểm tra an ninh",4470-4471,ocr_sai,OCR lại vùng chữ (legacy/x3) đọc đúng nguyên văn bản text 'dụng;'
+4466-4467,9,thay,quyết,quyêt,"Thủ tướng Chính phủ xem xét, [...] định danh mục hệ thống thông",4529-4530,ocr_sai,OCR lại vùng chữ (legacy/x3) đọc đúng nguyên văn bản text 'quyết'
+4471-4472,9,thay,thống,thông,"xét, quyết định danh mục hệ [...] thông tin quan trọng về an",4534-4535,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+4483-4484,9,thay,phủ,phủ.,an ninh quốc gia. 5. Chính [...] quy định chi tiết tiêu chí,4546-4547,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+4486-4487,9,thay,chi,chỉ,gia. 5. Chính phủ quy định [...] tiết tiêu chí xác định hệ,4549-4550,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+4579-4580,9,thay,giám,giảm,"thống thông tin; c) Đôn đốc, [...] sát, kiểm tra công tác bảo",4642-4643,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+4622-4623,9,thay,Tổ,Tô,"báo cáo theo quy định; e) [...] chức tuyên truyền, nâng cao nhận",4685-4686,ocr_sai,Soát ảnh PDF trang 9 (Claude): chữ in giống bản text
+4625-4626,9,thay,"truyền,","truyên,",quy định; e) Tổ chức tuyên [...] nâng cao nhận thức về an,4688-4689,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+4630-4631,9,thay,về,vê,"tuyên truyền, nâng cao nhận thức [...] an ninh mạng. 2. Biện pháp",4693-4694,ocr_sai,OCR lại vùng chữ (legacy/x3) đọc đúng nguyên văn bản text 'về'
+4673-4674,10,thay,"cấp,","câp,","lý, vận hành, sử dụng, nâng [...] hủy bỏ hệ thống thông tin;",4736-4737,ocr_sai,"OCR lại vùng chữ (legacy/x2) đọc đúng nguyên văn bản text 'cấp,'"
+4677-4678,10,thay,thống,thông,"dụng, nâng cấp, hủy bỏ hệ [...] thông tin; b) Thẩm định an",4740-4741,ocr_sai,Soát ảnh PDF trang 10 (Claude): chữ in giống bản text
+4750-4751,10,thay,mạng;,mạng:,khắc phục sự cố an ninh [...] đ) Tổ chức triển khai các,4813-4814,ocr_sai,OCR lại vùng chữ (legacy/x3) đọc đúng nguyên văn bản text 'mạng;'
+4776-4778,10,thay,tố cấu,tô câu,và an ninh của các thành [...] thành hệ thống thông tin; e),4839-4841,ocr_sai,Soát ảnh PDF trang 10 (Claude): chữ in giống bản text
+4780-4781,10,thay,thống,thông,"các thành tố cấu thành hệ [...] thông tin; e) Kiểm tra, giám",4843-4844,ocr_sai,Soát ảnh PDF trang 10 (Claude): chữ in giống bản text
+4810-4811,10,thay,g),ø),và kỹ thuật được áp dụng; [...] Thực hiện giám sát an ninh,4873-4874,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+4860-4861,10,thay,Điều,Điêu,"vụ quy định tại khoản 1 [...] này và theo nhu cầu, khả",4923-4924,ocr_sai,OCR lại vùng chữ (best/x3) đọc đúng nguyên văn bản text 'Điều'
+4865-4866,10,thay,"cầu,","câu,",1 Điều này và theo nhu [...] khả năng thực tế lựa chọn,4928-4929,ocr_sai,Soát ảnh PDF trang 10 (Claude): chữ in giống bản text
+4881-4882,10,thay,Điều,Điêu,pháp quy định tại khoản 2 [...] này. 4. Chủ quản hệ thống,4944-4945,ocr_sai,OCR lại vùng chữ (best/x2) đọc đúng nguyên văn bản text 'Điều'
+4891-4892,10,thay,cấp,Cấp,"quản hệ thống thông tin thuộc [...] độ 3, cấp độ 4 không",4954-4955,trinh_bay,Chỉ khác chữ hoa/thường (không đổi nội dung) – không sửa
+4894-4895,10,thay,cấp,Cấp,"thông tin thuộc cấp độ 3, [...] độ 4 không thuộc danh mục",4957-4958,trinh_bay,Chỉ khác chữ hoa/thường (không đổi nội dung) – không sửa
+4938-4939,10,thay,g,ø,"các điểm a, d, đ, e, [...] và h khoản 2 Điều này",5001-5002,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+4971-4972,10,thay,5.,B_,điểm c khoản 2 Điều này. [...] Chủ quản hệ thống thông tin,5034-5035,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+5073-5074,10,thay,5,Š,Thực hiện quy định tại khoản [...] Điều 10 của Luật này; b),5136-5137,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+5169-5171,10,thay,thẩm quyền;,thâm quyên; lãi,"bảo vệ an ninh mạng có [...] c) Chủ trì, phối hợp với",5232-5235,ocr_sai,"Soát ảnh PDF trang 10 (Claude): chữ in giống bản text – chữ 'thẩm quyền;' giống bản text, 'lãi' là số trang 11 bị OCR đọc sai"
+5187-5188,11,thay,thẩm,thầm,bảo vệ an ninh mạng có [...] quyền trong việc thường xuyên thực,5251-5252,ocr_sai,Soát ảnh PDF trang 11 (Claude): chữ in giống bản text
+5199-5200,11,thay,mạng;,mạng:,thực hiện giám sát an ninh [...] xây dựng cơ chế tự cảnh,5263-5264,ocr_sai,"OCR lại vùng chữ (best/x3) đọc đúng nguyên văn bản text 'mạng,'"
+5219-5220,11,thay,mạng;,mạng:,"nguy cơ đe dọa an ninh [...] đề ra phương án ứng phó,",5283-5284,ocr_sai,OCR lại vùng chữ (legacy/x3_nguong190) đọc đúng nguyên văn bản text 'mạng;'
+5276-5278,11,thay,thẩm quyền;,thấm quyên;,bảo vệ an ninh mạng có [...] đ) Phối hợp với lực lượng,5340-5342,ocr_sai,Soát ảnh PDF trang 11 (Claude): chữ in giống bản text
+5337-5338,11,thay,yếu,yêu,và hệ thống thông tin cơ [...] thuộc Ban Cơ yếu Chính phủ,5401-5402,ocr_sai,OCR lại vùng chữ (legacy/x3) đọc đúng nguyên văn bản text 'yếu'
+5341-5342,11,thay,yếu,yêu,tin cơ yếu thuộc Ban Cơ [...] Chính phủ theo quy định của,5405-5406,ocr_sai,OCR lại vùng chữ (legacy/x3_nguong190) đọc đúng nguyên văn bản text 'yếu'
+5351-5352,11,thay,Thẩm,Thâm,quy định của pháp luật: a) [...] định an ninh mạng đối với,5415-5416,ocr_sai,OCR lại vùng chữ (best/x2) đọc đúng nguyên văn bản text 'Thẩm'
+5367-5369,11,thay,quốc gia;,quôc ø1a;,"tin quan trọng về an ninh [...] b) Đánh giá, chứng nhận đủ",5431-5433,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+5448-5449,11,thay,cố,cô,"đe dọa an ninh mạng, sự [...] an ninh mạng đối với hệ",5512-5513,ocr_sai,Soát ảnh PDF trang 11 (Claude): chữ in giống bản text
+5477-5478,11,thay,cố,có,"động ứng phó, khắc phục sự [...] an ninh mạng xảy ra đối",5541-5542,ocr_sai,OCR lại vùng chữ (best/x2) đọc đúng nguyên văn bản text 'cố'
+5481-5482,11,thay,xảy,xây,phục sự cố an ninh mạng [...] ra đối với hệ thống thông,5545-5546,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+5496-5497,11,thay,thông,thông:,trọng về an ninh quốc gia; [...] báo cho chủ quản hệ thống,5560-5561,ocr_sai,OCR lại vùng chữ (best/x3) đọc đúng nguyên văn bản text 'thông'
+5558-5559,11,thay,yếu,yêu,phẩm mật mã do Ban Cơ [...] Chính phủ cung cấp để bảo,5622-5623,ocr_sai,Soát ảnh PDF trang 11 (Claude): chữ in giống bản text
+5646-5647,11,thay,yếu,yêu,giải pháp dùng mật mã cơ [...] để bảo vệ thông tin bí,5710-5711,ocr_sai,OCR lại vùng chữ (legacy/x2) đọc đúng nguyên văn bản text 'yếu'
+5648-5649,11,thay,bảo,"bảo,",dùng mật mã cơ yếu để [...] vệ thông tin bí mật nhà,5712-5713,ocr_sai,OCR lại vùng chữ (legacy/x2) đọc đúng nguyên văn bản text 'bảo!'
+5658-5659,11,thay,thống,thông,bí mật nhà nước trong hệ [...] thông tin quan trọng về an,5722-5723,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+5668-5669,11,thay,thẩm,thâm,"trọng về an ninh quốc gia; [...] định an ninh mạng, đánh giá",5732-5733,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+5702-5703,11,thay,cố,cô,"động ứng phó, khắc phục sự [...] an ninh mạng đối với hệ",5766-5767,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+5720-5720,12,thua_trong_ocr,,J2,thuộc Ban Cơ yếu Chính phủ. [...] Điều 12. Kiểm tra an ninh,5784-5785,trinh_bay,"OCR thêm một dòng ngắn đứng riêng (số trang bị đọc sai), không phải nội dung"
+5736-5737,12,thay,tổ,tô,"thống thông tin của cơ quan, [...] chức không thuộc danh mục hệ",5801-5802,ocr_sai,OCR lại vùng chữ (fast/x3) đọc đúng nguyên văn bản text 'tổ'
+5783-5784,12,thay,quốc,quôc,tin quan trọng về an ninh [...] gia trong trường hợp sau đây:,5848-5849,ocr_sai,OCR lại vùng chữ (legacy/x3) đọc đúng nguyên văn bản text 'quốc'
+5950-5951,12,thay,tiến,tiền,ninh mạng thuộc Bộ Công an [...] hành kiểm tra an ninh mạng,6015-6016,ocr_sai,OCR lại vùng chữ (legacy/x2) đọc đúng nguyên văn bản text 'tiến'
+6015-6016,12,thay,III,IH,"quy định tại Điều này. Chương [...] PHÒNG NGỪA, XỬ LÝ HÀNH VI",6080-6081,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+6086-6087,12,thay,rối,rôi,"kích động gây bạo loạn, phá [...] an ninh, gây rối trật tự",6151-6152,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+6090-6091,12,thay,rối,trôi,"loạn, phá rối an ninh, gây [...] trật tự công cộng bao gồm:",6155-6156,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+6096-6097,12,thay,gồm:,gôm:,"rối trật tự công cộng bao [...] a) Tuyên truyền thông tin, tài",6161-6162,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+6114-6115,12,thay,quyền,quyên,"tạc, bôi nhọ, phỉ báng chính [...] nhân dân; b) Chiến tranh tâm",6179-6180,ocr_sai,Soát ảnh PDF trang 12 (Claude): chữ in giống bản text
+6165-6165,13,thua_trong_ocr,,lề),"danh nhân, anh hùng dân tộc; [...] d) Kêu gọi, vận động, xúi",6230-6231,trinh_bay,"Soát ảnh PDF trang 13 (Claude): không phải nội dung (số trang, dấu, lề) – số trang 13"
+6177-6178,13,thay,tiến,tiền,"giục, đe dọa, gây chia rẽ, [...] hành hoạt động vũ trang hoặc",6243-6244,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+6190-6191,13,thay,quyền,quyên,"dùng bạo lực nhằm chống chính [...] nhân dân; đ) Kêu gọi, vận",6256-6257,ocr_sai,Soát ảnh PDF trang 13 (Claude): chữ in giống bản text
+6209-6210,13,thay,"rối,","rồi,","kéo tụ tập đông người gây [...] chống người thi hành công vụ,",6275-6276,ocr_sai,Soát ảnh PDF trang 13 (Claude): chữ in giống bản text
+6225-6226,13,thay,tổ,tô,"động bình thường của cơ quan, [...] chức gây mất ổn định về",6291-6292,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+6229-6230,13,thay,ổn,ồn,"cơ quan, tổ chức gây mất [...] định về an ninh, trật tự;",6295-6296,ocr_sai,OCR lại vùng chữ (legacy/x3) đọc đúng nguyên văn bản text 'ổn'
+6332-6333,13,thay,quyền,quyên,"dân, giữa nhân dân với chính [...] nhân dân, lực lượng vũ trang",6398-6399,ocr_sai,Soát ảnh PDF trang 13 (Claude): chữ in giống bản text
+6343-6344,13,thay,tổ,tô,vũ trang nhân dân hoặc các [...] chức chính trị - xã hội;,6409-6410,ocr_sai,OCR lại vùng chữ (best/x3) đọc đúng nguyên văn bản text 'tổ'
+6366-6367,13,thay,quyền,quyên,"ly khai dân tộc, xâm phạm [...] bình đẳng trong cộng đồng các",6432-6433,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+6368-6369,13,thay,đẳng,đăng,"dân tộc, xâm phạm quyền bình [...] trong cộng đồng các dân tộc",6434-6435,ocr_sai,OCR lại vùng chữ (legacy/x3) đọc đúng nguyên văn bản text 'đẳng'
+6412-6413,13,thay,quyền,quyên,"tín đồ tôn giáo với chính [...] nhân dân, lực lượng vũ trang",6478-6479,ocr_sai,OCR lại vùng chữ (legacy/x3_nguong190) đọc đúng nguyên văn bản text 'quyền'
+6448-6449,13,thay,tổn,tôn,quốc tế; đ) Tuyên truyền gây [...] hại trực tiếp hoặc gián tiếp,6514-6515,ocr_sai,Soát ảnh PDF trang 13 (Claude): chữ in giống bản text
+6456-6457,13,thay,"quyền,","quyên,",trực tiếp hoặc gián tiếp đến [...] lợi ích hợp pháp của Nhà,6522-6523,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+6502-6503,13,thay,g),ø),"việc thực thi các chính sách; [...] Kêu gọi, kích động phá hoại",6568-6569,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+6545-6546,13,thay,gồm:,gôm:,"của tổ chức, cá nhân bao [...] a) Lan truyền thông tin xuyên",6611-6612,ocr_sai,OCR lại vùng chữ (legacy/x3) đọc đúng nguyên văn bản text 'gồm:'
+6569-6570,13,thay,tổ,tô,"tín, hoạt động bình thường của [...] chức; b) Kêu gọi, vận động,",6635-6636,ocr_sai,OCR lại vùng chữ (best/x3_nguong190) đọc đúng nguyên văn bản text 'tổ'
+6578-6579,13,thay,tẩy,tây,"Kêu gọi, vận động, xúi giục [...] chay sản phẩm, dịch vụ, hàng",6644-6645,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+6591-6592,13,thay,tổ,tô,"hóa, nhãn hàng, thương hiệu của [...] chức, doanh nghiệp, gây thiệt hại",6657-6658,ocr_sai,OCR lại vùng chữ (best/x3) đọc đúng nguyên văn bản text 'tổ'
+6604-6605,13,thay,tổ,tô,"về vật chất, uy tín của [...] chức, doanh nghiệp; c) Mạo danh,",6670-6671,ocr_sai,Soát ảnh PDF trang 13 (Claude): chữ in giống bản text
+6608-6609,13,thay,c),c©),"tín của tổ chức, doanh nghiệp; [...] Mạo danh, giả mạo thông tin,",6674-6675,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+6648-6649,13,thay,tổ,tô,"ảnh hưởng đến uy tín của [...] chức, doanh nghiệp; d) Xúc phạm",6714-6715,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+6700-6701,14,thay,"quyền,","quyên,",sự thật gây thiệt hại đến [...] lợi ích hợp pháp của người,6766-6767,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+6708-6709,14,thay,g),8),ích hợp pháp của người khác; [...] Bịa đặt người khác phạm tội,6774-6775,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+6748-6749,14,thay,phẩm,phâm,"đến uy tín, danh dự, nhân [...] của cá nhân. 4. Các hành",6814-6815,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+6788-6789,14,thay,gồm:,gôm:,"tự, an toàn xã hội bao [...] a) Đăng tải, phát tán thông",6854-6855,ocr_sai,OCR lại vùng chữ (legacy/x3) đọc đúng nguyên văn bản text 'gồm:'
+6857-6859,14,thay,và sở,Và SỞ,nền Internet; vi phạm bản quyền [...] hữu trí tuệ trên không gian,6923-6925,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+6892-6893,14,thay,đổi,đôi,"cắp, mua bán, thu thập, trao [...] trái phép thông tin thẻ tín",6958-6959,ocr_sai,OCR lại vùng chữ (best/x3) đọc đúng nguyên văn bản text 'đổi'
+6910-6911,14,thay,"cấp,","câp,","của người khác; phát hành, cung [...] sử dụng trái phép các phương",6976-6977,ocr_sai,Soát ảnh PDF trang 14 (Claude): chữ in giống bản text
+6948-6949,14,thay,"nổ,","nô,","trái phép vũ khí, vật liệu [...] công cụ hỗ trợ, pháo nổ;",7014-7015,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+6954-6955,14,thay,nổ;,nỗ;,"nổ, công cụ hỗ trợ, pháo [...] ma túy, tiền chất ma túy,",7020-7021,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+6985-6986,14,thay,cấm,câm,dịch vụ khác thuộc danh mục [...] theo quy định của pháp luật;,7051-7052,ocr_sai,Soát ảnh PDF trang 14 (Claude): chữ in giống bản text
+7001-7002,14,thay,đồi,đổi,dâm; truyền bá văn hóa phẩm [...] trụy; lạm dụng tình dục trẻ,7067-7068,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+7053-7054,14,thay,gồm:,gôm:,"phép trên không gian mạng, bao [...] sàn thương mại điện tử, trang",7119-7120,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+7069-7070,14,thay,cấp,câp,"tử, ứng dụng bán hàng, cung [...] dịch vụ thương mại điện tử;",7135-7136,ocr_sai,Soát ảnh PDF trang 14 (Claude): chữ in giống bản text
+7082-7083,14,thay,số,sô,sàn giao dịch dựa trên chỉ [...] các loại hàng hóa; sàn giao,7148-7149,ocr_sai,Soát ảnh PDF trang 14 (Claude): chữ in giống bản text
+7090-7091,14,thay,tài,tải,"loại hàng hóa; sàn giao dịch [...] sản số, kinh doanh theo phương",7156-7157,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+7100-7101,14,thay,g),ø),"doanh theo phương thức đa cấp; [...] Sử dụng danh tính giả, giấy",7166-7167,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+7234-7235,14,thay,i),1),hàng hóa quá hạn sử dụng; [...] Hướng dẫn người khác thực hiện,7300-7301,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+7247-7247,15,thua_trong_ocr,,l,hành vi vi phạm pháp luật; [...] k) Hành vi khác thực hiện,7313-7314,trinh_bay,"Soát ảnh PDF trang 15 (Claude): không phải nội dung (số trang, dấu, lề) – số trang 15"
+7258-7260,15,thay,việc sử,VIỆC SỬ,"hiện trên không gian mạng bằng [...] dụng công nghệ thông tin, phương",7325-7327,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+7276-7277,15,thay,quốc,quôc,"phạm pháp luật về an ninh [...] gia, trật tự, an toàn xã",7343-7344,ocr_sai,OCR lại vùng chữ (legacy/x3) đọc đúng nguyên văn bản text 'quốc'
+7308-7309,15,thay,ninh,nỉnh,"tiện điện tử xâm phạm an [...] quốc gia, trật tự, an toàn",7375-7376,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+7341-7342,15,thay,viễn,viên,"cung cấp dịch vụ trên mạng [...] thông, mạng Internet, các dịch vụ",7408-7409,ocr_sai,OCR lại vùng chữ (legacy/x3) đọc đúng nguyên văn bản text 'viễn'
+7432-7433,15,thay,thẩm,thâm,ninh mạng và cơ quan có [...] quyền áp dụng biện pháp quy,7499-7500,ocr_sai,Soát ảnh PDF trang 15 (Claude): chữ in giống bản text
+7569-7570,15,thay,"1,","l,",dung quy định tại các khoản [...] 2 và 3 Điều 13 của,7636-7637,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+7734-7735,15,thay,bí,_bí,"xâm phạm bí mật nhà nước, [...] mật công tác, bí mật kinh",7801-7802,ocr_sai,OCR lại vùng chữ (legacy/x3) đọc đúng nguyên văn bản text '; bí'
+7787-7788,15,thay,chiếm,chiêm,"công tác, bí mật kinh doanh; [...] đoạt, mua bán, thu giữ, cố",7854-7855,ocr_sai,OCR lại vùng chữ (legacy/x3) đọc đúng nguyên văn bản text 'chiếm'
+7793-7794,15,thay,cố,cô,"chiếm đoạt, mua bán, thu giữ, [...] ý làm lộ bí mật cá",7860-7861,ocr_sai,Soát ảnh PDF trang 15 (Claude): chữ in giống bản text
+7829-7830,15,thay,tổ,tô,"ích hợp pháp của cơ quan, [...] chức, cá nhân; b) Cố ý",7896-7897,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+7833-7833,16,thua_trong_ocr,,lồ,"cơ quan, tổ chức, cá nhân; [...] b) Cố ý xóa, làm hư",7900-7901,trinh_bay,"Soát ảnh PDF trang 16 (Claude): không phải nội dung (số trang, dấu, lề) – số trang 16"
+7869-7870,16,thay,sống,sông,"bí mật gia đình và đời [...] riêng tư được truyền đưa, lưu",7937-7938,ocr_sai,Soát ảnh PDF trang 16 (Claude): chữ in giống bản text
+7873-7874,16,thay,truyền,truyên,"và đời sống riêng tư được [...] đưa, lưu trữ trên không gian",7941-7942,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+7880-7881,16,thay,mạng;,mạng:,"đưa, lưu trữ trên không gian [...] c) Cố ý thay đổi, hủy",7948-7949,ocr_sai,OCR lại vùng chữ (best/x3) đọc đúng nguyên văn bản text 'mạng:'
+7882-7883,16,thay,Cố,Cô,"trữ trên không gian mạng; c) [...] ý thay đổi, hủy bỏ hoặc",7950-7951,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+7885-7886,16,thay,"đổi,","đôi,",gian mạng; c) Cố ý thay [...] hủy bỏ hoặc làm vô hiệu,7953-7954,ocr_sai,"OCR lại vùng chữ (legacy/x3) đọc đúng nguyên văn bản text 'đổi,'"
+7992-7993,16,thay,cố,cỗ,đàm thoại; e) Hành vi khác [...] ý xâm phạm bí mật nhà,8060-8061,ocr_sai,OCR lại vùng chữ (legacy/x3) đọc đúng nguyên văn bản text 'cố'
+8033-8034,16,thay,a),8),tin có trách nhiệm sau đây: [...] Kiểm tra an ninh mạng nhằm,8101-8102,ocr_sai,OCR lại vùng chữ (legacy/x3) đọc đúng nguyên văn bản text 'a.)'
+8055-8056,16,thay,hổng,hông,"hại, khắc phục điểm yếu, lỗ [...] bảo mật; phát hiện, ngăn chặn",8123-8124,ocr_sai,Soát ảnh PDF trang 16 (Claude): chữ in giống bản text
+8070-8071,16,thay,bất,bắt,lý các hoạt động xâm nhập [...] hợp pháp hoặc nguy cơ khác,8138-8139,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+8140-8141,16,thay,thông,tHÖHE,tin và kịp thời gỡ bỏ [...] tin liên quan đến hành vi,8208-8209,ocr_sai,Soát ảnh PDF trang 16 (Claude): chữ in giống bản text
+8209-8210,16,thay,tổ,tô,"thống thông tin. 3. Cơ quan, [...] chức soạn thảo, lưu trữ thông",8277-8278,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+8295-8296,16,thay,thống,thông,an ninh mạng đối với hệ [...] thông tin quan trọng về an,8363-8364,ocr_sai,Soát ảnh PDF trang 16 (Claude): chữ in giống bản text
+8321-8322,16,thay,hổng,hồng,"hại, khắc phục điểm yếu, lỗ [...] bảo mật; phát hiện, ngăn chặn,",8389-8390,ocr_sai,OCR lại vùng chữ (best/x2) đọc đúng nguyên văn bản text 'hổng'
+8334-8335,16,thay,bất,bắt,xử lý hoạt động xâm nhập [...] hợp pháp; b) Kiểm tra an,8402-8403,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+8359-8360,16,thay,"số,","SỐ,","liên lạc, thiết bị kỹ thuật [...] thiết bị điện tử trước khi",8427-8428,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+8382-8383,16,thay,c),c©),trọng về an ninh quốc gia; [...] Giám sát an ninh mạng đối,8450-8451,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+8459-8460,17,thay,phẩm,phâm,"gia nghiên cứu, sản xuất sản [...] lưu trữ, truyền đưa thông tin,",8527-8528,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+8500-8501,17,thay,c),©),"chức năng, nhiệm vụ được giao; [...] Thanh tra, kiểm tra công tác",8568-8569,text_sai,Soát ảnh PDF trang 17 (Claude): chữ in KHÁC bản text – bản gốc in 'e)' (khoản 4 Điều 15) – đã có dòng sửa trong data/corrections/L116_2025.csv
+8541-8543,17,thay,gia; g),813; ø),"quan trọng về an ninh quốc [...] Tổ chức đào tạo, tập huấn",8609-8611,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+8545-8546,17,thay,đào,đảo,"ninh quốc gia; g) Tổ chức [...] tạo, tập huấn nâng cao nhận",8613-8614,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+8734-8735,17,thay,sống,sông,"vệ bí mật cá nhân, đời [...] riêng tư và các quyền khác",8802-8803,ocr_sai,Soát ảnh PDF trang 17 (Claude): chữ in giống bản text
+8739-8740,17,thay,quyền,quyên,đời sống riêng tư và các [...] khác trên không gian mạng theo,8807-8808,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+8819-8820,17,thay,nền,nên,chia sẻ thông tin trên các [...] tảng dịch vụ đó. 3. Chủ,8887-8888,ocr_sai,Soát ảnh PDF trang 17 (Claude): chữ in giống bản text
+8880-8881,17,thay,cấp,câp,dịch vụ do doanh nghiệp cung [...] để không gây nguy hại cho,8948-8949,ocr_sai,OCR lại vùng chữ (best/x2) đọc đúng nguyên văn bản text 'cấp'
+8897-8898,17,thay,quyền,quyên,hại trẻ em hoặc xâm phạm [...] trẻ em; b) Ngăn chặn việc,8965-8966,ocr_sai,Soát ảnh PDF trang 17 (Claude): chữ in giống bản text
+8987-8988,17,thay,Kịp,KỊp,"em trên không gian mạng; đ) [...] thời thông báo, phối hợp với",9055-9056,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+9034-9035,18,thay,thẩm,thâm,phối hợp với cơ quan có [...] quyền trong bảo đảm quyền của,9102-9103,ocr_sai,OCR lại vùng chữ (fast/x2) đọc đúng nguyên văn bản text 'thẩm'
+9039-9040,18,thay,quyền,quyên,có thẩm quyền trong bảo đảm [...] của trẻ em trên không gian,9107-9108,ocr_sai,OCR lại vùng chữ (legacy/x3) đọc đúng nguyên văn bản text 'quyền'
+9166-9167,18,thay,quyền,quyên,"xâm hại trẻ em, xâm phạm [...] trẻ em. Điều 17. Phòng ngừa,",9234-9235,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+9196-9197,18,thay,phòng,_phòng,"nhân có trách nhiệm chủ động [...] ngừa, phát hiện, ngăn chặn phần",9264-9265,ocr_sai,OCR lại vùng chữ (best/x2) đọc đúng nguyên văn bản text '¡ phòng'
+9264-9265,18,thay,cấp,cấp.,"3. Tổ chức, doanh nghiệp cung [...] dịch vụ thư điện tử, truyền",9332-9333,ocr_sai,OCR lại vùng chữ (best/x3) đọc đúng nguyên văn bản text 'cấp'
+9279-9280,18,thay,thống,thông,trữ thông tin phải có hệ [...] lọc phần mềm độc hại trong,9347-9348,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+9307-9308,18,thay,thẩm,thâm,cáo cơ quan nhà nước có [...] quyền theo quy định của pháp,9375-9376,ocr_sai,OCR lại vùng chữ (fast/x3) đọc đúng nguyên văn bản text 'thẩm'
+9345-9346,18,thay,cầu,câu,hại và xử lý theo yêu [...] của cơ quan nhà nước có,9413-9414,ocr_sai,Soát ảnh PDF trang 18 (Claude): chữ in giống bản text
+9352-9354,18,thay,thẩm quyền.,thâm quyên.,"của cơ quan nhà nước có [...] 5. Bộ Công an chủ trì,",9420-9422,ocr_sai,OCR lại vùng chữ (best/x3) đọc đúng nguyên văn bản text 'thẩm quyền.'
+9388-9389,18,thay,tổn,tôn,lý phần mềm độc hại gây [...] hại tới an ninh quốc gia.,9456-9457,ocr_sai,Soát ảnh PDF trang 18 (Claude): chữ in giống bản text
+9393-9394,18,thay,quốc,quôc,"gây tổn hại tới an ninh [...] gia. Điều 18. Phòng, chống tấn",9461-9462,ocr_sai,OCR lại vùng chữ (legacy/x3) đọc đúng nguyên văn bản text 'quốc'
+9448-9449,18,thay,khiển,khiến,"hệ thống xử lý và điều [...] thông tin, cơ sở dữ liệu,",9516-9517,ocr_sai,OCR lại vùng chữ (fast/x2) đọc đúng nguyên văn bản text 'khiển'
+9463-9464,18,thay,rối,rôi,"điện tử; b) Gây cản trở, [...] loạn, làm tê liệt, gián đoạn,",9531-9532,ocr_sai,Soát ảnh PDF trang 18 (Claude): chữ in giống bản text
+9486-9487,18,thay,mạng;,mạng:,"đưa dữ liệu của không gian [...] c) Xâm nhập, làm tổn hại,",9554-9555,ocr_sai,OCR lại vùng chữ (legacy/x3) đọc đúng nguyên văn bản text 'mạng;'
+9491-9492,18,thay,tổn,tôn,"gian mạng; c) Xâm nhập, làm [...] hại, chiếm đoạt dữ liệu được",9559-9560,ocr_sai,Soát ảnh PDF trang 18 (Claude): chữ in giống bản text
+9543-9544,18,thay,hổng,hồng,"hoặc khai thác điểm yếu, lỗ [...] bảo mật và dịch vụ hệ",9611-9612,ocr_sai,OCR lại vùng chữ (legacy/x3_nguong190) đọc đúng nguyên văn bản text 'hổng'
+9550-9552,18,thay,thống để,thông đề,"bảo mật và dịch vụ hệ [...] chiếm đoạt thông tin, thu lợi",9618-9620,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+9582-9583,19,thay,"thông,","đhông,","tính năng gây hại mạng viễn [...] mạng Internet, mạng máy tính, hệ",9650-9651,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+9609-9610,19,thay,để,đê,"dữ liệu, phương tiện điện tử [...] sử dụng vào mục đích trái",9677-9678,ocr_sai,OCR lại vùng chữ (best/x2) đọc đúng nguyên văn bản text 'để'
+9640-9641,19,thay,thống,thông,"mạng Internet, mạng máy tính, hệ [...] thông tin, hệ thống xử lý",9708-9709,ocr_sai,Soát ảnh PDF trang 19 (Claude): chữ in giống bản text
+9644-9645,19,thay,thống,thông,"tính, hệ thống thông tin, hệ [...] xử lý và điều khiển thông",9712-9713,ocr_sai,Soát ảnh PDF trang 19 (Claude): chữ in giống bản text
+9649-9650,19,thay,khiển,khiên,"hệ thống xử lý và điều [...] thông tin, cơ sở dữ liệu,",9717-9718,ocr_sai,Soát ảnh PDF trang 19 (Claude): chữ in giống bản text
+9678-9679,19,thay,"ngừa,","ngửa,",biện pháp kỹ thuật để phòng [...] ngăn chặn hành vi quy định,9746-9747,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+9691-9692,19,thay,d,đ,"tại các điểm a, b, c, [...] và e khoản 1 Điều này",9759-9760,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+9786-9787,19,thay,cầu,câu,"mạng, thu thập chứng cứ; yêu [...] doanh nghiệp cung cấp dịch vụ",9854-9855,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+9795-9796,19,thay,viễn,viên,"cung cấp dịch vụ trên mạng [...] thông, mạng Internet, các dịch vụ",9863-9864,ocr_sai,OCR lại vùng chữ (legacy/x3) đọc đúng nguyên văn bản text 'viễn'
+9840-9841,19,thay,tấn,tắn,"quan. 4. Trách nhiệm phòng, chống [...] công mạng được quy định như",9908-9909,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+9880-9881,19,thay,1,I,hành vi quy định tại khoản [...] Điều này xâm phạm hoặc đe,9948-9949,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+9899-9900,19,thay,tổn,tồn,"ích, an ninh quốc gia, gây [...] hại nghiêm trọng trật tự, an",9967-9968,ocr_sai,OCR lại vùng chữ (legacy/x3) đọc đúng nguyên văn bản text 'tổn'
+9963-9964,19,thay,thống,thông,1 Điều này đối với hệ [...] thông tin quân sự; c) Ban,10031-10032,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+10000-10001,19,thay,1,l,hành vi quy định tại khoản [...] Điều này đối với hệ thống,10068-10069,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+10014-10015,19,thay,yếu,yêu,"tin cơ yếu thuộc Ban Cơ [...] Chính phủ. Điều 19. Phòng, chống",10082-10083,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+10031-10032,19,thay,quyền,quyên.,Cơ quan nhà nước có thẩm [...] có trách nhiệm áp dụng biện,10099-10100,ocr_sai,OCR lại vùng chữ (best/x3) đọc đúng nguyên văn bản text 'quyền .'
+10081-10082,19,thay,nhằm,nhăm,tin thuộc phạm vi quản lý [...] loại trừ nguy cơ khủng bố,10149-10150,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+10087-10088,19,thay,bố,bô,nhằm loại trừ nguy cơ khủng [...] mạng. 3. Khi phát hiện dấu,10155-10156,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+10184-10185,20,thay,bố,bô,"pháp vô hiệu hóa nguồn khủng [...] mạng, xử lý khủng bố mạng,",10252-10253,ocr_sai,Soát ảnh PDF trang 20 (Claude): chữ in giống bản text
+10239-10240,20,thay,chống,chồng,"quan triển khai công tác phòng, [...] khủng bố mạng, áp dụng biện",10307-10308,ocr_sai,OCR lại vùng chữ (best/x3) đọc đúng nguyên văn bản text 'chống'
+10273-10274,20,thay,thông,thống,xảy ra đối với hệ thống [...] tin quân sự. 6. Ban Cơ,10341-10342,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+10298-10300,20,thay,chống khủng,"chông khủng,","quan triển khai công tác phòng, [...] bố mạng, áp dụng biện pháp",10366-10368,ocr_sai,Soát ảnh PDF trang 20 (Claude): chữ in giống bản text
+10320-10321,20,thay,đến,đến.,"lý khủng bố mạng, hạn chế [...] mức thấp nhất hậu quả xảy",10388-10389,ocr_sai,"OCR lại vùng chữ (best/x3) đọc đúng nguyên văn bản text 'đến,'"
+10328-10329,20,thay,đối,đôi,thấp nhất hậu quả xảy ra [...] với hệ thống thông tin cơ,10396-10397,ocr_sai,OCR lại vùng chữ (best/x3) đọc đúng nguyên văn bản text 'đối'
+10335-10336,20,thay,yếu,yêu,với hệ thống thông tin cơ [...] thuộc Ban Cơ yếu Chính phủ.,10403-10404,ocr_sai,Soát ảnh PDF trang 20 (Claude): chữ in giống bản text
+10390-10391,20,thay,bố;,bó;,"loạn, phá rối an ninh, khủng [...] b) Tấn công vào hệ thống",10458-10459,ocr_sai,OCR lại vùng chữ (legacy/x3) đọc đúng nguyên văn bản text 'bố;-'
+10418-10419,20,thay,cường,SƯỢNG,"thông tin trên quy mô lớn, [...] độ cao; d) Tấn công mạng",10486-10487,ocr_sai,OCR lại vùng chữ (best/x3) đọc đúng nguyên văn bản text 'cường'
+10455-10456,20,thay,"quyền,","quyên,","mạng xâm phạm nghiêm trọng chủ [...] lợi ích, an ninh quốc gia;",10523-10524,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+10569-10570,20,thay,cấp,câp,"nghệ thông tin, doanh nghiệp cung [...] dịch vụ trên mạng viễn thông,",10637-10638,ocr_sai,Soát ảnh PDF trang 20 (Claude): chữ in giống bản text
+10574-10575,20,thay,viễn,viên,"cung cấp dịch vụ trên mạng [...] thông, mạng Internet, các dịch vụ",10642-10643,ocr_sai,Soát ảnh PDF trang 20 (Claude): chữ in giống bản text
+10590-10591,20,thay,tổ,tô,"không gian mạng và cơ quan, [...] chức, cá nhân có liên quan",10658-10659,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+10717-10718,20,thay,mạng;,mạng:,"huống nguy hiểm về an ninh [...] d) Phân tích, đánh giá thông",10785-10786,ocr_sai,OCR lại vùng chữ (best/x3) đọc đúng nguyên văn bản text 'mạng:'
+10763-10764,21,thay,cổng,công,khu vực cụ thể hoặc ngắt [...] kết nối mạng quốc tế; e),10831-10832,ocr_sai,OCR lại vùng chữ (legacy/x3_nguong190) đọc đúng nguyên văn bản text 'cổng'
+10765-10766,21,thay,nối,nôi,cụ thể hoặc ngắt cổng kết [...] mạng quốc tế; e) Bố trí,10833-10834,ocr_sai,Soát ảnh PDF trang 21 (Claude): chữ in giống bản text
+10767-10769,21,thay,quốc tế;,quôc tê;,"hoặc ngắt cổng kết nối mạng [...] e) Bố trí lực lượng, phương",10835-10837,ocr_sai,Soát ảnh PDF trang 21 (Claude): chữ in giống bản text
+10770-10771,21,thay,Bố,Bồ,"kết nối mạng quốc tế; e) [...] trí lực lượng, phương tiện ngăn",10838-10839,ocr_sai,OCR lại vùng chữ (legacy/x2) đọc đúng nguyên văn bản text 'Bố'
+10787-10789,21,thay,mạng; g),mạng: ø),huống nguy hiểm về an ninh [...] Biện pháp khác theo quy định,10855-10857,ocr_sai,Soát ảnh PDF trang 21 (Claude): chữ in giống bản text
+10879-10880,21,thay,ủy,Ủy,"phủ xem xét, quyết định hoặc [...] quyền cho Bộ trưởng Bộ Công",10947-10948,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+10967-10968,21,thay,yếu,yêu,tin cơ yếu thuộc Ban Cơ [...] Chính phủ; c) Lực lượng chuyên,11035-11036,ocr_sai,OCR lại vùng chữ (legacy/x2) đọc đúng nguyên văn bản text 'yếu'
+10987-10988,21,thay,tổ,tô,"trì, phối hợp với cơ quan, [...] chức, cá nhân có liên quan",11055-11056,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+11020-11021,21,thay,tổ,tô,"an ninh mạng; d) Cơ quan, [...] chức, cá nhân có liên quan",11088-11089,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+11189-11190,21,thay,ổn,ô ồn,công và bảo vệ hoạt động [...] định của hệ thống thông tin,11257-11259,ocr_sai,OCR lại vùng chữ (legacy/x3) đọc đúng nguyên văn bản text 'ổn'
+11201-11202,21,thay,quốc,quôc,tin quan trọng về an ninh [...] gia; d) Làm tê liệt hoặc,11270-11271,ocr_sai,OCR lại vùng chữ (legacy/x3) đọc đúng nguyên văn bản text 'quốc'
+11227-11228,21,thay,tổn,tôn,an ninh quốc gia hoặc gây [...] hại đặc biệt nghiêm trọng trật,11296-11297,ocr_sai,OCR lại vùng chữ (best/x3_nguong190) đọc đúng nguyên văn bản text 'tổn'
+11258-11259,22,thay,quốc,quôc,"mạng nhằm bảo vệ an ninh [...] gia và bảo đảm trật tự,",11327-11328,ocr_sai,OCR lại vùng chữ (legacy/x3) đọc đúng nguyên văn bản text 'quốc'
+11275-11276,22,thay,phối,phối.,"3. Bộ Công an chủ trì, [...] hợp với Bộ, ngành có liên",11344-11345,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+11317-11318,22,thay,thống,thông,an ninh mạng đối với hệ [...] thông tin quân sự. Điều 22.,11386-11387,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+11493-11494,22,thay,đẩy,đây,"mình; hợp tác xác định nguồn, [...] lùi, khắc phục hậu quả tấn",11562-11563,ocr_sai,Soát ảnh PDF trang 22 (Claude): chữ in giống bản text
+11564-11565,22,thay,gian,g1an,phát tán thông tin trên không [...] mạng có ảnh hưởng nghiêm trọng,11633-11634,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+11599-11600,22,thay,chi,chỉ,ngoài. 4. Chính phủ quy định [...] tiết Điều này. Chương IV HOẠT,11668-11669,ocr_sai,OCR lại vùng chữ (best/x3) đọc đúng nguyên văn bản text 'chi'
+11606-11607,22,thay,ĐỘNG,ĐỌNG,tiết Điều này. Chương IV HOẠT [...] BẢO VỆ AN NINH MẠNG Điều,11675-11676,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+11628-11629,22,thay,tổ,tô,"mạng trong cơ quan nhà nước, [...] chức chính trị, tổ chức chính",11697-11698,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+11693-11694,22,thay,thống,thông,"an ninh mạng đối với hệ [...] thông tin; phương án ứng phó,",11762-11763,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+11743-11744,22,thay,thống,thông,"soạn thảo, truyền đưa trên hệ [...] thông tin thuộc phạm vi quản",11812-11813,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+11751-11751,23,thua_trong_ocr,,ĐK),tin thuộc phạm vi quản lý; [...] c) Tổ chức bồi dưỡng kiến,11820-11821,trinh_bay,"Soát ảnh PDF trang 23 (Claude): không phải nội dung (số trang, dấu, lề) – số trang 23"
+11752-11753,23,thay,Tổ,Tô,thuộc phạm vi quản lý; c) [...] chức bồi dưỡng kiến thức về,11822-11823,ocr_sai,Soát ảnh PDF trang 23 (Claude): chữ in giống bản text
+11754-11755,23,thay,bồi,bôi,vi quản lý; c) Tổ chức [...] dưỡng kiến thức về an ninh,11824-11825,ocr_sai,Soát ảnh PDF trang 23 (Claude): chữ in giống bản text
+11756-11757,23,thay,kiến,kiên,lý; c) Tổ chức bồi dưỡng [...] thức về an ninh mạng cho,11826-11827,ocr_sai,OCR lại vùng chữ (legacy/x3_nguong190) đọc đúng nguyên văn bản text 'kiến'
+11758-11759,23,thay,về,vê,"Tổ chức bồi dưỡng kiến thức [...] an ninh mạng cho cán bộ,",11828-11829,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+11810-11811,23,thay,"đổi,","đồi,","không gian mạng, cung cấp, trao [...] thu thập thông tin với cơ",11880-11881,ocr_sai,Soát ảnh PDF trang 23 (Claude): chữ in giống bản text
+11907-11908,23,thay,cố,cô,"mạng; ứng phó, khắc phục sự [...] an ninh mạng. 2. Người đứng",11977-11978,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+11932-11933,23,thay,quyền,quyên,bảo vệ an ninh mạng thuộc [...] quản lý. Điều 24. Bảo vệ,12002-12003,ocr_sai,Soát ảnh PDF trang 23 (Claude): chữ in giống bản text
+11947-11948,23,thay,tầng,tẦng,"mạng đối với cơ sở hạ [...] không gian mạng quốc gia, cổng",12017-12018,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+11953-11954,23,thay,cổng,công,"tầng không gian mạng quốc gia, [...] kết nối mạng quốc tế 1.",12023-12024,ocr_sai,OCR lại vùng chữ (legacy/x3) đọc đúng nguyên văn bản text 'cổng'
+11981-11982,23,thay,tế,tê,"gia, cổng kết nối mạng quốc [...] phải bảo đảm kết hợp chặt",12051-12052,ocr_sai,Soát ảnh PDF trang 23 (Claude): chữ in giống bản text
+11991-11992,23,thay,cầu,câu,kết hợp chặt chẽ giữa yêu [...] bảo vệ an ninh mạng với,12061-12062,ocr_sai,Soát ảnh PDF trang 23 (Claude): chữ in giống bản text
+11999-12000,23,thay,cầu,câu,vệ an ninh mạng với yêu [...] phát triển kinh tế - xã,12069-12070,ocr_sai,OCR lại vùng chữ (fast/x3) đọc đúng nguyên văn bản text 'cầu'
+12009-12010,23,thay,cổng,công,tế - xã hội; khuyến khích [...] kết nối quốc tế đặt trên,12079-12080,ocr_sai,OCR lại vùng chữ (legacy/x3) đọc đúng nguyên văn bản text 'cổng'
+12017-12018,23,thay,thổ,thô,"nối quốc tế đặt trên lãnh [...] Việt Nam; khuyến khích tổ chức,",12087-12088,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+12065-12066,23,thay,quốc,quôc,"quốc gia, cổng kết nối mạng [...] tế có trách nhiệm sau đây:",12135-12136,ocr_sai,OCR lại vùng chữ (legacy/x3) đọc đúng nguyên văn bản text 'quốc'
+12108-12110,23,thay,thẩm quyền;,thầm quyên;,"của cơ quan nhà nước có [...] b) Tạo điều kiện, thực hiện",12178-12180,ocr_sai,Soát ảnh PDF trang 23 (Claude): chữ in giống bản text
+12131-12132,23,thay,thẩm,thâm,để cơ quan nhà nước có [...] quyền thực hiện nhiệm vụ bảo,12201-12202,ocr_sai,OCR lại vùng chữ (best/x2) đọc đúng nguyên văn bản text 'thẩm'
+12183-12184,23,thay,"cấp,","câp,","chức, cá nhân không được cung [...] đăng tải, truyền đưa thông tin",12253-12254,ocr_sai,Soát ảnh PDF trang 23 (Claude): chữ in giống bản text
+12188-12189,23,thay,thông,"""hông","cung cấp, đăng tải, truyền đưa [...] tin có nội dung quy định",12258-12259,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+12205-12206,23,thay,1,],"2, 3 Điều 13 và khoản [...] Điều 15 của Luật này và",12275-12276,ocr_sai,OCR lại vùng chữ (legacy/x2) đọc đúng nguyên văn bản text '1'
+12239-12240,23,thay,viễn,viên,"cung cấp dịch vụ trên mạng [...] thông, mạng Internet, các dịch vụ",12309-12310,ocr_sai,OCR lại vùng chữ (legacy/x3) đọc đúng nguyên văn bản text 'viễn'
+12281-12282,23,thay,dùng;,dùng:,"thông tin, tài khoản của người [...] cung cấp thông tin người dùng",12351-12352,ocr_sai,OCR lại vùng chữ (legacy/x3) đọc đúng nguyên văn bản text 'dùng;'
+12362-12363,24,thay,quốc,quôc,"đe dọa xâm hại an ninh [...] gia, đe dọa tính mạng con",12432-12433,ocr_sai,OCR lại vùng chữ (legacy/x3) đọc đúng nguyên văn bản text 'quốc'
+12414-12415,24,thay,kể,kế,này chậm nhất là 24 giờ [...] từ thời điểm có yêu cầu,12484-12485,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+12456-12457,24,thay,về,"về,",hành vi vi phạm pháp luật [...] an ninh mạng trong thời gian,12526-12527,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+12516-12517,24,thay,tổ,tô,"các dịch vụ gia tăng cho [...] chức, cá nhân đăng tải trên",12586-12587,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+12739-12740,24,thay,dữ,đữ,của pháp luật và lưu trữ [...] liệu này tại Việt Nam trong,12809-12810,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+12780-12781,24,thay,chi,chỉ,Nam. 4. Chính phủ quy định [...] tiết khoản 2 và khoản 3,12850-12851,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+12884-12885,24,thay,"yếu,","yêu,",c) Sử dụng mật mã cơ [...] mật mã dân sự để bảo,12954-12955,ocr_sai,Soát ảnh PDF trang 24 (Claude): chữ in giống bản text
+12889-12890,24,thay,để,đê,"cơ yếu, mật mã dân sự [...] bảo đảm an ninh dữ liệu;",12959-12960,ocr_sai,Soát ảnh PDF trang 24 (Claude): chữ in giống bản text
+12949-12950,25,thay,chuyển,chuyên,"e) Kiểm tra, đánh giá việc [...] dữ liệu xuyên biên giới; điều",13019-13020,ocr_sai,OCR lại vùng chữ (legacy/x3) đọc đúng nguyên văn bản text 'chuyển'
+12961-12962,25,thay,dữ,đữ,điều kiện bảo đảm an ninh [...] liệu trong hệ thống thông tin,13031-13032,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+12965-12966,25,thay,thống,thông,an ninh dữ liệu trong hệ [...] thông tin quan trọng về an,13035-13036,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+12990-12991,25,thay,g),ø),hệ thống lưu trữ dữ liệu; [...] Các nội dung khác theo quy,13060-13061,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+13006-13007,25,thay,chi,chỉ,luật. 3. Chính phủ quy định [...] tiết khoản 2 Điều này; quy,13076-13077,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+13025-13026,25,thay,"CHUẨN,","CHUẢN,","ninh dữ liệu. Chương V TIÊU [...] QUY CHUẨN KỸ THUẬT, SẢN PHẨM,",13095-13096,ocr_sai,"OCR lại vùng chữ (legacy/x3) đọc đúng nguyên văn bản text 'CHUẨN,'"
+13027-13028,25,thay,CHUẨN,CHUẢN,"liệu. Chương V TIÊU CHUẨN, QUY [...] KỸ THUẬT, SẢN PHẨM, DỊCH VỤ",13097-13098,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+13084-13085,25,thay,"phẩm,","phâm,","vận hành an ninh mạng, sản [...] dịch vụ an ninh mạng, công",13154-13155,ocr_sai,Soát ảnh PDF trang 25 (Claude): chữ in giống bản text
+13127-13128,25,thay,bố,bô,"chuẩn về an ninh mạng, công [...] hợp chuẩn về an ninh mạng",13197-13198,ocr_sai,OCR lại vùng chữ (legacy/x3_nguong190) đọc đúng nguyên văn bản text 'bố'
+13156-13156,25,thua_trong_ocr,,",","3. Việc đánh giá hợp chuẩn, [...] hợp quy về an ninh mạng",13226-13227,trinh_bay,"OCR thêm số trang / ký hiệu lề trang, không phải nội dung"
+13192-13193,25,thay,tổ,tô,"ninh mạng được thực hiện tại [...] chức chứng nhận hợp chuẩn, hợp",13263-13264,ocr_sai,Soát ảnh PDF trang 25 (Claude): chữ in giống bản text
+13229-13230,25,thay,mạng;,mạng:,chuẩn quốc gia về an ninh [...] b) Quản lý chất lượng sản,13300-13301,ocr_sai,OCR lại vùng chữ (best/x3) đọc đúng nguyên văn bản text 'mạng:'
+13251-13252,25,thay,c),©),"dịch vụ mật mã dân sự; [...] Đăng ký, chỉ định và quản",13322-13323,ocr_sai,Soát ảnh PDF trang 25 (Claude): chữ in giống bản text
+13320-13321,25,thay,phù,DU,của tổ chức chứng nhận sự [...] hợp về an ninh mạng trong,13391-13392,ocr_sai,Soát ảnh PDF trang 25 (Claude): chữ in giống bản text
+13322-13323,25,thay,về,vê,chức chứng nhận sự phù hợp [...] an ninh mạng trong lĩnh vực,13393-13394,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+13333-13334,25,thay,yếu,yếu.,lĩnh vực quân sự. Ban Cơ [...] Chính phủ giúp Bộ trưởng Bộ,13404-13405,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+13406-13407,26,thay,phẩm,phâm,ninh mạng bao gồm: a) Sản [...] mật mã dân sự; b) Sản,13477-13478,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+13413-13414,26,thay,phẩm,phâm,"mật mã dân sự; b) Sản [...] kiểm tra, đánh giá an ninh",13484-13485,ocr_sai,OCR lại vùng chữ (legacy/x3_nguong190) đọc đúng nguyên văn bản text 'phẩm'
+13428-13429,26,thay,mạng;,mạng:,"Sản phẩm giám sát an ninh [...] d) Sản phẩm chống tấn công,",13499-13500,ocr_sai,OCR lại vùng chữ (legacy/x3_nguong190) đọc đúng nguyên văn bản text 'mạng;'
+13439-13440,26,thay,phẩm,phâm,"tấn công, xâm nhập; đ) Sản [...] an ninh mạng khác. 2. Dịch",13510-13511,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+13505-13506,26,thay,cố,cô,e) Dịch vụ ứng cứu sự [...] an ninh mạng; g) Dịch vụ,13576-13577,ocr_sai,OCR lại vùng chữ (legacy/x2) đọc đúng nguyên văn bản text 'cố'
+13509-13510,26,thay,g),ø),cứu sự cố an ninh mạng; [...] Dịch vụ khôi phục dữ liệu;,13580-13581,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+13525-13526,26,thay,i),1),"phòng ngừa, chống tấn công mạng; [...] Dịch vụ an ninh mạng khác.",13596-13597,ocr_sai,OCR lại vùng chữ (legacy/x3) đọc đúng nguyên văn bản text 'i)'
+13571-13572,26,thay,"phẩm,","phâm,",có giấy phép kinh doanh sản [...] dịch vụ an ninh mạng. 2.,13642-13643,ocr_sai,Soát ảnh PDF trang 26 (Claude): chữ in giống bản text
+13603-13604,26,thay,"phẩm,","phâm,",đúng giấy phép kinh doanh sản [...] dịch vụ an ninh mạng; tuân,13674-13675,ocr_sai,"OCR lại vùng chữ (best/x3_nguong190) đọc đúng nguyên văn bản text 'phẩm,'"
+13686-13688,26,thay,trường; c),trường: ©),"trước khi lưu thông trên thị [...] Lập, lưu giữ và bảo mật",13757-13759,ocr_sai,Soát ảnh PDF trang 26 (Claude): chữ in giống bản text
+13700-13701,26,thay,lý,lý.,"thông tin của khách hàng, quản [...] hồ sơ, tài liệu về giải",13771-13772,ocr_sai,OCR lại vùng chữ (best/x3) đọc đúng nguyên văn bản text 'lý'
+13727-13727,27,thua_trong_ocr,,x2),theo quy định của pháp luật; [...] d) Từ chối cung cấp sản,13798-13799,trinh_bay,"Soát ảnh PDF trang 27 (Claude): không phải nội dung (số trang, dấu, lề) – số trang 27"
+13778-13779,27,thay,cấp;,câp;,"dịch vụ do doanh nghiệp cung [...] đ) Phối hợp, tạo điều kiện,",13850-13851,ocr_sai,OCR lại vùng chữ (best/x3) đọc đúng nguyên văn bản text 'cấp;'
+13799-13800,27,thay,để,đê,trách bảo vệ an ninh mạng [...] thực hiện các biện pháp bảo,13871-13872,ocr_sai,Soát ảnh PDF trang 27 (Claude): chữ in giống bản text
+13844-13845,27,thay,mạng;,mạng:,xuất khẩu sản phẩm an ninh [...] quy định việc kinh doanh sản,13916-13917,ocr_sai,OCR lại vùng chữ (best/x3) đọc đúng nguyên văn bản text 'mạng:'
+13857-13857,27,thua_trong_ocr,,-,"phẩm, dịch vụ an ninh mạng. [...] Chương VI LỰC LƯỢNG, ĐIỀU KIỆN",13929-13930,trinh_bay,"OCR thêm số trang / ký hiệu lề trang, không phải nội dung"
+13858-13859,27,thay,VI,VỊ -,"dịch vụ an ninh mạng. Chương [...] LỰC LƯỢNG, ĐIỀU KIỆN BẢO ĐẢM",13931-13933,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+13861-13862,27,thay,ĐIỀU,ĐIÊU,"ninh mạng. Chương VI LỰC LƯỢNG, [...] KIỆN BẢO ĐẢM AN NINH MẠNG",13935-13936,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+13864-13865,27,thay,ĐẢM,ĐÁM,"VI LỰC LƯỢNG, ĐIỀU KIỆN BẢO [...] AN NINH MẠNG Điều 30. Lực",13938-13939,ocr_sai,OCR lại vùng chữ (legacy/x3) đọc đúng nguyên văn bản text 'ĐẢM'
+13898-13899,27,thay,bố,bồ,"bảo vệ an ninh mạng được [...] trí tại Bộ Công an, Bộ",13972-13973,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+13905-13906,27,thay,Quốc,Quôc,"trí tại Bộ Công an, Bộ [...] phòng; b) Lực lượng bảo vệ",13979-13980,ocr_sai,OCR lại vùng chữ (legacy/x2) đọc đúng nguyên văn bản text 'Quốc'
+13907-13908,27,thay,b),.b),"Bộ Công an, Bộ Quốc phòng; [...] Lực lượng bảo vệ an ninh",13981-13982,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+13966-13967,27,thay,chi,chỉ,mạng. 2. Chính phủ quy định [...] tiết khoản 1 Điều này; quy,14040-14041,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+14015-14016,27,thay,số,sô,"vệ an ninh mạng bảo đảm [...] lượng, chất lượng, đáp ứng yêu",14089-14090,ocr_sai,OCR lại vùng chữ (legacy/x3_nguong190) đọc đúng nguyên văn bản text 'số'
+14017-14018,27,thay,chất,chât,"ninh mạng bảo đảm số lượng, [...] lượng, đáp ứng yêu cầu năng",14091-14092,ocr_sai,OCR lại vùng chữ (legacy/x3) đọc đúng nguyên văn bản text 'chất'
+14022-14023,27,thay,cầu,câu,"lượng, chất lượng, đáp ứng yêu [...] năng lực bảo vệ an ninh",14096-14097,ocr_sai,OCR lại vùng chữ (best/x2) đọc đúng nguyên văn bản text 'cầu'
+14030-14032,27,thay,quốc gia.,quôc g1a.,lực bảo vệ an ninh mạng [...] 2. Lực lượng chuyên trách bảo,14104-14106,ocr_sai,Soát ảnh PDF trang 27 (Claude): chữ in giống bản text
+14045-14046,27,thay,bố,bồ,an ninh mạng được ưu tiên [...] trí nhân lực theo vị trí,14119-14120,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+14055-14056,27,thay,chuẩn,chuân,"theo vị trí việc làm, tiêu [...] chức danh, được áp dụng cơ",14129-14130,ocr_sai,OCR lại vùng chữ (legacy/x3) đọc đúng nguyên văn bản text 'chuẩn'
+14062-14064,27,thay,chế tuyển,chê tuyên,"chức danh, được áp dụng cơ [...] dụng, xét tuyển, sử dụng, đào",14136-14138,ocr_sai,Soát ảnh PDF trang 27 (Claude): chữ in giống bản text
+14066-14067,27,thay,"tuyển,","tuyên,","dụng cơ chế tuyển dụng, xét [...] sử dụng, đào tạo, bồi dưỡng,",14140-14141,ocr_sai,Soát ảnh PDF trang 27 (Claude): chữ in giống bản text
+14071-14072,27,thay,bồi,bôi,"xét tuyển, sử dụng, đào tạo, [...] dưỡng, đãi ngộ và thu hút",14145-14146,ocr_sai,OCR lại vùng chữ (legacy/x2) đọc đúng nguyên văn bản text 'bồi'
+14110-14111,27,thay,Bố,Bồ,có trách nhiệm sau đây: a) [...] trí bộ phận hoặc nhân sự,14184-14185,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+14128-14129,27,thay,thống;,thông;,cấp độ bảo vệ của hệ [...] b) Bảo đảm người thực hiện,14202-14203,ocr_sai,Soát ảnh PDF trang 27 (Claude): chữ in giống bản text
+14363-14364,28,thay,quốc,quôc,đưa vào môn học giáo dục [...] phòng và an ninh trong nhà,14437-14438,ocr_sai,Soát ảnh PDF trang 28 (Claude): chữ in giống bản text
+14373-14374,28,thay,bồi,bôi,"ninh trong nhà trường, chương trình [...] dưỡng kiến thức quốc phòng và",14447-14448,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+14400-14401,28,thay,phối,phôi,"2. Bộ Công an chủ trì, [...] hợp với Bộ, ngành có liên",14474-14475,ocr_sai,OCR lại vùng chữ (legacy/x2) đọc đúng nguyên văn bản text 'phối'
+14408-14409,28,thay,tổ,tô,"với Bộ, ngành có liên quan [...] chức bồi dưỡng nghiệp vụ an",14482-14483,ocr_sai,Soát ảnh PDF trang 28 (Claude): chữ in giống bản text
+14410-14411,28,thay,bồi,bôi,ngành có liên quan tổ chức [...] dưỡng nghiệp vụ an ninh mạng,14484-14485,ocr_sai,OCR lại vùng chữ (legacy/x3_nguong190) đọc đúng nguyên văn bản text 'bồi'
+14448-14449,28,thay,tổ,tô,"phòng, Ban Cơ yếu Chính phủ [...] chức bồi dưỡng nghiệp vụ an",14522-14523,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+14496-14497,28,thay,1,],điểm a và điểm b khoản [...] Điều 30 của Luật này phải,14570-14571,ocr_sai,OCR lại vùng chữ (legacy/x3_nguong190) đọc đúng nguyên văn bản text '1'
+14529-14530,28,thay,cấp,Cấp,"vận hành hệ thống thông tin [...] độ 3, cấp độ 4, cấp",14603-14604,trinh_bay,Chỉ khác chữ hoa/thường (không đổi nội dung) – không sửa
+14532-14533,28,thay,cấp,Cấp,"thống thông tin cấp độ 3, [...] độ 4, cấp độ 5 trong",14606-14607,trinh_bay,Chỉ khác chữ hoa/thường (không đổi nội dung) – không sửa
+14535-14536,28,thay,cấp,Cấp,"cấp độ 3, cấp độ 4, [...] độ 5 trong cơ quan, tổ",14609-14610,trinh_bay,Chỉ khác chữ hoa/thường (không đổi nội dung) – không sửa
+14624-14625,28,thay,yếu,yêu,"4. Bộ Quốc phòng, Ban Cơ [...] Chính phủ tổ chức tập huấn",14698-14699,ocr_sai,Soát ảnh PDF trang 28 (Claude): chữ in giống bản text
+14627-14628,28,thay,tổ,tô,"phòng, Ban Cơ yếu Chính phủ [...] chức tập huấn kiến thức, kỹ",14701-14702,ocr_sai,OCR lại vùng chữ (legacy/x2) đọc đúng nguyên văn bản text 'tổ'
+14675-14677,28,thay,huấn kiến,huân kiên,"nội dung, việc chứng nhận tập [...] thức, kỹ năng chuyên sâu về",14749-14751,ocr_sai,Soát ảnh PDF trang 28 (Claude): chữ in giống bản text
+14688-14689,28,thay,Phổ,Phố,về an ninh mạng. Điều 35. [...] biến kiến thức về an ninh,14762-14763,ocr_sai,OCR lại vùng chữ (best/x3) đọc đúng nguyên văn bản text 'Phổ'
+14715-14716,28,thay,khuyến,khuyên,"mạng trong phạm vi cả nước, [...] khích cơ quan nhà nước phối",14789-14790,ocr_sai,OCR lại vùng chữ (legacy/x3) đọc đúng nguyên văn bản text 'khuyến'
+14721-14722,28,thay,phối,phôi,"khuyến khích cơ quan nhà nước [...] hợp với tổ chức tư nhân,",14795-14796,ocr_sai,OCR lại vùng chữ (legacy/x3_nguong190) đọc đúng nguyên văn bản text 'phối'
+14724-14725,28,thay,tổ,tô,"quan nhà nước phối hợp với [...] chức tư nhân, cá nhân thực",14798-14799,ocr_sai,Soát ảnh PDF trang 28 (Claude): chữ in giống bản text
+14728-14728,29,thua_trong_ocr,,"ĐÓ,","hợp với tổ chức tư nhân, [...] cá nhân thực hiện chương trình",14802-14803,trinh_bay,"Soát ảnh PDF trang 29 (Claude): không phải nội dung (số trang, dấu, lề) – số trang 29"
+14744-14745,29,thay,mạng;,mạng:,"cao nhận thức về an ninh [...] ưu tiên phổ biến, hướng dẫn",14819-14820,ocr_sai,OCR lại vùng chữ (legacy/x3) đọc đúng nguyên văn bản text 'mạng;'
+14770-14771,29,thay,quyền,quyên,cao khả năng tự bảo vệ [...] và lợi ích hợp pháp của,14845-14846,ocr_sai,OCR lại vùng chữ (legacy/x3_nguong190) đọc đúng nguyên văn bản text 'quyền'
+14787-14788,29,thay,tổ,tô,"mạng. 2. Bộ, ngành, cơ quan, [...] chức có trách nhiệm xây dựng",14862-14863,ocr_sai,OCR lại vùng chữ (best/x3_nguong190) đọc đúng nguyên văn bản text 'tổ'
+14799-14800,29,thay,phổ,phố,dựng và triển khai hoạt động [...] biến kiến thức về an ninh,14874-14875,ocr_sai,OCR lại vùng chữ (best/x3) đọc đúng nguyên văn bản text 'phổ'
+14822-14823,29,thay,tổ,tô,"động trong Bộ, ngành, cơ quan, [...] chức. 3. Ủy ban nhân dân",14897-14898,ocr_sai,OCR lại vùng chữ (best/x3) đọc đúng nguyên văn bản text 'tổ'
+14824-14825,29,thay,3.,Si,"Bộ, ngành, cơ quan, tổ chức. [...] Ủy ban nhân dân cấp tỉnh",14899-14900,ocr_sai,OCR lại vùng chữ (legacy/x3) đọc đúng nguyên văn bản text '3.'
+14901-14903,29,thay,pháp thẩm,pháp. thâm,"vệ an ninh mạng; b) Phương [...] định phần mềm, trang thiết bị",14976-14978,ocr_sai,Soát ảnh PDF trang 29 (Claude): chữ in giống bản text
+14910-14911,29,thay,vệ,VỆ,"phần mềm, trang thiết bị bảo [...] an ninh mạng đạt chuẩn và",14985-14986,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+14924-14925,29,thay,hổng,hồng,"chế tồn tại điểm yếu, lỗ [...] bảo mật, phần mềm độc hại;",14999-15000,ocr_sai,Soát ảnh PDF trang 29 (Claude): chữ in giống bản text
+14975-14976,29,thay,sống,sông,bí mật gia đình và đời [...] riêng tư; khả năng bảo mật,15050-15051,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+15006-15007,29,thay,c),e),truyền đưa trên không gian mạng; [...] Giải quyết nguy cơ đe dọa,15081-15082,text_sai,Soát ảnh PDF trang 29 (Claude): chữ in KHÁC bản text – bản gốc in 'e)' (khoản 1 Điều 36) – đã có dòng sửa trong data/corrections/L116_2025.csv
+15016-15017,29,thay,g),ø),"cơ đe dọa an ninh mạng; [...] Xây dựng thao trường mạng, môi",15091-15092,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+15043-15045,29,thay,mạng; i),mạng: 1),"thức, kỹ năng về an ninh [...] Dự báo an ninh mạng; k)",15118-15120,ocr_sai,Soát ảnh PDF trang 29 (Claude): chữ in giống bản text
+15065-15066,29,thay,tổ,tô,"an ninh mạng. 2. Cơ quan, [...] chức, cá nhân có liên quan",15140-15141,ocr_sai,Soát ảnh PDF trang 29 (Claude): chữ in giống bản text
+15073-15074,29,thay,quyền,quyên,"cá nhân có liên quan có [...] nghiên cứu, phát triển an ninh",15148-15149,ocr_sai,Soát ảnh PDF trang 29 (Claude): chữ in giống bản text
+15077-15078,29,thay,triển,triên,"quan có quyền nghiên cứu, phát [...] an ninh mạng. Điều 37. Nâng",15152-15153,ocr_sai,OCR lại vùng chữ (best/x3_nguong190) đọc đúng nguyên văn bản text 'triển'
+15081-15082,29,thay,Điều,Điêu,"cứu, phát triển an ninh mạng. [...] 37. Nâng cao năng lực tự",15156-15157,ocr_sai,OCR lại vùng chữ (legacy/x3) đọc đúng nguyên văn bản text 'Điều'
+15093-15094,29,thay,1.,I.,"tự chủ về an ninh mạng [...] Nhà nước khuyến khích, tạo điều",15168-15169,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+15096-15097,29,thay,khuyến,khuyến.,"an ninh mạng 1. Nhà nước [...] khích, tạo điều kiện để cơ",15171-15172,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+15134-15135,29,thay,dịch,địch,"giá, kiểm định thiết bị số, [...] vụ mạng, ứng dụng mạng. 2.",15209-15210,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+15222-15224,30,thay,đẩy chuyển,đây chuyền,"hình thành sản phẩm; b) Thúc [...] giao, nghiên cứu, làm chủ và",15297-15299,ocr_sai,Soát ảnh PDF trang 30 (Claude): chữ in giống bản text
+15235-15236,30,thay,"phẩm,","phâm,","và phát triển công nghệ, sản [...] dịch vụ công nghiệp an ninh",15310-15311,ocr_sai,Soát ảnh PDF trang 30 (Claude): chữ in giống bản text
+15245-15246,30,thay,đẩy,đây,"nghiệp an ninh mạng; c) Thúc [...] ứng dụng công nghệ mới, công",15320-15321,ocr_sai,Soát ảnh PDF trang 30 (Claude): chữ in giống bản text
+15254-15255,30,thay,tiến,tiễn,"công nghệ mới, công nghệ tiên [...] liên quan đến an ninh mạng;",15329-15330,ocr_sai,OCR lại vùng chữ (legacy/x2) đọc đúng nguyên văn bản text 'tiến'
+15302-15303,30,thay,xuất,xuât,"trợ doanh nghiệp nghiên cứu, sản [...] sản phẩm, dịch vụ, ứng dụng",15377-15378,ocr_sai,OCR lại vùng chữ (legacy/x3) đọc đúng nguyên văn bản text 'xuất'
+15304-15305,30,thay,"phẩm,","phâm,","nghiệp nghiên cứu, sản xuất sản [...] dịch vụ, ứng dụng để bảo",15379-15380,ocr_sai,Soát ảnh PDF trang 30 (Claude): chữ in giống bản text
+15309-15310,30,thay,để,đề,"sản phẩm, dịch vụ, ứng dụng [...] bảo vệ an ninh mạng. 3.",15384-15385,ocr_sai,Soát ảnh PDF trang 30 (Claude): chữ in giống bản text
+15334-15335,30,thay,gồm:,gôm:,công nghiệp an ninh mạng bao [...] a) Hoạt động đầu tư xây,15409-15410,ocr_sai,OCR lại vùng chữ (legacy/x3) đọc đúng nguyên văn bản text 'gồm:'
+15406-15407,30,thay,gồm:,gôm:,"tầng công nghiệp an ninh mạng [...] Cơ sở nghiên cứu, thiết kế,",15481-15482,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+15423-15424,30,thay,mạng;,mạng:,"sản phẩm, dịch vụ an ninh [...] Phòng thí nghiệm trọng điểm quốc",15498-15499,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+15431-15432,30,thay,về,vệ,thí nghiệm trọng điểm quốc gia [...] an ninh mạng; Cơ sở đo,15506-15507,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+15469-15470,30,thay,mạng;,mạng:,Tổ hợp công nghiệp an ninh [...] c) Hạ tầng công nghiệp an,15544-15545,ocr_sai,OCR lại vùng chữ (legacy/x2) đọc đúng nguyên văn bản text 'mạng;'
+15496-15497,30,thay,cấu,cầu,"là một loại tài sản kết [...] hạ tầng và được quản lý,",15571-15572,ocr_sai,Soát ảnh PDF trang 30 (Claude): chữ in giống bản text
+15520-15521,30,thay,công;,công:,"quản lý, sử dụng tài sản [...] d) Tổ chức, doanh nghiệp được",15595-15596,ocr_sai,OCR lại vùng chữ (legacy/x3) đọc đúng nguyên văn bản text 'công;'
+15528-15529,30,thay,khẩu,khâu,"Tổ chức, doanh nghiệp được nhập [...] dây chuyền công nghệ, thiết bị,",15603-15604,ocr_sai,OCR lại vùng chữ (legacy/x2) đọc đúng nguyên văn bản text 'khẩu'
+15551-15552,30,thay,"phẩm,","phâm,",nghiên cứu và phát triển sản [...] dịch vụ an ninh mạng; đ),15626-15627,ocr_sai,"OCR lại vùng chữ (best/x3) đọc đúng nguyên văn bản text 'phẩm,'"
+15677-15679,30,thay,chuyển đổi,chuyên đồi,"toán chi thực hiện nhiệm vụ [...] số, ứng dụng công nghệ thông",15752-15754,ocr_sai,OCR lại vùng chữ (best/x3_nguong190) đọc đúng nguyên văn bản text 'chuyển đổi'
+15700-15702,30,thay,15% tổng,15⁄4 tông,"vị mình; bố trí tối thiểu [...] kinh phí thực hiện chương trình,",15775-15777,ocr_sai,Soát ảnh PDF trang 30 (Claude): chữ in giống bản text
+15732-15733,30,thay,tổ,tô,"an ninh mạng. 2. Cơ quan, [...] chức, đơn vị không thuộc quy",15807-15808,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+15742-15743,30,thay,1,Ì,không thuộc quy định tại khoản [...] Điều này tự bảo đảm kinh,15817-15818,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+15763-15763,31,thua_trong_ocr,,BÃI,"quan, tổ chức, đơn vị mình. [...] Chương VII TRÁCH NHIỆM CỦA CƠ",15838-15839,trinh_bay,"Soát ảnh PDF trang 31 (Claude): không phải nội dung (số trang, dấu, lề) – số trang 31"
+15764-15765,31,thay,VII,VH,"tổ chức, đơn vị mình. Chương [...] TRÁCH NHIỆM CỦA CƠ QUAN, TỔ",15840-15841,ocr_sai,OCR lại vùng chữ (legacy/x3) đọc đúng nguyên văn bản text 'VII'
+15770-15771,31,thay,TỔ,TỎ,"VII TRÁCH NHIỆM CỦA CƠ QUAN, [...] CHỨC, CÁ NHÂN VỀ AN NINH",15846-15847,ocr_sai,Soát ảnh PDF trang 31 (Claude): chữ in giống bản text
+15774-15775,31,thay,VỀ,VÈẺ,"CƠ QUAN, TỔ CHỨC, CÁ NHÂN [...] AN NINH MẠNG Điều 39. Trách",15850-15851,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+15840-15841,31,thay,về,vỀ,"nội dung quản lý nhà nước [...] an ninh mạng sau đây, trừ",15916-15917,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+15857-15858,31,thay,Điều,Điêu,tại khoản 3 và khoản 4 [...] này: a) Ban hành hoặc trình,15933-15934,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+15869-15870,31,thay,thẩm,thâm,trình cơ quan nhà nước có [...] quyền ban hành văn bản quy,15945-15946,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+15916-15917,31,thay,để,đề,sử dụng mật mã an ninh [...] bảo vệ an ninh dữ liệu,15992-15993,ocr_sai,OCR lại vùng chữ (fast/x3) đọc đúng nguyên văn bản text 'để'
+15921-15922,31,thay,dữ,đữ,ninh để bảo vệ an ninh [...] liệu thuộc phạm vi quản lý,15997-15998,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+15952-15953,31,thay,chống,chồng,bác thông tin có nội dung [...] Nhà nước Cộng hòa xã hội,16028-16029,ocr_sai,Soát ảnh PDF trang 31 (Claude): chữ in giống bản text
+15967-15969,31,thay,1 Điều,I1 Điêu,Việt Nam quy định tại khoản [...] 13 của Luật này; d) Yêu,16043-16045,ocr_sai,OCR lại vùng chữ (best/x2) đọc đúng nguyên văn bản text '1] Điều'
+16000-16001,31,thay,thống,thông,"không gian mạng, chủ quản hệ [...] thông tin loại bỏ thông tin",16076-16077,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+16105-16106,31,thay,số;,sô;,"thông tin đăng ký tài khoản [...] cảnh báo, chia sẻ thông tin",16181-16182,ocr_sai,OCR lại vùng chữ (legacy/x3) đọc đúng nguyên văn bản text 'số;'
+16122-16123,31,thay,g),ø),"cơ đe dọa an ninh mạng; [...] Tham mưu, đề xuất Chính phủ,",16198-16199,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+16183-16184,31,thay,h),.h),"quản lý của nhiều Bộ, ngành; [...] Huy động chuyên gia, nhà khoa",16259-16260,ocr_sai,Soát ảnh PDF trang 31 (Claude): chữ in giống bản text
+16214-16215,31,thay,quốc,quôc,"cấp để bảo vệ an ninh [...] gia, bảo đảm trật tự, an",16290-16291,ocr_sai,OCR lại vùng chữ (legacy/x3) đọc đúng nguyên văn bản text 'quốc'
+16228-16230,31,thay,i) Tổ,¡) Tô,"xã hội trên không gian mạng; [...] chức diễn tập phòng, chống tấn",16304-16306,ocr_sai,Soát ảnh PDF trang 31 (Claude): chữ in giống bản text
+16260-16262,31,thay,quốc gia;,quôc ø1a;,"tin quan trọng về an ninh [...] k) Kiểm tra, thanh tra, giải",16336-16338,ocr_sai,Soát ảnh PDF trang 31 (Claude): chữ in giống bản text
+16284-16285,32,thay,3.,"s% 5,",pháp luật về an ninh mạng. [...] Bộ Quốc phòng chịu trách nhiệm,16360-16362,ocr_sai,Soát ảnh PDF trang 32 (Claude): chữ in giống bản text – '3.' giống bản text; OCR lẫn số trang 32
+16321-16322,32,thay,thẩm,thâm,trình cơ quan nhà nước có [...] quyền ban hành văn bản quy,16398-16399,ocr_sai,Soát ảnh PDF trang 32 (Claude): chữ in giống bản text
+16331-16332,32,thay,về,vê,văn bản quy phạm pháp luật [...] an ninh mạng trong phạm vi,16408-16409,ocr_sai,OCR lại vùng chữ (legacy/x2) đọc đúng nguyên văn bản text 'về'
+16384-16385,32,thay,quốc,quôc,gian mạng xâm phạm an ninh [...] gia trong phạm vi quản lý;,16461-16462,ocr_sai,OCR lại vùng chữ (legacy/x3) đọc đúng nguyên văn bản text 'quốc'
+16414-16415,32,thay,cố,cô,"tập ứng phó, khắc phục sự [...] an ninh mạng đối với hệ",16491-16492,ocr_sai,OCR lại vùng chữ (legacy/x3) đọc đúng nguyên văn bản text 'cố'
+16487-16488,32,thay,về,vê,thực hiện quản lý nhà nước [...] mật mã dân sự và an,16564-16565,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+16525-16526,32,thay,quyền,quyên,"phạm vi chức năng, nhiệm vụ, [...] hạn của mình, thực hiện công",16602-16603,ocr_sai,OCR lại vùng chữ (fast/x3) đọc đúng nguyên văn bản text 'quyền'
+16657-16658,32,thay,quốc,quôc,về Trung tâm An ninh mạng [...] gia của Bộ Công an hoặc,16734-16735,ocr_sai,OCR lại vùng chữ (legacy/x3) đọc đúng nguyên văn bản text 'quốc'
+16672-16675,32,thay,phố để hỗ,phô đê hồ,"An ninh mạng của tỉnh, thành [...] trợ giám sát an ninh mạng;",16749-16752,ocr_sai,Soát ảnh PDF trang 32 (Claude): chữ in giống bản text
+16700-16701,32,thay,Quốc,Quôc,của Bộ Công an hoặc Bộ [...] phòng. 2. Chủ quản hệ thống,16777-16778,ocr_sai,Soát ảnh PDF trang 32 (Claude): chữ in giống bản text
+16724-16725,32,thay,Điều,Điêu,nhiệm quy định tại khoản 1 [...] này thì có trách nhiệm sau,16801-16802,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+16747-16748,32,thay,thẩm,thâm,được cơ quan nhà nước có [...] quyền thẩm định an ninh mạng,16824-16825,ocr_sai,Soát ảnh PDF trang 32 (Claude): chữ in giống bản text
+16749-16750,32,thay,thẩm,thâm,quan nhà nước có thẩm quyền [...] định an ninh mạng khi thiết,16826-16827,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+16792-16793,33,thay,gian,ølan,cung cấp dịch vụ trên không [...] mạng 1. Tuân thủ quy định,16869-16870,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+16856-16857,33,thay,để,đề,"cấp bảo đảm an ninh mạng [...] chủ động xử lý điểm yếu,",16933-16934,ocr_sai,OCR lại vùng chữ (legacy/x2) đọc đúng nguyên văn bản text 'để'
+16862-16863,33,thay,"yếu,","yêu,",để chủ động xử lý điểm [...] rủi ro và sự cố an,16939-16940,ocr_sai,Soát ảnh PDF trang 33 (Claude): chữ in giống bản text
+16996-16997,33,thay,cấp,câp,sử dụng dịch vụ internet; cung [...] thông tin định danh địa chỉ,17073-17074,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+17014-17015,33,thay,để,đê,trách bảo vệ an ninh mạng [...] thực hiện biện pháp bảo vệ,17091-17092,ocr_sai,Soát ảnh PDF trang 33 (Claude): chữ in giống bản text
+17046-17047,33,thay,để,đề,"ninh mạng thuộc Bộ Công an [...] thiết lập hệ thống kết nối,",17123-17124,ocr_sai,Soát ảnh PDF trang 33 (Claude): chữ in giống bản text
+17050-17051,33,thay,thống,thông,"Công an để thiết lập hệ [...] kết nối, đấu nối đường truyền",17127-17128,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+17052-17053,33,thay,"nối,","nôi,","để thiết lập hệ thống kết [...] đấu nối đường truyền kỹ thuật,",17129-17130,ocr_sai,Soát ảnh PDF trang 33 (Claude): chữ in giống bản text
+17072-17074,33,thay,để triển,đê triên,"các điều kiện cần thiết khác [...] khai các giải pháp, biện pháp",17149-17151,ocr_sai,Soát ảnh PDF trang 33 (Claude): chữ in giống bản text
+17089-17090,33,thay,để,đề,"ninh mạng khi có yêu cầu [...] phục vụ điều tra, xác minh,",17166-17167,ocr_sai,OCR lại vùng chữ (legacy/x3) đọc đúng nguyên văn bản text 'để'
+17104-17105,33,thay,về,vê,hành vi vi phạm pháp luật [...] an ninh mạng. 7. Doanh nghiệp,17181-17182,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+17160-17161,33,thay,tổ,tô,"42. Trách nhiệm của cơ quan, [...] chức, cá nhân sử dụng không",17237-17238,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+17257-17258,33,thay,nếu,nêu,truy cứu trách nhiệm hình sự; [...] gây thiệt hại đến lợi ích,17334-17335,ocr_sai,Soát ảnh PDF trang 33 (Claude): chữ in giống bản text
+17322-17324,33,thay,"thẩm quyền,","thâm quyên,",ninh mạng cho cơ quan có [...] lực lượng bảo vệ an ninh,17399-17401,ocr_sai,Soát ảnh PDF trang 33 (Claude): chữ in giống bản text
+17343-17345,33,thay,thẩm quyền,thâm quyên,hướng dẫn của cơ quan có [...] trong bảo vệ an ninh mạng;,17420-17422,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+17377-17379,34,thay,VIII ĐIỀU,VIIH ĐIÊỀU,bảo vệ an ninh mạng. Chương [...] KHOẢN THI HÀNH Điều 43. Sửa,17454-17456,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+17380-17381,34,thay,THI,THỊ,"ninh mạng. Chương VIII ĐIỀU KHOẢN [...] HÀNH Điều 43. Sửa đổi, bổ",17457-17458,ocr_sai,OCR lại vùng chữ (legacy/x3) đọc đúng nguyên văn bản text 'THI'
+17382-17383,34,thay,Điều,Điêu,"Chương VIII ĐIỀU KHOẢN THI HÀNH [...] 43. Sửa đổi, bổ sung một",17459-17460,ocr_sai,OCR lại vùng chữ (legacy/x3) đọc đúng nguyên văn bản text 'Điều'
+17385-17387,34,thay,"đổi, bổ","đôi, bô",KHOẢN THI HÀNH Điều 43. Sửa [...] sung một số điều của các,17462-17464,ocr_sai,Soát ảnh PDF trang 34 (Claude): chữ in giống bản text
+17389-17390,34,thay,số,sô,"43. Sửa đổi, bổ sung một [...] điều của các luật có liên",17466-17467,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+17441-17442,34,thay,điểm,điêm,"""an toàn thông tin mạng"" tại [...] b khoản 2 Điều 36 và",17518-17519,ocr_sai,OCR lại vùng chữ (best/x3) đọc đúng nguyên văn bản text 'điểm'
+17445-17446,34,thay,Điều,Điêu,"mạng"" tại điểm b khoản 2 [...] 36 và cụm từ ""an toàn,",17522-17523,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+17459-17460,34,thay,Điều,Điêu,"ninh thông tin"" tại khoản 3 [...] 60 bằng cụm từ ""an ninh",17536-17537,ocr_sai,OCR lại vùng chữ (best/x2) đọc đúng nguyên văn bản text 'Điều'
+17461-17462,34,thay,bằng,băng,"tin"" tại khoản 3 Điều 60 [...] cụm từ ""an ninh mạng""; b)",17538-17539,ocr_sai,OCR lại vùng chữ (legacy/x3_nguong190) đọc đúng nguyên văn bản text 'bằng'
+17492-17494,34,thay,số 19/2023/QH15,sô 19/2023/QHI5,vệ quyền lợi người tiêu dùng [...] như sau: a) Thay thế cụm,17569-17571,ocr_sai,OCR lại vùng chữ (best/x3_nguong190) đọc đúng nguyên văn bản text 'số 19/2023/QH15'
+17513-17514,34,thay,điểm,điêm,"từ ""an ninh thông tin"" tại [...] d khoản 1 Điều 16; cụm",17590-17591,ocr_sai,OCR lại vùng chữ (best/x3) đọc đúng nguyên văn bản text 'điểm'
+17516-17518,34,thay,1 Điều,I Điêu,"thông tin"" tại điểm d khoản [...] 16; cụm từ ""an toàn, an",17593-17595,ocr_sai,OCR lại vùng chữ (legacy/x3) đọc đúng nguyên văn bản text '1 Điều'
+17527-17528,34,thay,bằng,băng,"""an toàn, an ninh thông tin"" [...] cụm từ ""an ninh mạng"" tại",17604-17605,ocr_sai,OCR lại vùng chữ (legacy/x3) đọc đúng nguyên văn bản text 'bằng'
+17536-17537,34,thay,Điều,Điêu,"""an ninh mạng"" tại khoản 1 [...] 15, tên Điều 19, khoản 1",17613-17614,ocr_sai,OCR lại vùng chữ (legacy/x3_nguong190) đọc đúng nguyên văn bản text 'Điều'
+17539-17540,34,thay,Điều,Điêu,"tại khoản 1 Điều 15, tên [...] 19, khoản 1 và khoản 3",17616-17617,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+17546-17547,34,thay,Điều,Điêu,"19, khoản 1 và khoản 3 [...] 19; b) Bãi bỏ cụm từ",17623-17624,ocr_sai,OCR lại vùng chữ (fast/x3) đọc đúng nguyên văn bản text 'Điều'
+17582-17583,34,thay,bổ,bỗổ,"số 97/2015/QH13 đã được sửa đổi, [...] sung một số điều theo Luật",17659-17660,ocr_sai,Soát ảnh PDF trang 34 (Claude): chữ in giống bản text
+17590-17591,34,thay,"90/2017/QH14,","09/2017/QH14,","một số điều theo Luật số [...] Luật số 23/2018/QH14, Luật số 72/2020/QH14,",17667-17668,text_sai,Soát ảnh PDF trang 34 (Claude): chữ in KHÁC bản text – bản gốc in 'Luật số 09/2017/QH14' (khoản 3 Điều 43) – đã thêm dòng sửa vào data/corrections/L116_2025.csv
+17633-17635,34,thay,118/2025/QH15 như,118/2025/QH15như,Luật số 95/2025/QH15 và Luật số [...] sau: a) Thay thế cụm từ,17710-17711,trinh_bay,"Soát ảnh PDF trang 34 (Claude): không phải nội dung (số trang, dấu, lề) – bản gốc in liền '118/2025/QH15như' (thiếu dấu cách); bản text có dấu cách – không sửa"
+17652-17653,34,thay,tiểu,tiêu,"cụm từ ""an ninh mạng"" tại [...] mục 10 mục VI thuộc phần",17728-17729,ocr_sai,Soát ảnh PDF trang 34 (Claude): chữ in giống bản text
+17656-17657,34,thay,VI,VỊ,"mạng"" tại tiểu mục 10 mục [...] thuộc phần A và tiểu mục",17732-17733,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+17658-17659,34,thay,phần,phân,tiểu mục 10 mục VI thuộc [...] A và tiểu mục 16 mục,17734-17735,ocr_sai,OCR lại vùng chữ (legacy/x2) đọc đúng nguyên văn bản text 'phần'
+17661-17662,34,thay,tiểu,tiêu,mục VI thuộc phần A và [...] mục 16 mục III thuộc phần,17737-17738,ocr_sai,Soát ảnh PDF trang 34 (Claude): chữ in giống bản text
+17663-17664,34,thay,16,l6,thuộc phần A và tiểu mục [...] mục III thuộc phần B Phụ,17739-17740,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+17667-17668,34,thay,phần,phân,tiểu mục 16 mục III thuộc [...] B Phụ lục số 01 -,17743-17744,ocr_sai,Soát ảnh PDF trang 34 (Claude): chữ in giống bản text
+17671-17672,34,thay,số,sô,III thuộc phần B Phụ lục [...] 01 - Danh mục phí và,17747-17748,ocr_sai,OCR lại vùng chữ (legacy/x3_nguong190) đọc đúng nguyên văn bản text 'số'
+17697-17698,34,thay,tiểu,tiêu,"cụm từ ""an ninh mạng"" tại [...] mục 11 mục VI thuộc phần",17773-17774,ocr_sai,Soát ảnh PDF trang 34 (Claude): chữ in giống bản text
+17701-17702,34,thay,VI,VỊ,"mạng"" tại tiểu mục 11 mục [...] thuộc phần A Phụ lục số",17777-17778,ocr_sai,OCR lại vùng chữ (legacy/x3) đọc đúng nguyên văn bản text 'VI'
+17703-17704,34,thay,phần,phân,tiểu mục 11 mục VI thuộc [...] A Phụ lục số 01 -,17779-17780,ocr_sai,Soát ảnh PDF trang 34 (Claude): chữ in giống bản text
+17707-17708,34,thay,số,sô,VI thuộc phần A Phụ lục [...] 01 - Danh mục phí và,17783-17784,ocr_sai,OCR lại vùng chữ (legacy/x3_nguong190) đọc đúng nguyên văn bản text 'số'
+17716-17717,34,thay,4.,"4,","Danh mục phí và lệ phí. [...] Thay thế, bãi bỏ một số",17792-17793,ocr_sai,Soát ảnh PDF trang 34 (Claude): chữ in giống bản text
+17732-17734,34,thay,số 71/2025/QH15,sô 71/2025/QHI5,Luật Công nghiệp công nghệ số [...] như sau: a) Thay thế cụm,17808-17810,ocr_sai,OCR lại vùng chữ (best/x2) đọc đúng nguyên văn bản text 'số 71/2025/QH15'
+17752-17753,34,thay,điểm,điêm,"cụm từ ""an ninh mạng"" tại [...] a khoản 1 Điều 25; b)",17828-17829,ocr_sai,OCR lại vùng chữ (best/x3) đọc đúng nguyên văn bản text 'điểm'
+17755-17757,34,thay,1 Điều,I Điêu,"ninh mạng"" tại điểm a khoản [...] 25; b) Bãi bỏ cụm từ",17831-17833,ocr_sai,Soát ảnh PDF trang 34 (Claude): chữ in giống bản text
+17809-17810,34,thay,Điều,Điêu,"ninh dữ liệu"" tại khoản 4 [...] 25; b) Thay thế cụm từ",17885-17886,ocr_sai,OCR lại vùng chữ (legacy/x2) đọc đúng nguyên văn bản text 'Điều'
+17831-17832,34,thay,Điều,Điêu,"""an ninh mạng"" tại khoản 2 [...] 33; c) Bãi bỏ cụm từ",17907-17908,ocr_sai,OCR lại vùng chữ (legacy/x2) đọc đúng nguyên văn bản text 'Điều'
+17847-17849,35,thay,25; d),5M đ),"thông tin"" tại khoản 4 Điều [...] Bãi bỏ cụm từ ""an toàn",17923-17925,ocr_sai,Soát ảnh PDF trang 35 (Claude): chữ in giống bản text
+17901-17902,35,thay,"đổi,","đồi,",hóa số 45/2024/QH15 đã được sửa [...] bổ sung một số điều theo,17977-17978,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+17932-17933,35,thay,Điều,Điêu,"""an ninh mạng"" tại khoản 4 [...] 59; b) Bãi bỏ cụm từ",18008-18009,ocr_sai,OCR lại vùng chữ (best/x3) đọc đúng nguyên văn bản text 'Điều'
+17969-17971,35,thay,"đổi, bổ","đôi, bô",thông số 24/2023/QH15 đã được sửa [...] sung một số điều theo Luật,18045-18047,ocr_sai,"OCR lại vùng chữ (legacy/x2) đọc đúng nguyên văn bản text 'đổi, bổ'"
+17973-17975,35,thay,số điều,sô điêu,"được sửa đổi, bổ sung một [...] theo Luật số 47/2024/QH15 như sau:",18049-18051,ocr_sai,Soát ảnh PDF trang 35 (Claude): chữ in giống bản text
+17977-17979,35,thay,số 47/2024/QH15,sô 47/2024/QHI5,sung một số điều theo Luật [...] như sau: a) Thay thế cụm,18053-18055,ocr_sai,OCR lại vùng chữ (fast/x3) đọc đúng nguyên văn bản text 'số 47/2024/QH15'
+18000-18005,35,thay,8 Điều 5; b) Bãi,§ Điêu S5; -b) Hãi,"""an ninh thông tin"" tại khoản [...] bỏ cụm từ "", an toàn",18076-18081,ocr_sai,Soát ảnh PDF trang 35 (Claude): chữ in giống bản text
+18021-18024,35,thay,"Điều 5, điểm","Điêu 5%, điêm",tên Điều 5 và khoản 1 [...] c khoản 2 Điều 38; c),18097-18100,ocr_sai,Soát ảnh PDF trang 35 (Claude): chữ in giống bản text
+18027-18028,35,thay,Điều,Điêu,"Điều 5, điểm c khoản 2 [...] 38; c) Bãi bỏ cụm từ",18103-18104,ocr_sai,OCR lại vùng chữ (legacy/x3_nguong190) đọc đúng nguyên văn bản text 'Điều'
+18049-18050,35,thay,Điều,Điêu,"21 và điểm b khoản 2 [...] 29. 8. Thay thế, bãi bỏ",18125-18126,ocr_sai,OCR lại vùng chữ (best/x3) đọc đúng nguyên văn bản text 'Điều'
+18051-18052,35,thay,8.,§.,"điểm b khoản 2 Điều 29. [...] Thay thế, bãi bỏ một số",18127-18128,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+18080-18081,35,thay,60/2024/QH15,60/2024/QHI5,một số điều theo Luật số [...] như sau: a) Bãi bỏ cụm,18156-18157,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+18116-18117,35,thay,c),e),"mạng,"" tại khoản 1 Điều 5; [...] Thay thế cụm từ ""an toàn",18192-18193,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+18126-18126,35,thua_trong_ocr,,°,"từ ""an toàn thông tin mạng"" [...] bằng cụm từ ""an ninh mạng""",18202-18203,ocr_sai,"OCR lại vùng chữ (best/x3_nguong190) đọc đúng nguyên văn bản text 'mạng"" bằng'"
+18144-18145,35,thay,c,e,"20, khoản 2 Điều 21, điểm [...] khoản 1 Điều 29, khoản 6",18221-18222,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+18170-18171,35,thay,d),____ đ),"điểm c khoản 1 Điều 47; [...] Bãi bỏ cụm từ ""an toàn",18247-18249,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+18188-18189,35,thay,điểm,điêm,d khoản 1 Điều 42 và [...] a khoản 1 Điều 47. 9.,18266-18267,ocr_sai,OCR lại vùng chữ (best/x3) đọc đúng nguyên văn bản text 'điểm'
+18192-18193,35,thay,Điều,Điêu,42 và điểm a khoản 1 [...] 47. 9. Thay thế cụm từ,18270-18271,ocr_sai,OCR lại vùng chữ (legacy/x2) đọc đúng nguyên văn bản text 'Điều'
+18194-18195,35,thay,9.,"9,","điểm a khoản 1 Điều 47. [...] Thay thế cụm từ ""an toàn",18272-18273,ocr_sai,OCR lại vùng chữ (legacy/x3) đọc đúng nguyên văn bản text '9.'
+18203-18204,35,thay,"mạng""",mạng °,"cụm từ ""an toàn thông tin [...] bằng cụm từ ""an ninh mạng""",18281-18283,ocr_sai,"OCR lại vùng chữ (best/x3) đọc đúng nguyên văn bản text 'mạng""'"
+18224-18225,35,thay,số,SỐ,Luật Thuế thu nhập doanh nghiệp [...] 67/2025/QH15; tại khoản 1 Điều 169,18303-18304,trinh_bay,Chỉ khác chữ hoa/thường (không đổi nội dung) – không sửa
+18228-18229,35,thay,1,],doanh nghiệp số 67/2025/QH15; tại khoản [...] Điều 169 của Luật Đất đai,18307-18308,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+18235-18236,35,thay,số,sô,"Điều 169 của Luật Đất đai [...] 31/2024/QH15 đã được sửa đổi, bổ",18314-18315,ocr_sai,OCR lại vùng chữ (legacy/x2) đọc đúng nguyên văn bản text 'số'
+18249-18250,35,thay,"43/2024/QH15,","43/2024/QHI5,","một số điều theo Luật số [...] Luật số 47/2024/QH15, Luật số 58/2024/QH15,",18328-18329,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+18338-18339,35,thay,số,sô,"Xử lý vi phạm hành chính [...] 15/2012/QH13 đã được sửa đổi, bổ",18417-18418,ocr_sai,OCR lại vùng chữ (legacy/x3_nguong190) đọc đúng nguyên văn bản text 'số'
+18399-18400,36,thay,bổ,bỗ,"số 37/2018/QH14 đã được sửa đổi, [...] sung một số điều theo Luật",18478-18479,ocr_sai,OCR lại vùng chữ (fast/x2) đọc đúng nguyên văn bản text 'bổ'
+18415-18417,36,thay,số 52/2024/QH15,sỐ 52/2024/QHI5,"số 30/2023/QH15, Luật số 38/2024/QH15, Luật [...] và Luật số 86/2025/QH15; tại khoản",18494-18496,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+18446-18448,36,thay,"đổi, bổ","đối, bố",dân số 85/2015/QH13 đã được sửa [...] sung một số điều theo Luật,18525-18527,ocr_sai,"OCR lại vùng chữ (legacy/x3) đọc đúng nguyên văn bản text 'đổi, bổ'"
+18461-18462,36,thay,""",",""" ,","83/2025/QH15. 13. Bãi bỏ cụm từ [...] an toàn thông tin"" tại khoản",18540-18542,ocr_sai,Soát ảnh PDF trang 36 (Claude): chữ in giống bản text
+18496-18497,36,thay,1,I,theo Luật số 81/2025/QH15; tại khoản [...] Điều 26 của Luật Điện lực,18576-18577,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+18545-18546,36,thay,Điều,Điêu,tại khoản 2 và khoản 7 [...] 29 của Luật Hóa chất số,18625-18626,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+18551-18553,36,thay,số 69/2025/QH15.,sô 69/2025/QHI5.,"Điều 29 của Luật Hóa chất [...] 15. Bãi bỏ cụm từ ""an",18631-18633,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+18571-18572,36,thay,5,Š,"Điều 51, khoản 1 và khoản [...] Điều 52 của Luật Đấu thầu",18651-18652,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+18584-18585,36,thay,bổ,bố,"số 22/2023/QH15 đã được sửa đổi, [...] sung một số điều theo Luật",18664-18665,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+18592-18593,36,thay,57/2024/QH15,57/2024/QHI5,một số điều theo Luật số [...] và Luật số 90/2025/QH15; tại điểm,18672-18673,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+18595-18596,36,thay,số,sô,theo Luật số 57/2024/QH15 và Luật [...] 90/2025/QH15; tại điểm e khoản 1,18675-18676,ocr_sai,OCR lại vùng chữ (legacy/x2) đọc đúng nguyên văn bản text 'số'
+18643-18644,36,thay,Điều,Điêu,"toàn thông tin"" tại khoản 4 [...] 7 của Luật Năng lượng nguyên",18723-18724,ocr_sai,OCR lại vùng chữ (legacy/x3) đọc đúng nguyên văn bản text 'Điều'
+18651-18652,36,thay,số,sô,của Luật Năng lượng nguyên tử [...] 94/2025/QH15. 17. Bãi bỏ khoản 3,18731-18732,ocr_sai,OCR lại vùng chữ (legacy/x3) đọc đúng nguyên văn bản text 'số'
+18703-18705,36,thay,số điều,sô điêu,"được sửa đổi, bổ sung một [...] theo Luật số 35/2018/QH14; Luật An",18783-18785,ocr_sai,OCR lại vùng chữ (legacy/x3) đọc đúng nguyên văn bản text 'số điều'
+18707-18708,36,thay,số,sô,sung một số điều theo Luật [...] 35/2018/QH14; Luật An ninh mạng số,18787-18788,ocr_sai,OCR lại vùng chữ (legacy/x2) đọc đúng nguyên văn bản text 'số'
+18713-18714,36,thay,số,sô,số 35/2018/QH14; Luật An ninh mạng [...] 24/2018/QH14 hết hiệu lực kể từ,18793-18794,ocr_sai,OCR lại vùng chữ (legacy/x3) đọc đúng nguyên văn bản text 'số'
+18718-18719,36,thay,kể,kê,mạng số 24/2018/QH14 hết hiệu lực [...] từ ngày Luật này có hiệu,18798-18799,ocr_sai,Soát ảnh PDF trang 36 (Claude): chữ in giống bản text
+18732-18733,36,thay,chuyển,chuyên,thi hành. Điều 45. Điều khoản [...] tiếp 1. Hệ thống thông tin,18812-18813,ocr_sai,OCR lại vùng chữ (legacy/x3) đọc đúng nguyên văn bản text 'chuyển'
+18755-18756,36,thay,số,sô,"Luật An toàn thông tin mạng [...] 86/2015/QH13 đã được sửa đổi, bổ",18835-18836,ocr_sai,OCR lại vùng chữ (legacy/x2) đọc đúng nguyên văn bản text 'số'
+18795-18796,36,thay,kể,kê,hành; trong thời hạn 12 tháng [...] từ ngày Luật này có hiệu,18875-18876,ocr_sai,Soát ảnh PDF trang 36 (Claude): chữ in giống bản text
+18809-18810,36,thay,điều,điêu,"thi hành thì phải bảo đảm [...] kiện, tiêu chuẩn, biện pháp bảo",18889-18890,ocr_sai,OCR lại vùng chữ (best/x3) đọc đúng nguyên văn bản text 'điều'
+18812-18813,36,thay,"chuẩn,","chuân,","phải bảo đảm điều kiện, tiêu [...] biện pháp bảo vệ an ninh",18892-18893,ocr_sai,"OCR lại vùng chữ (legacy/x3) đọc đúng nguyên văn bản text 'chuẩn,'"
+18823-18824,36,thay,cấp,câp,an ninh mạng tương ứng với [...] độ theo quy định của Luật,18903-18904,ocr_sai,OCR lại vùng chữ (legacy/x2) đọc đúng nguyên văn bản text 'cấp'
+18855-18856,36,thay,Luật,Luật.,dân sự theo quy định của [...] An toàn thông tin mạng số,18935-18936,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+18861-18862,36,thay,số,sô,"Luật An toàn thông tin mạng [...] 86/2015/QH13 đã được sửa đổi, bổ",18941-18942,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+18866-18868,36,thay,"đổi, bổ","đôi, bô",mạng số 86/2015/QH13 đã được sửa [...] sung một số điều theo Luật,18946-18948,ocr_sai,Soát ảnh PDF trang 36 (Claude): chữ in giống bản text
+18870-18872,36,thay,số điều,sô điêu,"được sửa đổi, bổ sung một [...] theo Luật số 35/2018/QH14 đã được",18950-18952,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+18874-18875,36,thay,số,sô,sung một số điều theo Luật [...] 35/2018/QH14 đã được cấp trước ngày,18954-18955,ocr_sai,Lần OCR khác (ocr2) đọc đúng nguyên văn bản text ở chỗ này
+18876-18876,37,thua_trong_ocr,,E0,số điều theo Luật số 35/2018/QH14 [...] đã được cấp trước ngày Luật,18956-18957,trinh_bay,"OCR thêm một dòng ngắn đứng riêng (số trang bị đọc sai), không phải nội dung"
+18936-18938,37,thay,"đổi, bổ","đôi, bồ",mạng số 86/2015/QH13 đã được sửa [...] sung một số điều theo Luật,19017-19019,ocr_sai,"OCR lại vùng chữ (fast/x3) đọc đúng nguyên văn bản text 'đổi, bổ'"
+18965-18966,37,thay,dụng;,dụng:,thi hành tiếp tục được sử [...] trong thời hạn 12 tháng kể,19046-19047,ocr_sai,OCR lại vùng chữ (legacy/x3) đọc đúng nguyên văn bản text 'dụng;'

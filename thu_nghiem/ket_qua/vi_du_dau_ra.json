@@ -1,0 +1,117 @@
+{
+ "question": "Log hệ thống dùng cho việc điều tra phải giữ lại tối thiểu mấy tháng?",
+ "as_of": "2026-10-03",
+ "trang_thai": "du_phong",
+ "answer": "Theo các quy định liên quan: Dữ liệu nhật ký hệ thống quy định tại khoản 2 Điều này phải được lưu trữ đầy đủ, liên tục tối thiểu 12 tháng; hệ thống lưu trữ dữ liệu phải bảo đảm tính toàn vẹn, an toàn, bảo mật, phòng ngừa việc sửa đổi, xóa bỏ và bảo đảm trích xuất, cung cấp dữ liệu cho lực lượng chuyên trách bảo vệ an ninh mạng để thực hiện biện pháp bảo vệ an ninh mạng theo thời gian thực [ND333_2026.D22.K3]. Nhật ký hệ thống để phục vụ điều tra, xử lý hành vi vi phạm pháp luật về an ninh mạng được quy định tại điểm b khoản 2 Điều 25 của Luật An ninh mạng được lưu trữ tối thiểu là 12 tháng [ND333_2026.D20.K3].\n\nThông tin chỉ nhằm tra cứu, không thay thế tư vấn pháp lý.",
+ "luu_y_hieu_luc": "",
+ "citations": [
+  {
+   "id": "ND333_2026.D20.K3",
+   "vi_tri": "khoản 3 Điều 20 NĐ 333/2026",
+   "van_ban": "Nghị định số 333/2026/NĐ-CP quy định chi tiết một số điều và biện pháp thi hành Luật An ninh mạng",
+   "text": "Nhật ký hệ thống để phục vụ điều tra, xử lý hành vi vi phạm pháp luật về an ninh mạng được quy định tại điểm b khoản 2 Điều 25 của Luật An ninh mạng được lưu trữ tối thiểu là 12 tháng.",
+   "status": "con_hieu_luc",
+   "hieu_luc_tu": "2026-08-19",
+   "nguon": "tang1",
+   "ly_do": null
+  },
+  {
+   "id": "ND333_2026.D22.K3",
+   "vi_tri": "khoản 3 Điều 22 NĐ 333/2026",
+   "van_ban": "Nghị định số 333/2026/NĐ-CP quy định chi tiết một số điều và biện pháp thi hành Luật An ninh mạng",
+   "text": "Dữ liệu nhật ký hệ thống quy định tại khoản 2 Điều này phải được lưu trữ đầy đủ, liên tục tối thiểu 12 tháng; hệ thống lưu trữ dữ liệu phải bảo đảm tính toàn vẹn, an toàn, bảo mật, phòng ngừa việc sửa đổi, xóa bỏ và bảo đảm trích xuất, cung cấp dữ liệu cho lực lượng chuyên trách bảo vệ an ninh mạng để thực hiện biện pháp bảo vệ an ninh mạng theo thời gian thực.",
+   "status": "con_hieu_luc",
+   "hieu_luc_tu": "2026-08-19",
+   "nguon": "tang1",
+   "ly_do": null
+  }
+ ],
+ "context": [
+  {
+   "id": "ND333_2026.D22.K3",
+   "nguon": "tang1",
+   "ly_do": null
+  },
+  {
+   "id": "ND333_2026.D20.K3",
+   "nguon": "tang1",
+   "ly_do": null
+  },
+  {
+   "id": "ND333_2026.D13.K4.Pdd",
+   "nguon": "tang1",
+   "ly_do": null
+  },
+  {
+   "id": "ND333_2026.D8.K9",
+   "nguon": "tang1",
+   "ly_do": null
+  },
+  {
+   "id": "ND333_2026.D16.K6.Pc",
+   "nguon": "tang1",
+   "ly_do": null
+  },
+  {
+   "id": "ND333_2026.D22.K2",
+   "nguon": "do_thi",
+   "ly_do": {
+    "hat_giong": "ND333_2026.D22.K3",
+    "chieu": "ra",
+    "qua": "ND333_2026.D22.K2"
+   }
+  },
+  {
+   "id": "L116_2025.D25.K2.Pb",
+   "nguon": "do_thi",
+   "ly_do": {
+    "hat_giong": "ND333_2026.D20.K3",
+    "chieu": "ra",
+    "qua": "L116_2025.D25.K2.Pb"
+   }
+  }
+ ],
+ "analysis": {
+  "text_norm": "Log hệ thống dùng cho việc điều tra phải giữ lại tối thiểu mấy tháng?",
+  "refs": [],
+  "doc_hint": null,
+  "as_of": "2026-10-03",
+  "qtype": "thoi_han_con_so",
+  "no_diacritics": false
+ },
+ "check": {
+  "tu_choi": false,
+  "loi": [],
+  "canh_bao": [],
+  "trich_dan": [
+   "ND333_2026.D20.K3",
+   "ND333_2026.D22.K3"
+  ],
+  "dat": true
+ },
+ "first": {
+  "answer": "Theo các quy định liên quan: Dữ liệu nhật ký hệ thống quy định tại khoản 2 Điều này phải được lưu trữ đầy đủ, liên tục tối thiểu 12 tháng; hệ thống lưu trữ dữ liệu phải bảo đảm tính toàn vẹn, an toàn, bảo mật, phòng ngừa việc sửa đổi, xóa bỏ và bảo đảm trích xuất, cung cấp dữ liệu cho lực lượng chuyên trách bảo vệ an ninh mạng để thực hiện biện pháp bảo vệ an ninh mạng theo thời gian thực [ND333_2026.D22.K3]. Nhật ký hệ thống để phục vụ điều tra, xử lý hành vi vi phạm pháp luật về an ninh mạng được quy định tại điểm b khoản 2 Điều 25 của Luật An ninh mạng được lưu trữ tối thiểu là 12 tháng [ND333_2026.D20.K3].",
+  "check": {
+   "tu_choi": false,
+   "loi": [],
+   "canh_bao": [],
+   "trich_dan": [
+    "ND333_2026.D20.K3",
+    "ND333_2026.D22.K3"
+   ],
+   "dat": true
+  }
+ },
+ "tries": 1,
+ "fallback": false,
+ "usage": {
+  "model": "extractive",
+  "in_tok": 0,
+  "out_tok": 0,
+  "lan_goi": []
+ },
+ "ms": {
+  "retrieval": 23.6,
+  "total": 26.3
+ }
+}

@@ -1,0 +1,86 @@
+{
+ "L91_2025": {
+  "file_nhom_gui": "Data_docx/91_2025_QH15_625628.docx",
+  "dot_gui": "2026-09-30",
+  "file_goc_trong_kho_cu": "unz/luật data/Luật Bảo vệ dữ liệu cá nhân/91_2025_QH15_625628.docx",
+  "sha256_rc3": "9e1441434751da6cefa1f9d0178c5a4210806835007763a07f9d2042104a908b",
+  "so_voi_rc3": "Giống từng byte file dùng ở bản rc3"
+ },
+ "L116_2025": {
+  "file_nhom_gui": "Data_docx/116_2025_QH15_666020.docx",
+  "dot_gui": "2026-09-30",
+  "file_goc_trong_kho_cu": "unz/luật data/Luật An ninh mạng/116_2025_QH15_666020.docx",
+  "sha256_rc3": "7f87b589e76bbdc30a0744e428df5308c1644895997f8f6c34ebdb5abb0f2df2",
+  "so_voi_rc3": "Giống từng byte file dùng ở bản rc3"
+ },
+ "ND356_2025": {
+  "file_nhom_gui": "Data_docx/356_2025_ND-CP_m_687428.docx",
+  "dot_gui": "2026-09-30",
+  "file_goc_trong_kho_cu": "unz/luật data/Luật Bảo vệ dữ liệu cá nhân/356_2025_ND-CP_m_687428.docx",
+  "sha256_rc3": "837d7fd573757b3512b8fe309183839ee015407d20f0496c71cf61ffb90612f2",
+  "so_voi_rc3": "Phần thân văn bản giống bản rc3; nhóm đã xoá Phụ lục (danh mục hồ sơ và biểu mẫu) khỏi file (mẫu biểu, vốn không vào corpus)"
+ },
+ "ND330_2026": {
+  "file_nhom_gui": "Data_docx/330_2026_ND-CP_m_711716.docx",
+  "dot_gui": "2026-09-30",
+  "file_goc_trong_kho_cu": "unz/luật data/Luật An ninh mạng/330_2026_ND-CP_m_711716.docx",
+  "sha256_rc3": "f9629af9ed404e4be3ee760394ae2ecae2caf065aa98d9e19168702ead1d883c",
+  "so_voi_rc3": "Giống từng byte file dùng ở bản rc3"
+ },
+ "ND333_2026": {
+  "file_nhom_gui": "Data_docx/333_2026_ND-CP_m_721117.docx",
+  "dot_gui": "2026-09-30",
+  "file_goc_trong_kho_cu": "unz/luật data/Luật An ninh mạng/333_2026_ND-CP_m_721117.docx",
+  "sha256_rc3": "c5a44e75f0a22bffb452455a144fdef67e6752508f42c85435c6cf904e4ec708",
+  "so_voi_rc3": "Phần thân văn bản giống bản rc3; nhóm đã xoá Phụ lục (mẫu số 01–03) khỏi file (mẫu biểu, vốn không vào corpus)"
+ },
+ "ND331_2026": {
+  "file_nhom_gui": "Data_docx/331_2026_ND-CP_m_721115.docx",
+  "dot_gui": "2026-09-30",
+  "file_goc_trong_kho_cu": "unz/luật data/Luật An ninh mạng/331_2026_ND-CP_m_721115.docx",
+  "sha256_rc3": "519ad24a2de80a48cd157e3d8e8f08eae3f0efa9147462ae022190cc81d6bdec",
+  "so_voi_rc3": "Phần thân văn bản giống bản rc3; nhóm đã xoá Phụ lục (mẫu văn bản xác định cấp độ) khỏi file (mẫu biểu, vốn không vào corpus)"
+ },
+ "ND332_2026": {
+  "file_nhom_gui": "Data_docx/332_2026_ND-CP_721056.docx",
+  "dot_gui": "2026-09-30",
+  "file_goc_trong_kho_cu": "unz/luật data/bên liên quan/an ninh mạng/Văn bản liên quan cùng nội dung/7/332_2026_ND-CP_721056.docx",
+  "sha256_rc3": "b19928deb3d11700070bedb7eff63c2abbd043c95b25e6ef812ff4ec974eef41",
+  "so_voi_rc3": "Nội dung giống bản rc3 (chỉ khác mã băm do file được lưu lại)"
+ },
+ "ND329_2026": {
+  "file_nhom_gui": "Data_docx/329_2026_ND-CP_720888.docx",
+  "dot_gui": "2026-09-30",
+  "file_goc_trong_kho_cu": "unz/luật data/bên liên quan/an ninh mạng/Văn bản liên quan cùng nội dung/7/329_2026_ND-CP_720888.docx",
+  "sha256_rc3": "321a22d4ed97d59d28192c8678ec4ebfeddc9dc203e2e7e2c6e390550b439938",
+  "so_voi_rc3": "Nội dung giống bản rc3 (chỉ khác mã băm do file được lưu lại)"
+ },
+ "ND341_2026": {
+  "file_nhom_gui": "Data_docx/341_2026_ND-CP_723218.docx",
+  "dot_gui": "2026-09-30",
+  "file_goc_trong_kho_cu": "unz/luật data/Luật An ninh mạng/341_2026_ND-CP_723218.docx",
+  "sha256_rc3": "bfd5cacc4d927e48825f6b62e62fa3eabcae05f0e3a4f5cfdbaeca9dd8b5ae8f",
+  "so_voi_rc3": "Phần thân văn bản giống bản rc3; nhóm đã xoá Phụ lục III (mẫu hồ sơ, thủ tục cấp phép – mẫu biểu, vốn không vào corpus) khỏi file; Phụ lục I, II (danh mục) còn giữ"
+ },
+ "ND343_2026": {
+  "file_nhom_gui": "Data_docx/343_2026_ND-CP_723674.docx",
+  "dot_gui": "2026-09-30",
+  "file_goc_trong_kho_cu": "unz/luật data/bên liên quan/an ninh mạng/Văn bản liên quan cùng nội dung/13/343_2026_ND-CP_723674.docx",
+  "sha256_rc3": "1d9758d1aa011c2a92190c0bd00b7886946870360bd88bf8c7b45fac8ee21be1",
+  "so_voi_rc3": "Nội dung giống bản rc3 (chỉ khác mã băm do file được lưu lại)"
+ },
+ "ND327_2026": {
+  "file_nhom_gui": "Data_docx/327_2026_ND-CP_721110.docx",
+  "dot_gui": "2026-09-30",
+  "file_goc_trong_kho_cu": "unz/luật data/bên liên quan/an ninh mạng/Văn bản được hướng dẫn/5/327_2026_ND-CP_721110.docx",
+  "sha256_rc3": "3f90023c03b0651a4952db03e9aca073bb7f6280a092ea76b26dba25c341133e",
+  "so_voi_rc3": "Nội dung giống bản rc3 (chỉ khác mã băm do file được lưu lại)"
+ },
+ "TT47_2026": {
+  "file_nhom_gui": "Data_docx/47_2026_TT-BCA_705214.docx",
+  "dot_gui": "2026-09-30",
+  "file_goc_trong_kho_cu": "unz/luật data/thông tư an ninh mạng/47_2026_TT-BCA_705214.docx",
+  "sha256_rc3": "990f30c0e41a91598f6e9ad67375212f5fddce26c2f9fda1a3765ceea71cd3fb",
+  "so_voi_rc3": "Nội dung giống bản rc3 (chỉ khác mã băm do file được lưu lại)"
+ }
+}
