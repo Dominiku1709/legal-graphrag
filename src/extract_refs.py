@@ -18,10 +18,14 @@ NUM_LIST = r"\d+(?:\s*,\s*\d+)*(?:\s+và\s+(?:khoản\s+)?\d+)?"
 LET_LIST = r"[a-zđ](?:\s*,\s*[a-zđ])*(?:\s+và\s+(?:điểm\s+)?[a-zđ])?"
 # Mot "cum tham chieu": [điểm ...] [khoản ...] Điều (này|N) [của Luật này | của <van ban khac>]
 REF = re.compile(
-    r"(?:điểm\s+(?P<p>" + LET_LIST + r")\s+)?"
-    r"(?:(?:các\s+)?khoản\s+(?P<k>" + NUM_LIST + r")\s+)?"
+    r"(?:[Đđ]iểm\s+(?P<p>" + LET_LIST + r")\s+)?"
+    r"(?:(?:các\s+)?[Kk]hoản\s+(?P<k>" + NUM_LIST + r")\s+)?"
     r"Điều\s+(?P<d>này|\d+[a-z]?)"
-    r"(?P<scope>\s+(?:của\s+)?(?:Luật|Nghị định|Bộ luật)\s+(?:này|số\s+[\w/\-Đ]+|[^,.;]{0,60}))?")
+    r"(?P<scope>\s+(?:và\s+biện\s+pháp\s+thi\s+hành\s+)?(?:của\s+)?(?:Luật|Nghị định|Bộ luật)\s+"
+    r"(?:này|số\s+[\w/\-Đ]+|[^,.;]{0,60}))?")
+# "[điểm ...] khoản N" dung TRUOC mot cum REF trong cung danh sach, chua co "Điều" rieng:
+# "điểm a khoản 1, điểm c khoản 2, khoản 3 Điều 28" -> hai muc dau cung thuoc Dieu 28 (doc nguoc tu cuoi)
+REF_TRUOC = re.compile(r"(?:[Đđ]iểm\s+(?P<p>" + LET_LIST + r")\s+)?[Kk]hoản\s+(?P<k>\d+)\s*(?:,\s*và|,|và)\s*$")
 REF_KHOAN_NAY = re.compile(r"(?:điểm\s+(?P<p>" + LET_LIST + r")\s+)?khoản\s+này\b")
 REF_DOC = re.compile(r"(?:Luật|Nghị định|Thông tư|Nghị quyết)\s+số\s+(?P<num>\d+/\d{4}/[\wĐđ\-]+)")
 DELEG = re.compile(r"(?P<ai>Chính phủ|Thủ tướng Chính phủ|Bộ trưởng Bộ [A-ZĐ][\w\s]{2,40}?)\s+"
@@ -31,6 +35,13 @@ THEO_QD = re.compile(r"theo quy định của (?P<ai>Chính phủ|Thủ tướng
 # Cau dan cua dieu sua doi van ban khac (vd L116_2025.D43.K2: "... của Luật Bảo vệ quyền lợi người tiêu dùng số
 # 19/2023/QH15 như sau:"): moi don vi ben duoi ke thua pham vi van ban co so hieu nay.
 SCOPE_DAN = re.compile(r"của\s+((?:Bộ\s+)?[Ll]uật|Nghị định|Thông tư)[^;:]*?số\s+(\d+/\d{4}/[A-ZĐ0-9\-]+)")
+# Cau dan goi luat bang TEN, khong so hieu (vd ND343_2026.D1.K1: "quy định chi tiết một số điều của Luật An ninh
+# mạng, gồm:"): chi ke thua khi ten khop mot van ban trong corpus. Phai co 'quy định chi tiết / hướng dẫn' dung
+# truoc: cau dan chi NHAC toi luat ('đối tượng quy định tại Điều 34 của Luật An ninh mạng ...', ND333_2026.D25.K1)
+# khong khai bao pham vi cho cac diem ben duoi.
+SCOPE_DAN_TEN = re.compile(r"(?:quy định chi tiết|hướng dẫn)[^.;:]*?\bcủa\s+((?:Bộ\s+)?Luật\s+(?!này\b)[^,;:]+?)"
+                           r"\s*(?:,|:|\bgồm\b|$)")
+CHI_TIET = re.compile(r"quy định chi tiết|hướng dẫn")
 SO_HIEU = re.compile(r"số\s+(\d+/\d{4}/[\wĐ\-]+)")
 
 
@@ -91,32 +102,56 @@ def ngoai_id(scope, clause):
     return "NGOAI:" + (m.group(1) if m else scope)
 
 
-def targets_from_match(m, tdoc, cur_d, ngoai):
+def targets_from_match(m, tdoc, cur_d, ngoai, ids=None, k_str=None, p_str=None):
+    """Dich cua mot cum. 'điểm P khoản A và khoản B': diem P thuoc khoan A; khoan sau chi nhan diem P khi co DU cac
+    diem do (doc phan phoi, vd ND330_2026.D37.K9.Pb), nguoc lai lay ca khoan (vd ND330_2026.D43.K4.Pa)."""
     if tdoc is None:
         return [(ngoai, "ngoai_corpus")]
     d = m.group("d")
     dnum = cur_d if d == "này" else d
     if dnum is None:
         return []
-    ks, ps = split_nums(m.group("k")), split_lets(m.group("p"))
+    ks = split_nums(m.group("k") if k_str is None else k_str)
+    ps = split_lets(m.group("p") if p_str is None else p_str)
     base = f"{tdoc}.D{dnum}"
     if not ks:
         return [(base, "dieu")]
     if not ps:
         return [(f"{base}.K{k}", "khoan") for k in ks]
-    return [(f"{base}.K{k}.P{pid(p)}", "diem") for k in ks for p in ps]
+    out = [(f"{base}.K{ks[0]}.P{pid(p)}", "diem") for p in ps]
+    for k in ks[1:]:
+        diem = [f"{base}.K{k}.P{pid(p)}" for p in ps]
+        if ids is None or all(x in ids for x in diem):
+            out += [(x, "diem") for x in diem]
+        else:
+            out.append((f"{base}.K{k}", "khoan"))
+    return out
+
+
+def items_truoc(text, start, lower):
+    """Cac muc '[điểm ...] khoản N' dung ngay truoc vi tri start (khong lui qua lower), gan nhat truoc.
+    Tra ve [(vi_tri, k, p)]."""
+    out, pos = [], start
+    while True:
+        m = REF_TRUOC.search(text, lower, pos)
+        if not m:
+            return out
+        out.append((m.start(), m.group("k"), m.group("p")))
+        pos = m.start()
 
 
 def scope_sources(matches, text):
     """Chi so cum tham chieu mang pham vi (van ban) cho tung cum; None neu cum khong ghi ten van ban.
-    Cum KHONG co pham vi rieng ma dung ngay truoc mot cum khac (chi cach nhau dau phay / 'và') thi dung chung
-    pham vi cua cum sau: 'khoản 5 Điều 9, khoản 6 Điều 10 và Điều 12 của Luật An ninh mạng' -> ca ba thuoc
-    Luat An ninh mang."""
+    Cum KHONG co pham vi rieng ma dung ngay truoc mot cum khac (chi cach nhau dau phay / ';' / 'và' / 'hoặc', co the
+    kem cac muc 'khoản N,' cua cum sau) thi dung chung pham vi cua cum sau: 'khoản 5 Điều 9, khoản 6 Điều 10 và
+    Điều 12 của Luật An ninh mạng' -> ca ba thuoc Luat An ninh mang; 'khoản 5 Điều 4; khoản 3 Điều 6; ...; khoản 4
+    Điều 38 Luật Bảo vệ dữ liệu cá nhân' (ND356_2025.D1) -> ca danh sach thuoc Luat 91."""
     src = [i if (m.group("scope") or "").strip() else None for i, m in enumerate(matches)]
     for i in range(len(matches) - 2, -1, -1):
         gap = text[matches[i].end():matches[i + 1].start()]
+        gap = re.sub(r"(?:(?:[Đđ]iểm\s+" + LET_LIST + r"\s+)?[Kk]hoản\s+\d+\s*(?:,\s*và|,|và)\s*)+$", "", gap)
         if src[i] is None and src[i + 1] is not None and matches[i].group("d") != "này" and \
-                re.fullmatch(r"\s*(,|và|,\s*và)\s*", gap):
+                re.fullmatch(r"\s*(,|;|và|hoặc|,\s*và|,\s*hoặc)\s*", gap):
             src[i] = src[i + 1]
     return src
 
@@ -137,15 +172,29 @@ def pham_vi_ke_thua(units):
     'của Luật/Bộ luật/Nghị định/Thông tư ... số X'. Chi doc lead, khong doc text: pham vi ghi ngay trong cau cua
     don vi da do nhom scope cua REF xu ly; doc text se day ca cau 'theo quy định của Nghị định số 13/2023...' ra
     ngoai corpus."""
+    return {k: v for k, (loai, v, _) in pham_vi_ke_thua_day_du(units).items() if loai == "so"}
+
+
+def pham_vi_ke_thua_day_du(units, doc_by_title=None):
+    """{unit_id: (loai, gia_tri, lead)}: loai 'so' -> gia_tri la so hieu (SCOPE_DAN); loai 'ten' -> gia_tri la doc_id
+    cua van ban trong corpus duoc goi bang ten (SCOPE_DAN_TEN, khac van ban cua don vi). Cap gan nhat thang."""
     by_id = {u["id"]: u for u in units}
     out = {}
     for u in units:
+        own = u["id"].split(".")[0]
         v = u
         while v:
-            m = SCOPE_DAN.search(v.get("lead") or "")
+            lead = v.get("lead") or ""
+            m = SCOPE_DAN.search(lead)
             if m:
-                out[u["id"]] = m.group(2)
+                out[u["id"]] = ("so", m.group(2), lead)
                 break
+            m = SCOPE_DAN_TEN.search(lead) if doc_by_title else None
+            if m:
+                t = resolve_scope(m.group(1), own, {}, doc_by_title)
+                if t and t != own:
+                    out[u["id"]] = ("ten", t, lead)
+                    break
             v = by_id.get(v["parent_id"])
     return out
 
@@ -158,7 +207,7 @@ def extract(units, docs):
     doc_year = {d["doc_id"]: d["doc_id"].rsplit("_", 1)[-1] for d in docs}
     ids = {u["id"] for u in units}
     parent = {u["id"]: u["parent_id"] for u in units}
-    ke_thua = pham_vi_ke_thua(units)
+    ke_thua = pham_vi_ke_thua_day_du(units, doc_by_title)
 
     def ancestors(i):
         out = set()
@@ -173,33 +222,49 @@ def extract(units, docs):
             continue
         text = u["text"]
         doc, cur_d, cur_k = ctx_ids(u)
-        x = ke_thua.get(u["id"])
+        kt = ke_thua.get(u["id"])
         ms = list(REF.finditer(text))
-        for i, (m, s) in enumerate(zip(ms, scope_sources(ms, text))):
-            if s is None and x and m.group("d") != "này":
-                # khong ghi ten van ban -> thuoc van ban X cua cau dan gan nhat (dieu sua doi luat khac)
-                tdoc, ngoai, rule = doc_by_number.get(x), "NGOAI:" + x, "R_SCOPE_INHERIT"
+        srcs = scope_sources(ms, text)
+        truoc = [items_truoc(text, m.start(), ms[i - 1].end() if i else 0) for i, m in enumerate(ms)]
+        dau = list(range(len(ms)))         # cum dau tien cua danh sach dung chung pham vi (de tim dong tu dan)
+        for i in range(1, len(ms)):
+            if srcs[i] is not None and srcs[i] == srcs[i - 1]:
+                dau[i] = dau[i - 1]
+        for i, (m, s) in enumerate(zip(ms, srcs)):
+            ke_thua_lead = ""
+            if s is None and kt and m.group("d") != "này":
+                # khong ghi ten van ban -> thuoc van ban cua cau dan gan nhat
+                if kt[0] == "so":          # dieu sua doi luat khac: 'của Luật ... số X'
+                    tdoc, ngoai, rule = doc_by_number.get(kt[1]), "NGOAI:" + kt[1], "R_SCOPE_INHERIT"
+                else:                      # 'của Luật An ninh mạng, gồm:' (khong so hieu)
+                    tdoc, ngoai, rule = kt[1], "", "R_SCOPE_INHERIT_TEN"
+                ke_thua_lead = kt[2]
             else:                                                       # tu ghi ten van ban thang pham vi ke thua
                 scope = ms[s].group("scope").strip() if s is not None else ""
                 tdoc = resolve_scope(scope, doc, doc_by_number, doc_by_title, doc_year)
                 ngoai = ngoai_id(scope, re.split(r"[;:]", text[ms[s].start("scope"):])[0]) if s is not None else ""
                 rule = rule_ref(m, s, i, scope)
-            for tgt, gran in targets_from_match(m, tdoc, cur_d, ngoai):
-                loai = "THAM_CHIEU"
-                before = re.split(r"[.;:]", text[:m.start()])[-1]      # ca menh de chua cum tham chieu
-                if not tgt.startswith("NGOAI:") and not tgt.startswith(doc + ".") and \
-                        re.search(r"(quy định chi tiết|hướng dẫn)", before):
-                    loai = "QUY_DINH_CHI_TIET"
-                row = {"nguon": u["id"], "dich": tgt, "loai": loai, "cap_dich": gran,
-                       "cum_goc": m.group(0).strip(), "rule_id": rule}
-                if tgt.startswith("NGOAI:"):
-                    unresolved.append({**row, "ly_do": "van ban ngoai corpus"})
-                elif tgt not in ids:
-                    unresolved.append({**row, "ly_do": "khong ton tai trong corpus"})
-                elif tgt == u["id"] or tgt in ancestors(u["id"]):
-                    internal += 1          # "Điều này" tro ve chinh Dieu chua no: da co canh THUOC
-                else:
-                    rows.append(row)
+            # menh de chua ca danh sach: tinh tu muc dau tien cua danh sach (ke ca cac muc 'khoản N,' dung truoc)
+            head = truoc[dau[i]][-1][0] if truoc[dau[i]] else ms[dau[i]].start()
+            before = re.split(r"[.;:]", text[:head])[-1]
+            chi_tiet = CHI_TIET.search(before) or CHI_TIET.search(ke_thua_lead)
+            muc = [(m.group(0).strip(), None, None)] + \
+                  [(text[st:m.end()].strip(), k, p or "") for st, k, p in truoc[i]]
+            for cum, k_str, p_str in muc:
+                for tgt, gran in targets_from_match(m, tdoc, cur_d, ngoai, ids, k_str, p_str):
+                    loai = "THAM_CHIEU"
+                    if not tgt.startswith("NGOAI:") and not tgt.startswith(doc + ".") and chi_tiet:
+                        loai = "QUY_DINH_CHI_TIET"
+                    row = {"nguon": u["id"], "dich": tgt, "loai": loai, "cap_dich": gran,
+                           "cum_goc": cum, "rule_id": rule}
+                    if tgt.startswith("NGOAI:"):
+                        unresolved.append({**row, "ly_do": "van ban ngoai corpus"})
+                    elif tgt not in ids:
+                        unresolved.append({**row, "ly_do": "khong ton tai trong corpus"})
+                    elif tgt == u["id"] or tgt in ancestors(u["id"]):
+                        internal += 1          # "Điều này" tro ve chinh Dieu chua no: da co canh THUOC
+                    else:
+                        rows.append(row)
         for m in REF_KHOAN_NAY.finditer(text):
             if cur_k and m.group("p"):
                 for p in split_lets(m.group("p")):

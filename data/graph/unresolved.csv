@@ -105,15 +105,6 @@ ND330_2026.D8.K4,NGOAI:118/2021/NĐ-CP,THAM_CHIEU_VB,van_ban,Nghị định số
 ND330_2026.D8.K4,NGOAI:68/2025/NĐ-CP,THAM_CHIEU_VB,van_ban,Nghị định số 68/2025/NĐ-CP,van ban ngoai corpus,R_VB_SO_HIEU
 ND330_2026.D8.K4,NGOAI:190/2025/NĐ-CP,THAM_CHIEU_VB,van_ban,Nghị định số 190/2025/NĐ-CP,van ban ngoai corpus,R_VB_SO_HIEU
 ND330_2026.D11.K4,ND330_2026.D11.K1.Pdd,THAM_CHIEU,diem,"điểm d, đ khoản 1 và khoản 2 Điều này",khong ton tai trong corpus,R_REF_DIEU_NAY
-ND330_2026.D35.K6,ND330_2026.D35.K4.Pd,THAM_CHIEU,diem,"điểm c, d, đ và e khoản 2 và khoản 4 Điều này",khong ton tai trong corpus,R_REF_DIEU_NAY
-ND330_2026.D35.K6,ND330_2026.D35.K4.Pdd,THAM_CHIEU,diem,"điểm c, d, đ và e khoản 2 và khoản 4 Điều này",khong ton tai trong corpus,R_REF_DIEU_NAY
-ND330_2026.D35.K6,ND330_2026.D35.K4.Pe,THAM_CHIEU,diem,"điểm c, d, đ và e khoản 2 và khoản 4 Điều này",khong ton tai trong corpus,R_REF_DIEU_NAY
-ND330_2026.D43.K4.Pa,ND330_2026.D43.K2.Pc,THAM_CHIEU,diem,"điểm a, c khoản 1 và khoản 2 Điều này",khong ton tai trong corpus,R_REF_DIEU_NAY
-ND330_2026.D58.K4.Pb,ND330_2026.D58.K3.Pa,THAM_CHIEU,diem,"điểm a, b khoản 2 và khoản 3 Điều này",khong ton tai trong corpus,R_REF_DIEU_NAY
-ND330_2026.D58.K4.Pb,ND330_2026.D58.K3.Pb,THAM_CHIEU,diem,"điểm a, b khoản 2 và khoản 3 Điều này",khong ton tai trong corpus,R_REF_DIEU_NAY
-ND330_2026.D58.K5.Pa,ND330_2026.D58.K3.Pc,THAM_CHIEU,diem,điểm c khoản 1 và khoản 3 Điều này,khong ton tai trong corpus,R_REF_DIEU_NAY
-ND330_2026.D61.K4.Pa,ND330_2026.D61.K3.Pc,THAM_CHIEU,diem,"điểm c, d khoản 2 và khoản 3 Điều này",khong ton tai trong corpus,R_REF_DIEU_NAY
-ND330_2026.D61.K4.Pa,ND330_2026.D61.K3.Pd,THAM_CHIEU,diem,"điểm c, d khoản 2 và khoản 3 Điều này",khong ton tai trong corpus,R_REF_DIEU_NAY
 ND330_2026.D75.K2.Pd,NGOAI:của Luật Xử lý vi phạm hành chính,THAM_CHIEU,ngoai_corpus,điểm a và e khoản 1 Điều 28 của Luật Xử lý vi phạm hành chính,van ban ngoai corpus,R_REF_TEN_VB
 ND330_2026.D75.K3.Pd,NGOAI:của Luật Xử lý vi phạm hành chính,THAM_CHIEU,ngoai_corpus,điểm a và e khoản 1 Điều 28 của Luật Xử lý vi phạm hành chính,van ban ngoai corpus,R_REF_TEN_VB
 ND330_2026.D76.K3.Pd,NGOAI:của Luật Xử lý vi phạm hành chính,THAM_CHIEU,ngoai_corpus,điểm a và e khoản 1 Điều 28 của Luật Xử lý vi phạm hành chính,van ban ngoai corpus,R_REF_TEN_VB
@@ -121,20 +112,7 @@ ND330_2026.D81.K2.Pb,NGOAI:của Luật Xử lý vi phạm hành chính,THAM_CHI
 ND331_2026.D39.K1,NGOAI:85/2016/NĐ-CP,THAM_CHIEU_VB,van_ban,Nghị định số 85/2016/NĐ-CP,van ban ngoai corpus,R_VB_SO_HIEU
 ND333_2026.D31,NGOAI:53/2022/NĐ-CP,THAM_CHIEU_VB,van_ban,Nghị định số 53/2022/NĐ-CP,van ban ngoai corpus,R_VB_SO_HIEU
 ND333_2026.D31,NGOAI:53/2022/NĐ-CP,THAM_CHIEU_VB,van_ban,Nghị định số 53/2022/NĐ-CP,van ban ngoai corpus,R_VB_SO_HIEU
-ND341_2026.D1,ND341_2026.D28.K3,THAM_CHIEU,khoan,khoản 3 Điều 28,khong ton tai trong corpus,R_REF_CUNG_VB
-ND341_2026.D1,ND341_2026.D29.K3,THAM_CHIEU,khoan,khoản 3 Điều 29,khong ton tai trong corpus,R_REF_CUNG_VB
-ND343_2026.D1.K1.Pa,ND343_2026.D9.K5,THAM_CHIEU,khoan,khoản 5 Điều 9,khong ton tai trong corpus,R_REF_CUNG_VB
-ND343_2026.D1.K1.Pa,ND343_2026.D10.K6,THAM_CHIEU,khoan,khoản 6 Điều 10,khong ton tai trong corpus,R_REF_CUNG_VB
-ND343_2026.D1.K1.Pa,ND343_2026.D12.K5,THAM_CHIEU,khoan,khoản 5 Điều 12,khong ton tai trong corpus,R_REF_CUNG_VB
-ND343_2026.D1.K1.Pa,ND343_2026.D14.K5,THAM_CHIEU,khoan,khoản 5 Điều 14,khong ton tai trong corpus,R_REF_CUNG_VB
-ND343_2026.D1.K1.Pa,ND343_2026.D28.K3,THAM_CHIEU,khoan,khoản 3 Điều 28,khong ton tai trong corpus,R_REF_CUNG_VB
-ND343_2026.D1.K1.Pa,ND343_2026.D34.K5,THAM_CHIEU,khoan,khoản 5 Điều 34,khong ton tai trong corpus,R_REF_CUNG_VB
 ND343_2026.D49.K1,NGOAI:142/2016/NĐ-CP,THAM_CHIEU_VB,van_ban,Nghị định số 142/2016/NĐ-CP,van ban ngoai corpus,R_VB_SO_HIEU
-ND356_2025.D1,ND356_2025.D4.K5,THAM_CHIEU,khoan,khoản 5 Điều 4,khong ton tai trong corpus,R_REF_CUNG_VB
-ND356_2025.D1,ND356_2025.D9.K5,THAM_CHIEU,khoan,khoản 5 Điều 9,khong ton tai trong corpus,R_REF_CUNG_VB
-ND356_2025.D1,ND356_2025.D20.K7,THAM_CHIEU,khoan,khoản 7 Điều 20,khong ton tai trong corpus,R_REF_CUNG_VB
-ND356_2025.D1,ND356_2025.D30.K6,THAM_CHIEU,khoan,khoản 6 Điều 30,khong ton tai trong corpus,R_REF_CUNG_VB
-ND356_2025.D1,ND356_2025.D31.K4.Pb,THAM_CHIEU,diem,điểm b khoản 4 Điều 31,khong ton tai trong corpus,R_REF_CUNG_VB
 ND356_2025.D42.K2,NGOAI:13/2023/NĐ-CP,THAM_CHIEU_VB,van_ban,Nghị định số 13/2023/NĐ-CP,van ban ngoai corpus,R_VB_SO_HIEU
 ND356_2025.D42.K3,NGOAI:165/2025/NĐ-CP,THAM_CHIEU,ngoai_corpus,khoản 2 Điều 16 của Nghị định số 165/2025/NĐ-CP,van ban ngoai corpus,R_REF_SO_HIEU
 ND356_2025.D42.K3,NGOAI:165/2025/NĐ-CP,THAM_CHIEU_VB,van_ban,Nghị định số 165/2025/NĐ-CP,van ban ngoai corpus,R_VB_SO_HIEU
