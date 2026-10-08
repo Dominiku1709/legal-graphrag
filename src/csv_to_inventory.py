@@ -368,7 +368,7 @@ def main():
     md += [f"| {a} | {b} | {(c or '(trống)').replace(chr(10), ' / ')[:80]} | {(d or '(trống)')[:80]} | {e} |" for a, b, c, d, e in log]
     md += ["", "## Việc nhóm phải làm (không sửa được từ văn bản)", "", "| văn bản | cột / file | việc cần làm |", "|---|---|---|"]
     md += [f"| {a} | {b} | {c} |" for a, b, c in NHOM_CAN_LAM]
-    LOG.write_text("\n".join(md) + "\n", encoding="utf-8")
+    LOG.write_text("\n".join(md) + "\n", encoding="utf-8", newline="\n")
     print(f"{len(rows)} van ban; {len(log)} o da sua -> {OUT_CSV.relative_to(ROOT)}, {INV.name}, {LOG.relative_to(ROOT)}")
 
 

@@ -126,7 +126,7 @@ def run_extract():
         text = clean_text(EXTRACTORS[f.suffix.lower()](f), from_pdf=is_pdf)
         text, n_corr = apply_corrections(text, doc_id)
         out = INTERIM / f"{doc_id}.txt"
-        out.write_text(text, encoding="utf-8")
+        out.write_text(text, encoding="utf-8", newline="\n")
         print(f"[OK] {f.name} -> {out.name} ({len(text.splitlines())} dong, {n_corr} sua loi)")
     for f in sorted(RAW.iterdir()):
         if f.is_file() and f.suffix.lower() == ".doc":
@@ -446,10 +446,10 @@ def run_parse():
         all_units.extend(units)
         print(f"[OK] {doc_id}: {len(units)} don vi")
     CORPUS.mkdir(parents=True, exist_ok=True)
-    with open(CORPUS / "units.jsonl", "w", encoding="utf-8") as f:
+    with open(CORPUS / "units.jsonl", "w", encoding="utf-8", newline="\n") as f:
         for u in all_units:
             f.write(json.dumps(u, ensure_ascii=False) + "\n")
-    DOCS_META.write_text(json.dumps(meta, ensure_ascii=False, indent=2), encoding="utf-8")
+    DOCS_META.write_text(json.dumps(meta, ensure_ascii=False, indent=2), encoding="utf-8", newline="\n")
 
 
 # --------------------------------------------------------------- 4. VALIDATE
@@ -591,7 +591,7 @@ def run_validate():
                 + ", ".join(f"{m['doc_id']} ({m.get('layer')}, {m.get('status')})" for m in chi_meta), ""]
     rep += doan_dai(units)
     rep += ["## Lỗi", ""] + ([f"- {e}" for e in errors] or ["Không có lỗi."])
-    (CORPUS / "corpus_stats.md").write_text("\n".join(rep), encoding="utf-8")
+    (CORPUS / "corpus_stats.md").write_text("\n".join(rep), encoding="utf-8", newline="\n")
     print("\n".join(rep))
     return len(errors) == 0
 

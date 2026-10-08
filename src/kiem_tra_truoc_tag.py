@@ -121,7 +121,7 @@ def main(tag="corpus-v1.0"):
           "| Nhóm | Hạng mục | Kết quả | Chi tiết |", "|---|---|---|---|"]
     md += [f"| {'Tự động' if g == 'A' else 'Người làm'} | {t} | {'☑ ĐẠT' if ok else '☐ CHƯA'} | {c} |" for g, t, ok, c in kq]
     md += ["", "Không kiểm được bằng máy: GVHD đã xem `corpus_stats.md` và `review_sheet.csv` (ghi vào CHANGELOG khi có).", ""]
-    OUT.write_text("\n".join(md) + "\n", encoding="utf-8")
+    OUT.write_text("\n".join(md) + "\n", encoding="utf-8", newline="\n")
     (ROOT / "data" / "interim" / "_documents_kiem.json").unlink(missing_ok=True)
     for g, t, ok, c in kq:
         print(f"[{'DAT ' if ok else 'CHUA'}] {t} - {c}")

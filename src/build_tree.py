@@ -163,8 +163,8 @@ def main():
     docs = json.loads(pl.DOCS_META.read_text(encoding="utf-8"))
     tree = build(units, docs, load_phu_luc())
     pl.XEM_CAY.mkdir(parents=True, exist_ok=True)
-    TREE_ALL.write_text(json.dumps(tree, ensure_ascii=False, indent=2), encoding="utf-8")
-    TREE_TXT.write_text(("\n" + "=" * 100 + "\n\n").join(outline(doc) for doc in tree), encoding="utf-8")
+    TREE_ALL.write_text(json.dumps(tree, ensure_ascii=False, indent=2), encoding="utf-8", newline="\n")
+    TREE_TXT.write_text(("\n" + "=" * 100 + "\n\n").join(outline(doc) for doc in tree), encoding="utf-8", newline="\n")
     # kiem tra khop voi ban phang
     keys = ("id", "doc_id", "level", "number", "parent_id", "order", "heading", "lead", "text")
     flat = {r["id"]: r for r in flatten(tree)}

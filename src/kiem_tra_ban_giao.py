@@ -269,7 +269,7 @@ def main():
            f"{sum(h[7] for h in hang)} | {sum(h[8] for h in hang)} | {tong_dv} | {tim_thay[0]}/{tim_thay[1]} | "
            f"{sum(h[11] for h in hang)} | | {'ĐẠT' if not tong_loi else f'{tong_loi} LỖI'} |", ""]
     md += ["## Lỗi", ""] + ([f"- {x}" for x in chi_tiet] or ["Không có lỗi."])
-    OUT.write_text("\n".join(md) + "\n", encoding="utf-8")
+    OUT.write_text("\n".join(md) + "\n", encoding="utf-8", newline="\n")
     for h in hang:
         print(f"{h[0]:<12} Chuong {h[2]:>2}  Muc {h[3]:>2}  Dieu {h[5]:>3}/{h[6]:<3} Khoan {h[7]:>4}  Diem {h[8]:>4}  "
               f"nguyen van {h[10]:>9}  {h[13]}")

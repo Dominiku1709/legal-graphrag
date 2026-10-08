@@ -100,7 +100,7 @@ def main():
                 elif d["doc_id"] not in by[t][b]:
                     errors.append(f"{d['doc_id']}.{a} co {t} nhung {t}.{b} thieu {d['doc_id']}")
     out.parent.mkdir(parents=True, exist_ok=True)
-    out.write_text(json.dumps(docs, ensure_ascii=False, indent=2), encoding="utf-8")
+    out.write_text(json.dumps(docs, ensure_ascii=False, indent=2), encoding="utf-8", newline="\n")
     print(f"Da ghi {len(docs)} van ban -> {out}")
     for w in warns:
         print("[CANH BAO]", w)
