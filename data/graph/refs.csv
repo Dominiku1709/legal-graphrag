@@ -1,888 +1,869 @@
-﻿nguon,dich,loai,cap_dich,cum_goc
-L116_2025.D5.K2,L116_2025.D5.K1.Pn,THAM_CHIEU,diem,điểm n và điểm o khoản 1 Điều này
-L116_2025.D5.K2,L116_2025.D5.K1.Po,THAM_CHIEU,diem,điểm n và điểm o khoản 1 Điều này
-L116_2025.D5.K2,CQ:Chính phủ,UY_QUYEN,co_quan,Chính phủ quy định chi tiết
-L116_2025.D7.K2.Pg,L116_2025.D7.K1,THAM_CHIEU,khoan,khoản 1 Điều này
-L116_2025.D8.K2,CQ:Chính phủ,UY_QUYEN,co_quan,Chính phủ quy định chi tiết
-L116_2025.D9.K5,CQ:Chính phủ,UY_QUYEN,co_quan,Chính phủ quy định chi tiết
-L116_2025.D10.K3,L116_2025.D10.K1,THAM_CHIEU,khoan,khoản 1 Điều này
-L116_2025.D10.K3,L116_2025.D10.K2,THAM_CHIEU,khoan,khoản 2 Điều này
-L116_2025.D10.K4,L116_2025.D10.K1,THAM_CHIEU,khoan,khoản 1 Điều này
-L116_2025.D10.K4,L116_2025.D10.K2.Pa,THAM_CHIEU,diem,"điểm a, d, đ, e, g và h khoản 2 Điều này"
-L116_2025.D10.K4,L116_2025.D10.K2.Pd,THAM_CHIEU,diem,"điểm a, d, đ, e, g và h khoản 2 Điều này"
-L116_2025.D10.K4,L116_2025.D10.K2.Pdd,THAM_CHIEU,diem,"điểm a, d, đ, e, g và h khoản 2 Điều này"
-L116_2025.D10.K4,L116_2025.D10.K2.Pe,THAM_CHIEU,diem,"điểm a, d, đ, e, g và h khoản 2 Điều này"
-L116_2025.D10.K4,L116_2025.D10.K2.Pg,THAM_CHIEU,diem,"điểm a, d, đ, e, g và h khoản 2 Điều này"
-L116_2025.D10.K4,L116_2025.D10.K2.Ph,THAM_CHIEU,diem,"điểm a, d, đ, e, g và h khoản 2 Điều này"
-L116_2025.D10.K4,L116_2025.D10.K2.Pb,THAM_CHIEU,diem,điểm b và điểm c khoản 2 Điều này
-L116_2025.D10.K4,L116_2025.D10.K2.Pc,THAM_CHIEU,diem,điểm b và điểm c khoản 2 Điều này
-L116_2025.D10.K5,L116_2025.D10.K1,THAM_CHIEU,khoan,khoản 1 và khoản 2 Điều này
-L116_2025.D10.K5,L116_2025.D10.K2,THAM_CHIEU,khoan,khoản 1 và khoản 2 Điều này
-L116_2025.D10.K6,L116_2025.D10.K1,THAM_CHIEU,khoan,khoản 1 và khoản 2 Điều này
-L116_2025.D10.K6,L116_2025.D10.K2,THAM_CHIEU,khoan,khoản 1 và khoản 2 Điều này
-L116_2025.D10.K6,CQ:Chính phủ,UY_QUYEN,co_quan,Chính phủ quy định chi tiết
-L116_2025.D11.K1.Pa,L116_2025.D10.K5,THAM_CHIEU,khoan,khoản 5 Điều 10 của Luật này
-L116_2025.D12.K1.Pa,L116_2025.D2.K12,THAM_CHIEU,khoan,"các khoản 12, 13, 14 và 15 Điều 2 của Luật này"
-L116_2025.D12.K1.Pa,L116_2025.D2.K13,THAM_CHIEU,khoan,"các khoản 12, 13, 14 và 15 Điều 2 của Luật này"
-L116_2025.D12.K1.Pa,L116_2025.D2.K14,THAM_CHIEU,khoan,"các khoản 12, 13, 14 và 15 Điều 2 của Luật này"
-L116_2025.D12.K1.Pa,L116_2025.D2.K15,THAM_CHIEU,khoan,"các khoản 12, 13, 14 và 15 Điều 2 của Luật này"
-L116_2025.D12.K4,L116_2025.D12.K1,THAM_CHIEU,khoan,khoản 1 Điều này
-L116_2025.D12.K5,CQ:Chính phủ,UY_QUYEN,co_quan,Chính phủ quy định
-L116_2025.D13.K4.Pa,L116_2025.D13.K1,THAM_CHIEU,khoan,"các khoản 1, 2 và 3 Điều này"
-L116_2025.D13.K4.Pa,L116_2025.D13.K2,THAM_CHIEU,khoan,"các khoản 1, 2 và 3 Điều này"
-L116_2025.D13.K4.Pa,L116_2025.D13.K3,THAM_CHIEU,khoan,"các khoản 1, 2 và 3 Điều này"
-L116_2025.D13.K4.Pb,L116_2025.D15.K1,THAM_CHIEU,khoan,khoản 1 Điều 15 của Luật này
-L116_2025.D14.K1,L116_2025.D13.K1,THAM_CHIEU,khoan,"các khoản 1, 2 và 3 Điều 13 của Luật này"
-L116_2025.D14.K1,L116_2025.D13.K2,THAM_CHIEU,khoan,"các khoản 1, 2 và 3 Điều 13 của Luật này"
-L116_2025.D14.K1,L116_2025.D13.K3,THAM_CHIEU,khoan,"các khoản 1, 2 và 3 Điều 13 của Luật này"
-L116_2025.D14.K2,L116_2025.D5.K1,THAM_CHIEU,khoan,khoản 1 Điều 5 của Luật này
-L116_2025.D14.K2,L116_2025.D13.K1,THAM_CHIEU,khoan,"các khoản 1, 2 và 3 Điều 13 của Luật này"
-L116_2025.D14.K2,L116_2025.D13.K2,THAM_CHIEU,khoan,"các khoản 1, 2 và 3 Điều 13 của Luật này"
-L116_2025.D14.K2,L116_2025.D13.K3,THAM_CHIEU,khoan,"các khoản 1, 2 và 3 Điều 13 của Luật này"
-L116_2025.D14.K3,L116_2025.D13.K1,THAM_CHIEU,khoan,"các khoản 1, 2 và 3 Điều 13 của Luật này"
-L116_2025.D14.K3,L116_2025.D13.K2,THAM_CHIEU,khoan,"các khoản 1, 2 và 3 Điều 13 của Luật này"
-L116_2025.D14.K3,L116_2025.D13.K3,THAM_CHIEU,khoan,"các khoản 1, 2 và 3 Điều 13 của Luật này"
-L116_2025.D14.K4,L116_2025.D13.K1,THAM_CHIEU,khoan,"các khoản 1, 2 và 3 Điều 13 của Luật này"
-L116_2025.D14.K4,L116_2025.D13.K2,THAM_CHIEU,khoan,"các khoản 1, 2 và 3 Điều 13 của Luật này"
-L116_2025.D14.K4,L116_2025.D13.K3,THAM_CHIEU,khoan,"các khoản 1, 2 và 3 Điều 13 của Luật này"
-L116_2025.D14.K5,CQ:Chính phủ,UY_QUYEN,co_quan,Chính phủ quy định chi tiết
-L116_2025.D15.K4,L116_2025.D15.K5,THAM_CHIEU,khoan,khoản 5 và khoản 6 Điều này
-L116_2025.D15.K4,L116_2025.D15.K6,THAM_CHIEU,khoan,khoản 5 và khoản 6 Điều này
-L116_2025.D15.K4.Pg,L116_2025.D30.K1,THAM_CHIEU,khoan,khoản 1 Điều 30 của Luật này
-L116_2025.D15.K5,L116_2025.D15.K4,THAM_CHIEU,khoan,khoản 4 Điều này
-L116_2025.D15.K6,L116_2025.D15.K4,THAM_CHIEU,khoan,khoản 4 Điều này
-L116_2025.D18.K2,L116_2025.D18.K1.Pa,THAM_CHIEU,diem,"điểm a, b, c, d và e khoản 1 Điều này"
-L116_2025.D18.K2,L116_2025.D18.K1.Pb,THAM_CHIEU,diem,"điểm a, b, c, d và e khoản 1 Điều này"
-L116_2025.D18.K2,L116_2025.D18.K1.Pc,THAM_CHIEU,diem,"điểm a, b, c, d và e khoản 1 Điều này"
-L116_2025.D18.K2,L116_2025.D18.K1.Pd,THAM_CHIEU,diem,"điểm a, b, c, d và e khoản 1 Điều này"
-L116_2025.D18.K2,L116_2025.D18.K1.Pe,THAM_CHIEU,diem,"điểm a, b, c, d và e khoản 1 Điều này"
-L116_2025.D18.K4.Pa,L116_2025.D18.K1,THAM_CHIEU,khoan,khoản 1 Điều này
-L116_2025.D18.K4.Pa,L116_2025.D18.K4.Pb,THAM_CHIEU,diem,điểm b và điểm c khoản này
-L116_2025.D18.K4.Pa,L116_2025.D18.K4.Pc,THAM_CHIEU,diem,điểm b và điểm c khoản này
-L116_2025.D18.K4.Pb,L116_2025.D18.K1,THAM_CHIEU,khoan,khoản 1 Điều này
-L116_2025.D18.K4.Pc,L116_2025.D18.K1,THAM_CHIEU,khoan,khoản 1 Điều này
-L116_2025.D19.K4,L116_2025.D19.K5,THAM_CHIEU,khoan,khoản 5 và khoản 6 Điều này
-L116_2025.D19.K4,L116_2025.D19.K6,THAM_CHIEU,khoan,khoản 5 và khoản 6 Điều này
-L116_2025.D20.K4.Pa,L116_2025.D20.K3.Pa,THAM_CHIEU,diem,điểm a và điểm b khoản 3 Điều này
-L116_2025.D20.K4.Pa,L116_2025.D20.K3.Pb,THAM_CHIEU,diem,điểm a và điểm b khoản 3 Điều này
-L116_2025.D20.K4.Pc,L116_2025.D20.K3,THAM_CHIEU,khoan,khoản 3 Điều này
-L116_2025.D22.K4,CQ:Chính phủ,UY_QUYEN,co_quan,Chính phủ quy định chi tiết
-L116_2025.D23.K1.Pd,CQ:Chính phủ,UY_QUYEN,co_quan,theo quy định của Chính phủ
-L116_2025.D25.K1,L116_2025.D13.K1,THAM_CHIEU,khoan,"các khoản 1, 2, 3 Điều 13"
-L116_2025.D25.K1,L116_2025.D13.K2,THAM_CHIEU,khoan,"các khoản 1, 2, 3 Điều 13"
-L116_2025.D25.K1,L116_2025.D13.K3,THAM_CHIEU,khoan,"các khoản 1, 2, 3 Điều 13"
-L116_2025.D25.K1,L116_2025.D15.K1,THAM_CHIEU,khoan,khoản 1 Điều 15 của Luật này
-L116_2025.D25.K2.Pc,L116_2025.D13.K1,THAM_CHIEU,khoan,"các khoản 1, 2 và 3 Điều 13"
-L116_2025.D25.K2.Pc,L116_2025.D13.K2,THAM_CHIEU,khoan,"các khoản 1, 2 và 3 Điều 13"
-L116_2025.D25.K2.Pc,L116_2025.D13.K3,THAM_CHIEU,khoan,"các khoản 1, 2 và 3 Điều 13"
-L116_2025.D25.K2.Pc,L116_2025.D14.K1,THAM_CHIEU,khoan,khoản 1 và khoản 2 Điều 14 của Luật này
-L116_2025.D25.K2.Pc,L116_2025.D14.K2,THAM_CHIEU,khoan,khoản 1 và khoản 2 Điều 14 của Luật này
-L116_2025.D25.K3,CQ:Chính phủ,UY_QUYEN,co_quan,theo quy định của Chính phủ
-L116_2025.D25.K4,L116_2025.D25.K2,THAM_CHIEU,khoan,khoản 2 và khoản 3 Điều này
-L116_2025.D25.K4,L116_2025.D25.K3,THAM_CHIEU,khoan,khoản 2 và khoản 3 Điều này
-L116_2025.D25.K4,CQ:Chính phủ,UY_QUYEN,co_quan,Chính phủ quy định chi tiết
-L116_2025.D26.K3,L116_2025.D26.K2,THAM_CHIEU,khoan,khoản 2 Điều này
-L116_2025.D26.K3,CQ:Chính phủ,UY_QUYEN,co_quan,Chính phủ quy định chi tiết
-L116_2025.D27.K4.Pc,L116_2025.D27.K6,THAM_CHIEU,khoan,khoản 6 Điều này
-L116_2025.D27.K5,CQ:Bộ trưởng Bộ Công an,UY_QUYEN,co_quan,Bộ trưởng Bộ Công an ban hành
-L116_2025.D28.K3,CQ:Chính phủ,UY_QUYEN,co_quan,Chính phủ quy định chi tiết
-L116_2025.D29.K3,CQ:Chính phủ,UY_QUYEN,co_quan,Chính phủ quy định
-L116_2025.D30.K2,L116_2025.D30.K1,THAM_CHIEU,khoan,khoản 1 Điều này
-L116_2025.D30.K2,CQ:Chính phủ,UY_QUYEN,co_quan,Chính phủ quy định chi tiết
-L116_2025.D31.K2,CQ:Chính phủ,UY_QUYEN,co_quan,Chính phủ quy định
-L116_2025.D34.K1,L116_2025.D30.K1.Pa,THAM_CHIEU,diem,điểm a và điểm b khoản 1 Điều 30 của Luật này
-L116_2025.D34.K1,L116_2025.D30.K1.Pb,THAM_CHIEU,diem,điểm a và điểm b khoản 1 Điều 30 của Luật này
-L116_2025.D34.K3,L116_2025.D34.K4,THAM_CHIEU,khoan,khoản 4 Điều này
-L116_2025.D34.K5,CQ:Chính phủ,UY_QUYEN,co_quan,Chính phủ quy định
-L116_2025.D37.K3.Pc,L116_2025.D37.K3.Pb,THAM_CHIEU,diem,điểm b khoản này
-L116_2025.D38.K2,L116_2025.D38.K1,THAM_CHIEU,khoan,khoản 1 Điều này
-L116_2025.D39.K2,L116_2025.D39.K3,THAM_CHIEU,khoan,khoản 3 và khoản 4 Điều này
-L116_2025.D39.K2,L116_2025.D39.K4,THAM_CHIEU,khoan,khoản 3 và khoản 4 Điều này
-L116_2025.D39.K2.Pc,L116_2025.D13.K1,THAM_CHIEU,khoan,khoản 1 Điều 13 của Luật này
-L116_2025.D40.K2,L116_2025.D40.K1,THAM_CHIEU,khoan,khoản 1 Điều này
-L116_2025.D41.K7,L116_2025.D25.K2,THAM_CHIEU,khoan,khoản 2 và khoản 3 Điều 25 của Luật này
-L116_2025.D41.K7,L116_2025.D25.K3,THAM_CHIEU,khoan,khoản 2 và khoản 3 Điều 25 của Luật này
-L116_2025.D43.K2.Pa,L116_2025.D15.K1,THAM_CHIEU,khoan,khoản 1 Điều 15
-L116_2025.D43.K2.Pa,L116_2025.D19,THAM_CHIEU,dieu,Điều 19
-L116_2025.D43.K2.Pa,L116_2025.D19.K1,THAM_CHIEU,khoan,khoản 1 và khoản 3 Điều 19
-L116_2025.D43.K2.Pa,L116_2025.D19.K3,THAM_CHIEU,khoan,khoản 1 và khoản 3 Điều 19
-L116_2025.D43.K2.Pb,L116_2025.D19.K3,THAM_CHIEU,khoan,khoản 3 Điều 19
-L116_2025.D43.K4.Pb,L116_2025.D10,THAM_CHIEU,dieu,Điều 10
-L116_2025.D43.K5.Pa,L116_2025.D25.K4,THAM_CHIEU,khoan,khoản 4 Điều 25
-L116_2025.D43.K5.Pb,L116_2025.D33.K2,THAM_CHIEU,khoan,khoản 2 Điều 33
-L116_2025.D43.K5.Pc,L116_2025.D25.K4,THAM_CHIEU,khoan,khoản 4 Điều 25
-L116_2025.D43.K5.Pd,L116_2025.D39.K4,THAM_CHIEU,khoan,khoản 4 Điều 39
-L116_2025.D43.K5.Pdd,L116_2025.D43.K4,THAM_CHIEU,khoan,khoản 4 Điều 43
-L116_2025.D43.K7.Pb,L116_2025.D5,THAM_CHIEU,dieu,Điều 5
-L116_2025.D43.K7.Pb,L116_2025.D5.K1,THAM_CHIEU,khoan,khoản 1 Điều 5
-L116_2025.D43.K7.Pc,L116_2025.D21.K2,THAM_CHIEU,khoan,khoản 2 Điều 21
-L116_2025.D43.K7.Pc,L116_2025.D29.K2.Pb,THAM_CHIEU,diem,điểm b khoản 2 Điều 29
-L116_2025.D43.K8.Pa,L116_2025.D5,THAM_CHIEU,dieu,Điều 5
-L116_2025.D43.K8.Pb,L116_2025.D5.K1,THAM_CHIEU,khoan,khoản 1 Điều 5
-L116_2025.D43.K8.Pc,L116_2025.D20.K1.Pc,THAM_CHIEU,diem,điểm c khoản 1 Điều 20
-L116_2025.D43.K8.Pc,L116_2025.D21.K2,THAM_CHIEU,khoan,khoản 2 Điều 21
-L91_2025.D2.K2,CQ:Chính phủ,UY_QUYEN,co_quan,Chính phủ ban hành
-L91_2025.D2.K3,CQ:Chính phủ,UY_QUYEN,co_quan,Chính phủ ban hành
-L91_2025.D4.K5,L91_2025.D4.K1,THAM_CHIEU,khoan,khoản 1 Điều này
-L91_2025.D4.K5,CQ:Chính phủ,UY_QUYEN,co_quan,Chính phủ quy định chi tiết
-L91_2025.D6.K3,CQ:Chính phủ,UY_QUYEN,co_quan,Chính phủ quy định
-L91_2025.D8.K2,L91_2025.D8.K3,THAM_CHIEU,khoan,"các khoản 3, 4, 5, 6 và 7 Điều này"
-L91_2025.D8.K2,L91_2025.D8.K4,THAM_CHIEU,khoan,"các khoản 3, 4, 5, 6 và 7 Điều này"
-L91_2025.D8.K2,L91_2025.D8.K5,THAM_CHIEU,khoan,"các khoản 3, 4, 5, 6 và 7 Điều này"
-L91_2025.D8.K2,L91_2025.D8.K6,THAM_CHIEU,khoan,"các khoản 3, 4, 5, 6 và 7 Điều này"
-L91_2025.D8.K2,L91_2025.D8.K7,THAM_CHIEU,khoan,"các khoản 3, 4, 5, 6 và 7 Điều này"
-L91_2025.D8.K3,L91_2025.D8.K5,THAM_CHIEU,khoan,khoản 5 Điều này
-L91_2025.D8.K4,L91_2025.D8.K5,THAM_CHIEU,khoan,khoản 5 Điều này
-L91_2025.D8.K6,L91_2025.D8.K3,THAM_CHIEU,khoan,"các khoản 3, 4 và 5 Điều này"
-L91_2025.D8.K6,L91_2025.D8.K4,THAM_CHIEU,khoan,"các khoản 3, 4 và 5 Điều này"
-L91_2025.D8.K6,L91_2025.D8.K5,THAM_CHIEU,khoan,"các khoản 3, 4 và 5 Điều này"
-L91_2025.D8.K7,CQ:Chính phủ,UY_QUYEN,co_quan,Chính phủ quy định
-L91_2025.D9.K5,L91_2025.D9.K3,THAM_CHIEU,khoan,khoản 3 Điều này
-L91_2025.D9.K5,CQ:Chính phủ,UY_QUYEN,co_quan,Chính phủ quy định chi tiết
-L91_2025.D10.K1,L91_2025.D19,THAM_CHIEU,dieu,Điều 19 của Luật này
-L91_2025.D11.K3,L91_2025.D11.K2,THAM_CHIEU,khoan,khoản 2 Điều này
-L91_2025.D14.K1.Pa,L91_2025.D4.K3,THAM_CHIEU,khoan,khoản 3 Điều 4 của Luật này
-L91_2025.D14.K2,L91_2025.D19,THAM_CHIEU,dieu,Điều 19 của Luật này
-L91_2025.D14.K2,L91_2025.D4.K3,THAM_CHIEU,khoan,khoản 3 Điều 4 của Luật này
-L91_2025.D14.K3,L91_2025.D14.K1,THAM_CHIEU,khoan,khoản 1 Điều này
-L91_2025.D16.K2.Pc,L91_2025.D19.K1.Pb,THAM_CHIEU,diem,điểm b khoản 1 Điều 19 của Luật này
-L91_2025.D17.K1.Pe,L91_2025.D19.K1,THAM_CHIEU,khoan,khoản 1 Điều 19 của Luật này
-L91_2025.D17.K2,L91_2025.D17.K1,THAM_CHIEU,khoan,khoản 1 Điều này
-L91_2025.D17.K3,CQ:Chính phủ,UY_QUYEN,co_quan,Chính phủ quy định chi tiết
-L91_2025.D20.K2,L91_2025.D20.K1,THAM_CHIEU,khoan,khoản 1 Điều này
-L91_2025.D20.K2,L91_2025.D20.K6,THAM_CHIEU,khoan,khoản 6 Điều này
-L91_2025.D20.K3,L91_2025.D22,THAM_CHIEU,dieu,Điều 22 của Luật này
-L91_2025.D20.K6.Pd,CQ:Chính phủ,UY_QUYEN,co_quan,theo quy định của Chính phủ
-L91_2025.D20.K7,L91_2025.D20.K1,THAM_CHIEU,khoan,"các khoản 1, 5 và 6 Điều này"
-L91_2025.D20.K7,L91_2025.D20.K5,THAM_CHIEU,khoan,"các khoản 1, 5 và 6 Điều này"
-L91_2025.D20.K7,L91_2025.D20.K6,THAM_CHIEU,khoan,"các khoản 1, 5 và 6 Điều này"
-L91_2025.D20.K7,CQ:Chính phủ,UY_QUYEN,co_quan,Chính phủ quy định chi tiết
-L91_2025.D21.K1,L91_2025.D21.K6,THAM_CHIEU,khoan,khoản 6 Điều này
-L91_2025.D21.K2,L91_2025.D22,THAM_CHIEU,dieu,Điều 22 của Luật này
-L91_2025.D21.K3,L91_2025.D21.K6,THAM_CHIEU,khoan,khoản 6 Điều này
-L91_2025.D21.K7,CQ:Chính phủ,UY_QUYEN,co_quan,Chính phủ quy định
-L91_2025.D22.K1,L91_2025.D22.K2,THAM_CHIEU,khoan,khoản 2 Điều này
-L91_2025.D22.K4,CQ:Chính phủ,UY_QUYEN,co_quan,Chính phủ quy định chi tiết
-L91_2025.D23.K5,CQ:Chính phủ,UY_QUYEN,co_quan,Chính phủ quy định
-L91_2025.D24.K2,L91_2025.D19.K1,THAM_CHIEU,khoan,khoản 1 Điều 19 của Luật này
-L91_2025.D24.K3.Pa,L91_2025.D24.K2,THAM_CHIEU,khoan,khoản 2 Điều này
-L91_2025.D26.K1.Pa,L91_2025.D19.K1,THAM_CHIEU,khoan,khoản 1 Điều 19 của Luật này
-L91_2025.D26.K2,L91_2025.D19.K1,THAM_CHIEU,khoan,khoản 1 Điều 19 của Luật này
-L91_2025.D27.K3,CQ:Chính phủ,UY_QUYEN,co_quan,Chính phủ quy định chi tiết
-L91_2025.D28.K1,L91_2025.D4,THAM_CHIEU,dieu,Điều 4 của Luật này
-L91_2025.D28.K7,L91_2025.D28.K1,THAM_CHIEU,khoan,"các khoản 1, 2, 3, 4 Điều này"
-L91_2025.D28.K7,L91_2025.D28.K2,THAM_CHIEU,khoan,"các khoản 1, 2, 3, 4 Điều này"
-L91_2025.D28.K7,L91_2025.D28.K3,THAM_CHIEU,khoan,"các khoản 1, 2, 3, 4 Điều này"
-L91_2025.D28.K7,L91_2025.D28.K4,THAM_CHIEU,khoan,"các khoản 1, 2, 3, 4 Điều này"
-L91_2025.D30.K6,CQ:Chính phủ,UY_QUYEN,co_quan,Chính phủ quy định chi tiết
-L91_2025.D31.K4.Pb,CQ:Chính phủ,UY_QUYEN,co_quan,theo quy định của Chính phủ
-L91_2025.D32.K2,L91_2025.D32.K1,THAM_CHIEU,khoan,khoản 1 Điều này
-L91_2025.D32.K5,L91_2025.D32.K1,THAM_CHIEU,khoan,khoản 1 Điều này
-L91_2025.D33.K3,CQ:Chính phủ,UY_QUYEN,co_quan,Chính phủ quy định
-L91_2025.D35,CQ:Chính phủ,UY_QUYEN,co_quan,theo quy định của Chính phủ
-L91_2025.D37.K1.Pd,L91_2025.D23,THAM_CHIEU,dieu,Điều 23 của Luật này
-L91_2025.D37.K1.Pe,L91_2025.D4,THAM_CHIEU,dieu,Điều 4 của Luật này
-L91_2025.D37.K3,L91_2025.D37.K1,THAM_CHIEU,khoan,khoản 1 và khoản 2 Điều này
-L91_2025.D37.K3,L91_2025.D37.K2,THAM_CHIEU,khoan,khoản 1 và khoản 2 Điều này
-L91_2025.D38.K2,L91_2025.D21,THAM_CHIEU,dieu,Điều 21
-L91_2025.D38.K2,L91_2025.D22,THAM_CHIEU,dieu,Điều 22
-L91_2025.D38.K2,L91_2025.D33.K2,THAM_CHIEU,khoan,khoản 2 Điều 33 của Luật này
-L91_2025.D38.K3,L91_2025.D21,THAM_CHIEU,dieu,Điều 21
-L91_2025.D38.K3,L91_2025.D22,THAM_CHIEU,dieu,Điều 22
-L91_2025.D38.K3,L91_2025.D33.K2,THAM_CHIEU,khoan,khoản 2 Điều 33 của Luật này
-L91_2025.D38.K4,L91_2025.D38.K2,THAM_CHIEU,khoan,khoản 2 và khoản 3 Điều này
-L91_2025.D38.K4,L91_2025.D38.K3,THAM_CHIEU,khoan,khoản 2 và khoản 3 Điều này
-L91_2025.D38.K4,CQ:Chính phủ,UY_QUYEN,co_quan,Chính phủ quy định chi tiết
-ND327_2026.D1,L116_2025.D14,QUY_DINH_CHI_TIET,dieu,Điều 14 Luật An ninh mạng
-ND327_2026.D5.K2,ND327_2026.D7,THAM_CHIEU,dieu,Điều 7 của Nghị định này
-ND327_2026.D6.K1,L116_2025.D13,THAM_CHIEU,dieu,Điều 13 Luật An ninh mạng
-ND327_2026.D6.K4,ND327_2026.D7,THAM_CHIEU,dieu,Điều 7 của Nghị định này
-ND327_2026.D7,L116_2025.D5.K1,THAM_CHIEU,khoan,khoản 1 Điều 5 Luật An ninh mạng
-ND327_2026.D9.K1,ND327_2026.D5,THAM_CHIEU,dieu,Điều 5
-ND327_2026.D9.K1,ND327_2026.D6,THAM_CHIEU,dieu,Điều 6
-ND327_2026.D9.K1,ND327_2026.D7,THAM_CHIEU,dieu,Điều 7 của Nghị định này
-ND329_2026.D7.K1,L116_2025.D30.K1.Pc,THAM_CHIEU,diem,điểm c khoản 1 Điều 30 Luật An ninh mạng
-ND329_2026.D7.K6,L116_2025.D39,THAM_CHIEU,dieu,Điều 39 Luật An ninh mạng và quy định của pháp luật có liên quan
-ND329_2026.D8.K2,ND329_2026.D8.K1,THAM_CHIEU,khoan,khoản 1 Điều này
-ND329_2026.D11.K2,ND329_2026.D11.K1,THAM_CHIEU,khoan,khoản 1 Điều này
-ND329_2026.D11.K3.Pc,ND329_2026.D11.K8,THAM_CHIEU,khoan,khoản 8 Điều này
-ND329_2026.D11.K4.Pa,ND329_2026.D11.K3.Pa,THAM_CHIEU,diem,điểm a khoản 3 Điều này
-ND329_2026.D11.K4.Pa,ND329_2026.D11.K4.Pb,THAM_CHIEU,diem,điểm b khoản 4 Điều này
-ND329_2026.D11.K4.Pa,CQ:Bộ trưởng Bộ Công an quyết định hoặc ủy quyền việc,UY_QUYEN,co_quan,Bộ trưởng Bộ Công an quyết định hoặc ủy quyền việc ban hành
-ND329_2026.D11.K4.Pb,ND329_2026.D11.K3.Pa,THAM_CHIEU,diem,điểm a khoản 3 Điều này
-ND329_2026.D11.K4.Pb,CQ:Bộ trưởng Bộ Quốc phòng quyết định hoặc ủy quyền việc,UY_QUYEN,co_quan,Bộ trưởng Bộ Quốc phòng quyết định hoặc ủy quyền việc ban hành
-ND329_2026.D11.K4.Pc,ND329_2026.D11.K3.Pc,THAM_CHIEU,diem,điểm c khoản 3 Điều này
-ND329_2026.D11.K6,ND329_2026.D11.K3.Pc,THAM_CHIEU,diem,điểm c khoản 3 Điều này
-ND329_2026.D12.K3,ND329_2026.D11.K8,THAM_CHIEU,khoan,khoản 8 Điều 11 Nghị định này
-ND329_2026.D14.K1.Pd,ND329_2026.D5.K2,THAM_CHIEU,khoan,khoản 2 Điều 5 Nghị định này
-ND329_2026.D14.K2,ND329_2026.D14.K1,THAM_CHIEU,khoan,khoản 1 Điều này
-ND329_2026.D14.K3,ND329_2026.D15,THAM_CHIEU,dieu,Điều 15 của Nghị định này
-ND329_2026.D15.K3,ND329_2026.D16,THAM_CHIEU,dieu,Điều 16 của Nghị định này
-ND329_2026.D16.K2.Pa,ND329_2026.D16.K2.Pb,THAM_CHIEU,diem,điểm b và điểm c khoản này
-ND329_2026.D16.K2.Pa,ND329_2026.D16.K2.Pc,THAM_CHIEU,diem,điểm b và điểm c khoản này
-ND329_2026.D16.K7,ND329_2026.D16.K2,THAM_CHIEU,khoan,khoản 2 Điều này
-ND330_2026.D2.K2,ND330_2026.D2.K1,THAM_CHIEU,khoan,khoản 1 Điều này
-ND330_2026.D3.K3,ND330_2026.D3.K2,THAM_CHIEU,khoan,khoản 2 Điều này
-ND330_2026.D3.K3,CQ:Chính phủ,UY_QUYEN,co_quan,Chính phủ quy định chi tiết
-ND330_2026.D4.K3,ND330_2026.D4.K2,THAM_CHIEU,khoan,khoản 2 Điều này
-ND330_2026.D7.K4.Pa,ND330_2026.D7.K4.Pc,THAM_CHIEU,diem,điểm c khoản này
-ND330_2026.D7.K4.Pb,ND330_2026.D7.K4.Pc,THAM_CHIEU,diem,điểm c khoản này
-ND330_2026.D7.K4.Pd,ND330_2026.D7.K4.Pa,THAM_CHIEU,diem,"điểm a, b và c khoản này"
-ND330_2026.D7.K4.Pd,ND330_2026.D7.K4.Pb,THAM_CHIEU,diem,"điểm a, b và c khoản này"
-ND330_2026.D7.K4.Pd,ND330_2026.D7.K4.Pc,THAM_CHIEU,diem,"điểm a, b và c khoản này"
-ND330_2026.D8.K1.Pc,ND330_2026.D8.K1.Pa,THAM_CHIEU,diem,điểm a khoản 1 Điều này
-ND330_2026.D8.K4,CQ:Chính phủ,UY_QUYEN,co_quan,Chính phủ quy định chi tiết
-ND330_2026.D9.K3.Pa,ND330_2026.D9.K1,THAM_CHIEU,khoan,"khoản 1, 2 Điều này"
-ND330_2026.D9.K3.Pa,ND330_2026.D9.K2,THAM_CHIEU,khoan,"khoản 1, 2 Điều này"
-ND330_2026.D9.K3.Pb,ND330_2026.D9.K1,THAM_CHIEU,khoan,"khoản 1, 2 Điều này"
-ND330_2026.D9.K3.Pb,ND330_2026.D9.K2,THAM_CHIEU,khoan,"khoản 1, 2 Điều này"
-ND330_2026.D10.K3,ND330_2026.D10.K1,THAM_CHIEU,khoan,"khoản 1, 2 Điều này"
-ND330_2026.D10.K3,ND330_2026.D10.K2,THAM_CHIEU,khoan,"khoản 1, 2 Điều này"
-ND330_2026.D10.K4,ND330_2026.D10.K3,THAM_CHIEU,khoan,khoản 3 Điều này
-ND330_2026.D10.K5.Pa,ND330_2026.D10.K1,THAM_CHIEU,khoan,"khoản 1, 2, 3 Điều này"
-ND330_2026.D10.K5.Pa,ND330_2026.D10.K2,THAM_CHIEU,khoan,"khoản 1, 2, 3 Điều này"
-ND330_2026.D10.K5.Pa,ND330_2026.D10.K3,THAM_CHIEU,khoan,"khoản 1, 2, 3 Điều này"
-ND330_2026.D10.K5.Pb,ND330_2026.D10.K3,THAM_CHIEU,khoan,khoản 3 Điều này
-ND330_2026.D10.K5.Pc,ND330_2026.D10.K1,THAM_CHIEU,khoan,"khoản 1, 2, 3 Điều này"
-ND330_2026.D10.K5.Pc,ND330_2026.D10.K2,THAM_CHIEU,khoan,"khoản 1, 2, 3 Điều này"
-ND330_2026.D10.K5.Pc,ND330_2026.D10.K3,THAM_CHIEU,khoan,"khoản 1, 2, 3 Điều này"
-ND330_2026.D10.K5.Pd,ND330_2026.D10.K1,THAM_CHIEU,khoan,"khoản 1, 2, 3 Điều này"
-ND330_2026.D10.K5.Pd,ND330_2026.D10.K2,THAM_CHIEU,khoan,"khoản 1, 2, 3 Điều này"
-ND330_2026.D10.K5.Pd,ND330_2026.D10.K3,THAM_CHIEU,khoan,"khoản 1, 2, 3 Điều này"
-ND330_2026.D11.K3,ND330_2026.D11.K1,THAM_CHIEU,khoan,"khoản 1, 2 Điều này"
-ND330_2026.D11.K3,ND330_2026.D11.K2,THAM_CHIEU,khoan,"khoản 1, 2 Điều này"
-ND330_2026.D11.K4,ND330_2026.D11.K1.Pd,THAM_CHIEU,diem,"điểm d, đ khoản 1 và khoản 2 Điều này"
-ND330_2026.D11.K4,ND330_2026.D11.K2.Pd,THAM_CHIEU,diem,"điểm d, đ khoản 1 và khoản 2 Điều này"
-ND330_2026.D11.K4,ND330_2026.D11.K2.Pdd,THAM_CHIEU,diem,"điểm d, đ khoản 1 và khoản 2 Điều này"
-ND330_2026.D11.K5.Pa,ND330_2026.D11.K1,THAM_CHIEU,khoan,"khoản 1, 2, 3 Điều này"
-ND330_2026.D11.K5.Pa,ND330_2026.D11.K2,THAM_CHIEU,khoan,"khoản 1, 2, 3 Điều này"
-ND330_2026.D11.K5.Pa,ND330_2026.D11.K3,THAM_CHIEU,khoan,"khoản 1, 2, 3 Điều này"
-ND330_2026.D11.K5.Pb,ND330_2026.D11.K3,THAM_CHIEU,khoan,khoản 3 Điều này
-ND330_2026.D11.K6.Pa,ND330_2026.D11.K1,THAM_CHIEU,khoan,"khoản 1, 2, 3 Điều này"
-ND330_2026.D11.K6.Pa,ND330_2026.D11.K2,THAM_CHIEU,khoan,"khoản 1, 2, 3 Điều này"
-ND330_2026.D11.K6.Pa,ND330_2026.D11.K3,THAM_CHIEU,khoan,"khoản 1, 2, 3 Điều này"
-ND330_2026.D11.K6.Pb,ND330_2026.D11.K3,THAM_CHIEU,khoan,khoản 3 Điều này
-ND330_2026.D11.K6.Pc,ND330_2026.D11.K1,THAM_CHIEU,khoan,"khoản 1, 2, 3 Điều này"
-ND330_2026.D11.K6.Pc,ND330_2026.D11.K2,THAM_CHIEU,khoan,"khoản 1, 2, 3 Điều này"
-ND330_2026.D11.K6.Pc,ND330_2026.D11.K3,THAM_CHIEU,khoan,"khoản 1, 2, 3 Điều này"
-ND330_2026.D11.K6.Pd,ND330_2026.D11.K1,THAM_CHIEU,khoan,"khoản 1, 2 và 3 Điều này"
-ND330_2026.D11.K6.Pd,ND330_2026.D11.K2,THAM_CHIEU,khoan,"khoản 1, 2 và 3 Điều này"
-ND330_2026.D11.K6.Pd,ND330_2026.D11.K3,THAM_CHIEU,khoan,"khoản 1, 2 và 3 Điều này"
-ND330_2026.D12.K4,ND330_2026.D12.K2,THAM_CHIEU,khoan,"khoản 2, 3 Điều này"
-ND330_2026.D12.K4,ND330_2026.D12.K3,THAM_CHIEU,khoan,"khoản 2, 3 Điều này"
-ND330_2026.D12.K5.Pa,ND330_2026.D12.K1,THAM_CHIEU,khoan,"khoản 1, 2, 3 Điều này"
-ND330_2026.D12.K5.Pa,ND330_2026.D12.K2,THAM_CHIEU,khoan,"khoản 1, 2, 3 Điều này"
-ND330_2026.D12.K5.Pa,ND330_2026.D12.K3,THAM_CHIEU,khoan,"khoản 1, 2, 3 Điều này"
-ND330_2026.D12.K5.Pb,ND330_2026.D12.K2.Pb,THAM_CHIEU,diem,điểm b khoản 2 Điều này
-ND330_2026.D13.K2.Pa,ND330_2026.D13.K1.Pa,THAM_CHIEU,diem,"điểm a, c khoản 1 Điều này"
-ND330_2026.D13.K2.Pa,ND330_2026.D13.K1.Pc,THAM_CHIEU,diem,"điểm a, c khoản 1 Điều này"
-ND330_2026.D13.K2.Pb,ND330_2026.D13.K1.Pb,THAM_CHIEU,diem,"điểm b, c khoản 1 Điều này"
-ND330_2026.D13.K2.Pb,ND330_2026.D13.K1.Pc,THAM_CHIEU,diem,"điểm b, c khoản 1 Điều này"
-ND330_2026.D13.K3.Pa,ND330_2026.D13.K1,THAM_CHIEU,khoan,khoản 1 Điều này
-ND330_2026.D13.K3.Pb,ND330_2026.D13.K1.Pa,THAM_CHIEU,diem,"điểm a, c khoản 1 Điều này"
-ND330_2026.D13.K3.Pb,ND330_2026.D13.K1.Pc,THAM_CHIEU,diem,"điểm a, c khoản 1 Điều này"
-ND330_2026.D13.K3.Pc,ND330_2026.D13.K1.Pa,THAM_CHIEU,diem,điểm a khoản 1 Điều này
-ND330_2026.D13.K3.Pd,ND330_2026.D13.K1.Pa,THAM_CHIEU,diem,điểm a khoản 1 Điều này
-ND330_2026.D14.K7,ND330_2026.D14.K1,THAM_CHIEU,khoan,khoản 1 Điều này
-ND330_2026.D14.K8.Pa,ND330_2026.D14.K3.Pb,THAM_CHIEU,diem,"điểm b, đ khoản 3 Điều này"
-ND330_2026.D14.K8.Pa,ND330_2026.D14.K3.Pdd,THAM_CHIEU,diem,"điểm b, đ khoản 3 Điều này"
-ND330_2026.D14.K8.Pb,ND330_2026.D14.K1,THAM_CHIEU,khoan,"khoản 1, 2, 3, 4, 5, 6 Điều này"
-ND330_2026.D14.K8.Pb,ND330_2026.D14.K2,THAM_CHIEU,khoan,"khoản 1, 2, 3, 4, 5, 6 Điều này"
-ND330_2026.D14.K8.Pb,ND330_2026.D14.K3,THAM_CHIEU,khoan,"khoản 1, 2, 3, 4, 5, 6 Điều này"
-ND330_2026.D14.K8.Pb,ND330_2026.D14.K4,THAM_CHIEU,khoan,"khoản 1, 2, 3, 4, 5, 6 Điều này"
-ND330_2026.D14.K8.Pb,ND330_2026.D14.K5,THAM_CHIEU,khoan,"khoản 1, 2, 3, 4, 5, 6 Điều này"
-ND330_2026.D14.K8.Pb,ND330_2026.D14.K6,THAM_CHIEU,khoan,"khoản 1, 2, 3, 4, 5, 6 Điều này"
-ND330_2026.D15.K3,ND330_2026.D15.K1,THAM_CHIEU,khoan,"khoản 1, 2 Điều này"
-ND330_2026.D15.K3,ND330_2026.D15.K2,THAM_CHIEU,khoan,"khoản 1, 2 Điều này"
-ND330_2026.D15.K4.Pa,ND330_2026.D15.K1,THAM_CHIEU,khoan,khoản 1 Điều này
-ND330_2026.D15.K4.Pb,ND330_2026.D15.K2,THAM_CHIEU,khoan,khoản 2 Điều này
-ND330_2026.D15.K4.Pc,ND330_2026.D15.K2,THAM_CHIEU,khoan,khoản 2 Điều này
-ND330_2026.D15.K4.Pd,ND330_2026.D15.K1,THAM_CHIEU,khoan,"khoản 1, 2 Điều này"
-ND330_2026.D15.K4.Pd,ND330_2026.D15.K2,THAM_CHIEU,khoan,"khoản 1, 2 Điều này"
-ND330_2026.D15.K4.Pdd,ND330_2026.D15.K1,THAM_CHIEU,khoan,"khoản 1, 2 Điều này"
-ND330_2026.D15.K4.Pdd,ND330_2026.D15.K2,THAM_CHIEU,khoan,"khoản 1, 2 Điều này"
-ND330_2026.D16.K3.Pa,ND330_2026.D16.K1,THAM_CHIEU,khoan,"khoản 1, 2 Điều này"
-ND330_2026.D16.K3.Pa,ND330_2026.D16.K2,THAM_CHIEU,khoan,"khoản 1, 2 Điều này"
-ND330_2026.D16.K3.Pb,ND330_2026.D16.K2,THAM_CHIEU,khoan,khoản 2 Điều này
-ND330_2026.D16.K4.Pa,ND330_2026.D16.K2,THAM_CHIEU,khoan,khoản 2 Điều này
-ND330_2026.D16.K4.Pb,ND330_2026.D16.K2.Pa,THAM_CHIEU,diem,điểm a khoản 2 Điều này
-ND330_2026.D16.K4.Pc,ND330_2026.D16.K2.Pa,THAM_CHIEU,diem,"điểm a, c khoản 2 Điều này"
-ND330_2026.D16.K4.Pc,ND330_2026.D16.K2.Pc,THAM_CHIEU,diem,"điểm a, c khoản 2 Điều này"
-ND330_2026.D16.K4.Pd,ND330_2026.D16.K2.Pa,THAM_CHIEU,diem,điểm a khoản 2 Điều này
-ND330_2026.D16.K4.Pdd,ND330_2026.D16.K1,THAM_CHIEU,khoan,"khoản 1, 2 Điều này"
-ND330_2026.D16.K4.Pdd,ND330_2026.D16.K2,THAM_CHIEU,khoan,"khoản 1, 2 Điều này"
-ND330_2026.D17.K3.Pa,ND330_2026.D17.K1,THAM_CHIEU,khoan,"khoản 1, 2 Điều này"
-ND330_2026.D17.K3.Pa,ND330_2026.D17.K2,THAM_CHIEU,khoan,"khoản 1, 2 Điều này"
-ND330_2026.D17.K3.Pb,ND330_2026.D17.K1,THAM_CHIEU,khoan,"khoản 1, 2 Điều này"
-ND330_2026.D17.K3.Pb,ND330_2026.D17.K2,THAM_CHIEU,khoan,"khoản 1, 2 Điều này"
-ND330_2026.D17.K4.Pa,ND330_2026.D17.K1,THAM_CHIEU,khoan,"khoản 1, 2 Điều này"
-ND330_2026.D17.K4.Pa,ND330_2026.D17.K2,THAM_CHIEU,khoan,"khoản 1, 2 Điều này"
-ND330_2026.D17.K4.Pb,ND330_2026.D17.K1,THAM_CHIEU,khoan,"khoản 1, 2 Điều này"
-ND330_2026.D17.K4.Pb,ND330_2026.D17.K2,THAM_CHIEU,khoan,"khoản 1, 2 Điều này"
-ND330_2026.D17.K4.Pc,ND330_2026.D17.K1,THAM_CHIEU,khoan,"khoản 1, 2 Điều này"
-ND330_2026.D17.K4.Pc,ND330_2026.D17.K2,THAM_CHIEU,khoan,"khoản 1, 2 Điều này"
-ND330_2026.D17.K4.Pd,ND330_2026.D17.K1,THAM_CHIEU,khoan,"khoản 1, 2 Điều này"
-ND330_2026.D17.K4.Pd,ND330_2026.D17.K2,THAM_CHIEU,khoan,"khoản 1, 2 Điều này"
-ND330_2026.D17.K4.Pdd,ND330_2026.D17.K1,THAM_CHIEU,khoan,"khoản 1, 2 Điều này"
-ND330_2026.D17.K4.Pdd,ND330_2026.D17.K2,THAM_CHIEU,khoan,"khoản 1, 2 Điều này"
-ND330_2026.D17.K4.Pe,ND330_2026.D17.K1,THAM_CHIEU,khoan,"khoản 1, 2 Điều này"
-ND330_2026.D17.K4.Pe,ND330_2026.D17.K2,THAM_CHIEU,khoan,"khoản 1, 2 Điều này"
-ND330_2026.D17.K4.Pg,ND330_2026.D17.K1,THAM_CHIEU,khoan,"khoản 1, 2 Điều này"
-ND330_2026.D17.K4.Pg,ND330_2026.D17.K2,THAM_CHIEU,khoan,"khoản 1, 2 Điều này"
-ND330_2026.D17.K4.Ph,ND330_2026.D17.K1,THAM_CHIEU,khoan,"khoản 1, 2 Điều này"
-ND330_2026.D17.K4.Ph,ND330_2026.D17.K2,THAM_CHIEU,khoan,"khoản 1, 2 Điều này"
-ND330_2026.D18.K2,ND330_2026.D18.K1,THAM_CHIEU,khoan,khoản 1 Điều này
-ND330_2026.D19.K2,ND330_2026.D19.K1,THAM_CHIEU,khoan,các khoản 1 Điều này
-ND330_2026.D20.K4,ND330_2026.D20.K1.Pa,THAM_CHIEU,diem,điểm a khoản 1 Điều này
-ND330_2026.D21.K5.Pa,ND330_2026.D21.K1,THAM_CHIEU,khoan,"khoản 1, 2, 3, 4 Điều này"
-ND330_2026.D21.K5.Pa,ND330_2026.D21.K2,THAM_CHIEU,khoan,"khoản 1, 2, 3, 4 Điều này"
-ND330_2026.D21.K5.Pa,ND330_2026.D21.K3,THAM_CHIEU,khoan,"khoản 1, 2, 3, 4 Điều này"
-ND330_2026.D21.K5.Pa,ND330_2026.D21.K4,THAM_CHIEU,khoan,"khoản 1, 2, 3, 4 Điều này"
-ND330_2026.D21.K5.Pb,ND330_2026.D21.K1,THAM_CHIEU,khoan,"khoản 1, 2, 3, 4 Điều này"
-ND330_2026.D21.K5.Pb,ND330_2026.D21.K2,THAM_CHIEU,khoan,"khoản 1, 2, 3, 4 Điều này"
-ND330_2026.D21.K5.Pb,ND330_2026.D21.K3,THAM_CHIEU,khoan,"khoản 1, 2, 3, 4 Điều này"
-ND330_2026.D21.K5.Pb,ND330_2026.D21.K4,THAM_CHIEU,khoan,"khoản 1, 2, 3, 4 Điều này"
-ND330_2026.D22.K3,ND330_2026.D22.K1,THAM_CHIEU,khoan,"khoản 1, 2 Điều này"
-ND330_2026.D22.K3,ND330_2026.D22.K2,THAM_CHIEU,khoan,"khoản 1, 2 Điều này"
-ND330_2026.D22.K4.Pa,ND330_2026.D22.K1,THAM_CHIEU,khoan,"khoản 1, 2 Điều này"
-ND330_2026.D22.K4.Pa,ND330_2026.D22.K2,THAM_CHIEU,khoan,"khoản 1, 2 Điều này"
-ND330_2026.D22.K4.Pb,ND330_2026.D22.K1,THAM_CHIEU,khoan,"khoản 1, 2 Điều này"
-ND330_2026.D22.K4.Pb,ND330_2026.D22.K2,THAM_CHIEU,khoan,"khoản 1, 2 Điều này"
-ND330_2026.D22.K4.Pc,ND330_2026.D22.K1,THAM_CHIEU,khoan,"khoản 1, 2 Điều này"
-ND330_2026.D22.K4.Pc,ND330_2026.D22.K2,THAM_CHIEU,khoan,"khoản 1, 2 Điều này"
-ND330_2026.D23.K3,ND330_2026.D23.K1,THAM_CHIEU,khoan,"khoản 1, 2 Điều này"
-ND330_2026.D23.K3,ND330_2026.D23.K2,THAM_CHIEU,khoan,"khoản 1, 2 Điều này"
-ND330_2026.D23.K4.Pa,ND330_2026.D23.K1,THAM_CHIEU,khoan,"khoản 1,2 Điều này"
-ND330_2026.D23.K4.Pa,ND330_2026.D23.K2,THAM_CHIEU,khoan,"khoản 1,2 Điều này"
-ND330_2026.D23.K4.Pb,ND330_2026.D23.K1,THAM_CHIEU,khoan,"khoản 1, 2 Điều này"
-ND330_2026.D23.K4.Pb,ND330_2026.D23.K2,THAM_CHIEU,khoan,"khoản 1, 2 Điều này"
-ND330_2026.D23.K4.Pc,ND330_2026.D23.K1,THAM_CHIEU,khoan,"khoản 1, 2 Điều này"
-ND330_2026.D23.K4.Pc,ND330_2026.D23.K2,THAM_CHIEU,khoan,"khoản 1, 2 Điều này"
-ND330_2026.D24.K3,ND330_2026.D24.K1,THAM_CHIEU,khoan,"khoản 1, 2 Điều này"
-ND330_2026.D24.K3,ND330_2026.D24.K2,THAM_CHIEU,khoan,"khoản 1, 2 Điều này"
-ND330_2026.D24.K4.Pa,ND330_2026.D24.K1,THAM_CHIEU,khoan,"khoản 1, 2 Điều này"
-ND330_2026.D24.K4.Pa,ND330_2026.D24.K2,THAM_CHIEU,khoan,"khoản 1, 2 Điều này"
-ND330_2026.D24.K4.Pb,ND330_2026.D24.K1,THAM_CHIEU,khoan,"khoản 1, 2 Điều này"
-ND330_2026.D24.K4.Pb,ND330_2026.D24.K2,THAM_CHIEU,khoan,"khoản 1, 2 Điều này"
-ND330_2026.D24.K4.Pc,ND330_2026.D24.K1,THAM_CHIEU,khoan,"khoản 1, 2 Điều này"
-ND330_2026.D24.K4.Pc,ND330_2026.D24.K2,THAM_CHIEU,khoan,"khoản 1, 2 Điều này"
-ND330_2026.D25.K5.Pa,ND330_2026.D25.K2,THAM_CHIEU,khoan,"khoản 2, 3, 4 Điều này"
-ND330_2026.D25.K5.Pa,ND330_2026.D25.K3,THAM_CHIEU,khoan,"khoản 2, 3, 4 Điều này"
-ND330_2026.D25.K5.Pa,ND330_2026.D25.K4,THAM_CHIEU,khoan,"khoản 2, 3, 4 Điều này"
-ND330_2026.D25.K5.Pb,ND330_2026.D25.K1,THAM_CHIEU,khoan,"khoản 1, 2, 3, 4 Điều này"
-ND330_2026.D25.K5.Pb,ND330_2026.D25.K2,THAM_CHIEU,khoan,"khoản 1, 2, 3, 4 Điều này"
-ND330_2026.D25.K5.Pb,ND330_2026.D25.K3,THAM_CHIEU,khoan,"khoản 1, 2, 3, 4 Điều này"
-ND330_2026.D25.K5.Pb,ND330_2026.D25.K4,THAM_CHIEU,khoan,"khoản 1, 2, 3, 4 Điều này"
-ND330_2026.D26.K5.Pa,ND330_2026.D26.K1,THAM_CHIEU,khoan,"khoản 1, 2, 3, 4 Điều này"
-ND330_2026.D26.K5.Pa,ND330_2026.D26.K2,THAM_CHIEU,khoan,"khoản 1, 2, 3, 4 Điều này"
-ND330_2026.D26.K5.Pa,ND330_2026.D26.K3,THAM_CHIEU,khoan,"khoản 1, 2, 3, 4 Điều này"
-ND330_2026.D26.K5.Pa,ND330_2026.D26.K4,THAM_CHIEU,khoan,"khoản 1, 2, 3, 4 Điều này"
-ND330_2026.D26.K5.Pb,ND330_2026.D26.K2,THAM_CHIEU,khoan,"khoản 2, 3, 4 Điều này"
-ND330_2026.D26.K5.Pb,ND330_2026.D26.K3,THAM_CHIEU,khoan,"khoản 2, 3, 4 Điều này"
-ND330_2026.D26.K5.Pb,ND330_2026.D26.K4,THAM_CHIEU,khoan,"khoản 2, 3, 4 Điều này"
-ND330_2026.D27.K2,ND330_2026.D27.K1,THAM_CHIEU,khoan,khoản 1 Điều này
-ND330_2026.D28.K2,ND330_2026.D28.K1,THAM_CHIEU,khoan,khoản 1 Điều này
-ND330_2026.D29.K2.Pb,L116_2025.D13.K1,THAM_CHIEU,khoan,"các khoản 1, 2 và 3 Điều 13"
-ND330_2026.D29.K2.Pb,L116_2025.D13.K2,THAM_CHIEU,khoan,"các khoản 1, 2 và 3 Điều 13"
-ND330_2026.D29.K2.Pb,L116_2025.D13.K3,THAM_CHIEU,khoan,"các khoản 1, 2 và 3 Điều 13"
-ND330_2026.D29.K2.Pb,L116_2025.D14.K1,THAM_CHIEU,khoan,khoản 1 và khoản 2 Điều 14 của Luật An ninh mạng
-ND330_2026.D29.K2.Pb,L116_2025.D14.K2,THAM_CHIEU,khoan,khoản 1 và khoản 2 Điều 14 của Luật An ninh mạng
-ND330_2026.D29.K2.Pc,CQ:Chính phủ,UY_QUYEN,co_quan,theo quy định của Chính phủ
-ND330_2026.D29.K3.Pa,ND330_2026.D29.K1,THAM_CHIEU,khoan,"khoản 1, 2 Điều này"
-ND330_2026.D29.K3.Pa,ND330_2026.D29.K2,THAM_CHIEU,khoan,"khoản 1, 2 Điều này"
-ND330_2026.D29.K3.Pb,ND330_2026.D29.K2.Pa,THAM_CHIEU,diem,điểm a khoản 2 Điều này
-ND330_2026.D29.K3.Pc,ND330_2026.D29.K2.Pa,THAM_CHIEU,diem,điểm a khoản 2 Điều này
-ND330_2026.D30.K1.Pb,L116_2025.D13.K1,THAM_CHIEU,khoan,"các khoản 1, 2, 3 Điều 13 Luật An ninh mạng"
-ND330_2026.D30.K1.Pb,L116_2025.D13.K2,THAM_CHIEU,khoan,"các khoản 1, 2, 3 Điều 13 Luật An ninh mạng"
-ND330_2026.D30.K1.Pb,L116_2025.D13.K3,THAM_CHIEU,khoan,"các khoản 1, 2, 3 Điều 13 Luật An ninh mạng"
-ND330_2026.D30.K1.Pc,L116_2025.D13.K1,THAM_CHIEU,khoan,"các khoản 1, 2, 3 Điều 13 Luật An ninh mạng trên hệ thống thông tin thuộc phạm vi quản lý k"
-ND330_2026.D30.K1.Pc,L116_2025.D13.K2,THAM_CHIEU,khoan,"các khoản 1, 2, 3 Điều 13 Luật An ninh mạng trên hệ thống thông tin thuộc phạm vi quản lý k"
-ND330_2026.D30.K1.Pc,L116_2025.D13.K3,THAM_CHIEU,khoan,"các khoản 1, 2, 3 Điều 13 Luật An ninh mạng trên hệ thống thông tin thuộc phạm vi quản lý k"
-ND330_2026.D30.K2,ND330_2026.D30.K1,THAM_CHIEU,khoan,khoản 1 Điều này
-ND330_2026.D31.K4.Pa,ND330_2026.D31.K2,THAM_CHIEU,khoan,khoản 2 Điều này
-ND330_2026.D31.K4.Pb,ND330_2026.D31.K2,THAM_CHIEU,khoan,khoản 2 Điều này
-ND330_2026.D31.K5.Pa,ND330_2026.D31.K1,THAM_CHIEU,khoan,khoản 1 Điều này
-ND330_2026.D31.K5.Pb,ND330_2026.D31.K2,THAM_CHIEU,khoan,khoản 2 Điều này
-ND330_2026.D31.K5.Pc,ND330_2026.D31.K2,THAM_CHIEU,khoan,khoản 2 Điều này
-ND330_2026.D31.K5.Pd,ND330_2026.D31.K2,THAM_CHIEU,khoan,khoản 2 Điều này
-ND330_2026.D32.K2,ND330_2026.D32.K1,THAM_CHIEU,khoan,khoản 1 Điều này
-ND330_2026.D32.K3.Pa,ND330_2026.D32.K1,THAM_CHIEU,khoan,khoản 1 Điều này
-ND330_2026.D32.K3.Pb,ND330_2026.D32.K1,THAM_CHIEU,khoan,khoản 1 Điều này
-ND330_2026.D33.K1.Pc,L116_2025.D25.K2.Pb,THAM_CHIEU,diem,điểm b khoản 2 Điều 25 của Luật An ninh mạng 2025
-ND330_2026.D33.K2,ND330_2026.D33.K1,THAM_CHIEU,khoan,khoản 1 Điều này
-ND330_2026.D33.K3.Pb,ND330_2026.D33.K1,THAM_CHIEU,khoan,khoản 1 Điều này
-ND330_2026.D34.K3,ND330_2026.D34.K1,THAM_CHIEU,khoan,"khoản 1, 2 Điều này"
-ND330_2026.D34.K3,ND330_2026.D34.K2,THAM_CHIEU,khoan,"khoản 1, 2 Điều này"
-ND330_2026.D35.K5,ND330_2026.D35.K4.Pb,THAM_CHIEU,diem,điểm b khoản 4 Điều này
-ND330_2026.D35.K6,ND330_2026.D35.K2.Pc,THAM_CHIEU,diem,"điểm c, d, đ và e khoản 2 và khoản 4 Điều này"
-ND330_2026.D35.K6,ND330_2026.D35.K2.Pd,THAM_CHIEU,diem,"điểm c, d, đ và e khoản 2 và khoản 4 Điều này"
-ND330_2026.D35.K6,ND330_2026.D35.K2.Pdd,THAM_CHIEU,diem,"điểm c, d, đ và e khoản 2 và khoản 4 Điều này"
-ND330_2026.D35.K6,ND330_2026.D35.K2.Pe,THAM_CHIEU,diem,"điểm c, d, đ và e khoản 2 và khoản 4 Điều này"
-ND330_2026.D35.K6,ND330_2026.D35.K4.Pc,THAM_CHIEU,diem,"điểm c, d, đ và e khoản 2 và khoản 4 Điều này"
-ND330_2026.D36.K2,ND330_2026.D36.K1,THAM_CHIEU,khoan,khoản 1 Điều này
-ND330_2026.D36.K3.Pa,ND330_2026.D36.K1,THAM_CHIEU,khoan,khoản 1 Điều này
-ND330_2026.D36.K3.Pb,ND330_2026.D36.K1,THAM_CHIEU,khoan,khoản 1 Điều này
-ND330_2026.D37.K8.Pa,ND330_2026.D37.K5,THAM_CHIEU,khoan,các khoản 5 và 6 Điều này
-ND330_2026.D37.K8.Pa,ND330_2026.D37.K6,THAM_CHIEU,khoan,các khoản 5 và 6 Điều này
-ND330_2026.D37.K8.Pb,ND330_2026.D37.K5.Pa,THAM_CHIEU,diem,điểm a và b khoản 5 Điều này
-ND330_2026.D37.K8.Pb,ND330_2026.D37.K5.Pb,THAM_CHIEU,diem,điểm a và b khoản 5 Điều này
-ND330_2026.D37.K9.Pa,ND330_2026.D37.K5.Pd,THAM_CHIEU,diem,điểm d và đ khoản 5 Điều này
-ND330_2026.D37.K9.Pa,ND330_2026.D37.K5.Pdd,THAM_CHIEU,diem,điểm d và đ khoản 5 Điều này
-ND330_2026.D37.K9.Pb,ND330_2026.D37.K4.Pb,THAM_CHIEU,diem,điểm b và c khoản 4 và khoản 5 Điều này
-ND330_2026.D37.K9.Pb,ND330_2026.D37.K4.Pc,THAM_CHIEU,diem,điểm b và c khoản 4 và khoản 5 Điều này
-ND330_2026.D37.K9.Pb,ND330_2026.D37.K5.Pb,THAM_CHIEU,diem,điểm b và c khoản 4 và khoản 5 Điều này
-ND330_2026.D37.K9.Pb,ND330_2026.D37.K5.Pc,THAM_CHIEU,diem,điểm b và c khoản 4 và khoản 5 Điều này
-ND330_2026.D37.K9.Pc,ND330_2026.D37.K1,THAM_CHIEU,khoan,khoản 1 Điều này
-ND330_2026.D38.K6.Pa,ND330_2026.D38.K4,THAM_CHIEU,khoan,khoản 4 Điều này
-ND330_2026.D38.K6.Pb,ND330_2026.D38.K5,THAM_CHIEU,khoan,khoản 5 Điều này
-ND330_2026.D38.K7,ND330_2026.D38.K4,THAM_CHIEU,khoan,khoản 4 Điều này
-ND330_2026.D39.K3,ND330_2026.D39.K2.Pb,THAM_CHIEU,diem,điểm b khoản 2 Điều này
-ND330_2026.D39.K4.Pa,ND330_2026.D39.K1.Pa,THAM_CHIEU,diem,"điểm a, c khoản 1 Điều này"
-ND330_2026.D39.K4.Pa,ND330_2026.D39.K1.Pc,THAM_CHIEU,diem,"điểm a, c khoản 1 Điều này"
-ND330_2026.D39.K4.Pb,ND330_2026.D39.K2.Pb,THAM_CHIEU,diem,điểm b khoản 2 Điều này
-ND330_2026.D39.K4.Pc,ND330_2026.D39.K2.Pb,THAM_CHIEU,diem,điểm b khoản 2 Điều này
-ND330_2026.D39.K4.Pd,ND330_2026.D39.K1.Pb,THAM_CHIEU,diem,điểm b khoản 1 Điều này
-ND330_2026.D40.K2,ND330_2026.D40.K1,THAM_CHIEU,khoan,khoản 1 Điều này
-ND330_2026.D40.K3.Pa,ND330_2026.D40.K1,THAM_CHIEU,khoan,khoản 1 Điều này
-ND330_2026.D40.K3.Pb,ND330_2026.D40.K1,THAM_CHIEU,khoan,khoản 1 Điều này
-ND330_2026.D40.K3.Pc,ND330_2026.D40.K1.Pb,THAM_CHIEU,diem,"điểm b, c khoản 1 Điều này"
-ND330_2026.D40.K3.Pc,ND330_2026.D40.K1.Pc,THAM_CHIEU,diem,"điểm b, c khoản 1 Điều này"
-ND330_2026.D41.K2,ND330_2026.D41.K1,THAM_CHIEU,khoan,khoản 1 Điều này
-ND330_2026.D41.K3.Pa,ND330_2026.D41.K1,THAM_CHIEU,khoan,khoản 1 Điều này
-ND330_2026.D41.K3.Pb,ND330_2026.D41.K1,THAM_CHIEU,khoan,khoản 1 Điều này
-ND330_2026.D41.K3.Pc,ND330_2026.D41.K1.Pb,THAM_CHIEU,diem,điểm b khoản 1 Điều này
-ND330_2026.D42.K4.Pa,ND330_2026.D42.K2.Pa,THAM_CHIEU,diem,điểm a khoản 2 Điều này
-ND330_2026.D42.K4.Pb,ND330_2026.D42.K2.Pb,THAM_CHIEU,diem,"điểm b, c khoản 2 Điều này"
-ND330_2026.D42.K4.Pb,ND330_2026.D42.K2.Pc,THAM_CHIEU,diem,"điểm b, c khoản 2 Điều này"
-ND330_2026.D42.K4.Pc,ND330_2026.D42.K1.Pdd,THAM_CHIEU,diem,điểm đ khoản 1 Điều này
-ND330_2026.D42.K4.Pd,ND330_2026.D42.K2.Pc,THAM_CHIEU,diem,điểm c khoản 2 Điều này
-ND330_2026.D43.K3,ND330_2026.D43.K2,THAM_CHIEU,khoan,khoản 2 Điều này
-ND330_2026.D43.K4.Pa,ND330_2026.D43.K1.Pa,THAM_CHIEU,diem,"điểm a, c khoản 1 và khoản 2 Điều này"
-ND330_2026.D43.K4.Pa,ND330_2026.D43.K1.Pc,THAM_CHIEU,diem,"điểm a, c khoản 1 và khoản 2 Điều này"
-ND330_2026.D43.K4.Pa,ND330_2026.D43.K2.Pa,THAM_CHIEU,diem,"điểm a, c khoản 1 và khoản 2 Điều này"
-ND330_2026.D43.K4.Pb,ND330_2026.D43.K2,THAM_CHIEU,khoan,khoản 2 Điều này
-ND330_2026.D44.K4,ND330_2026.D44.K2,THAM_CHIEU,khoan,khoản 2 Điều này
-ND330_2026.D44.K5,ND330_2026.D44.K2,THAM_CHIEU,khoan,khoản 2 và khoản 3 Điều này
-ND330_2026.D44.K5,ND330_2026.D44.K3,THAM_CHIEU,khoan,khoản 2 và khoản 3 Điều này
-ND330_2026.D45.K1.Pb,L91_2025.D19,THAM_CHIEU,dieu,Điều 19 Luật Bảo vệ dữ liệu cá nhân
-ND330_2026.D45.K2.Pa,ND330_2026.D45.K1.Pb,THAM_CHIEU,diem,điểm b khoản 1 Điều này
-ND330_2026.D45.K2.Pb,ND330_2026.D45.K1.Pb,THAM_CHIEU,diem,điểm b khoản 1 Điều này
-ND330_2026.D45.K2.Pc,ND330_2026.D45.K1.Pa,THAM_CHIEU,diem,điểm a khoản 1 Điều này
-ND330_2026.D45.K2.Pd,ND330_2026.D45.K1.Pc,THAM_CHIEU,diem,điểm c khoản 1 Điều này
-ND330_2026.D46.K4.Pa,ND330_2026.D46.K2,THAM_CHIEU,khoan,khoản 2 Điều này
-ND330_2026.D46.K4.Pb,ND330_2026.D46.K1.Pb,THAM_CHIEU,diem,điểm b khoản 1 Điều này
-ND330_2026.D47.K3.Pa,L91_2025.D19.K1,THAM_CHIEU,khoan,khoản 1 Điều 19 Luật Bảo vệ dữ liệu cá nhân để thu thập
-ND330_2026.D47.K4.Pa,ND330_2026.D47.K1,THAM_CHIEU,khoan,khoản 1 Điều này
-ND330_2026.D47.K4.Pb,ND330_2026.D47.K3,THAM_CHIEU,khoan,khoản 3 Điều này
-ND330_2026.D47.K4.Pc,ND330_2026.D47.K3.Pa,THAM_CHIEU,diem,điểm a khoản 3 Điều này
-ND330_2026.D47.K4.Pd,ND330_2026.D47.K3.Pb,THAM_CHIEU,diem,điểm b khoản 3 Điều này
-ND330_2026.D47.K4.Pdd,ND330_2026.D47.K2,THAM_CHIEU,khoan,khoản 2 Điều này
-ND330_2026.D48.K4,ND330_2026.D48.K1,THAM_CHIEU,khoan,khoản 1 Điều này
-ND330_2026.D48.K5,ND330_2026.D48.K1,THAM_CHIEU,khoan,"khoản 1, 2, 3 Điều này"
-ND330_2026.D48.K5,ND330_2026.D48.K2,THAM_CHIEU,khoan,"khoản 1, 2, 3 Điều này"
-ND330_2026.D48.K5,ND330_2026.D48.K3,THAM_CHIEU,khoan,"khoản 1, 2, 3 Điều này"
-ND330_2026.D48.K6.Pb,ND330_2026.D48.K2,THAM_CHIEU,khoan,khoản 2 Điều này
-ND330_2026.D49.K3,ND330_2026.D49.K2,THAM_CHIEU,khoan,khoản 2 và khoản 3 Điều này
-ND330_2026.D49.K4.Pa,ND330_2026.D49.K1,THAM_CHIEU,khoan,khoản 1 Điều này
-ND330_2026.D49.K4.Pb,ND330_2026.D49.K2,THAM_CHIEU,khoan,khoản 2 và khoản 3 Điều này
-ND330_2026.D49.K4.Pb,ND330_2026.D49.K3,THAM_CHIEU,khoan,khoản 2 và khoản 3 Điều này
-ND330_2026.D49.K4.Pc,ND330_2026.D49.K2,THAM_CHIEU,khoan,khoản 2 Điều này
-ND330_2026.D50.K3.Pa,ND330_2026.D50.K1.Pc,THAM_CHIEU,diem,điểm c khoản 1 Điều này
-ND330_2026.D50.K3.Pb,ND330_2026.D50.K2,THAM_CHIEU,khoan,khoản 2 Điều này
-ND330_2026.D50.K3.Pc,ND330_2026.D50.K1.Pd,THAM_CHIEU,diem,"điểm d, đ khoản 1 Điều này"
-ND330_2026.D50.K3.Pc,ND330_2026.D50.K1.Pdd,THAM_CHIEU,diem,"điểm d, đ khoản 1 Điều này"
-ND330_2026.D50.K3.Pd,ND330_2026.D50.K1.Pa,THAM_CHIEU,diem,"điểm a, b khoản 1 Điều này"
-ND330_2026.D50.K3.Pd,ND330_2026.D50.K1.Pb,THAM_CHIEU,diem,"điểm a, b khoản 1 Điều này"
-ND330_2026.D51.K4.Pa,ND330_2026.D51.K2.Pa,THAM_CHIEU,diem,"điểm a, b khoản 2 Điều này"
-ND330_2026.D51.K4.Pa,ND330_2026.D51.K2.Pb,THAM_CHIEU,diem,"điểm a, b khoản 2 Điều này"
-ND330_2026.D51.K4.Pb,ND330_2026.D51.K1.Pa,THAM_CHIEU,diem,điểm a khoản 1 Điều này
-ND330_2026.D51.K4.Pc,ND330_2026.D51.K3,THAM_CHIEU,khoan,khoản 3 Điều này
-ND330_2026.D51.K4.Pd,ND330_2026.D51.K1.Pd,THAM_CHIEU,diem,"điểm d, đ khoản 1 Điều này"
-ND330_2026.D51.K4.Pd,ND330_2026.D51.K1.Pdd,THAM_CHIEU,diem,"điểm d, đ khoản 1 Điều này"
-ND330_2026.D52.K2,L91_2025.D17.K1.Pd,THAM_CHIEU,diem,điểm d khoản 1 Điều 17 của Luật Bảo vệ dữ liệu cá nhân có thu phí để cung cấp dịch vụ cho ch
-ND330_2026.D52.K4,ND330_2026.D52.K2,THAM_CHIEU,khoan,khoản 2 Điều này
-ND330_2026.D52.K5.Pa,ND330_2026.D52.K1,THAM_CHIEU,khoan,khoản 1 Điều này
-ND330_2026.D52.K5.Pb,ND330_2026.D52.K3,THAM_CHIEU,khoan,khoản 3 Điều này
-ND330_2026.D52.K5.Pc,ND330_2026.D52.K2,THAM_CHIEU,khoan,"khoản 2, 3 Điều này"
-ND330_2026.D52.K5.Pc,ND330_2026.D52.K3,THAM_CHIEU,khoan,"khoản 2, 3 Điều này"
-ND330_2026.D53.K1.Pa,L91_2025.D17.K1,THAM_CHIEU,khoan,khoản 1 Điều 17 Luật Bảo vệ dữ liệu cá nhân
-ND330_2026.D53.K2,ND330_2026.D53.K1,THAM_CHIEU,khoan,khoản 1 Điều này
-ND330_2026.D53.K3,ND330_2026.D53.K1,THAM_CHIEU,khoan,khoản 1 Điều này
-ND330_2026.D53.K5.Pb,ND330_2026.D53.K1,THAM_CHIEU,khoan,khoản 1 và khoản 2 Điều này
-ND330_2026.D53.K5.Pb,ND330_2026.D53.K2,THAM_CHIEU,khoan,khoản 1 và khoản 2 Điều này
-ND330_2026.D54.K5.Pa,ND330_2026.D54.K3,THAM_CHIEU,khoan,khoản 3 Điều này
-ND330_2026.D54.K5.Pb,ND330_2026.D54.K4.Pa,THAM_CHIEU,diem,điểm a khoản 4 Điều này
-ND330_2026.D55.K1.Pa,L91_2025.D21,THAM_CHIEU,dieu,Điều 21 Luật Bảo vệ dữ liệu cá nhân
-ND330_2026.D55.K3.Pa,ND330_2026.D55.K1,THAM_CHIEU,khoan,khoản 1 Điều này
-ND330_2026.D55.K3.Pb,ND330_2026.D55.K1.Pa,THAM_CHIEU,diem,điểm a khoản 1 Điều này
-ND330_2026.D56.K4,ND330_2026.D56.K3,THAM_CHIEU,khoan,khoản 3 Điều này
-ND330_2026.D56.K5.Pa,ND330_2026.D56.K2,THAM_CHIEU,khoan,khoản 2 và khoản 3 Điều này
-ND330_2026.D56.K5.Pa,ND330_2026.D56.K3,THAM_CHIEU,khoan,khoản 2 và khoản 3 Điều này
-ND330_2026.D56.K5.Pb,ND330_2026.D56.K3,THAM_CHIEU,khoan,khoản 3 Điều này
-ND330_2026.D56.K6.Pa,ND330_2026.D56.K1,THAM_CHIEU,khoan,khoản 1 Điều này
-ND330_2026.D56.K6.Pb,ND330_2026.D56.K2.Pa,THAM_CHIEU,diem,"điểm a, b khoản 2 Điều này"
-ND330_2026.D56.K6.Pb,ND330_2026.D56.K2.Pb,THAM_CHIEU,diem,"điểm a, b khoản 2 Điều này"
-ND330_2026.D56.K6.Pc,ND330_2026.D56.K2,THAM_CHIEU,khoan,khoản 2 và khoản 3 Điều này
-ND330_2026.D56.K6.Pc,ND330_2026.D56.K3,THAM_CHIEU,khoan,khoản 2 và khoản 3 Điều này
-ND330_2026.D56.K6.Pd,ND330_2026.D56.K3,THAM_CHIEU,khoan,khoản 3 Điều này
-ND330_2026.D57.K3.Pa,ND330_2026.D57.K2,THAM_CHIEU,khoan,khoản 2 Điều này
-ND330_2026.D57.K3.Pb,ND330_2026.D57.K1,THAM_CHIEU,khoan,khoản 1 Điều này
-ND330_2026.D58.K4.Pa,ND330_2026.D58.K3,THAM_CHIEU,khoan,khoản 3 Điều này
-ND330_2026.D58.K4.Pb,ND330_2026.D58.K2.Pa,THAM_CHIEU,diem,"điểm a, b khoản 2 và khoản 3 Điều này"
-ND330_2026.D58.K4.Pb,ND330_2026.D58.K2.Pb,THAM_CHIEU,diem,"điểm a, b khoản 2 và khoản 3 Điều này"
-ND330_2026.D58.K5.Pa,ND330_2026.D58.K1.Pc,THAM_CHIEU,diem,điểm c khoản 1 và khoản 3 Điều này
-ND330_2026.D58.K5.Pb,ND330_2026.D58.K3,THAM_CHIEU,khoan,khoản 3 Điều này
-ND330_2026.D58.K5.Pc,ND330_2026.D58.K2.Pa,THAM_CHIEU,diem,"điểm a, b khoản 2 Điều này"
-ND330_2026.D58.K5.Pc,ND330_2026.D58.K2.Pb,THAM_CHIEU,diem,"điểm a, b khoản 2 Điều này"
-ND330_2026.D59.K5.Pa,ND330_2026.D59.K1,THAM_CHIEU,khoan,khoản 1 Điều này
-ND330_2026.D59.K5.Pb,ND330_2026.D59.K2,THAM_CHIEU,khoan,khoản 2 và khoản 3 Điều này
-ND330_2026.D59.K5.Pb,ND330_2026.D59.K3,THAM_CHIEU,khoan,khoản 2 và khoản 3 Điều này
-ND330_2026.D59.K5.Pc,ND330_2026.D59.K3,THAM_CHIEU,khoan,khoản 3 Điều này
-ND330_2026.D60.K1.Pb,L91_2025.D19.K1,THAM_CHIEU,khoan,khoản 1 Điều 19 Luật Bảo vệ dữ liệu cá nhân
-ND330_2026.D60.K1.Pc,L91_2025.D19.K1,THAM_CHIEU,khoan,khoản 1 Điều 19 Luật Bảo vệ dữ liệu cá nhân
-ND330_2026.D60.K4,ND330_2026.D60.K2,THAM_CHIEU,khoan,khoản 2 Điều này
-ND330_2026.D60.K4,ND330_2026.D60.K3,THAM_CHIEU,khoan,khoản 3 Điều này
-ND330_2026.D60.K5.Pa,ND330_2026.D60.K2.Pb,THAM_CHIEU,diem,"điểm b, c khoản 2 Điều này"
-ND330_2026.D60.K5.Pa,ND330_2026.D60.K2.Pc,THAM_CHIEU,diem,"điểm b, c khoản 2 Điều này"
-ND330_2026.D60.K5.Pb,ND330_2026.D60.K2,THAM_CHIEU,khoan,khoản 2 và khoản 3 Điều này
-ND330_2026.D60.K5.Pb,ND330_2026.D60.K3,THAM_CHIEU,khoan,khoản 2 và khoản 3 Điều này
-ND330_2026.D60.K5.Pc,ND330_2026.D60.K2.Pa,THAM_CHIEU,diem,điểm a khoản 2 Điều này
-ND330_2026.D61.K4.Pa,ND330_2026.D61.K2.Pc,THAM_CHIEU,diem,"điểm c, d khoản 2 và khoản 3 Điều này"
-ND330_2026.D61.K4.Pa,ND330_2026.D61.K2.Pd,THAM_CHIEU,diem,"điểm c, d khoản 2 và khoản 3 Điều này"
-ND330_2026.D61.K4.Pb,ND330_2026.D61.K3,THAM_CHIEU,khoan,khoản 3 Điều này
-ND330_2026.D62.K3,ND330_2026.D62.K1,THAM_CHIEU,khoan,khoản 1 Điều này
-ND330_2026.D62.K3,ND330_2026.D62.K2,THAM_CHIEU,khoan,khoản 2 Điều này
-ND330_2026.D62.K4.Pa,ND330_2026.D62.K1.Pb,THAM_CHIEU,diem,điểm b khoản 1 Điều này
-ND330_2026.D62.K4.Pb,ND330_2026.D62.K2,THAM_CHIEU,khoan,khoản 2 Điều này
-ND330_2026.D62.K4.Pc,ND330_2026.D62.K2,THAM_CHIEU,khoan,khoản 2 Điều này
-ND330_2026.D63.K3,ND330_2026.D63.K2,THAM_CHIEU,khoan,khoản 2 Điều này
-ND330_2026.D63.K4.Pa,ND330_2026.D63.K1,THAM_CHIEU,khoan,khoản 1 và khoản 2 Điều này
-ND330_2026.D63.K4.Pa,ND330_2026.D63.K2,THAM_CHIEU,khoan,khoản 1 và khoản 2 Điều này
-ND330_2026.D63.K4.Pb,ND330_2026.D63.K1,THAM_CHIEU,khoan,khoản 1 và khoản 2 Điều này
-ND330_2026.D63.K4.Pb,ND330_2026.D63.K2,THAM_CHIEU,khoan,khoản 1 và khoản 2 Điều này
-ND330_2026.D63.K4.Pc,ND330_2026.D63.K1.Pb,THAM_CHIEU,diem,điểm b khoản 1 Điều này
-ND330_2026.D64.K1.Pe,L91_2025.D9,THAM_CHIEU,dieu,Điều 9 Luật Bảo vệ dữ liệu cá nhân
-ND330_2026.D64.K3,ND330_2026.D64.K2,THAM_CHIEU,khoan,khoản 2 Điều này
-ND330_2026.D64.K4.Pa,ND330_2026.D64.K2.Pa,THAM_CHIEU,diem,điểm a khoản 2 Điều này
-ND330_2026.D64.K4.Pb,ND330_2026.D64.K2.Pb,THAM_CHIEU,diem,điểm b khoản 2 Điều này
-ND330_2026.D65.K3,ND330_2026.D65.K2,THAM_CHIEU,khoan,khoản 2 Điều này
-ND330_2026.D65.K4.Pa,ND330_2026.D65.K1.Pb,THAM_CHIEU,diem,"điểm b, c khoản 1 Điều này"
-ND330_2026.D65.K4.Pa,ND330_2026.D65.K1.Pc,THAM_CHIEU,diem,"điểm b, c khoản 1 Điều này"
-ND330_2026.D65.K4.Pb,ND330_2026.D65.K2,THAM_CHIEU,khoan,khoản 2 Điều này
-ND330_2026.D66.K4.Pa,ND330_2026.D66.K2,THAM_CHIEU,khoan,khoản 2 và khoản 3 Điều này
-ND330_2026.D66.K4.Pa,ND330_2026.D66.K3,THAM_CHIEU,khoan,khoản 2 và khoản 3 Điều này
-ND330_2026.D66.K4.Pb,ND330_2026.D66.K3,THAM_CHIEU,khoan,khoản 3 Điều này
-ND330_2026.D66.K5.Pa,ND330_2026.D66.K1,THAM_CHIEU,khoan,khoản 1 Điều này
-ND330_2026.D66.K5.Pb,ND330_2026.D66.K2,THAM_CHIEU,khoan,khoản 2 Điều này
-ND330_2026.D66.K5.Pd,ND330_2026.D66.K3,THAM_CHIEU,khoan,khoản 3 Điều này
-ND330_2026.D67.K4.Pa,ND330_2026.D67.K2,THAM_CHIEU,khoan,khoản 2 và khoản 3 Điều này
-ND330_2026.D67.K4.Pa,ND330_2026.D67.K3,THAM_CHIEU,khoan,khoản 2 và khoản 3 Điều này
-ND330_2026.D67.K4.Pb,ND330_2026.D67.K3,THAM_CHIEU,khoan,khoản 3 Điều này
-ND330_2026.D67.K5.Pa,ND330_2026.D67.K2,THAM_CHIEU,khoan,khoản 2 Điều này
-ND330_2026.D67.K5.Pc,ND330_2026.D67.K3,THAM_CHIEU,khoan,khoản 3 Điều này
-ND330_2026.D68.K4.Pa,ND330_2026.D68.K2,THAM_CHIEU,khoan,khoản 2 và khoản 3 Điều này
-ND330_2026.D68.K4.Pa,ND330_2026.D68.K3,THAM_CHIEU,khoan,khoản 2 và khoản 3 Điều này
-ND330_2026.D68.K4.Pb,ND330_2026.D68.K3,THAM_CHIEU,khoan,khoản 3 Điều này
-ND330_2026.D68.K5.Pa,ND330_2026.D68.K2,THAM_CHIEU,khoan,khoản 2 Điều này
-ND330_2026.D68.K5.Pd,ND330_2026.D68.K3,THAM_CHIEU,khoan,khoản 3 Điều này
-ND330_2026.D69.K4.Pa,ND330_2026.D69.K2,THAM_CHIEU,khoan,khoản 2 và khoản 3 Điều này
-ND330_2026.D69.K4.Pa,ND330_2026.D69.K3,THAM_CHIEU,khoan,khoản 2 và khoản 3 Điều này
-ND330_2026.D69.K4.Pb,ND330_2026.D69.K3,THAM_CHIEU,khoan,khoản 3 Điều này
-ND330_2026.D69.K5.Pa,ND330_2026.D69.K1,THAM_CHIEU,khoan,khoản 1 Điều này
-ND330_2026.D69.K5.Pb,ND330_2026.D69.K2,THAM_CHIEU,khoan,khoản 2 Điều này
-ND330_2026.D69.K5.Pd,ND330_2026.D69.K3,THAM_CHIEU,khoan,khoản 3 Điều này
-ND330_2026.D70.K3.Pa,ND330_2026.D70.K2,THAM_CHIEU,khoan,khoản 2 Điều này
-ND330_2026.D70.K3.Pb,ND330_2026.D70.K2,THAM_CHIEU,khoan,khoản 2 Điều này
-ND330_2026.D70.K4.Pa,ND330_2026.D70.K2,THAM_CHIEU,khoan,khoản 2 Điều này
-ND330_2026.D70.K4.Pb,ND330_2026.D70.K1.Pb,THAM_CHIEU,diem,điểm b khoản 1 Điều này
-ND330_2026.D71.K3,ND330_2026.D71.K2,THAM_CHIEU,khoan,khoản 2 Điều này
-ND330_2026.D71.K4.Pa,ND330_2026.D71.K1,THAM_CHIEU,khoan,khoản 1 và khoản 2 Điều này
-ND330_2026.D71.K4.Pa,ND330_2026.D71.K2,THAM_CHIEU,khoan,khoản 1 và khoản 2 Điều này
-ND330_2026.D71.K4.Pb,ND330_2026.D71.K1.Pb,THAM_CHIEU,diem,điểm b khoản 1 Điều này
-ND330_2026.D72.K1.Pc,ND330_2026.D72.K1.Pb,THAM_CHIEU,diem,điểm b khoản này
-ND330_2026.D72.K2.Pdd,ND330_2026.D5,THAM_CHIEU,dieu,Điều 5 Nghị định này
-ND330_2026.D72.K3.Pdd,ND330_2026.D5,THAM_CHIEU,dieu,Điều 5 Nghị định này
-ND330_2026.D72.K4,ND330_2026.D72.K3,THAM_CHIEU,khoan,khoản 3 Điều này
-ND330_2026.D72.K5.Pe,ND330_2026.D5,THAM_CHIEU,dieu,Điều 5 Nghị định này
-ND330_2026.D72.K6.Pdd,ND330_2026.D5,THAM_CHIEU,dieu,Điều 5 Nghị định này
-ND330_2026.D72.K7,ND330_2026.D72.K6,THAM_CHIEU,khoan,khoản 6 Điều này
-ND330_2026.D73.K1.Pdd,ND330_2026.D5,THAM_CHIEU,dieu,Điều 5 Nghị định này
-ND330_2026.D73.K2.Pdd,ND330_2026.D5,THAM_CHIEU,dieu,Điều 5 Nghị định này
-ND330_2026.D74.K1.Pc,ND330_2026.D74.K1.Pb,THAM_CHIEU,diem,điểm b khoản này
-ND330_2026.D74.K2.Pc,ND330_2026.D74.K2.Pb,THAM_CHIEU,diem,điểm b khoản này
-ND330_2026.D74.K3.Pdd,ND330_2026.D5,THAM_CHIEU,dieu,Điều 5 Nghị định này
-ND330_2026.D74.K4.Pdd,ND330_2026.D5,THAM_CHIEU,dieu,Điều 5 Nghị định này
-ND330_2026.D75.K1.Pc,ND330_2026.D75.K1.Pb,THAM_CHIEU,diem,điểm b khoản này
-ND330_2026.D75.K2.Pc,ND330_2026.D75.K2.Pb,THAM_CHIEU,diem,điểm b khoản này
-ND330_2026.D75.K3.Pc,ND330_2026.D75.K3.Pb,THAM_CHIEU,diem,điểm b khoản này
-ND330_2026.D75.K4.Pc,ND330_2026.D75.K4.Pb,THAM_CHIEU,diem,điểm b khoản này
-ND330_2026.D75.K4.Pd,ND330_2026.D5,THAM_CHIEU,dieu,Điều 5 Nghị định này
-ND330_2026.D75.K5.Pd,ND330_2026.D75.K5.Pb,THAM_CHIEU,diem,điểm b khoản này
-ND330_2026.D75.K5.Pdd,ND330_2026.D5,THAM_CHIEU,dieu,Điều 5 Nghị định này
-ND330_2026.D75.K6.Pd,ND330_2026.D75.K6.Pb,THAM_CHIEU,diem,điểm b khoản này
-ND330_2026.D75.K6.Pdd,ND330_2026.D5,THAM_CHIEU,dieu,Điều 5 Nghị định này
-ND330_2026.D76.K1.Pc,ND330_2026.D76.K1.Pb,THAM_CHIEU,diem,điểm b khoản này
-ND330_2026.D76.K2.Pc,ND330_2026.D76.K2.Pb,THAM_CHIEU,diem,điểm b khoản này
-ND330_2026.D76.K3.Pc,ND330_2026.D76.K3.Pb,THAM_CHIEU,diem,điểm b khoản này
-ND330_2026.D76.K4.Pc,ND330_2026.D76.K4.Pb,THAM_CHIEU,diem,điểm b khoản này
-ND330_2026.D76.K4.Pd,ND330_2026.D5,THAM_CHIEU,dieu,Điều 5 Nghị định này
-ND330_2026.D76.K5.Pdd,ND330_2026.D5,THAM_CHIEU,dieu,Điều 5 Nghị định này
-ND330_2026.D76.K6.Pdd,ND330_2026.D5,THAM_CHIEU,dieu,Điều 5 Nghị định này
-ND330_2026.D76.K7.Pdd,ND330_2026.D5,THAM_CHIEU,dieu,Điều 5 Nghị định này
-ND330_2026.D77.K1.Pdd,ND330_2026.D5,THAM_CHIEU,dieu,Điều 5 Nghị định này
-ND330_2026.D77.K2.Pdd,ND330_2026.D5,THAM_CHIEU,dieu,Điều 5 Nghị định này
-ND330_2026.D78.K1,ND330_2026.D72,THAM_CHIEU,dieu,Điều 72
-ND330_2026.D78.K2,ND330_2026.D73,THAM_CHIEU,dieu,Điều 73 Nghị định này
-ND330_2026.D78.K3,ND330_2026.D74,THAM_CHIEU,dieu,Điều 74
-ND330_2026.D78.K4,ND330_2026.D77,THAM_CHIEU,dieu,Điều 77 Nghị định này
-ND330_2026.D79.K1,ND330_2026.D72,THAM_CHIEU,dieu,Điều 72
-ND330_2026.D79.K2,ND330_2026.D77,THAM_CHIEU,dieu,Điều 77 Nghị định này
-ND330_2026.D81.K2.Pa,ND330_2026.D81.K1,THAM_CHIEU,khoan,khoản 1 Điều này
-ND330_2026.D81.K2.Pb,ND330_2026.D81.K1,THAM_CHIEU,khoan,khoản 1 Điều này
-ND331_2026.D1,L116_2025.D8.K2,QUY_DINH_CHI_TIET,khoan,khoản 2 Điều 8
-ND331_2026.D1,L116_2025.D9.K5,QUY_DINH_CHI_TIET,khoan,khoản 5 Điều 9
-ND331_2026.D1,L116_2025.D10.K6,QUY_DINH_CHI_TIET,khoan,khoản 6 Điều 10
-ND331_2026.D1,L116_2025.D12.K5,QUY_DINH_CHI_TIET,khoan,khoản 5 Điều 12 Luật An ninh mạng
-ND331_2026.D4.K1.Pc,ND331_2026.D31,THAM_CHIEU,dieu,Điều 31 Nghị định này
-ND331_2026.D4.K2,ND331_2026.D4.K1.Pb,THAM_CHIEU,diem,điểm b khoản 1 Điều này
-ND331_2026.D4.K3,ND331_2026.D31.K2,THAM_CHIEU,khoan,khoản 2 Điều 31 Nghị định này
-ND331_2026.D8.K1.Pb,ND331_2026.D9.K2,THAM_CHIEU,khoan,khoản 2 Điều 9 Nghị định này
-ND331_2026.D9.K2.Pdd,ND331_2026.D9.K2.Pa,THAM_CHIEU,diem,"điểm a, b, c, d khoản này"
-ND331_2026.D9.K2.Pdd,ND331_2026.D9.K2.Pb,THAM_CHIEU,diem,"điểm a, b, c, d khoản này"
-ND331_2026.D9.K2.Pdd,ND331_2026.D9.K2.Pc,THAM_CHIEU,diem,"điểm a, b, c, d khoản này"
-ND331_2026.D9.K2.Pdd,ND331_2026.D9.K2.Pd,THAM_CHIEU,diem,"điểm a, b, c, d khoản này"
-ND331_2026.D9.K2.Pe,ND331_2026.D9.K2.Pa,THAM_CHIEU,diem,"điểm a, b, c, d, đ khoản này"
-ND331_2026.D9.K2.Pe,ND331_2026.D9.K2.Pb,THAM_CHIEU,diem,"điểm a, b, c, d, đ khoản này"
-ND331_2026.D9.K2.Pe,ND331_2026.D9.K2.Pc,THAM_CHIEU,diem,"điểm a, b, c, d, đ khoản này"
-ND331_2026.D9.K2.Pe,ND331_2026.D9.K2.Pd,THAM_CHIEU,diem,"điểm a, b, c, d, đ khoản này"
-ND331_2026.D9.K2.Pe,ND331_2026.D9.K2.Pdd,THAM_CHIEU,diem,"điểm a, b, c, d, đ khoản này"
-ND331_2026.D10.K4.Pa,ND331_2026.D11,THAM_CHIEU,dieu,Điều 11
-ND331_2026.D10.K4.Pa,ND331_2026.D16,THAM_CHIEU,dieu,Điều 16 Nghị định này
-ND331_2026.D16.K3,L116_2025.D9.K2,THAM_CHIEU,khoan,khoản 2 Điều 9 Luật An ninh mạng khi bị sự cố
-ND331_2026.D17.K1,ND331_2026.D16,THAM_CHIEU,dieu,Điều 16 Nghị định này
-ND331_2026.D17.K3,ND331_2026.D16,THAM_CHIEU,dieu,Điều 16 Nghị định này
-ND331_2026.D17.K4,ND331_2026.D21,THAM_CHIEU,dieu,Điều 21 Nghị định này
-ND331_2026.D18.K3.Pa,ND331_2026.D18.K3.Pc,THAM_CHIEU,diem,điểm c khoản 3 Điều này
-ND331_2026.D19.K3,ND331_2026.D21,THAM_CHIEU,dieu,Điều 21 Nghị định này
-ND331_2026.D20.K1.Pa,ND331_2026.D21,THAM_CHIEU,dieu,Điều 21 Nghị định này
-ND331_2026.D20.K1.Pb,ND331_2026.D18.K1,THAM_CHIEU,khoan,khoản 1 Điều 18 Nghị định này
-ND331_2026.D20.K1.Pc,ND331_2026.D18.K2.Pa,THAM_CHIEU,diem,điểm a khoản 2 Điều 18 Nghị định này
-ND331_2026.D20.K1.Pd,ND331_2026.D18.K3.Pc,THAM_CHIEU,diem,điểm c khoản 3 Điều 18 Nghị định này
-ND331_2026.D20.K2,ND331_2026.D23,THAM_CHIEU,dieu,Điều 23 Nghị định này
-ND331_2026.D22.K5,ND331_2026.D22.K3,THAM_CHIEU,khoan,khoản 3 Điều này
-ND331_2026.D22.K5.Pd,ND331_2026.D14.K2,THAM_CHIEU,khoan,khoản 2 Điều 14 Nghị định này
-ND331_2026.D26.K1,L116_2025.D12.K4,THAM_CHIEU,khoan,khoản 4 Điều 12 Luật An ninh mạng:
-ND331_2026.D27.K1.Pa,ND331_2026.D31,THAM_CHIEU,dieu,Điều 31 Nghị định này
-ND331_2026.D27.K1.Pa,ND331_2026.D31.K1,THAM_CHIEU,khoan,khoản 1 Điều 31 Nghị định này
-ND331_2026.D27.K1.Pa,ND331_2026.D31.K2.Pc,THAM_CHIEU,diem,điểm c khoản 2 Điều 31 Nghị định này
-ND331_2026.D27.K1.Pa,ND331_2026.D31.K3,THAM_CHIEU,khoan,khoản 3 Điều 31 Nghị định này
-ND331_2026.D27.K1.Pb,ND331_2026.D32,THAM_CHIEU,dieu,Điều 32 Nghị định này
-ND331_2026.D27.K1.Pc,ND331_2026.D33.K1,THAM_CHIEU,khoan,khoản 1 Điều 33 Nghị định này
-ND331_2026.D28.K4,ND331_2026.D29,THAM_CHIEU,dieu,Điều 29
-ND331_2026.D28.K4,ND331_2026.D30,THAM_CHIEU,dieu,Điều 30 Nghị định này
-ND331_2026.D28.K5,ND331_2026.D27,THAM_CHIEU,dieu,Điều 27 Nghị định này
-ND331_2026.D28.K6,CQ:Bộ trưởng Bộ Công an,UY_QUYEN,co_quan,Bộ trưởng Bộ Công an quy định
-ND331_2026.D30.K5,ND331_2026.D6.K2,THAM_CHIEU,khoan,khoản 2 Điều 6 Nghị định này
-ND331_2026.D30.K6,ND331_2026.D29,THAM_CHIEU,dieu,Điều 29
-ND331_2026.D33.K1,L116_2025.D10,THAM_CHIEU,dieu,Điều 10 Luật An ninh mạng
-ND331_2026.D34.K1,ND331_2026.D34.K3,THAM_CHIEU,khoan,khoản 3 Điều này
-ND331_2026.D34.K2.Pb,ND331_2026.D18,THAM_CHIEU,dieu,Điều 18 Nghị định này
-ND332_2026.D1.K1,L116_2025.D28.K3,QUY_DINH_CHI_TIET,khoan,khoản 3 Điều 28
-ND332_2026.D1.K1,L116_2025.D29.K3,QUY_DINH_CHI_TIET,khoan,khoản 3 Điều 29 Luật An ninh mạng số 116/2025/QH15 gồm:
-ND332_2026.D5.K1,ND332_2026.D3,THAM_CHIEU,dieu,Điều 3
-ND332_2026.D5.K1,ND332_2026.D4,THAM_CHIEU,dieu,Điều 4 Nghị định này
-ND332_2026.D7.K1,ND332_2026.D6,THAM_CHIEU,dieu,Điều 6 Nghị định này
-ND332_2026.D7.K1.Pd,ND332_2026.D3.K4.Pa,THAM_CHIEU,diem,"điểm a, b, c và d khoản 4 Điều 3 Nghị định này"
-ND332_2026.D7.K1.Pd,ND332_2026.D3.K4.Pb,THAM_CHIEU,diem,"điểm a, b, c và d khoản 4 Điều 3 Nghị định này"
-ND332_2026.D7.K1.Pd,ND332_2026.D3.K4.Pc,THAM_CHIEU,diem,"điểm a, b, c và d khoản 4 Điều 3 Nghị định này"
-ND332_2026.D7.K1.Pd,ND332_2026.D3.K4.Pd,THAM_CHIEU,diem,"điểm a, b, c và d khoản 4 Điều 3 Nghị định này"
-ND332_2026.D7.K2,ND332_2026.D6,THAM_CHIEU,dieu,Điều 6 Nghị định này
-ND332_2026.D7.K2.Pd,ND332_2026.D7.K1.Pd,THAM_CHIEU,diem,điểm d khoản 1 Điều này
-ND332_2026.D7.K2.Pd,ND332_2026.D3.K4.Pa,THAM_CHIEU,diem,"điểm a, b, c và d khoản 4 Điều 3 Nghị định này"
-ND332_2026.D7.K2.Pd,ND332_2026.D3.K4.Pb,THAM_CHIEU,diem,"điểm a, b, c và d khoản 4 Điều 3 Nghị định này"
-ND332_2026.D7.K2.Pd,ND332_2026.D3.K4.Pc,THAM_CHIEU,diem,"điểm a, b, c và d khoản 4 Điều 3 Nghị định này"
-ND332_2026.D7.K2.Pd,ND332_2026.D3.K4.Pd,THAM_CHIEU,diem,"điểm a, b, c và d khoản 4 Điều 3 Nghị định này"
-ND332_2026.D8,ND332_2026.D6,THAM_CHIEU,dieu,Điều 6 Nghị định này
-ND332_2026.D9.K1,ND332_2026.D6,THAM_CHIEU,dieu,Điều 6
-ND332_2026.D9.K1,ND332_2026.D7,THAM_CHIEU,dieu,Điều 7
-ND332_2026.D9.K1,ND332_2026.D8,THAM_CHIEU,dieu,Điều 8 Nghị định này
-ND332_2026.D9.K2.Pe,ND332_2026.D3.K4.Pa,THAM_CHIEU,diem,"điểm a, b, c và d khoản 4 Điều 3 Nghị định này"
-ND332_2026.D9.K2.Pe,ND332_2026.D3.K4.Pb,THAM_CHIEU,diem,"điểm a, b, c và d khoản 4 Điều 3 Nghị định này"
-ND332_2026.D9.K2.Pe,ND332_2026.D3.K4.Pc,THAM_CHIEU,diem,"điểm a, b, c và d khoản 4 Điều 3 Nghị định này"
-ND332_2026.D9.K2.Pe,ND332_2026.D3.K4.Pd,THAM_CHIEU,diem,"điểm a, b, c và d khoản 4 Điều 3 Nghị định này"
-ND332_2026.D10.K4,ND332_2026.D9.K3,THAM_CHIEU,khoan,khoản 3 Điều 9 Nghị định này
-ND332_2026.D10.K5,ND332_2026.D9.K4,THAM_CHIEU,khoan,khoản 4 Điều 9 Nghị định này
-ND332_2026.D11.K3,ND332_2026.D9.K3,THAM_CHIEU,khoan,khoản 3 Điều 9 Nghị định này
-ND332_2026.D11.K4,ND332_2026.D9.K4,THAM_CHIEU,khoan,khoản 4 Điều 9 Nghị định này
-ND332_2026.D12.K3,ND332_2026.D9.K3,THAM_CHIEU,khoan,khoản 3 Điều 9 Nghị định này
-ND332_2026.D12.K4,ND332_2026.D9.K4,THAM_CHIEU,khoan,khoản 4 Điều 9 Nghị định này
-ND332_2026.D13.K3,ND332_2026.D3,THAM_CHIEU,dieu,Điều 3 Nghị định này
-ND332_2026.D13.K5,ND332_2026.D9.K3,THAM_CHIEU,khoan,khoản 3 Điều 9 Nghị định này
-ND332_2026.D13.K6,ND332_2026.D9.K4,THAM_CHIEU,khoan,khoản 4 Điều 9 Nghị định này
-ND332_2026.D14.K1.Pb,ND332_2026.D6,THAM_CHIEU,dieu,Điều 6
-ND332_2026.D14.K1.Pb,ND332_2026.D7,THAM_CHIEU,dieu,Điều 7
-ND332_2026.D14.K1.Pb,ND332_2026.D8,THAM_CHIEU,dieu,Điều 8 Nghị định này
-ND332_2026.D14.K3,ND332_2026.D14.K2,THAM_CHIEU,khoan,khoản 2 Điều này
-ND332_2026.D15.K2,ND332_2026.D15.K1,THAM_CHIEU,khoan,khoản 1 Điều này
-ND332_2026.D16.K1,ND332_2026.D3.K4.Pa,THAM_CHIEU,diem,"điểm a, b, c và d khoản 4 Điều 3 Nghị định này"
-ND332_2026.D16.K1,ND332_2026.D3.K4.Pb,THAM_CHIEU,diem,"điểm a, b, c và d khoản 4 Điều 3 Nghị định này"
-ND332_2026.D16.K1,ND332_2026.D3.K4.Pc,THAM_CHIEU,diem,"điểm a, b, c và d khoản 4 Điều 3 Nghị định này"
-ND332_2026.D16.K1,ND332_2026.D3.K4.Pd,THAM_CHIEU,diem,"điểm a, b, c và d khoản 4 Điều 3 Nghị định này"
-ND332_2026.D17.K3,ND332_2026.D19,THAM_CHIEU,dieu,Điều 19 của Nghị định này
-ND332_2026.D19.K3.Pa,ND332_2026.D19.K1,THAM_CHIEU,khoan,khoản 1 Điều này
-ND333_2026.D1.K1,L116_2025.D5.K1.Pa,QUY_DINH_CHI_TIET,diem,"điểm a, b, c, d, đ, g, k, l, m khoản 1 Điều 5"
-ND333_2026.D1.K1,L116_2025.D5.K1.Pb,QUY_DINH_CHI_TIET,diem,"điểm a, b, c, d, đ, g, k, l, m khoản 1 Điều 5"
-ND333_2026.D1.K1,L116_2025.D5.K1.Pc,QUY_DINH_CHI_TIET,diem,"điểm a, b, c, d, đ, g, k, l, m khoản 1 Điều 5"
-ND333_2026.D1.K1,L116_2025.D5.K1.Pd,QUY_DINH_CHI_TIET,diem,"điểm a, b, c, d, đ, g, k, l, m khoản 1 Điều 5"
-ND333_2026.D1.K1,L116_2025.D5.K1.Pdd,QUY_DINH_CHI_TIET,diem,"điểm a, b, c, d, đ, g, k, l, m khoản 1 Điều 5"
-ND333_2026.D1.K1,L116_2025.D5.K1.Pg,QUY_DINH_CHI_TIET,diem,"điểm a, b, c, d, đ, g, k, l, m khoản 1 Điều 5"
-ND333_2026.D1.K1,L116_2025.D5.K1.Pk,QUY_DINH_CHI_TIET,diem,"điểm a, b, c, d, đ, g, k, l, m khoản 1 Điều 5"
-ND333_2026.D1.K1,L116_2025.D5.K1.Pl,QUY_DINH_CHI_TIET,diem,"điểm a, b, c, d, đ, g, k, l, m khoản 1 Điều 5"
-ND333_2026.D1.K1,L116_2025.D5.K1.Pm,QUY_DINH_CHI_TIET,diem,"điểm a, b, c, d, đ, g, k, l, m khoản 1 Điều 5"
-ND333_2026.D1.K1,L116_2025.D25.K4,QUY_DINH_CHI_TIET,khoan,khoản 4 Điều 25
-ND333_2026.D1.K1,L116_2025.D34.K5,QUY_DINH_CHI_TIET,khoan,khoản 5 Điều 34 Luật An ninh mạng gồm các nội dung sau đây:
-ND333_2026.D1.K1.Pb,L116_2025.D25.K2,THAM_CHIEU,khoan,khoản 2 và khoản 3 Điều 25 Luật An ninh mạng
-ND333_2026.D1.K1.Pb,L116_2025.D25.K3,THAM_CHIEU,khoan,khoản 2 và khoản 3 Điều 25 Luật An ninh mạng
-ND333_2026.D3.K6,ND333_2026.D7,THAM_CHIEU,dieu,Điều 7
-ND333_2026.D3.K6,L116_2025.D13,THAM_CHIEU,dieu,Điều 13 của Luật An ninh mạng
-ND333_2026.D5.K5.Pa,ND333_2026.D5.K5.Pb,THAM_CHIEU,diem,điểm b và điểm c khoản này
-ND333_2026.D5.K5.Pa,ND333_2026.D5.K5.Pc,THAM_CHIEU,diem,điểm b và điểm c khoản này
-ND333_2026.D5.K7.Pa,ND333_2026.D5.K5,THAM_CHIEU,khoan,khoản 5 Điều này
-ND333_2026.D5.K8,ND333_2026.D5.K7.Pc,THAM_CHIEU,diem,điểm c khoản 7 Điều này
-ND333_2026.D6.K4,ND333_2026.D6.K3,THAM_CHIEU,khoan,khoản 3 Điều này
-ND333_2026.D6.K5.Pa,ND333_2026.D6.K5.Pb,THAM_CHIEU,diem,điểm b và điểm c khoản này
-ND333_2026.D6.K5.Pa,ND333_2026.D6.K5.Pc,THAM_CHIEU,diem,điểm b và điểm c khoản này
-ND333_2026.D6.K7.Pa,ND333_2026.D6.K5,THAM_CHIEU,khoan,khoản 5 Điều này
-ND333_2026.D6.K8,ND333_2026.D6.K7.Pdd,THAM_CHIEU,diem,điểm đ khoản 7 Điều này
-ND333_2026.D6.K9,ND333_2026.D6.K8,THAM_CHIEU,khoan,khoản 8 Điều này
-ND333_2026.D8.K5.Pa,ND333_2026.D8.K2.Pa,THAM_CHIEU,diem,"điểm a, b và c khoản 2 Điều này"
-ND333_2026.D8.K5.Pa,ND333_2026.D8.K2.Pb,THAM_CHIEU,diem,"điểm a, b và c khoản 2 Điều này"
-ND333_2026.D8.K5.Pa,ND333_2026.D8.K2.Pc,THAM_CHIEU,diem,"điểm a, b và c khoản 2 Điều này"
-ND333_2026.D9.K4,ND333_2026.D9.K3.Pc,THAM_CHIEU,diem,điểm c và điểm đ khoản 3 Điều này
-ND333_2026.D9.K4,ND333_2026.D9.K3.Pdd,THAM_CHIEU,diem,điểm c và điểm đ khoản 3 Điều này
-ND333_2026.D11.K1.Pc,L116_2025.D7.K2,THAM_CHIEU,khoan,khoản 2 Điều 7 Luật An ninh mạng theo quy định của pháp luật
-ND333_2026.D11.K2.Pa,ND333_2026.D11.K1,THAM_CHIEU,khoan,khoản 1 Điều này
-ND333_2026.D11.K2.Pb,ND333_2026.D11.K1,THAM_CHIEU,khoan,khoản 1 Điều này
-ND333_2026.D11.K3,ND333_2026.D11.K1,THAM_CHIEU,khoan,khoản 1 Điều này
-ND333_2026.D12.K3.Pb,ND333_2026.D12.K2,THAM_CHIEU,khoan,khoản 2 Điều này
-ND333_2026.D12.K3.Pc,ND333_2026.D12.K2,THAM_CHIEU,khoan,khoản 2 Điều này
-ND333_2026.D13.K4.Pe,ND333_2026.D13.K1,THAM_CHIEU,khoan,khoản 1 Điều này
-ND333_2026.D13.K5,ND333_2026.D13.K2,THAM_CHIEU,khoan,khoản 2 Điều này
-ND333_2026.D16.K4.Pb,ND333_2026.D16.K4.Pa,THAM_CHIEU,diem,điểm a khoản này
-ND333_2026.D16.K5,L116_2025.D13.K1,THAM_CHIEU,khoan,"các khoản 1, 2 và 3 Điều 13"
-ND333_2026.D16.K5,L116_2025.D13.K2,THAM_CHIEU,khoan,"các khoản 1, 2 và 3 Điều 13"
-ND333_2026.D16.K5,L116_2025.D13.K3,THAM_CHIEU,khoan,"các khoản 1, 2 và 3 Điều 13"
-ND333_2026.D16.K5,L116_2025.D14.K2,THAM_CHIEU,khoan,khoản 2 Điều 14 của Luật An ninh mạng khi có yêu cầu của lực lượng chuyên trách bảo v
-ND333_2026.D17.K3,ND333_2026.D15,THAM_CHIEU,dieu,Điều 15 của Nghị định này
-ND333_2026.D19.K2,ND333_2026.D19.K1,THAM_CHIEU,khoan,khoản 1 Điều này
-ND333_2026.D19.K3.Pa,ND333_2026.D19.K1,THAM_CHIEU,khoan,khoản 1 Điều này
-ND333_2026.D19.K4,ND333_2026.D19.K1,THAM_CHIEU,khoan,khoản 1 Điều này
-ND333_2026.D19.K6.Pc,ND333_2026.D19.K3.Pa,THAM_CHIEU,diem,điểm a khoản 3 Điều này
-ND333_2026.D20.K1,ND333_2026.D19,THAM_CHIEU,dieu,Điều 19 Nghị định này
-ND333_2026.D20.K2,ND333_2026.D19,THAM_CHIEU,dieu,Điều 19 Nghị định này
-ND333_2026.D20.K3,L116_2025.D25.K2.Pb,THAM_CHIEU,diem,điểm b khoản 2 Điều 25 của Luật An ninh mạng được lưu trữ tối thiểu là 12 tháng
-ND333_2026.D22.K3,ND333_2026.D22.K2,THAM_CHIEU,khoan,khoản 2 Điều này
-ND333_2026.D24.K1,L116_2025.D34.K1,THAM_CHIEU,khoan,khoản 1 Điều 34 của Luật An ninh mạng được xác định đáp ứng yêu cầu về kiến thức
-ND333_2026.D24.K1.Pb,ND333_2026.D24.K5,THAM_CHIEU,khoan,khoản 5 Điều này
-ND333_2026.D24.K1.Pd,ND333_2026.D24.K2,THAM_CHIEU,khoan,khoản 2 Điều này
-ND333_2026.D24.K2,L116_2025.D34.K2,THAM_CHIEU,khoan,khoản 2 Điều 34 của Luật An ninh mạng phải được tập huấn kiến thức
-ND333_2026.D24.K2,ND333_2026.D24.K3,THAM_CHIEU,khoan,khoản 3 Điều này
-ND333_2026.D24.K2,ND333_2026.D24.K4,THAM_CHIEU,khoan,khoản 4 Điều này
-ND333_2026.D24.K5,ND333_2026.D24.K4,THAM_CHIEU,khoan,khoản 4 Điều này
-ND333_2026.D24.K5,ND333_2026.D24.K3,THAM_CHIEU,khoan,khoản 3 Điều này
-ND333_2026.D24.K6,ND333_2026.D24.K4,THAM_CHIEU,khoan,khoản 4 Điều này
-ND333_2026.D24.K6,CQ:Bộ trưởng Bộ Công an,UY_QUYEN,co_quan,Bộ trưởng Bộ Công an ban hành
-ND333_2026.D24.K8,ND333_2026.D24.K1,THAM_CHIEU,khoan,khoản 1 Điều này
-ND333_2026.D24.K8.Pa,L116_2025.D34.K1,THAM_CHIEU,khoan,khoản 1 Điều 34 Luật An ninh mạng
-ND333_2026.D24.K8.Pb,L116_2025.D34.K2,THAM_CHIEU,khoan,khoản 2 Điều 34 Luật An ninh mạng thuộc phạm vi quản lý bố trí kinh phí
-ND333_2026.D25.K1,L116_2025.D34,THAM_CHIEU,dieu,Điều 34 của Luật An ninh mạng khi đáp ứng đầy đủ các điều kiện sau đây:
-ND333_2026.D25.K1.Pc,ND333_2026.D24,THAM_CHIEU,dieu,Điều 24
-ND333_2026.D25.K1.Pc,ND333_2026.D27,THAM_CHIEU,dieu,Điều 27 của Nghị định này
-ND333_2026.D28.K4,L116_2025.D34.K2,THAM_CHIEU,khoan,khoản 2 Điều 34 của Luật An ninh mạng
-ND341_2026.D6.K2,ND341_2026.D5.K3,THAM_CHIEU,khoan,khoản 3 Điều 5 Nghị định này
-ND341_2026.D7.K2,ND341_2026.D5.K3,THAM_CHIEU,khoan,khoản 3 Điều 5 Nghị định này
-ND341_2026.D7.K2.Pb,ND341_2026.D5.K2.Pc,THAM_CHIEU,diem,điểm c khoản 2 Điều 5 Nghị định này
-ND341_2026.D8.K1.Pb,ND341_2026.D5.K1,THAM_CHIEU,khoan,khoản 1 Điều 5 Nghị định này
-ND341_2026.D8.K2.Pdd,ND341_2026.D8.K1,THAM_CHIEU,khoan,khoản 1 Điều này
-ND341_2026.D8.K3,ND341_2026.D8.K2,THAM_CHIEU,khoan,khoản 2 Điều này
-ND341_2026.D10.K2,ND341_2026.D5.K3,THAM_CHIEU,khoan,khoản 3 Điều 5 Nghị định này
-ND341_2026.D11.K2,ND341_2026.D11.K1,THAM_CHIEU,khoan,khoản 1 Điều này
-ND341_2026.D16.K3,ND341_2026.D16.K1,THAM_CHIEU,khoan,khoản 1 Điều này
-ND343_2026.D1.K1.Pa,ND343_2026.D5.K1,THAM_CHIEU,khoan,khoản 1 Điều 5
-ND343_2026.D1.K1.Pa,ND343_2026.D8.K2,THAM_CHIEU,khoan,khoản 2 Điều 8
-ND343_2026.D1.K1.Pa,ND343_2026.D25.K4,THAM_CHIEU,khoan,khoản 4 Điều 25
-ND343_2026.D1.K1.Pa,ND343_2026.D26.K3,THAM_CHIEU,khoan,khoản 3 Điều 26
-ND343_2026.D1.K1.Pa,ND343_2026.D29.K3,THAM_CHIEU,khoan,khoản 3 Điều 29
-ND343_2026.D1.K1.Pa,ND343_2026.D30.K2,THAM_CHIEU,khoan,khoản 2 Điều 30
-ND343_2026.D1.K1.Pb,ND343_2026.D22,THAM_CHIEU,dieu,Điều 22
-ND343_2026.D2.K1,ND343_2026.D1.K1.Pa,THAM_CHIEU,diem,điểm a khoản 1 Điều 1 Nghị định này
-ND343_2026.D2.K2,ND343_2026.D1.K1.Pb,THAM_CHIEU,diem,điểm b khoản 1 Điều 1 Nghị định này
-ND343_2026.D3,L116_2025.D5.K1.Pe,THAM_CHIEU,diem,"điểm e, h, i, k, m khoản 1 Điều 5 Luật An ninh mạng"
-ND343_2026.D3,L116_2025.D5.K1.Ph,THAM_CHIEU,diem,"điểm e, h, i, k, m khoản 1 Điều 5 Luật An ninh mạng"
-ND343_2026.D3,L116_2025.D5.K1.Pi,THAM_CHIEU,diem,"điểm e, h, i, k, m khoản 1 Điều 5 Luật An ninh mạng"
-ND343_2026.D3,L116_2025.D5.K1.Pk,THAM_CHIEU,diem,"điểm e, h, i, k, m khoản 1 Điều 5 Luật An ninh mạng"
-ND343_2026.D3,L116_2025.D5.K1.Pm,THAM_CHIEU,diem,"điểm e, h, i, k, m khoản 1 Điều 5 Luật An ninh mạng"
-ND343_2026.D9.K1.Pb,ND343_2026.D9.K1.Pa,THAM_CHIEU,diem,điểm a khoản 1 Điều này
-ND343_2026.D11.K1.Pb,ND343_2026.D11.K1.Pa,THAM_CHIEU,diem,điểm a khoản 1 Điều này
-ND343_2026.D17.K3,ND343_2026.D17.K1,THAM_CHIEU,khoan,khoản 1 Điều này
-ND343_2026.D23.K4,L116_2025.D5.K1,THAM_CHIEU,khoan,khoản 1 Điều 5 Luật An ninh mạng để phục vụ phòng ngừa
-ND343_2026.D23.K5,L116_2025.D5.K1,THAM_CHIEU,khoan,khoản 1 Điều 5 Luật An ninh mạng phù hợp với hoạt động tác chiến không gian mạng
-ND343_2026.D23.K6,L116_2025.D5.K1,THAM_CHIEU,khoan,khoản 1 Điều 5 Luật An ninh mạng của lực lượng chuyên trách bảo vệ an ninh mạng
-ND343_2026.D24.K2,L116_2025.D25.K2,THAM_CHIEU,khoan,các khoản 2 và khoản 3 Điều 25 Luật An ninh mạng thông qua lực lượng chuyên trách bảo vệ an ninh
-ND343_2026.D24.K2,L116_2025.D25.K3,THAM_CHIEU,khoan,các khoản 2 và khoản 3 Điều 25 Luật An ninh mạng thông qua lực lượng chuyên trách bảo vệ an ninh
-ND343_2026.D30.K2,ND343_2026.D41.K1,THAM_CHIEU,khoan,khoản 1 Điều 41
-ND343_2026.D30.K2,ND343_2026.D42.K1,THAM_CHIEU,khoan,khoản 1 Điều 42 Nghị định này
-ND343_2026.D35.K3,ND343_2026.D41.K1,THAM_CHIEU,khoan,khoản 1 Điều 41
-ND343_2026.D35.K3,ND343_2026.D42.K1,THAM_CHIEU,khoan,khoản 1 Điều 42 Nghị định này
-ND343_2026.D37.K3,ND343_2026.D37.K1,THAM_CHIEU,khoan,"khoản 1, 2 Điều này"
-ND343_2026.D37.K3,ND343_2026.D37.K2,THAM_CHIEU,khoan,"khoản 1, 2 Điều này"
-ND343_2026.D37.K4,ND343_2026.D37.K1,THAM_CHIEU,khoan,"khoản 1, 2 Điều này"
-ND343_2026.D37.K4,ND343_2026.D37.K2,THAM_CHIEU,khoan,"khoản 1, 2 Điều này"
-ND343_2026.D38.K4,ND343_2026.D41.K1,THAM_CHIEU,khoan,khoản 1 Điều 41
-ND343_2026.D38.K4,ND343_2026.D42.K1,THAM_CHIEU,khoan,khoản 1 Điều 42 Nghị định này
-ND343_2026.D41.K3,ND343_2026.D41.K1,THAM_CHIEU,khoan,khoản 1 Điều này
-ND343_2026.D49.K1,CQ:Chính phủ,UY_QUYEN,co_quan,Chính phủ quy định
-ND356_2025.D1,ND356_2025.D2.K3,THAM_CHIEU,khoan,khoản 3 Điều 2
-ND356_2025.D1,ND356_2025.D6.K3,THAM_CHIEU,khoan,khoản 3 Điều 6
-ND356_2025.D1,ND356_2025.D17.K3,THAM_CHIEU,khoan,khoản 3 Điều 17
-ND356_2025.D1,ND356_2025.D21.K7,THAM_CHIEU,khoan,khoản 7 Điều 21
-ND356_2025.D1,ND356_2025.D22.K4,THAM_CHIEU,khoan,khoản 4 Điều 22
-ND356_2025.D1,ND356_2025.D23.K5,THAM_CHIEU,khoan,khoản 5 Điều 23
-ND356_2025.D1,ND356_2025.D27.K3,THAM_CHIEU,khoan,khoản 3 Điều 27
-ND356_2025.D1,ND356_2025.D33.K3,THAM_CHIEU,khoan,khoản 3 Điều 33
-ND356_2025.D1,ND356_2025.D35,THAM_CHIEU,dieu,Điều 35
-ND356_2025.D1,L91_2025.D38.K4,THAM_CHIEU,khoan,khoản 4 Điều 38 Luật Bảo vệ dữ liệu cá nhân và quy định các biện pháp để tổ chức
-ND356_2025.D3.K11,ND356_2025.D4,THAM_CHIEU,dieu,Điều 4 Nghị định này
-ND356_2025.D5.K1,L91_2025.D4.K1,THAM_CHIEU,khoan,khoản 1 Điều 4 của Luật Bảo vệ dữ liệu cá nhân
-ND356_2025.D5.K2,L91_2025.D19,THAM_CHIEU,dieu,Điều 19 Luật Bảo vệ dữ liệu cá nhân
-ND356_2025.D7.K1,L91_2025.D17.K1.Pd,THAM_CHIEU,diem,điểm d khoản 1 Điều 17 của Luật Bảo vệ dữ liệu cá nhân phải xác lập thỏa thuận về việc chuyể
-ND356_2025.D7.K3,L91_2025.D17.K1.Pd,THAM_CHIEU,diem,điểm d khoản 1 Điều 17 của Luật Bảo vệ dữ liệu cá nhân có thu phí để cung cấp dịch vụ cho ch
-ND356_2025.D7.K6,L91_2025.D15.K2,THAM_CHIEU,khoan,khoản 2 Điều 15 của Luật Bảo vệ dữ liệu cá nhân dựa trên từng yêu cầu cụ thể của chủ
-ND356_2025.D8.K3,ND356_2025.D28.K1,THAM_CHIEU,khoan,khoản 1 Điều 28 Nghị định này
-ND356_2025.D13.K3,ND356_2025.D13.K2,THAM_CHIEU,khoan,khoản 2 Điều này
-ND356_2025.D15.K1,ND356_2025.D15.K2,THAM_CHIEU,khoan,khoản 2 Điều này
-ND356_2025.D15.K3,ND356_2025.D15.K2,THAM_CHIEU,khoan,khoản 2 Điều này
-ND356_2025.D16.K1.Pb,ND356_2025.D15.K2,THAM_CHIEU,khoan,khoản 2 Điều 15 Nghị định này
-ND356_2025.D17.K3,L91_2025.D20.K6.Pa,THAM_CHIEU,diem,"điểm a, b, c khoản 6 Điều 20 Luật Bảo vệ dữ liệu cá nhân không phải thực hiện quy định về đánh"
-ND356_2025.D17.K3,L91_2025.D20.K6.Pb,THAM_CHIEU,diem,"điểm a, b, c khoản 6 Điều 20 Luật Bảo vệ dữ liệu cá nhân không phải thực hiện quy định về đánh"
-ND356_2025.D17.K3,L91_2025.D20.K6.Pc,THAM_CHIEU,diem,"điểm a, b, c khoản 6 Điều 20 Luật Bảo vệ dữ liệu cá nhân không phải thực hiện quy định về đánh"
-ND356_2025.D18.K1,L91_2025.D20.K1,THAM_CHIEU,khoan,khoản 1 Điều 20 Luật Bảo vệ dữ liệu cá nhân phải lập hồ sơ đánh giá tác động chuy
-ND356_2025.D18.K7,ND356_2025.D20,THAM_CHIEU,dieu,Điều 20 Nghị định này
-ND356_2025.D19.K7,ND356_2025.D20,THAM_CHIEU,dieu,Điều 20 Nghị định này
-ND356_2025.D22.K2.Pc,ND356_2025.D13.K2,THAM_CHIEU,khoan,khoản 2 Điều 13 Nghị định này
-ND356_2025.D25.K1.Pdd,ND356_2025.D22.K2.Pc,THAM_CHIEU,diem,điểm c khoản 2 Điều 22 Nghị định này
-ND356_2025.D25.K1.Pe,ND356_2025.D25.K1.Pb,THAM_CHIEU,diem,điểm b khoản này
-ND356_2025.D26.K2.Pb,ND356_2025.D26.K2.Pa,THAM_CHIEU,diem,điểm a khoản này
-ND356_2025.D27.K1.Pa,ND356_2025.D26.K2,THAM_CHIEU,khoan,khoản 2 Điều 26 Nghị định này
-ND356_2025.D29.K1.Pb,ND356_2025.D28,THAM_CHIEU,dieu,Điều 28 Nghị định này
-ND356_2025.D29.K2,ND356_2025.D29.K1.Pa,THAM_CHIEU,diem,điểm a khoản 1 Điều này
-ND356_2025.D29.K3,ND356_2025.D29.K1,THAM_CHIEU,khoan,khoản 1 Điều này
-ND356_2025.D31.K4,ND356_2025.D31.K2,THAM_CHIEU,khoan,khoản 2 Điều này
-ND356_2025.D31.K5,ND356_2025.D31.K3,THAM_CHIEU,khoan,khoản 3 Điều này
-ND356_2025.D41.K1,L91_2025.D21,THAM_CHIEU,dieu,Điều 21
-ND356_2025.D41.K1,L91_2025.D22,THAM_CHIEU,dieu,Điều 22
-ND356_2025.D41.K1,L91_2025.D33.K2,THAM_CHIEU,khoan,khoản 2 Điều 33 của Luật Bảo vệ dữ liệu cá nhân trong thời gian 05 năm kể từ ngày Luậ
-ND356_2025.D41.K2,L91_2025.D21,THAM_CHIEU,dieu,Điều 21
-ND356_2025.D41.K2,L91_2025.D22,THAM_CHIEU,dieu,Điều 22
-ND356_2025.D41.K2,L91_2025.D33.K2,THAM_CHIEU,khoan,khoản 2 Điều 33 của Luật Bảo vệ dữ liệu cá nhân
-ND356_2025.D42.K3,CQ:Chính phủ,UY_QUYEN,co_quan,Chính phủ quy định chi tiết
+﻿nguon,dich,loai,cap_dich,cum_goc,rule_id
+L116_2025.D5.K2,L116_2025.D5.K1.Pn,THAM_CHIEU,diem,điểm n và điểm o khoản 1 Điều này,R_REF_DIEU_NAY
+L116_2025.D5.K2,L116_2025.D5.K1.Po,THAM_CHIEU,diem,điểm n và điểm o khoản 1 Điều này,R_REF_DIEU_NAY
+L116_2025.D5.K2,CQ:Chính phủ,UY_QUYEN,co_quan,Chính phủ quy định chi tiết,R_UY_QUYEN_GIAO
+L116_2025.D7.K2.Pg,L116_2025.D7.K1,THAM_CHIEU,khoan,khoản 1 Điều này,R_REF_DIEU_NAY
+L116_2025.D8.K2,CQ:Chính phủ,UY_QUYEN,co_quan,Chính phủ quy định chi tiết,R_UY_QUYEN_GIAO
+L116_2025.D9.K5,CQ:Chính phủ,UY_QUYEN,co_quan,Chính phủ quy định chi tiết,R_UY_QUYEN_GIAO
+L116_2025.D10.K3,L116_2025.D10.K1,THAM_CHIEU,khoan,khoản 1 Điều này,R_REF_DIEU_NAY
+L116_2025.D10.K3,L116_2025.D10.K2,THAM_CHIEU,khoan,khoản 2 Điều này,R_REF_DIEU_NAY
+L116_2025.D10.K4,L116_2025.D10.K1,THAM_CHIEU,khoan,khoản 1 Điều này,R_REF_DIEU_NAY
+L116_2025.D10.K4,L116_2025.D10.K2.Pa,THAM_CHIEU,diem,"điểm a, d, đ, e, g và h khoản 2 Điều này",R_REF_DIEU_NAY
+L116_2025.D10.K4,L116_2025.D10.K2.Pd,THAM_CHIEU,diem,"điểm a, d, đ, e, g và h khoản 2 Điều này",R_REF_DIEU_NAY
+L116_2025.D10.K4,L116_2025.D10.K2.Pdd,THAM_CHIEU,diem,"điểm a, d, đ, e, g và h khoản 2 Điều này",R_REF_DIEU_NAY
+L116_2025.D10.K4,L116_2025.D10.K2.Pe,THAM_CHIEU,diem,"điểm a, d, đ, e, g và h khoản 2 Điều này",R_REF_DIEU_NAY
+L116_2025.D10.K4,L116_2025.D10.K2.Pg,THAM_CHIEU,diem,"điểm a, d, đ, e, g và h khoản 2 Điều này",R_REF_DIEU_NAY
+L116_2025.D10.K4,L116_2025.D10.K2.Ph,THAM_CHIEU,diem,"điểm a, d, đ, e, g và h khoản 2 Điều này",R_REF_DIEU_NAY
+L116_2025.D10.K4,L116_2025.D10.K2.Pb,THAM_CHIEU,diem,điểm b và điểm c khoản 2 Điều này,R_REF_DIEU_NAY
+L116_2025.D10.K4,L116_2025.D10.K2.Pc,THAM_CHIEU,diem,điểm b và điểm c khoản 2 Điều này,R_REF_DIEU_NAY
+L116_2025.D10.K5,L116_2025.D10.K1,THAM_CHIEU,khoan,khoản 1 và khoản 2 Điều này,R_REF_DIEU_NAY
+L116_2025.D10.K5,L116_2025.D10.K2,THAM_CHIEU,khoan,khoản 1 và khoản 2 Điều này,R_REF_DIEU_NAY
+L116_2025.D10.K6,L116_2025.D10.K1,THAM_CHIEU,khoan,khoản 1 và khoản 2 Điều này,R_REF_DIEU_NAY
+L116_2025.D10.K6,L116_2025.D10.K2,THAM_CHIEU,khoan,khoản 1 và khoản 2 Điều này,R_REF_DIEU_NAY
+L116_2025.D10.K6,CQ:Chính phủ,UY_QUYEN,co_quan,Chính phủ quy định chi tiết,R_UY_QUYEN_GIAO
+L116_2025.D11.K1.Pa,L116_2025.D10.K5,THAM_CHIEU,khoan,khoản 5 Điều 10 của Luật này,R_REF_VB_NAY
+L116_2025.D12.K1.Pa,L116_2025.D2.K12,THAM_CHIEU,khoan,"các khoản 12, 13, 14 và 15 Điều 2 của Luật này",R_REF_VB_NAY
+L116_2025.D12.K1.Pa,L116_2025.D2.K13,THAM_CHIEU,khoan,"các khoản 12, 13, 14 và 15 Điều 2 của Luật này",R_REF_VB_NAY
+L116_2025.D12.K1.Pa,L116_2025.D2.K14,THAM_CHIEU,khoan,"các khoản 12, 13, 14 và 15 Điều 2 của Luật này",R_REF_VB_NAY
+L116_2025.D12.K1.Pa,L116_2025.D2.K15,THAM_CHIEU,khoan,"các khoản 12, 13, 14 và 15 Điều 2 của Luật này",R_REF_VB_NAY
+L116_2025.D12.K4,L116_2025.D12.K1,THAM_CHIEU,khoan,khoản 1 Điều này,R_REF_DIEU_NAY
+L116_2025.D12.K5,CQ:Chính phủ,UY_QUYEN,co_quan,Chính phủ quy định,R_UY_QUYEN_GIAO
+L116_2025.D13.K4.Pa,L116_2025.D13.K1,THAM_CHIEU,khoan,"các khoản 1, 2 và 3 Điều này",R_REF_DIEU_NAY
+L116_2025.D13.K4.Pa,L116_2025.D13.K2,THAM_CHIEU,khoan,"các khoản 1, 2 và 3 Điều này",R_REF_DIEU_NAY
+L116_2025.D13.K4.Pa,L116_2025.D13.K3,THAM_CHIEU,khoan,"các khoản 1, 2 và 3 Điều này",R_REF_DIEU_NAY
+L116_2025.D13.K4.Pb,L116_2025.D15.K1,THAM_CHIEU,khoan,khoản 1 Điều 15 của Luật này,R_REF_VB_NAY
+L116_2025.D14.K1,L116_2025.D13.K1,THAM_CHIEU,khoan,"các khoản 1, 2 và 3 Điều 13 của Luật này",R_REF_VB_NAY
+L116_2025.D14.K1,L116_2025.D13.K2,THAM_CHIEU,khoan,"các khoản 1, 2 và 3 Điều 13 của Luật này",R_REF_VB_NAY
+L116_2025.D14.K1,L116_2025.D13.K3,THAM_CHIEU,khoan,"các khoản 1, 2 và 3 Điều 13 của Luật này",R_REF_VB_NAY
+L116_2025.D14.K2,L116_2025.D5.K1,THAM_CHIEU,khoan,khoản 1 Điều 5 của Luật này,R_REF_VB_NAY
+L116_2025.D14.K2,L116_2025.D13.K1,THAM_CHIEU,khoan,"các khoản 1, 2 và 3 Điều 13 của Luật này",R_REF_VB_NAY
+L116_2025.D14.K2,L116_2025.D13.K2,THAM_CHIEU,khoan,"các khoản 1, 2 và 3 Điều 13 của Luật này",R_REF_VB_NAY
+L116_2025.D14.K2,L116_2025.D13.K3,THAM_CHIEU,khoan,"các khoản 1, 2 và 3 Điều 13 của Luật này",R_REF_VB_NAY
+L116_2025.D14.K3,L116_2025.D13.K1,THAM_CHIEU,khoan,"các khoản 1, 2 và 3 Điều 13 của Luật này",R_REF_VB_NAY
+L116_2025.D14.K3,L116_2025.D13.K2,THAM_CHIEU,khoan,"các khoản 1, 2 và 3 Điều 13 của Luật này",R_REF_VB_NAY
+L116_2025.D14.K3,L116_2025.D13.K3,THAM_CHIEU,khoan,"các khoản 1, 2 và 3 Điều 13 của Luật này",R_REF_VB_NAY
+L116_2025.D14.K4,L116_2025.D13.K1,THAM_CHIEU,khoan,"các khoản 1, 2 và 3 Điều 13 của Luật này",R_REF_VB_NAY
+L116_2025.D14.K4,L116_2025.D13.K2,THAM_CHIEU,khoan,"các khoản 1, 2 và 3 Điều 13 của Luật này",R_REF_VB_NAY
+L116_2025.D14.K4,L116_2025.D13.K3,THAM_CHIEU,khoan,"các khoản 1, 2 và 3 Điều 13 của Luật này",R_REF_VB_NAY
+L116_2025.D14.K5,CQ:Chính phủ,UY_QUYEN,co_quan,Chính phủ quy định chi tiết,R_UY_QUYEN_GIAO
+L116_2025.D15.K4,L116_2025.D15.K5,THAM_CHIEU,khoan,khoản 5 và khoản 6 Điều này,R_REF_DIEU_NAY
+L116_2025.D15.K4,L116_2025.D15.K6,THAM_CHIEU,khoan,khoản 5 và khoản 6 Điều này,R_REF_DIEU_NAY
+L116_2025.D15.K4.Pg,L116_2025.D30.K1,THAM_CHIEU,khoan,khoản 1 Điều 30 của Luật này,R_REF_VB_NAY
+L116_2025.D15.K5,L116_2025.D15.K4,THAM_CHIEU,khoan,khoản 4 Điều này,R_REF_DIEU_NAY
+L116_2025.D15.K6,L116_2025.D15.K4,THAM_CHIEU,khoan,khoản 4 Điều này,R_REF_DIEU_NAY
+L116_2025.D18.K2,L116_2025.D18.K1.Pa,THAM_CHIEU,diem,"điểm a, b, c, d và e khoản 1 Điều này",R_REF_DIEU_NAY
+L116_2025.D18.K2,L116_2025.D18.K1.Pb,THAM_CHIEU,diem,"điểm a, b, c, d và e khoản 1 Điều này",R_REF_DIEU_NAY
+L116_2025.D18.K2,L116_2025.D18.K1.Pc,THAM_CHIEU,diem,"điểm a, b, c, d và e khoản 1 Điều này",R_REF_DIEU_NAY
+L116_2025.D18.K2,L116_2025.D18.K1.Pd,THAM_CHIEU,diem,"điểm a, b, c, d và e khoản 1 Điều này",R_REF_DIEU_NAY
+L116_2025.D18.K2,L116_2025.D18.K1.Pe,THAM_CHIEU,diem,"điểm a, b, c, d và e khoản 1 Điều này",R_REF_DIEU_NAY
+L116_2025.D18.K4.Pa,L116_2025.D18.K1,THAM_CHIEU,khoan,khoản 1 Điều này,R_REF_DIEU_NAY
+L116_2025.D18.K4.Pa,L116_2025.D18.K4.Pb,THAM_CHIEU,diem,điểm b và điểm c khoản này,R_DIEM_KHOAN_NAY
+L116_2025.D18.K4.Pa,L116_2025.D18.K4.Pc,THAM_CHIEU,diem,điểm b và điểm c khoản này,R_DIEM_KHOAN_NAY
+L116_2025.D18.K4.Pb,L116_2025.D18.K1,THAM_CHIEU,khoan,khoản 1 Điều này,R_REF_DIEU_NAY
+L116_2025.D18.K4.Pc,L116_2025.D18.K1,THAM_CHIEU,khoan,khoản 1 Điều này,R_REF_DIEU_NAY
+L116_2025.D19.K4,L116_2025.D19.K5,THAM_CHIEU,khoan,khoản 5 và khoản 6 Điều này,R_REF_DIEU_NAY
+L116_2025.D19.K4,L116_2025.D19.K6,THAM_CHIEU,khoan,khoản 5 và khoản 6 Điều này,R_REF_DIEU_NAY
+L116_2025.D20.K4.Pa,L116_2025.D20.K3.Pa,THAM_CHIEU,diem,điểm a và điểm b khoản 3 Điều này,R_REF_DIEU_NAY
+L116_2025.D20.K4.Pa,L116_2025.D20.K3.Pb,THAM_CHIEU,diem,điểm a và điểm b khoản 3 Điều này,R_REF_DIEU_NAY
+L116_2025.D20.K4.Pc,L116_2025.D20.K3,THAM_CHIEU,khoan,khoản 3 Điều này,R_REF_DIEU_NAY
+L116_2025.D22.K4,CQ:Chính phủ,UY_QUYEN,co_quan,Chính phủ quy định chi tiết,R_UY_QUYEN_GIAO
+L116_2025.D23.K1.Pd,CQ:Chính phủ,UY_QUYEN,co_quan,theo quy định của Chính phủ,R_UY_QUYEN_THEO_QD
+L116_2025.D25.K1,L116_2025.D13.K1,THAM_CHIEU,khoan,"các khoản 1, 2, 3 Điều 13",R_REF_PHAM_VI_LAN
+L116_2025.D25.K1,L116_2025.D13.K2,THAM_CHIEU,khoan,"các khoản 1, 2, 3 Điều 13",R_REF_PHAM_VI_LAN
+L116_2025.D25.K1,L116_2025.D13.K3,THAM_CHIEU,khoan,"các khoản 1, 2, 3 Điều 13",R_REF_PHAM_VI_LAN
+L116_2025.D25.K1,L116_2025.D15.K1,THAM_CHIEU,khoan,khoản 1 Điều 15 của Luật này,R_REF_VB_NAY
+L116_2025.D25.K2.Pc,L116_2025.D13.K1,THAM_CHIEU,khoan,"các khoản 1, 2 và 3 Điều 13",R_REF_PHAM_VI_LAN
+L116_2025.D25.K2.Pc,L116_2025.D13.K2,THAM_CHIEU,khoan,"các khoản 1, 2 và 3 Điều 13",R_REF_PHAM_VI_LAN
+L116_2025.D25.K2.Pc,L116_2025.D13.K3,THAM_CHIEU,khoan,"các khoản 1, 2 và 3 Điều 13",R_REF_PHAM_VI_LAN
+L116_2025.D25.K2.Pc,L116_2025.D14.K1,THAM_CHIEU,khoan,khoản 1 và khoản 2 Điều 14 của Luật này,R_REF_VB_NAY
+L116_2025.D25.K2.Pc,L116_2025.D14.K2,THAM_CHIEU,khoan,khoản 1 và khoản 2 Điều 14 của Luật này,R_REF_VB_NAY
+L116_2025.D25.K3,CQ:Chính phủ,UY_QUYEN,co_quan,theo quy định của Chính phủ,R_UY_QUYEN_THEO_QD
+L116_2025.D25.K4,L116_2025.D25.K2,THAM_CHIEU,khoan,khoản 2 và khoản 3 Điều này,R_REF_DIEU_NAY
+L116_2025.D25.K4,L116_2025.D25.K3,THAM_CHIEU,khoan,khoản 2 và khoản 3 Điều này,R_REF_DIEU_NAY
+L116_2025.D25.K4,CQ:Chính phủ,UY_QUYEN,co_quan,Chính phủ quy định chi tiết,R_UY_QUYEN_GIAO
+L116_2025.D26.K3,L116_2025.D26.K2,THAM_CHIEU,khoan,khoản 2 Điều này,R_REF_DIEU_NAY
+L116_2025.D26.K3,CQ:Chính phủ,UY_QUYEN,co_quan,Chính phủ quy định chi tiết,R_UY_QUYEN_GIAO
+L116_2025.D27.K4.Pc,L116_2025.D27.K6,THAM_CHIEU,khoan,khoản 6 Điều này,R_REF_DIEU_NAY
+L116_2025.D27.K5,CQ:Bộ trưởng Bộ Công an,UY_QUYEN,co_quan,Bộ trưởng Bộ Công an ban hành,R_UY_QUYEN_GIAO
+L116_2025.D28.K3,CQ:Chính phủ,UY_QUYEN,co_quan,Chính phủ quy định chi tiết,R_UY_QUYEN_GIAO
+L116_2025.D29.K3,CQ:Chính phủ,UY_QUYEN,co_quan,Chính phủ quy định,R_UY_QUYEN_GIAO
+L116_2025.D30.K2,L116_2025.D30.K1,THAM_CHIEU,khoan,khoản 1 Điều này,R_REF_DIEU_NAY
+L116_2025.D30.K2,CQ:Chính phủ,UY_QUYEN,co_quan,Chính phủ quy định chi tiết,R_UY_QUYEN_GIAO
+L116_2025.D31.K2,CQ:Chính phủ,UY_QUYEN,co_quan,Chính phủ quy định,R_UY_QUYEN_GIAO
+L116_2025.D34.K1,L116_2025.D30.K1.Pa,THAM_CHIEU,diem,điểm a và điểm b khoản 1 Điều 30 của Luật này,R_REF_VB_NAY
+L116_2025.D34.K1,L116_2025.D30.K1.Pb,THAM_CHIEU,diem,điểm a và điểm b khoản 1 Điều 30 của Luật này,R_REF_VB_NAY
+L116_2025.D34.K3,L116_2025.D34.K4,THAM_CHIEU,khoan,khoản 4 Điều này,R_REF_DIEU_NAY
+L116_2025.D34.K5,CQ:Chính phủ,UY_QUYEN,co_quan,Chính phủ quy định,R_UY_QUYEN_GIAO
+L116_2025.D37.K3.Pc,L116_2025.D37.K3.Pb,THAM_CHIEU,diem,điểm b khoản này,R_DIEM_KHOAN_NAY
+L116_2025.D38.K2,L116_2025.D38.K1,THAM_CHIEU,khoan,khoản 1 Điều này,R_REF_DIEU_NAY
+L116_2025.D39.K2,L116_2025.D39.K3,THAM_CHIEU,khoan,khoản 3 và khoản 4 Điều này,R_REF_DIEU_NAY
+L116_2025.D39.K2,L116_2025.D39.K4,THAM_CHIEU,khoan,khoản 3 và khoản 4 Điều này,R_REF_DIEU_NAY
+L116_2025.D39.K2.Pc,L116_2025.D13.K1,THAM_CHIEU,khoan,khoản 1 Điều 13 của Luật này,R_REF_VB_NAY
+L116_2025.D40.K2,L116_2025.D40.K1,THAM_CHIEU,khoan,khoản 1 Điều này,R_REF_DIEU_NAY
+L116_2025.D41.K7,L116_2025.D25.K2,THAM_CHIEU,khoan,khoản 2 và khoản 3 Điều 25 của Luật này,R_REF_VB_NAY
+L116_2025.D41.K7,L116_2025.D25.K3,THAM_CHIEU,khoan,khoản 2 và khoản 3 Điều 25 của Luật này,R_REF_VB_NAY
+L91_2025.D2.K2,CQ:Chính phủ,UY_QUYEN,co_quan,Chính phủ ban hành,R_UY_QUYEN_GIAO
+L91_2025.D2.K3,CQ:Chính phủ,UY_QUYEN,co_quan,Chính phủ ban hành,R_UY_QUYEN_GIAO
+L91_2025.D4.K5,L91_2025.D4.K1,THAM_CHIEU,khoan,khoản 1 Điều này,R_REF_DIEU_NAY
+L91_2025.D4.K5,CQ:Chính phủ,UY_QUYEN,co_quan,Chính phủ quy định chi tiết,R_UY_QUYEN_GIAO
+L91_2025.D6.K3,CQ:Chính phủ,UY_QUYEN,co_quan,Chính phủ quy định,R_UY_QUYEN_GIAO
+L91_2025.D8.K2,L91_2025.D8.K3,THAM_CHIEU,khoan,"các khoản 3, 4, 5, 6 và 7 Điều này",R_REF_DIEU_NAY
+L91_2025.D8.K2,L91_2025.D8.K4,THAM_CHIEU,khoan,"các khoản 3, 4, 5, 6 và 7 Điều này",R_REF_DIEU_NAY
+L91_2025.D8.K2,L91_2025.D8.K5,THAM_CHIEU,khoan,"các khoản 3, 4, 5, 6 và 7 Điều này",R_REF_DIEU_NAY
+L91_2025.D8.K2,L91_2025.D8.K6,THAM_CHIEU,khoan,"các khoản 3, 4, 5, 6 và 7 Điều này",R_REF_DIEU_NAY
+L91_2025.D8.K2,L91_2025.D8.K7,THAM_CHIEU,khoan,"các khoản 3, 4, 5, 6 và 7 Điều này",R_REF_DIEU_NAY
+L91_2025.D8.K3,L91_2025.D8.K5,THAM_CHIEU,khoan,khoản 5 Điều này,R_REF_DIEU_NAY
+L91_2025.D8.K4,L91_2025.D8.K5,THAM_CHIEU,khoan,khoản 5 Điều này,R_REF_DIEU_NAY
+L91_2025.D8.K6,L91_2025.D8.K3,THAM_CHIEU,khoan,"các khoản 3, 4 và 5 Điều này",R_REF_DIEU_NAY
+L91_2025.D8.K6,L91_2025.D8.K4,THAM_CHIEU,khoan,"các khoản 3, 4 và 5 Điều này",R_REF_DIEU_NAY
+L91_2025.D8.K6,L91_2025.D8.K5,THAM_CHIEU,khoan,"các khoản 3, 4 và 5 Điều này",R_REF_DIEU_NAY
+L91_2025.D8.K7,CQ:Chính phủ,UY_QUYEN,co_quan,Chính phủ quy định,R_UY_QUYEN_GIAO
+L91_2025.D9.K5,L91_2025.D9.K3,THAM_CHIEU,khoan,khoản 3 Điều này,R_REF_DIEU_NAY
+L91_2025.D9.K5,CQ:Chính phủ,UY_QUYEN,co_quan,Chính phủ quy định chi tiết,R_UY_QUYEN_GIAO
+L91_2025.D10.K1,L91_2025.D19,THAM_CHIEU,dieu,Điều 19 của Luật này,R_REF_VB_NAY
+L91_2025.D11.K3,L91_2025.D11.K2,THAM_CHIEU,khoan,khoản 2 Điều này,R_REF_DIEU_NAY
+L91_2025.D14.K1.Pa,L91_2025.D4.K3,THAM_CHIEU,khoan,khoản 3 Điều 4 của Luật này,R_REF_VB_NAY
+L91_2025.D14.K2,L91_2025.D19,THAM_CHIEU,dieu,Điều 19 của Luật này,R_REF_VB_NAY
+L91_2025.D14.K2,L91_2025.D4.K3,THAM_CHIEU,khoan,khoản 3 Điều 4 của Luật này,R_REF_VB_NAY
+L91_2025.D14.K3,L91_2025.D14.K1,THAM_CHIEU,khoan,khoản 1 Điều này,R_REF_DIEU_NAY
+L91_2025.D16.K2.Pc,L91_2025.D19.K1.Pb,THAM_CHIEU,diem,điểm b khoản 1 Điều 19 của Luật này,R_REF_VB_NAY
+L91_2025.D17.K1.Pe,L91_2025.D19.K1,THAM_CHIEU,khoan,khoản 1 Điều 19 của Luật này,R_REF_VB_NAY
+L91_2025.D17.K2,L91_2025.D17.K1,THAM_CHIEU,khoan,khoản 1 Điều này,R_REF_DIEU_NAY
+L91_2025.D17.K3,CQ:Chính phủ,UY_QUYEN,co_quan,Chính phủ quy định chi tiết,R_UY_QUYEN_GIAO
+L91_2025.D20.K2,L91_2025.D20.K1,THAM_CHIEU,khoan,khoản 1 Điều này,R_REF_DIEU_NAY
+L91_2025.D20.K2,L91_2025.D20.K6,THAM_CHIEU,khoan,khoản 6 Điều này,R_REF_DIEU_NAY
+L91_2025.D20.K3,L91_2025.D22,THAM_CHIEU,dieu,Điều 22 của Luật này,R_REF_VB_NAY
+L91_2025.D20.K6.Pd,CQ:Chính phủ,UY_QUYEN,co_quan,theo quy định của Chính phủ,R_UY_QUYEN_THEO_QD
+L91_2025.D20.K7,L91_2025.D20.K1,THAM_CHIEU,khoan,"các khoản 1, 5 và 6 Điều này",R_REF_DIEU_NAY
+L91_2025.D20.K7,L91_2025.D20.K5,THAM_CHIEU,khoan,"các khoản 1, 5 và 6 Điều này",R_REF_DIEU_NAY
+L91_2025.D20.K7,L91_2025.D20.K6,THAM_CHIEU,khoan,"các khoản 1, 5 và 6 Điều này",R_REF_DIEU_NAY
+L91_2025.D20.K7,CQ:Chính phủ,UY_QUYEN,co_quan,Chính phủ quy định chi tiết,R_UY_QUYEN_GIAO
+L91_2025.D21.K1,L91_2025.D21.K6,THAM_CHIEU,khoan,khoản 6 Điều này,R_REF_DIEU_NAY
+L91_2025.D21.K2,L91_2025.D22,THAM_CHIEU,dieu,Điều 22 của Luật này,R_REF_VB_NAY
+L91_2025.D21.K3,L91_2025.D21.K6,THAM_CHIEU,khoan,khoản 6 Điều này,R_REF_DIEU_NAY
+L91_2025.D21.K7,CQ:Chính phủ,UY_QUYEN,co_quan,Chính phủ quy định,R_UY_QUYEN_GIAO
+L91_2025.D22.K1,L91_2025.D22.K2,THAM_CHIEU,khoan,khoản 2 Điều này,R_REF_DIEU_NAY
+L91_2025.D22.K4,CQ:Chính phủ,UY_QUYEN,co_quan,Chính phủ quy định chi tiết,R_UY_QUYEN_GIAO
+L91_2025.D23.K5,CQ:Chính phủ,UY_QUYEN,co_quan,Chính phủ quy định,R_UY_QUYEN_GIAO
+L91_2025.D24.K2,L91_2025.D19.K1,THAM_CHIEU,khoan,khoản 1 Điều 19 của Luật này,R_REF_VB_NAY
+L91_2025.D24.K3.Pa,L91_2025.D24.K2,THAM_CHIEU,khoan,khoản 2 Điều này,R_REF_DIEU_NAY
+L91_2025.D26.K1.Pa,L91_2025.D19.K1,THAM_CHIEU,khoan,khoản 1 Điều 19 của Luật này,R_REF_VB_NAY
+L91_2025.D26.K2,L91_2025.D19.K1,THAM_CHIEU,khoan,khoản 1 Điều 19 của Luật này,R_REF_VB_NAY
+L91_2025.D27.K3,CQ:Chính phủ,UY_QUYEN,co_quan,Chính phủ quy định chi tiết,R_UY_QUYEN_GIAO
+L91_2025.D28.K1,L91_2025.D4,THAM_CHIEU,dieu,Điều 4 của Luật này,R_REF_VB_NAY
+L91_2025.D28.K7,L91_2025.D28.K1,THAM_CHIEU,khoan,"các khoản 1, 2, 3, 4 Điều này",R_REF_DIEU_NAY
+L91_2025.D28.K7,L91_2025.D28.K2,THAM_CHIEU,khoan,"các khoản 1, 2, 3, 4 Điều này",R_REF_DIEU_NAY
+L91_2025.D28.K7,L91_2025.D28.K3,THAM_CHIEU,khoan,"các khoản 1, 2, 3, 4 Điều này",R_REF_DIEU_NAY
+L91_2025.D28.K7,L91_2025.D28.K4,THAM_CHIEU,khoan,"các khoản 1, 2, 3, 4 Điều này",R_REF_DIEU_NAY
+L91_2025.D30.K6,CQ:Chính phủ,UY_QUYEN,co_quan,Chính phủ quy định chi tiết,R_UY_QUYEN_GIAO
+L91_2025.D31.K4.Pb,CQ:Chính phủ,UY_QUYEN,co_quan,theo quy định của Chính phủ,R_UY_QUYEN_THEO_QD
+L91_2025.D32.K2,L91_2025.D32.K1,THAM_CHIEU,khoan,khoản 1 Điều này,R_REF_DIEU_NAY
+L91_2025.D32.K5,L91_2025.D32.K1,THAM_CHIEU,khoan,khoản 1 Điều này,R_REF_DIEU_NAY
+L91_2025.D33.K3,CQ:Chính phủ,UY_QUYEN,co_quan,Chính phủ quy định,R_UY_QUYEN_GIAO
+L91_2025.D35,CQ:Chính phủ,UY_QUYEN,co_quan,theo quy định của Chính phủ,R_UY_QUYEN_THEO_QD
+L91_2025.D37.K1.Pd,L91_2025.D23,THAM_CHIEU,dieu,Điều 23 của Luật này,R_REF_VB_NAY
+L91_2025.D37.K1.Pe,L91_2025.D4,THAM_CHIEU,dieu,Điều 4 của Luật này,R_REF_VB_NAY
+L91_2025.D37.K3,L91_2025.D37.K1,THAM_CHIEU,khoan,khoản 1 và khoản 2 Điều này,R_REF_DIEU_NAY
+L91_2025.D37.K3,L91_2025.D37.K2,THAM_CHIEU,khoan,khoản 1 và khoản 2 Điều này,R_REF_DIEU_NAY
+L91_2025.D38.K2,L91_2025.D21,THAM_CHIEU,dieu,Điều 21,R_REF_PHAM_VI_LAN
+L91_2025.D38.K2,L91_2025.D22,THAM_CHIEU,dieu,Điều 22,R_REF_PHAM_VI_LAN
+L91_2025.D38.K2,L91_2025.D33.K2,THAM_CHIEU,khoan,khoản 2 Điều 33 của Luật này,R_REF_VB_NAY
+L91_2025.D38.K3,L91_2025.D21,THAM_CHIEU,dieu,Điều 21,R_REF_PHAM_VI_LAN
+L91_2025.D38.K3,L91_2025.D22,THAM_CHIEU,dieu,Điều 22,R_REF_PHAM_VI_LAN
+L91_2025.D38.K3,L91_2025.D33.K2,THAM_CHIEU,khoan,khoản 2 Điều 33 của Luật này,R_REF_VB_NAY
+L91_2025.D38.K4,L91_2025.D38.K2,THAM_CHIEU,khoan,khoản 2 và khoản 3 Điều này,R_REF_DIEU_NAY
+L91_2025.D38.K4,L91_2025.D38.K3,THAM_CHIEU,khoan,khoản 2 và khoản 3 Điều này,R_REF_DIEU_NAY
+L91_2025.D38.K4,CQ:Chính phủ,UY_QUYEN,co_quan,Chính phủ quy định chi tiết,R_UY_QUYEN_GIAO
+ND327_2026.D1,L116_2025.D14,QUY_DINH_CHI_TIET,dieu,Điều 14 Luật An ninh mạng,R_REF_TEN_VB
+ND327_2026.D5.K2,ND327_2026.D7,THAM_CHIEU,dieu,Điều 7 của Nghị định này,R_REF_VB_NAY
+ND327_2026.D6.K1,L116_2025.D13,THAM_CHIEU,dieu,Điều 13 Luật An ninh mạng,R_REF_TEN_VB
+ND327_2026.D6.K4,ND327_2026.D7,THAM_CHIEU,dieu,Điều 7 của Nghị định này,R_REF_VB_NAY
+ND327_2026.D7,L116_2025.D5.K1,THAM_CHIEU,khoan,khoản 1 Điều 5 Luật An ninh mạng,R_REF_TEN_VB
+ND327_2026.D9.K1,ND327_2026.D5,THAM_CHIEU,dieu,Điều 5,R_REF_PHAM_VI_LAN
+ND327_2026.D9.K1,ND327_2026.D6,THAM_CHIEU,dieu,Điều 6,R_REF_PHAM_VI_LAN
+ND327_2026.D9.K1,ND327_2026.D7,THAM_CHIEU,dieu,Điều 7 của Nghị định này,R_REF_VB_NAY
+ND329_2026.D7.K1,L116_2025.D30.K1.Pc,THAM_CHIEU,diem,điểm c khoản 1 Điều 30 Luật An ninh mạng,R_REF_TEN_VB
+ND329_2026.D7.K6,L116_2025.D39,THAM_CHIEU,dieu,Điều 39 Luật An ninh mạng và quy định của pháp luật có liên quan,R_REF_TEN_VB
+ND329_2026.D8.K2,ND329_2026.D8.K1,THAM_CHIEU,khoan,khoản 1 Điều này,R_REF_DIEU_NAY
+ND329_2026.D11.K2,ND329_2026.D11.K1,THAM_CHIEU,khoan,khoản 1 Điều này,R_REF_DIEU_NAY
+ND329_2026.D11.K3.Pc,ND329_2026.D11.K8,THAM_CHIEU,khoan,khoản 8 Điều này,R_REF_DIEU_NAY
+ND329_2026.D11.K4.Pa,ND329_2026.D11.K3.Pa,THAM_CHIEU,diem,điểm a khoản 3 Điều này,R_REF_DIEU_NAY
+ND329_2026.D11.K4.Pa,ND329_2026.D11.K4.Pb,THAM_CHIEU,diem,điểm b khoản 4 Điều này,R_REF_DIEU_NAY
+ND329_2026.D11.K4.Pa,CQ:Bộ trưởng Bộ Công an quyết định hoặc ủy quyền việc,UY_QUYEN,co_quan,Bộ trưởng Bộ Công an quyết định hoặc ủy quyền việc ban hành,R_UY_QUYEN_GIAO
+ND329_2026.D11.K4.Pb,ND329_2026.D11.K3.Pa,THAM_CHIEU,diem,điểm a khoản 3 Điều này,R_REF_DIEU_NAY
+ND329_2026.D11.K4.Pb,CQ:Bộ trưởng Bộ Quốc phòng quyết định hoặc ủy quyền việc,UY_QUYEN,co_quan,Bộ trưởng Bộ Quốc phòng quyết định hoặc ủy quyền việc ban hành,R_UY_QUYEN_GIAO
+ND329_2026.D11.K4.Pc,ND329_2026.D11.K3.Pc,THAM_CHIEU,diem,điểm c khoản 3 Điều này,R_REF_DIEU_NAY
+ND329_2026.D11.K6,ND329_2026.D11.K3.Pc,THAM_CHIEU,diem,điểm c khoản 3 Điều này,R_REF_DIEU_NAY
+ND329_2026.D12.K3,ND329_2026.D11.K8,THAM_CHIEU,khoan,khoản 8 Điều 11 Nghị định này,R_REF_VB_NAY
+ND329_2026.D14.K1.Pd,ND329_2026.D5.K2,THAM_CHIEU,khoan,khoản 2 Điều 5 Nghị định này,R_REF_VB_NAY
+ND329_2026.D14.K2,ND329_2026.D14.K1,THAM_CHIEU,khoan,khoản 1 Điều này,R_REF_DIEU_NAY
+ND329_2026.D14.K3,ND329_2026.D15,THAM_CHIEU,dieu,Điều 15 của Nghị định này,R_REF_VB_NAY
+ND329_2026.D15.K3,ND329_2026.D16,THAM_CHIEU,dieu,Điều 16 của Nghị định này,R_REF_VB_NAY
+ND329_2026.D16.K2.Pa,ND329_2026.D16.K2.Pb,THAM_CHIEU,diem,điểm b và điểm c khoản này,R_DIEM_KHOAN_NAY
+ND329_2026.D16.K2.Pa,ND329_2026.D16.K2.Pc,THAM_CHIEU,diem,điểm b và điểm c khoản này,R_DIEM_KHOAN_NAY
+ND329_2026.D16.K7,ND329_2026.D16.K2,THAM_CHIEU,khoan,khoản 2 Điều này,R_REF_DIEU_NAY
+ND330_2026.D2.K2,ND330_2026.D2.K1,THAM_CHIEU,khoan,khoản 1 Điều này,R_REF_DIEU_NAY
+ND330_2026.D3.K3,ND330_2026.D3.K2,THAM_CHIEU,khoan,khoản 2 Điều này,R_REF_DIEU_NAY
+ND330_2026.D3.K3,CQ:Chính phủ,UY_QUYEN,co_quan,Chính phủ quy định chi tiết,R_UY_QUYEN_GIAO
+ND330_2026.D4.K3,ND330_2026.D4.K2,THAM_CHIEU,khoan,khoản 2 Điều này,R_REF_DIEU_NAY
+ND330_2026.D7.K4.Pa,ND330_2026.D7.K4.Pc,THAM_CHIEU,diem,điểm c khoản này,R_DIEM_KHOAN_NAY
+ND330_2026.D7.K4.Pb,ND330_2026.D7.K4.Pc,THAM_CHIEU,diem,điểm c khoản này,R_DIEM_KHOAN_NAY
+ND330_2026.D7.K4.Pd,ND330_2026.D7.K4.Pa,THAM_CHIEU,diem,"điểm a, b và c khoản này",R_DIEM_KHOAN_NAY
+ND330_2026.D7.K4.Pd,ND330_2026.D7.K4.Pb,THAM_CHIEU,diem,"điểm a, b và c khoản này",R_DIEM_KHOAN_NAY
+ND330_2026.D7.K4.Pd,ND330_2026.D7.K4.Pc,THAM_CHIEU,diem,"điểm a, b và c khoản này",R_DIEM_KHOAN_NAY
+ND330_2026.D8.K1.Pc,ND330_2026.D8.K1.Pa,THAM_CHIEU,diem,điểm a khoản 1 Điều này,R_REF_DIEU_NAY
+ND330_2026.D8.K4,CQ:Chính phủ,UY_QUYEN,co_quan,Chính phủ quy định chi tiết,R_UY_QUYEN_GIAO
+ND330_2026.D9.K3.Pa,ND330_2026.D9.K1,THAM_CHIEU,khoan,"khoản 1, 2 Điều này",R_REF_DIEU_NAY
+ND330_2026.D9.K3.Pa,ND330_2026.D9.K2,THAM_CHIEU,khoan,"khoản 1, 2 Điều này",R_REF_DIEU_NAY
+ND330_2026.D9.K3.Pb,ND330_2026.D9.K1,THAM_CHIEU,khoan,"khoản 1, 2 Điều này",R_REF_DIEU_NAY
+ND330_2026.D9.K3.Pb,ND330_2026.D9.K2,THAM_CHIEU,khoan,"khoản 1, 2 Điều này",R_REF_DIEU_NAY
+ND330_2026.D10.K3,ND330_2026.D10.K1,THAM_CHIEU,khoan,"khoản 1, 2 Điều này",R_REF_DIEU_NAY
+ND330_2026.D10.K3,ND330_2026.D10.K2,THAM_CHIEU,khoan,"khoản 1, 2 Điều này",R_REF_DIEU_NAY
+ND330_2026.D10.K4,ND330_2026.D10.K3,THAM_CHIEU,khoan,khoản 3 Điều này,R_REF_DIEU_NAY
+ND330_2026.D10.K5.Pa,ND330_2026.D10.K1,THAM_CHIEU,khoan,"khoản 1, 2, 3 Điều này",R_REF_DIEU_NAY
+ND330_2026.D10.K5.Pa,ND330_2026.D10.K2,THAM_CHIEU,khoan,"khoản 1, 2, 3 Điều này",R_REF_DIEU_NAY
+ND330_2026.D10.K5.Pa,ND330_2026.D10.K3,THAM_CHIEU,khoan,"khoản 1, 2, 3 Điều này",R_REF_DIEU_NAY
+ND330_2026.D10.K5.Pb,ND330_2026.D10.K3,THAM_CHIEU,khoan,khoản 3 Điều này,R_REF_DIEU_NAY
+ND330_2026.D10.K5.Pc,ND330_2026.D10.K1,THAM_CHIEU,khoan,"khoản 1, 2, 3 Điều này",R_REF_DIEU_NAY
+ND330_2026.D10.K5.Pc,ND330_2026.D10.K2,THAM_CHIEU,khoan,"khoản 1, 2, 3 Điều này",R_REF_DIEU_NAY
+ND330_2026.D10.K5.Pc,ND330_2026.D10.K3,THAM_CHIEU,khoan,"khoản 1, 2, 3 Điều này",R_REF_DIEU_NAY
+ND330_2026.D10.K5.Pd,ND330_2026.D10.K1,THAM_CHIEU,khoan,"khoản 1, 2, 3 Điều này",R_REF_DIEU_NAY
+ND330_2026.D10.K5.Pd,ND330_2026.D10.K2,THAM_CHIEU,khoan,"khoản 1, 2, 3 Điều này",R_REF_DIEU_NAY
+ND330_2026.D10.K5.Pd,ND330_2026.D10.K3,THAM_CHIEU,khoan,"khoản 1, 2, 3 Điều này",R_REF_DIEU_NAY
+ND330_2026.D11.K3,ND330_2026.D11.K1,THAM_CHIEU,khoan,"khoản 1, 2 Điều này",R_REF_DIEU_NAY
+ND330_2026.D11.K3,ND330_2026.D11.K2,THAM_CHIEU,khoan,"khoản 1, 2 Điều này",R_REF_DIEU_NAY
+ND330_2026.D11.K4,ND330_2026.D11.K1.Pd,THAM_CHIEU,diem,"điểm d, đ khoản 1 và khoản 2 Điều này",R_REF_DIEU_NAY
+ND330_2026.D11.K4,ND330_2026.D11.K2.Pd,THAM_CHIEU,diem,"điểm d, đ khoản 1 và khoản 2 Điều này",R_REF_DIEU_NAY
+ND330_2026.D11.K4,ND330_2026.D11.K2.Pdd,THAM_CHIEU,diem,"điểm d, đ khoản 1 và khoản 2 Điều này",R_REF_DIEU_NAY
+ND330_2026.D11.K5.Pa,ND330_2026.D11.K1,THAM_CHIEU,khoan,"khoản 1, 2, 3 Điều này",R_REF_DIEU_NAY
+ND330_2026.D11.K5.Pa,ND330_2026.D11.K2,THAM_CHIEU,khoan,"khoản 1, 2, 3 Điều này",R_REF_DIEU_NAY
+ND330_2026.D11.K5.Pa,ND330_2026.D11.K3,THAM_CHIEU,khoan,"khoản 1, 2, 3 Điều này",R_REF_DIEU_NAY
+ND330_2026.D11.K5.Pb,ND330_2026.D11.K3,THAM_CHIEU,khoan,khoản 3 Điều này,R_REF_DIEU_NAY
+ND330_2026.D11.K6.Pa,ND330_2026.D11.K1,THAM_CHIEU,khoan,"khoản 1, 2, 3 Điều này",R_REF_DIEU_NAY
+ND330_2026.D11.K6.Pa,ND330_2026.D11.K2,THAM_CHIEU,khoan,"khoản 1, 2, 3 Điều này",R_REF_DIEU_NAY
+ND330_2026.D11.K6.Pa,ND330_2026.D11.K3,THAM_CHIEU,khoan,"khoản 1, 2, 3 Điều này",R_REF_DIEU_NAY
+ND330_2026.D11.K6.Pb,ND330_2026.D11.K3,THAM_CHIEU,khoan,khoản 3 Điều này,R_REF_DIEU_NAY
+ND330_2026.D11.K6.Pc,ND330_2026.D11.K1,THAM_CHIEU,khoan,"khoản 1, 2, 3 Điều này",R_REF_DIEU_NAY
+ND330_2026.D11.K6.Pc,ND330_2026.D11.K2,THAM_CHIEU,khoan,"khoản 1, 2, 3 Điều này",R_REF_DIEU_NAY
+ND330_2026.D11.K6.Pc,ND330_2026.D11.K3,THAM_CHIEU,khoan,"khoản 1, 2, 3 Điều này",R_REF_DIEU_NAY
+ND330_2026.D11.K6.Pd,ND330_2026.D11.K1,THAM_CHIEU,khoan,"khoản 1, 2 và 3 Điều này",R_REF_DIEU_NAY
+ND330_2026.D11.K6.Pd,ND330_2026.D11.K2,THAM_CHIEU,khoan,"khoản 1, 2 và 3 Điều này",R_REF_DIEU_NAY
+ND330_2026.D11.K6.Pd,ND330_2026.D11.K3,THAM_CHIEU,khoan,"khoản 1, 2 và 3 Điều này",R_REF_DIEU_NAY
+ND330_2026.D12.K4,ND330_2026.D12.K2,THAM_CHIEU,khoan,"khoản 2, 3 Điều này",R_REF_DIEU_NAY
+ND330_2026.D12.K4,ND330_2026.D12.K3,THAM_CHIEU,khoan,"khoản 2, 3 Điều này",R_REF_DIEU_NAY
+ND330_2026.D12.K5.Pa,ND330_2026.D12.K1,THAM_CHIEU,khoan,"khoản 1, 2, 3 Điều này",R_REF_DIEU_NAY
+ND330_2026.D12.K5.Pa,ND330_2026.D12.K2,THAM_CHIEU,khoan,"khoản 1, 2, 3 Điều này",R_REF_DIEU_NAY
+ND330_2026.D12.K5.Pa,ND330_2026.D12.K3,THAM_CHIEU,khoan,"khoản 1, 2, 3 Điều này",R_REF_DIEU_NAY
+ND330_2026.D12.K5.Pb,ND330_2026.D12.K2.Pb,THAM_CHIEU,diem,điểm b khoản 2 Điều này,R_REF_DIEU_NAY
+ND330_2026.D13.K2.Pa,ND330_2026.D13.K1.Pa,THAM_CHIEU,diem,"điểm a, c khoản 1 Điều này",R_REF_DIEU_NAY
+ND330_2026.D13.K2.Pa,ND330_2026.D13.K1.Pc,THAM_CHIEU,diem,"điểm a, c khoản 1 Điều này",R_REF_DIEU_NAY
+ND330_2026.D13.K2.Pb,ND330_2026.D13.K1.Pb,THAM_CHIEU,diem,"điểm b, c khoản 1 Điều này",R_REF_DIEU_NAY
+ND330_2026.D13.K2.Pb,ND330_2026.D13.K1.Pc,THAM_CHIEU,diem,"điểm b, c khoản 1 Điều này",R_REF_DIEU_NAY
+ND330_2026.D13.K3.Pa,ND330_2026.D13.K1,THAM_CHIEU,khoan,khoản 1 Điều này,R_REF_DIEU_NAY
+ND330_2026.D13.K3.Pb,ND330_2026.D13.K1.Pa,THAM_CHIEU,diem,"điểm a, c khoản 1 Điều này",R_REF_DIEU_NAY
+ND330_2026.D13.K3.Pb,ND330_2026.D13.K1.Pc,THAM_CHIEU,diem,"điểm a, c khoản 1 Điều này",R_REF_DIEU_NAY
+ND330_2026.D13.K3.Pc,ND330_2026.D13.K1.Pa,THAM_CHIEU,diem,điểm a khoản 1 Điều này,R_REF_DIEU_NAY
+ND330_2026.D13.K3.Pd,ND330_2026.D13.K1.Pa,THAM_CHIEU,diem,điểm a khoản 1 Điều này,R_REF_DIEU_NAY
+ND330_2026.D14.K7,ND330_2026.D14.K1,THAM_CHIEU,khoan,khoản 1 Điều này,R_REF_DIEU_NAY
+ND330_2026.D14.K8.Pa,ND330_2026.D14.K3.Pb,THAM_CHIEU,diem,"điểm b, đ khoản 3 Điều này",R_REF_DIEU_NAY
+ND330_2026.D14.K8.Pa,ND330_2026.D14.K3.Pdd,THAM_CHIEU,diem,"điểm b, đ khoản 3 Điều này",R_REF_DIEU_NAY
+ND330_2026.D14.K8.Pb,ND330_2026.D14.K1,THAM_CHIEU,khoan,"khoản 1, 2, 3, 4, 5, 6 Điều này",R_REF_DIEU_NAY
+ND330_2026.D14.K8.Pb,ND330_2026.D14.K2,THAM_CHIEU,khoan,"khoản 1, 2, 3, 4, 5, 6 Điều này",R_REF_DIEU_NAY
+ND330_2026.D14.K8.Pb,ND330_2026.D14.K3,THAM_CHIEU,khoan,"khoản 1, 2, 3, 4, 5, 6 Điều này",R_REF_DIEU_NAY
+ND330_2026.D14.K8.Pb,ND330_2026.D14.K4,THAM_CHIEU,khoan,"khoản 1, 2, 3, 4, 5, 6 Điều này",R_REF_DIEU_NAY
+ND330_2026.D14.K8.Pb,ND330_2026.D14.K5,THAM_CHIEU,khoan,"khoản 1, 2, 3, 4, 5, 6 Điều này",R_REF_DIEU_NAY
+ND330_2026.D14.K8.Pb,ND330_2026.D14.K6,THAM_CHIEU,khoan,"khoản 1, 2, 3, 4, 5, 6 Điều này",R_REF_DIEU_NAY
+ND330_2026.D15.K3,ND330_2026.D15.K1,THAM_CHIEU,khoan,"khoản 1, 2 Điều này",R_REF_DIEU_NAY
+ND330_2026.D15.K3,ND330_2026.D15.K2,THAM_CHIEU,khoan,"khoản 1, 2 Điều này",R_REF_DIEU_NAY
+ND330_2026.D15.K4.Pa,ND330_2026.D15.K1,THAM_CHIEU,khoan,khoản 1 Điều này,R_REF_DIEU_NAY
+ND330_2026.D15.K4.Pb,ND330_2026.D15.K2,THAM_CHIEU,khoan,khoản 2 Điều này,R_REF_DIEU_NAY
+ND330_2026.D15.K4.Pc,ND330_2026.D15.K2,THAM_CHIEU,khoan,khoản 2 Điều này,R_REF_DIEU_NAY
+ND330_2026.D15.K4.Pd,ND330_2026.D15.K1,THAM_CHIEU,khoan,"khoản 1, 2 Điều này",R_REF_DIEU_NAY
+ND330_2026.D15.K4.Pd,ND330_2026.D15.K2,THAM_CHIEU,khoan,"khoản 1, 2 Điều này",R_REF_DIEU_NAY
+ND330_2026.D15.K4.Pdd,ND330_2026.D15.K1,THAM_CHIEU,khoan,"khoản 1, 2 Điều này",R_REF_DIEU_NAY
+ND330_2026.D15.K4.Pdd,ND330_2026.D15.K2,THAM_CHIEU,khoan,"khoản 1, 2 Điều này",R_REF_DIEU_NAY
+ND330_2026.D16.K3.Pa,ND330_2026.D16.K1,THAM_CHIEU,khoan,"khoản 1, 2 Điều này",R_REF_DIEU_NAY
+ND330_2026.D16.K3.Pa,ND330_2026.D16.K2,THAM_CHIEU,khoan,"khoản 1, 2 Điều này",R_REF_DIEU_NAY
+ND330_2026.D16.K3.Pb,ND330_2026.D16.K2,THAM_CHIEU,khoan,khoản 2 Điều này,R_REF_DIEU_NAY
+ND330_2026.D16.K4.Pa,ND330_2026.D16.K2,THAM_CHIEU,khoan,khoản 2 Điều này,R_REF_DIEU_NAY
+ND330_2026.D16.K4.Pb,ND330_2026.D16.K2.Pa,THAM_CHIEU,diem,điểm a khoản 2 Điều này,R_REF_DIEU_NAY
+ND330_2026.D16.K4.Pc,ND330_2026.D16.K2.Pa,THAM_CHIEU,diem,"điểm a, c khoản 2 Điều này",R_REF_DIEU_NAY
+ND330_2026.D16.K4.Pc,ND330_2026.D16.K2.Pc,THAM_CHIEU,diem,"điểm a, c khoản 2 Điều này",R_REF_DIEU_NAY
+ND330_2026.D16.K4.Pd,ND330_2026.D16.K2.Pa,THAM_CHIEU,diem,điểm a khoản 2 Điều này,R_REF_DIEU_NAY
+ND330_2026.D16.K4.Pdd,ND330_2026.D16.K1,THAM_CHIEU,khoan,"khoản 1, 2 Điều này",R_REF_DIEU_NAY
+ND330_2026.D16.K4.Pdd,ND330_2026.D16.K2,THAM_CHIEU,khoan,"khoản 1, 2 Điều này",R_REF_DIEU_NAY
+ND330_2026.D17.K3.Pa,ND330_2026.D17.K1,THAM_CHIEU,khoan,"khoản 1, 2 Điều này",R_REF_DIEU_NAY
+ND330_2026.D17.K3.Pa,ND330_2026.D17.K2,THAM_CHIEU,khoan,"khoản 1, 2 Điều này",R_REF_DIEU_NAY
+ND330_2026.D17.K3.Pb,ND330_2026.D17.K1,THAM_CHIEU,khoan,"khoản 1, 2 Điều này",R_REF_DIEU_NAY
+ND330_2026.D17.K3.Pb,ND330_2026.D17.K2,THAM_CHIEU,khoan,"khoản 1, 2 Điều này",R_REF_DIEU_NAY
+ND330_2026.D17.K4.Pa,ND330_2026.D17.K1,THAM_CHIEU,khoan,"khoản 1, 2 Điều này",R_REF_DIEU_NAY
+ND330_2026.D17.K4.Pa,ND330_2026.D17.K2,THAM_CHIEU,khoan,"khoản 1, 2 Điều này",R_REF_DIEU_NAY
+ND330_2026.D17.K4.Pb,ND330_2026.D17.K1,THAM_CHIEU,khoan,"khoản 1, 2 Điều này",R_REF_DIEU_NAY
+ND330_2026.D17.K4.Pb,ND330_2026.D17.K2,THAM_CHIEU,khoan,"khoản 1, 2 Điều này",R_REF_DIEU_NAY
+ND330_2026.D17.K4.Pc,ND330_2026.D17.K1,THAM_CHIEU,khoan,"khoản 1, 2 Điều này",R_REF_DIEU_NAY
+ND330_2026.D17.K4.Pc,ND330_2026.D17.K2,THAM_CHIEU,khoan,"khoản 1, 2 Điều này",R_REF_DIEU_NAY
+ND330_2026.D17.K4.Pd,ND330_2026.D17.K1,THAM_CHIEU,khoan,"khoản 1, 2 Điều này",R_REF_DIEU_NAY
+ND330_2026.D17.K4.Pd,ND330_2026.D17.K2,THAM_CHIEU,khoan,"khoản 1, 2 Điều này",R_REF_DIEU_NAY
+ND330_2026.D17.K4.Pdd,ND330_2026.D17.K1,THAM_CHIEU,khoan,"khoản 1, 2 Điều này",R_REF_DIEU_NAY
+ND330_2026.D17.K4.Pdd,ND330_2026.D17.K2,THAM_CHIEU,khoan,"khoản 1, 2 Điều này",R_REF_DIEU_NAY
+ND330_2026.D17.K4.Pe,ND330_2026.D17.K1,THAM_CHIEU,khoan,"khoản 1, 2 Điều này",R_REF_DIEU_NAY
+ND330_2026.D17.K4.Pe,ND330_2026.D17.K2,THAM_CHIEU,khoan,"khoản 1, 2 Điều này",R_REF_DIEU_NAY
+ND330_2026.D17.K4.Pg,ND330_2026.D17.K1,THAM_CHIEU,khoan,"khoản 1, 2 Điều này",R_REF_DIEU_NAY
+ND330_2026.D17.K4.Pg,ND330_2026.D17.K2,THAM_CHIEU,khoan,"khoản 1, 2 Điều này",R_REF_DIEU_NAY
+ND330_2026.D17.K4.Ph,ND330_2026.D17.K1,THAM_CHIEU,khoan,"khoản 1, 2 Điều này",R_REF_DIEU_NAY
+ND330_2026.D17.K4.Ph,ND330_2026.D17.K2,THAM_CHIEU,khoan,"khoản 1, 2 Điều này",R_REF_DIEU_NAY
+ND330_2026.D18.K2,ND330_2026.D18.K1,THAM_CHIEU,khoan,khoản 1 Điều này,R_REF_DIEU_NAY
+ND330_2026.D19.K2,ND330_2026.D19.K1,THAM_CHIEU,khoan,các khoản 1 Điều này,R_REF_DIEU_NAY
+ND330_2026.D20.K4,ND330_2026.D20.K1.Pa,THAM_CHIEU,diem,điểm a khoản 1 Điều này,R_REF_DIEU_NAY
+ND330_2026.D21.K5.Pa,ND330_2026.D21.K1,THAM_CHIEU,khoan,"khoản 1, 2, 3, 4 Điều này",R_REF_DIEU_NAY
+ND330_2026.D21.K5.Pa,ND330_2026.D21.K2,THAM_CHIEU,khoan,"khoản 1, 2, 3, 4 Điều này",R_REF_DIEU_NAY
+ND330_2026.D21.K5.Pa,ND330_2026.D21.K3,THAM_CHIEU,khoan,"khoản 1, 2, 3, 4 Điều này",R_REF_DIEU_NAY
+ND330_2026.D21.K5.Pa,ND330_2026.D21.K4,THAM_CHIEU,khoan,"khoản 1, 2, 3, 4 Điều này",R_REF_DIEU_NAY
+ND330_2026.D21.K5.Pb,ND330_2026.D21.K1,THAM_CHIEU,khoan,"khoản 1, 2, 3, 4 Điều này",R_REF_DIEU_NAY
+ND330_2026.D21.K5.Pb,ND330_2026.D21.K2,THAM_CHIEU,khoan,"khoản 1, 2, 3, 4 Điều này",R_REF_DIEU_NAY
+ND330_2026.D21.K5.Pb,ND330_2026.D21.K3,THAM_CHIEU,khoan,"khoản 1, 2, 3, 4 Điều này",R_REF_DIEU_NAY
+ND330_2026.D21.K5.Pb,ND330_2026.D21.K4,THAM_CHIEU,khoan,"khoản 1, 2, 3, 4 Điều này",R_REF_DIEU_NAY
+ND330_2026.D22.K3,ND330_2026.D22.K1,THAM_CHIEU,khoan,"khoản 1, 2 Điều này",R_REF_DIEU_NAY
+ND330_2026.D22.K3,ND330_2026.D22.K2,THAM_CHIEU,khoan,"khoản 1, 2 Điều này",R_REF_DIEU_NAY
+ND330_2026.D22.K4.Pa,ND330_2026.D22.K1,THAM_CHIEU,khoan,"khoản 1, 2 Điều này",R_REF_DIEU_NAY
+ND330_2026.D22.K4.Pa,ND330_2026.D22.K2,THAM_CHIEU,khoan,"khoản 1, 2 Điều này",R_REF_DIEU_NAY
+ND330_2026.D22.K4.Pb,ND330_2026.D22.K1,THAM_CHIEU,khoan,"khoản 1, 2 Điều này",R_REF_DIEU_NAY
+ND330_2026.D22.K4.Pb,ND330_2026.D22.K2,THAM_CHIEU,khoan,"khoản 1, 2 Điều này",R_REF_DIEU_NAY
+ND330_2026.D22.K4.Pc,ND330_2026.D22.K1,THAM_CHIEU,khoan,"khoản 1, 2 Điều này",R_REF_DIEU_NAY
+ND330_2026.D22.K4.Pc,ND330_2026.D22.K2,THAM_CHIEU,khoan,"khoản 1, 2 Điều này",R_REF_DIEU_NAY
+ND330_2026.D23.K3,ND330_2026.D23.K1,THAM_CHIEU,khoan,"khoản 1, 2 Điều này",R_REF_DIEU_NAY
+ND330_2026.D23.K3,ND330_2026.D23.K2,THAM_CHIEU,khoan,"khoản 1, 2 Điều này",R_REF_DIEU_NAY
+ND330_2026.D23.K4.Pa,ND330_2026.D23.K1,THAM_CHIEU,khoan,"khoản 1,2 Điều này",R_REF_DIEU_NAY
+ND330_2026.D23.K4.Pa,ND330_2026.D23.K2,THAM_CHIEU,khoan,"khoản 1,2 Điều này",R_REF_DIEU_NAY
+ND330_2026.D23.K4.Pb,ND330_2026.D23.K1,THAM_CHIEU,khoan,"khoản 1, 2 Điều này",R_REF_DIEU_NAY
+ND330_2026.D23.K4.Pb,ND330_2026.D23.K2,THAM_CHIEU,khoan,"khoản 1, 2 Điều này",R_REF_DIEU_NAY
+ND330_2026.D23.K4.Pc,ND330_2026.D23.K1,THAM_CHIEU,khoan,"khoản 1, 2 Điều này",R_REF_DIEU_NAY
+ND330_2026.D23.K4.Pc,ND330_2026.D23.K2,THAM_CHIEU,khoan,"khoản 1, 2 Điều này",R_REF_DIEU_NAY
+ND330_2026.D24.K3,ND330_2026.D24.K1,THAM_CHIEU,khoan,"khoản 1, 2 Điều này",R_REF_DIEU_NAY
+ND330_2026.D24.K3,ND330_2026.D24.K2,THAM_CHIEU,khoan,"khoản 1, 2 Điều này",R_REF_DIEU_NAY
+ND330_2026.D24.K4.Pa,ND330_2026.D24.K1,THAM_CHIEU,khoan,"khoản 1, 2 Điều này",R_REF_DIEU_NAY
+ND330_2026.D24.K4.Pa,ND330_2026.D24.K2,THAM_CHIEU,khoan,"khoản 1, 2 Điều này",R_REF_DIEU_NAY
+ND330_2026.D24.K4.Pb,ND330_2026.D24.K1,THAM_CHIEU,khoan,"khoản 1, 2 Điều này",R_REF_DIEU_NAY
+ND330_2026.D24.K4.Pb,ND330_2026.D24.K2,THAM_CHIEU,khoan,"khoản 1, 2 Điều này",R_REF_DIEU_NAY
+ND330_2026.D24.K4.Pc,ND330_2026.D24.K1,THAM_CHIEU,khoan,"khoản 1, 2 Điều này",R_REF_DIEU_NAY
+ND330_2026.D24.K4.Pc,ND330_2026.D24.K2,THAM_CHIEU,khoan,"khoản 1, 2 Điều này",R_REF_DIEU_NAY
+ND330_2026.D25.K5.Pa,ND330_2026.D25.K2,THAM_CHIEU,khoan,"khoản 2, 3, 4 Điều này",R_REF_DIEU_NAY
+ND330_2026.D25.K5.Pa,ND330_2026.D25.K3,THAM_CHIEU,khoan,"khoản 2, 3, 4 Điều này",R_REF_DIEU_NAY
+ND330_2026.D25.K5.Pa,ND330_2026.D25.K4,THAM_CHIEU,khoan,"khoản 2, 3, 4 Điều này",R_REF_DIEU_NAY
+ND330_2026.D25.K5.Pb,ND330_2026.D25.K1,THAM_CHIEU,khoan,"khoản 1, 2, 3, 4 Điều này",R_REF_DIEU_NAY
+ND330_2026.D25.K5.Pb,ND330_2026.D25.K2,THAM_CHIEU,khoan,"khoản 1, 2, 3, 4 Điều này",R_REF_DIEU_NAY
+ND330_2026.D25.K5.Pb,ND330_2026.D25.K3,THAM_CHIEU,khoan,"khoản 1, 2, 3, 4 Điều này",R_REF_DIEU_NAY
+ND330_2026.D25.K5.Pb,ND330_2026.D25.K4,THAM_CHIEU,khoan,"khoản 1, 2, 3, 4 Điều này",R_REF_DIEU_NAY
+ND330_2026.D26.K5.Pa,ND330_2026.D26.K1,THAM_CHIEU,khoan,"khoản 1, 2, 3, 4 Điều này",R_REF_DIEU_NAY
+ND330_2026.D26.K5.Pa,ND330_2026.D26.K2,THAM_CHIEU,khoan,"khoản 1, 2, 3, 4 Điều này",R_REF_DIEU_NAY
+ND330_2026.D26.K5.Pa,ND330_2026.D26.K3,THAM_CHIEU,khoan,"khoản 1, 2, 3, 4 Điều này",R_REF_DIEU_NAY
+ND330_2026.D26.K5.Pa,ND330_2026.D26.K4,THAM_CHIEU,khoan,"khoản 1, 2, 3, 4 Điều này",R_REF_DIEU_NAY
+ND330_2026.D26.K5.Pb,ND330_2026.D26.K2,THAM_CHIEU,khoan,"khoản 2, 3, 4 Điều này",R_REF_DIEU_NAY
+ND330_2026.D26.K5.Pb,ND330_2026.D26.K3,THAM_CHIEU,khoan,"khoản 2, 3, 4 Điều này",R_REF_DIEU_NAY
+ND330_2026.D26.K5.Pb,ND330_2026.D26.K4,THAM_CHIEU,khoan,"khoản 2, 3, 4 Điều này",R_REF_DIEU_NAY
+ND330_2026.D27.K2,ND330_2026.D27.K1,THAM_CHIEU,khoan,khoản 1 Điều này,R_REF_DIEU_NAY
+ND330_2026.D28.K2,ND330_2026.D28.K1,THAM_CHIEU,khoan,khoản 1 Điều này,R_REF_DIEU_NAY
+ND330_2026.D29.K2.Pb,L116_2025.D13.K1,THAM_CHIEU,khoan,"các khoản 1, 2 và 3 Điều 13",R_REF_PHAM_VI_LAN
+ND330_2026.D29.K2.Pb,L116_2025.D13.K2,THAM_CHIEU,khoan,"các khoản 1, 2 và 3 Điều 13",R_REF_PHAM_VI_LAN
+ND330_2026.D29.K2.Pb,L116_2025.D13.K3,THAM_CHIEU,khoan,"các khoản 1, 2 và 3 Điều 13",R_REF_PHAM_VI_LAN
+ND330_2026.D29.K2.Pb,L116_2025.D14.K1,THAM_CHIEU,khoan,khoản 1 và khoản 2 Điều 14 của Luật An ninh mạng,R_REF_TEN_VB
+ND330_2026.D29.K2.Pb,L116_2025.D14.K2,THAM_CHIEU,khoan,khoản 1 và khoản 2 Điều 14 của Luật An ninh mạng,R_REF_TEN_VB
+ND330_2026.D29.K2.Pc,CQ:Chính phủ,UY_QUYEN,co_quan,theo quy định của Chính phủ,R_UY_QUYEN_THEO_QD
+ND330_2026.D29.K3.Pa,ND330_2026.D29.K1,THAM_CHIEU,khoan,"khoản 1, 2 Điều này",R_REF_DIEU_NAY
+ND330_2026.D29.K3.Pa,ND330_2026.D29.K2,THAM_CHIEU,khoan,"khoản 1, 2 Điều này",R_REF_DIEU_NAY
+ND330_2026.D29.K3.Pb,ND330_2026.D29.K2.Pa,THAM_CHIEU,diem,điểm a khoản 2 Điều này,R_REF_DIEU_NAY
+ND330_2026.D29.K3.Pc,ND330_2026.D29.K2.Pa,THAM_CHIEU,diem,điểm a khoản 2 Điều này,R_REF_DIEU_NAY
+ND330_2026.D30.K1.Pb,L116_2025.D13.K1,THAM_CHIEU,khoan,"các khoản 1, 2, 3 Điều 13 Luật An ninh mạng",R_REF_TEN_VB
+ND330_2026.D30.K1.Pb,L116_2025.D13.K2,THAM_CHIEU,khoan,"các khoản 1, 2, 3 Điều 13 Luật An ninh mạng",R_REF_TEN_VB
+ND330_2026.D30.K1.Pb,L116_2025.D13.K3,THAM_CHIEU,khoan,"các khoản 1, 2, 3 Điều 13 Luật An ninh mạng",R_REF_TEN_VB
+ND330_2026.D30.K1.Pc,L116_2025.D13.K1,THAM_CHIEU,khoan,"các khoản 1, 2, 3 Điều 13 Luật An ninh mạng trên hệ thống thông tin thuộc phạm vi quản lý k",R_REF_TEN_VB
+ND330_2026.D30.K1.Pc,L116_2025.D13.K2,THAM_CHIEU,khoan,"các khoản 1, 2, 3 Điều 13 Luật An ninh mạng trên hệ thống thông tin thuộc phạm vi quản lý k",R_REF_TEN_VB
+ND330_2026.D30.K1.Pc,L116_2025.D13.K3,THAM_CHIEU,khoan,"các khoản 1, 2, 3 Điều 13 Luật An ninh mạng trên hệ thống thông tin thuộc phạm vi quản lý k",R_REF_TEN_VB
+ND330_2026.D30.K2,ND330_2026.D30.K1,THAM_CHIEU,khoan,khoản 1 Điều này,R_REF_DIEU_NAY
+ND330_2026.D31.K4.Pa,ND330_2026.D31.K2,THAM_CHIEU,khoan,khoản 2 Điều này,R_REF_DIEU_NAY
+ND330_2026.D31.K4.Pb,ND330_2026.D31.K2,THAM_CHIEU,khoan,khoản 2 Điều này,R_REF_DIEU_NAY
+ND330_2026.D31.K5.Pa,ND330_2026.D31.K1,THAM_CHIEU,khoan,khoản 1 Điều này,R_REF_DIEU_NAY
+ND330_2026.D31.K5.Pb,ND330_2026.D31.K2,THAM_CHIEU,khoan,khoản 2 Điều này,R_REF_DIEU_NAY
+ND330_2026.D31.K5.Pc,ND330_2026.D31.K2,THAM_CHIEU,khoan,khoản 2 Điều này,R_REF_DIEU_NAY
+ND330_2026.D31.K5.Pd,ND330_2026.D31.K2,THAM_CHIEU,khoan,khoản 2 Điều này,R_REF_DIEU_NAY
+ND330_2026.D32.K2,ND330_2026.D32.K1,THAM_CHIEU,khoan,khoản 1 Điều này,R_REF_DIEU_NAY
+ND330_2026.D32.K3.Pa,ND330_2026.D32.K1,THAM_CHIEU,khoan,khoản 1 Điều này,R_REF_DIEU_NAY
+ND330_2026.D32.K3.Pb,ND330_2026.D32.K1,THAM_CHIEU,khoan,khoản 1 Điều này,R_REF_DIEU_NAY
+ND330_2026.D33.K1.Pc,L116_2025.D25.K2.Pb,THAM_CHIEU,diem,điểm b khoản 2 Điều 25 của Luật An ninh mạng 2025,R_REF_TEN_VB
+ND330_2026.D33.K2,ND330_2026.D33.K1,THAM_CHIEU,khoan,khoản 1 Điều này,R_REF_DIEU_NAY
+ND330_2026.D33.K3.Pb,ND330_2026.D33.K1,THAM_CHIEU,khoan,khoản 1 Điều này,R_REF_DIEU_NAY
+ND330_2026.D34.K3,ND330_2026.D34.K1,THAM_CHIEU,khoan,"khoản 1, 2 Điều này",R_REF_DIEU_NAY
+ND330_2026.D34.K3,ND330_2026.D34.K2,THAM_CHIEU,khoan,"khoản 1, 2 Điều này",R_REF_DIEU_NAY
+ND330_2026.D35.K5,ND330_2026.D35.K4.Pb,THAM_CHIEU,diem,điểm b khoản 4 Điều này,R_REF_DIEU_NAY
+ND330_2026.D35.K6,ND330_2026.D35.K2.Pc,THAM_CHIEU,diem,"điểm c, d, đ và e khoản 2 và khoản 4 Điều này",R_REF_DIEU_NAY
+ND330_2026.D35.K6,ND330_2026.D35.K2.Pd,THAM_CHIEU,diem,"điểm c, d, đ và e khoản 2 và khoản 4 Điều này",R_REF_DIEU_NAY
+ND330_2026.D35.K6,ND330_2026.D35.K2.Pdd,THAM_CHIEU,diem,"điểm c, d, đ và e khoản 2 và khoản 4 Điều này",R_REF_DIEU_NAY
+ND330_2026.D35.K6,ND330_2026.D35.K2.Pe,THAM_CHIEU,diem,"điểm c, d, đ và e khoản 2 và khoản 4 Điều này",R_REF_DIEU_NAY
+ND330_2026.D35.K6,ND330_2026.D35.K4.Pc,THAM_CHIEU,diem,"điểm c, d, đ và e khoản 2 và khoản 4 Điều này",R_REF_DIEU_NAY
+ND330_2026.D36.K2,ND330_2026.D36.K1,THAM_CHIEU,khoan,khoản 1 Điều này,R_REF_DIEU_NAY
+ND330_2026.D36.K3.Pa,ND330_2026.D36.K1,THAM_CHIEU,khoan,khoản 1 Điều này,R_REF_DIEU_NAY
+ND330_2026.D36.K3.Pb,ND330_2026.D36.K1,THAM_CHIEU,khoan,khoản 1 Điều này,R_REF_DIEU_NAY
+ND330_2026.D37.K8.Pa,ND330_2026.D37.K5,THAM_CHIEU,khoan,các khoản 5 và 6 Điều này,R_REF_DIEU_NAY
+ND330_2026.D37.K8.Pa,ND330_2026.D37.K6,THAM_CHIEU,khoan,các khoản 5 và 6 Điều này,R_REF_DIEU_NAY
+ND330_2026.D37.K8.Pb,ND330_2026.D37.K5.Pa,THAM_CHIEU,diem,điểm a và b khoản 5 Điều này,R_REF_DIEU_NAY
+ND330_2026.D37.K8.Pb,ND330_2026.D37.K5.Pb,THAM_CHIEU,diem,điểm a và b khoản 5 Điều này,R_REF_DIEU_NAY
+ND330_2026.D37.K9.Pa,ND330_2026.D37.K5.Pd,THAM_CHIEU,diem,điểm d và đ khoản 5 Điều này,R_REF_DIEU_NAY
+ND330_2026.D37.K9.Pa,ND330_2026.D37.K5.Pdd,THAM_CHIEU,diem,điểm d và đ khoản 5 Điều này,R_REF_DIEU_NAY
+ND330_2026.D37.K9.Pb,ND330_2026.D37.K4.Pb,THAM_CHIEU,diem,điểm b và c khoản 4 và khoản 5 Điều này,R_REF_DIEU_NAY
+ND330_2026.D37.K9.Pb,ND330_2026.D37.K4.Pc,THAM_CHIEU,diem,điểm b và c khoản 4 và khoản 5 Điều này,R_REF_DIEU_NAY
+ND330_2026.D37.K9.Pb,ND330_2026.D37.K5.Pb,THAM_CHIEU,diem,điểm b và c khoản 4 và khoản 5 Điều này,R_REF_DIEU_NAY
+ND330_2026.D37.K9.Pb,ND330_2026.D37.K5.Pc,THAM_CHIEU,diem,điểm b và c khoản 4 và khoản 5 Điều này,R_REF_DIEU_NAY
+ND330_2026.D37.K9.Pc,ND330_2026.D37.K1,THAM_CHIEU,khoan,khoản 1 Điều này,R_REF_DIEU_NAY
+ND330_2026.D38.K6.Pa,ND330_2026.D38.K4,THAM_CHIEU,khoan,khoản 4 Điều này,R_REF_DIEU_NAY
+ND330_2026.D38.K6.Pb,ND330_2026.D38.K5,THAM_CHIEU,khoan,khoản 5 Điều này,R_REF_DIEU_NAY
+ND330_2026.D38.K7,ND330_2026.D38.K4,THAM_CHIEU,khoan,khoản 4 Điều này,R_REF_DIEU_NAY
+ND330_2026.D39.K3,ND330_2026.D39.K2.Pb,THAM_CHIEU,diem,điểm b khoản 2 Điều này,R_REF_DIEU_NAY
+ND330_2026.D39.K4.Pa,ND330_2026.D39.K1.Pa,THAM_CHIEU,diem,"điểm a, c khoản 1 Điều này",R_REF_DIEU_NAY
+ND330_2026.D39.K4.Pa,ND330_2026.D39.K1.Pc,THAM_CHIEU,diem,"điểm a, c khoản 1 Điều này",R_REF_DIEU_NAY
+ND330_2026.D39.K4.Pb,ND330_2026.D39.K2.Pb,THAM_CHIEU,diem,điểm b khoản 2 Điều này,R_REF_DIEU_NAY
+ND330_2026.D39.K4.Pc,ND330_2026.D39.K2.Pb,THAM_CHIEU,diem,điểm b khoản 2 Điều này,R_REF_DIEU_NAY
+ND330_2026.D39.K4.Pd,ND330_2026.D39.K1.Pb,THAM_CHIEU,diem,điểm b khoản 1 Điều này,R_REF_DIEU_NAY
+ND330_2026.D40.K2,ND330_2026.D40.K1,THAM_CHIEU,khoan,khoản 1 Điều này,R_REF_DIEU_NAY
+ND330_2026.D40.K3.Pa,ND330_2026.D40.K1,THAM_CHIEU,khoan,khoản 1 Điều này,R_REF_DIEU_NAY
+ND330_2026.D40.K3.Pb,ND330_2026.D40.K1,THAM_CHIEU,khoan,khoản 1 Điều này,R_REF_DIEU_NAY
+ND330_2026.D40.K3.Pc,ND330_2026.D40.K1.Pb,THAM_CHIEU,diem,"điểm b, c khoản 1 Điều này",R_REF_DIEU_NAY
+ND330_2026.D40.K3.Pc,ND330_2026.D40.K1.Pc,THAM_CHIEU,diem,"điểm b, c khoản 1 Điều này",R_REF_DIEU_NAY
+ND330_2026.D41.K2,ND330_2026.D41.K1,THAM_CHIEU,khoan,khoản 1 Điều này,R_REF_DIEU_NAY
+ND330_2026.D41.K3.Pa,ND330_2026.D41.K1,THAM_CHIEU,khoan,khoản 1 Điều này,R_REF_DIEU_NAY
+ND330_2026.D41.K3.Pb,ND330_2026.D41.K1,THAM_CHIEU,khoan,khoản 1 Điều này,R_REF_DIEU_NAY
+ND330_2026.D41.K3.Pc,ND330_2026.D41.K1.Pb,THAM_CHIEU,diem,điểm b khoản 1 Điều này,R_REF_DIEU_NAY
+ND330_2026.D42.K4.Pa,ND330_2026.D42.K2.Pa,THAM_CHIEU,diem,điểm a khoản 2 Điều này,R_REF_DIEU_NAY
+ND330_2026.D42.K4.Pb,ND330_2026.D42.K2.Pb,THAM_CHIEU,diem,"điểm b, c khoản 2 Điều này",R_REF_DIEU_NAY
+ND330_2026.D42.K4.Pb,ND330_2026.D42.K2.Pc,THAM_CHIEU,diem,"điểm b, c khoản 2 Điều này",R_REF_DIEU_NAY
+ND330_2026.D42.K4.Pc,ND330_2026.D42.K1.Pdd,THAM_CHIEU,diem,điểm đ khoản 1 Điều này,R_REF_DIEU_NAY
+ND330_2026.D42.K4.Pd,ND330_2026.D42.K2.Pc,THAM_CHIEU,diem,điểm c khoản 2 Điều này,R_REF_DIEU_NAY
+ND330_2026.D43.K3,ND330_2026.D43.K2,THAM_CHIEU,khoan,khoản 2 Điều này,R_REF_DIEU_NAY
+ND330_2026.D43.K4.Pa,ND330_2026.D43.K1.Pa,THAM_CHIEU,diem,"điểm a, c khoản 1 và khoản 2 Điều này",R_REF_DIEU_NAY
+ND330_2026.D43.K4.Pa,ND330_2026.D43.K1.Pc,THAM_CHIEU,diem,"điểm a, c khoản 1 và khoản 2 Điều này",R_REF_DIEU_NAY
+ND330_2026.D43.K4.Pa,ND330_2026.D43.K2.Pa,THAM_CHIEU,diem,"điểm a, c khoản 1 và khoản 2 Điều này",R_REF_DIEU_NAY
+ND330_2026.D43.K4.Pb,ND330_2026.D43.K2,THAM_CHIEU,khoan,khoản 2 Điều này,R_REF_DIEU_NAY
+ND330_2026.D44.K4,ND330_2026.D44.K2,THAM_CHIEU,khoan,khoản 2 Điều này,R_REF_DIEU_NAY
+ND330_2026.D44.K5,ND330_2026.D44.K2,THAM_CHIEU,khoan,khoản 2 và khoản 3 Điều này,R_REF_DIEU_NAY
+ND330_2026.D44.K5,ND330_2026.D44.K3,THAM_CHIEU,khoan,khoản 2 và khoản 3 Điều này,R_REF_DIEU_NAY
+ND330_2026.D45.K1.Pb,L91_2025.D19,THAM_CHIEU,dieu,Điều 19 Luật Bảo vệ dữ liệu cá nhân,R_REF_TEN_VB
+ND330_2026.D45.K2.Pa,ND330_2026.D45.K1.Pb,THAM_CHIEU,diem,điểm b khoản 1 Điều này,R_REF_DIEU_NAY
+ND330_2026.D45.K2.Pb,ND330_2026.D45.K1.Pb,THAM_CHIEU,diem,điểm b khoản 1 Điều này,R_REF_DIEU_NAY
+ND330_2026.D45.K2.Pc,ND330_2026.D45.K1.Pa,THAM_CHIEU,diem,điểm a khoản 1 Điều này,R_REF_DIEU_NAY
+ND330_2026.D45.K2.Pd,ND330_2026.D45.K1.Pc,THAM_CHIEU,diem,điểm c khoản 1 Điều này,R_REF_DIEU_NAY
+ND330_2026.D46.K4.Pa,ND330_2026.D46.K2,THAM_CHIEU,khoan,khoản 2 Điều này,R_REF_DIEU_NAY
+ND330_2026.D46.K4.Pb,ND330_2026.D46.K1.Pb,THAM_CHIEU,diem,điểm b khoản 1 Điều này,R_REF_DIEU_NAY
+ND330_2026.D47.K3.Pa,L91_2025.D19.K1,THAM_CHIEU,khoan,khoản 1 Điều 19 Luật Bảo vệ dữ liệu cá nhân để thu thập,R_REF_TEN_VB
+ND330_2026.D47.K4.Pa,ND330_2026.D47.K1,THAM_CHIEU,khoan,khoản 1 Điều này,R_REF_DIEU_NAY
+ND330_2026.D47.K4.Pb,ND330_2026.D47.K3,THAM_CHIEU,khoan,khoản 3 Điều này,R_REF_DIEU_NAY
+ND330_2026.D47.K4.Pc,ND330_2026.D47.K3.Pa,THAM_CHIEU,diem,điểm a khoản 3 Điều này,R_REF_DIEU_NAY
+ND330_2026.D47.K4.Pd,ND330_2026.D47.K3.Pb,THAM_CHIEU,diem,điểm b khoản 3 Điều này,R_REF_DIEU_NAY
+ND330_2026.D47.K4.Pdd,ND330_2026.D47.K2,THAM_CHIEU,khoan,khoản 2 Điều này,R_REF_DIEU_NAY
+ND330_2026.D48.K4,ND330_2026.D48.K1,THAM_CHIEU,khoan,khoản 1 Điều này,R_REF_DIEU_NAY
+ND330_2026.D48.K5,ND330_2026.D48.K1,THAM_CHIEU,khoan,"khoản 1, 2, 3 Điều này",R_REF_DIEU_NAY
+ND330_2026.D48.K5,ND330_2026.D48.K2,THAM_CHIEU,khoan,"khoản 1, 2, 3 Điều này",R_REF_DIEU_NAY
+ND330_2026.D48.K5,ND330_2026.D48.K3,THAM_CHIEU,khoan,"khoản 1, 2, 3 Điều này",R_REF_DIEU_NAY
+ND330_2026.D48.K6.Pb,ND330_2026.D48.K2,THAM_CHIEU,khoan,khoản 2 Điều này,R_REF_DIEU_NAY
+ND330_2026.D49.K3,ND330_2026.D49.K2,THAM_CHIEU,khoan,khoản 2 và khoản 3 Điều này,R_REF_DIEU_NAY
+ND330_2026.D49.K4.Pa,ND330_2026.D49.K1,THAM_CHIEU,khoan,khoản 1 Điều này,R_REF_DIEU_NAY
+ND330_2026.D49.K4.Pb,ND330_2026.D49.K2,THAM_CHIEU,khoan,khoản 2 và khoản 3 Điều này,R_REF_DIEU_NAY
+ND330_2026.D49.K4.Pb,ND330_2026.D49.K3,THAM_CHIEU,khoan,khoản 2 và khoản 3 Điều này,R_REF_DIEU_NAY
+ND330_2026.D49.K4.Pc,ND330_2026.D49.K2,THAM_CHIEU,khoan,khoản 2 Điều này,R_REF_DIEU_NAY
+ND330_2026.D50.K3.Pa,ND330_2026.D50.K1.Pc,THAM_CHIEU,diem,điểm c khoản 1 Điều này,R_REF_DIEU_NAY
+ND330_2026.D50.K3.Pb,ND330_2026.D50.K2,THAM_CHIEU,khoan,khoản 2 Điều này,R_REF_DIEU_NAY
+ND330_2026.D50.K3.Pc,ND330_2026.D50.K1.Pd,THAM_CHIEU,diem,"điểm d, đ khoản 1 Điều này",R_REF_DIEU_NAY
+ND330_2026.D50.K3.Pc,ND330_2026.D50.K1.Pdd,THAM_CHIEU,diem,"điểm d, đ khoản 1 Điều này",R_REF_DIEU_NAY
+ND330_2026.D50.K3.Pd,ND330_2026.D50.K1.Pa,THAM_CHIEU,diem,"điểm a, b khoản 1 Điều này",R_REF_DIEU_NAY
+ND330_2026.D50.K3.Pd,ND330_2026.D50.K1.Pb,THAM_CHIEU,diem,"điểm a, b khoản 1 Điều này",R_REF_DIEU_NAY
+ND330_2026.D51.K4.Pa,ND330_2026.D51.K2.Pa,THAM_CHIEU,diem,"điểm a, b khoản 2 Điều này",R_REF_DIEU_NAY
+ND330_2026.D51.K4.Pa,ND330_2026.D51.K2.Pb,THAM_CHIEU,diem,"điểm a, b khoản 2 Điều này",R_REF_DIEU_NAY
+ND330_2026.D51.K4.Pb,ND330_2026.D51.K1.Pa,THAM_CHIEU,diem,điểm a khoản 1 Điều này,R_REF_DIEU_NAY
+ND330_2026.D51.K4.Pc,ND330_2026.D51.K3,THAM_CHIEU,khoan,khoản 3 Điều này,R_REF_DIEU_NAY
+ND330_2026.D51.K4.Pd,ND330_2026.D51.K1.Pd,THAM_CHIEU,diem,"điểm d, đ khoản 1 Điều này",R_REF_DIEU_NAY
+ND330_2026.D51.K4.Pd,ND330_2026.D51.K1.Pdd,THAM_CHIEU,diem,"điểm d, đ khoản 1 Điều này",R_REF_DIEU_NAY
+ND330_2026.D52.K2,L91_2025.D17.K1.Pd,THAM_CHIEU,diem,điểm d khoản 1 Điều 17 của Luật Bảo vệ dữ liệu cá nhân có thu phí để cung cấp dịch vụ cho ch,R_REF_TEN_VB
+ND330_2026.D52.K4,ND330_2026.D52.K2,THAM_CHIEU,khoan,khoản 2 Điều này,R_REF_DIEU_NAY
+ND330_2026.D52.K5.Pa,ND330_2026.D52.K1,THAM_CHIEU,khoan,khoản 1 Điều này,R_REF_DIEU_NAY
+ND330_2026.D52.K5.Pb,ND330_2026.D52.K3,THAM_CHIEU,khoan,khoản 3 Điều này,R_REF_DIEU_NAY
+ND330_2026.D52.K5.Pc,ND330_2026.D52.K2,THAM_CHIEU,khoan,"khoản 2, 3 Điều này",R_REF_DIEU_NAY
+ND330_2026.D52.K5.Pc,ND330_2026.D52.K3,THAM_CHIEU,khoan,"khoản 2, 3 Điều này",R_REF_DIEU_NAY
+ND330_2026.D53.K1.Pa,L91_2025.D17.K1,THAM_CHIEU,khoan,khoản 1 Điều 17 Luật Bảo vệ dữ liệu cá nhân,R_REF_TEN_VB
+ND330_2026.D53.K2,ND330_2026.D53.K1,THAM_CHIEU,khoan,khoản 1 Điều này,R_REF_DIEU_NAY
+ND330_2026.D53.K3,ND330_2026.D53.K1,THAM_CHIEU,khoan,khoản 1 Điều này,R_REF_DIEU_NAY
+ND330_2026.D53.K5.Pb,ND330_2026.D53.K1,THAM_CHIEU,khoan,khoản 1 và khoản 2 Điều này,R_REF_DIEU_NAY
+ND330_2026.D53.K5.Pb,ND330_2026.D53.K2,THAM_CHIEU,khoan,khoản 1 và khoản 2 Điều này,R_REF_DIEU_NAY
+ND330_2026.D54.K5.Pa,ND330_2026.D54.K3,THAM_CHIEU,khoan,khoản 3 Điều này,R_REF_DIEU_NAY
+ND330_2026.D54.K5.Pb,ND330_2026.D54.K4.Pa,THAM_CHIEU,diem,điểm a khoản 4 Điều này,R_REF_DIEU_NAY
+ND330_2026.D55.K1.Pa,L91_2025.D21,THAM_CHIEU,dieu,Điều 21 Luật Bảo vệ dữ liệu cá nhân,R_REF_TEN_VB
+ND330_2026.D55.K3.Pa,ND330_2026.D55.K1,THAM_CHIEU,khoan,khoản 1 Điều này,R_REF_DIEU_NAY
+ND330_2026.D55.K3.Pb,ND330_2026.D55.K1.Pa,THAM_CHIEU,diem,điểm a khoản 1 Điều này,R_REF_DIEU_NAY
+ND330_2026.D56.K4,ND330_2026.D56.K3,THAM_CHIEU,khoan,khoản 3 Điều này,R_REF_DIEU_NAY
+ND330_2026.D56.K5.Pa,ND330_2026.D56.K2,THAM_CHIEU,khoan,khoản 2 và khoản 3 Điều này,R_REF_DIEU_NAY
+ND330_2026.D56.K5.Pa,ND330_2026.D56.K3,THAM_CHIEU,khoan,khoản 2 và khoản 3 Điều này,R_REF_DIEU_NAY
+ND330_2026.D56.K5.Pb,ND330_2026.D56.K3,THAM_CHIEU,khoan,khoản 3 Điều này,R_REF_DIEU_NAY
+ND330_2026.D56.K6.Pa,ND330_2026.D56.K1,THAM_CHIEU,khoan,khoản 1 Điều này,R_REF_DIEU_NAY
+ND330_2026.D56.K6.Pb,ND330_2026.D56.K2.Pa,THAM_CHIEU,diem,"điểm a, b khoản 2 Điều này",R_REF_DIEU_NAY
+ND330_2026.D56.K6.Pb,ND330_2026.D56.K2.Pb,THAM_CHIEU,diem,"điểm a, b khoản 2 Điều này",R_REF_DIEU_NAY
+ND330_2026.D56.K6.Pc,ND330_2026.D56.K2,THAM_CHIEU,khoan,khoản 2 và khoản 3 Điều này,R_REF_DIEU_NAY
+ND330_2026.D56.K6.Pc,ND330_2026.D56.K3,THAM_CHIEU,khoan,khoản 2 và khoản 3 Điều này,R_REF_DIEU_NAY
+ND330_2026.D56.K6.Pd,ND330_2026.D56.K3,THAM_CHIEU,khoan,khoản 3 Điều này,R_REF_DIEU_NAY
+ND330_2026.D57.K3.Pa,ND330_2026.D57.K2,THAM_CHIEU,khoan,khoản 2 Điều này,R_REF_DIEU_NAY
+ND330_2026.D57.K3.Pb,ND330_2026.D57.K1,THAM_CHIEU,khoan,khoản 1 Điều này,R_REF_DIEU_NAY
+ND330_2026.D58.K4.Pa,ND330_2026.D58.K3,THAM_CHIEU,khoan,khoản 3 Điều này,R_REF_DIEU_NAY
+ND330_2026.D58.K4.Pb,ND330_2026.D58.K2.Pa,THAM_CHIEU,diem,"điểm a, b khoản 2 và khoản 3 Điều này",R_REF_DIEU_NAY
+ND330_2026.D58.K4.Pb,ND330_2026.D58.K2.Pb,THAM_CHIEU,diem,"điểm a, b khoản 2 và khoản 3 Điều này",R_REF_DIEU_NAY
+ND330_2026.D58.K5.Pa,ND330_2026.D58.K1.Pc,THAM_CHIEU,diem,điểm c khoản 1 và khoản 3 Điều này,R_REF_DIEU_NAY
+ND330_2026.D58.K5.Pb,ND330_2026.D58.K3,THAM_CHIEU,khoan,khoản 3 Điều này,R_REF_DIEU_NAY
+ND330_2026.D58.K5.Pc,ND330_2026.D58.K2.Pa,THAM_CHIEU,diem,"điểm a, b khoản 2 Điều này",R_REF_DIEU_NAY
+ND330_2026.D58.K5.Pc,ND330_2026.D58.K2.Pb,THAM_CHIEU,diem,"điểm a, b khoản 2 Điều này",R_REF_DIEU_NAY
+ND330_2026.D59.K5.Pa,ND330_2026.D59.K1,THAM_CHIEU,khoan,khoản 1 Điều này,R_REF_DIEU_NAY
+ND330_2026.D59.K5.Pb,ND330_2026.D59.K2,THAM_CHIEU,khoan,khoản 2 và khoản 3 Điều này,R_REF_DIEU_NAY
+ND330_2026.D59.K5.Pb,ND330_2026.D59.K3,THAM_CHIEU,khoan,khoản 2 và khoản 3 Điều này,R_REF_DIEU_NAY
+ND330_2026.D59.K5.Pc,ND330_2026.D59.K3,THAM_CHIEU,khoan,khoản 3 Điều này,R_REF_DIEU_NAY
+ND330_2026.D60.K1.Pb,L91_2025.D19.K1,THAM_CHIEU,khoan,khoản 1 Điều 19 Luật Bảo vệ dữ liệu cá nhân,R_REF_TEN_VB
+ND330_2026.D60.K1.Pc,L91_2025.D19.K1,THAM_CHIEU,khoan,khoản 1 Điều 19 Luật Bảo vệ dữ liệu cá nhân,R_REF_TEN_VB
+ND330_2026.D60.K4,ND330_2026.D60.K2,THAM_CHIEU,khoan,khoản 2 Điều này,R_REF_DIEU_NAY
+ND330_2026.D60.K4,ND330_2026.D60.K3,THAM_CHIEU,khoan,khoản 3 Điều này,R_REF_DIEU_NAY
+ND330_2026.D60.K5.Pa,ND330_2026.D60.K2.Pb,THAM_CHIEU,diem,"điểm b, c khoản 2 Điều này",R_REF_DIEU_NAY
+ND330_2026.D60.K5.Pa,ND330_2026.D60.K2.Pc,THAM_CHIEU,diem,"điểm b, c khoản 2 Điều này",R_REF_DIEU_NAY
+ND330_2026.D60.K5.Pb,ND330_2026.D60.K2,THAM_CHIEU,khoan,khoản 2 và khoản 3 Điều này,R_REF_DIEU_NAY
+ND330_2026.D60.K5.Pb,ND330_2026.D60.K3,THAM_CHIEU,khoan,khoản 2 và khoản 3 Điều này,R_REF_DIEU_NAY
+ND330_2026.D60.K5.Pc,ND330_2026.D60.K2.Pa,THAM_CHIEU,diem,điểm a khoản 2 Điều này,R_REF_DIEU_NAY
+ND330_2026.D61.K4.Pa,ND330_2026.D61.K2.Pc,THAM_CHIEU,diem,"điểm c, d khoản 2 và khoản 3 Điều này",R_REF_DIEU_NAY
+ND330_2026.D61.K4.Pa,ND330_2026.D61.K2.Pd,THAM_CHIEU,diem,"điểm c, d khoản 2 và khoản 3 Điều này",R_REF_DIEU_NAY
+ND330_2026.D61.K4.Pb,ND330_2026.D61.K3,THAM_CHIEU,khoan,khoản 3 Điều này,R_REF_DIEU_NAY
+ND330_2026.D62.K3,ND330_2026.D62.K1,THAM_CHIEU,khoan,khoản 1 Điều này,R_REF_DIEU_NAY
+ND330_2026.D62.K3,ND330_2026.D62.K2,THAM_CHIEU,khoan,khoản 2 Điều này,R_REF_DIEU_NAY
+ND330_2026.D62.K4.Pa,ND330_2026.D62.K1.Pb,THAM_CHIEU,diem,điểm b khoản 1 Điều này,R_REF_DIEU_NAY
+ND330_2026.D62.K4.Pb,ND330_2026.D62.K2,THAM_CHIEU,khoan,khoản 2 Điều này,R_REF_DIEU_NAY
+ND330_2026.D62.K4.Pc,ND330_2026.D62.K2,THAM_CHIEU,khoan,khoản 2 Điều này,R_REF_DIEU_NAY
+ND330_2026.D63.K3,ND330_2026.D63.K2,THAM_CHIEU,khoan,khoản 2 Điều này,R_REF_DIEU_NAY
+ND330_2026.D63.K4.Pa,ND330_2026.D63.K1,THAM_CHIEU,khoan,khoản 1 và khoản 2 Điều này,R_REF_DIEU_NAY
+ND330_2026.D63.K4.Pa,ND330_2026.D63.K2,THAM_CHIEU,khoan,khoản 1 và khoản 2 Điều này,R_REF_DIEU_NAY
+ND330_2026.D63.K4.Pb,ND330_2026.D63.K1,THAM_CHIEU,khoan,khoản 1 và khoản 2 Điều này,R_REF_DIEU_NAY
+ND330_2026.D63.K4.Pb,ND330_2026.D63.K2,THAM_CHIEU,khoan,khoản 1 và khoản 2 Điều này,R_REF_DIEU_NAY
+ND330_2026.D63.K4.Pc,ND330_2026.D63.K1.Pb,THAM_CHIEU,diem,điểm b khoản 1 Điều này,R_REF_DIEU_NAY
+ND330_2026.D64.K1.Pe,L91_2025.D9,THAM_CHIEU,dieu,Điều 9 Luật Bảo vệ dữ liệu cá nhân,R_REF_TEN_VB
+ND330_2026.D64.K3,ND330_2026.D64.K2,THAM_CHIEU,khoan,khoản 2 Điều này,R_REF_DIEU_NAY
+ND330_2026.D64.K4.Pa,ND330_2026.D64.K2.Pa,THAM_CHIEU,diem,điểm a khoản 2 Điều này,R_REF_DIEU_NAY
+ND330_2026.D64.K4.Pb,ND330_2026.D64.K2.Pb,THAM_CHIEU,diem,điểm b khoản 2 Điều này,R_REF_DIEU_NAY
+ND330_2026.D65.K3,ND330_2026.D65.K2,THAM_CHIEU,khoan,khoản 2 Điều này,R_REF_DIEU_NAY
+ND330_2026.D65.K4.Pa,ND330_2026.D65.K1.Pb,THAM_CHIEU,diem,"điểm b, c khoản 1 Điều này",R_REF_DIEU_NAY
+ND330_2026.D65.K4.Pa,ND330_2026.D65.K1.Pc,THAM_CHIEU,diem,"điểm b, c khoản 1 Điều này",R_REF_DIEU_NAY
+ND330_2026.D65.K4.Pb,ND330_2026.D65.K2,THAM_CHIEU,khoan,khoản 2 Điều này,R_REF_DIEU_NAY
+ND330_2026.D66.K4.Pa,ND330_2026.D66.K2,THAM_CHIEU,khoan,khoản 2 và khoản 3 Điều này,R_REF_DIEU_NAY
+ND330_2026.D66.K4.Pa,ND330_2026.D66.K3,THAM_CHIEU,khoan,khoản 2 và khoản 3 Điều này,R_REF_DIEU_NAY
+ND330_2026.D66.K4.Pb,ND330_2026.D66.K3,THAM_CHIEU,khoan,khoản 3 Điều này,R_REF_DIEU_NAY
+ND330_2026.D66.K5.Pa,ND330_2026.D66.K1,THAM_CHIEU,khoan,khoản 1 Điều này,R_REF_DIEU_NAY
+ND330_2026.D66.K5.Pb,ND330_2026.D66.K2,THAM_CHIEU,khoan,khoản 2 Điều này,R_REF_DIEU_NAY
+ND330_2026.D66.K5.Pd,ND330_2026.D66.K3,THAM_CHIEU,khoan,khoản 3 Điều này,R_REF_DIEU_NAY
+ND330_2026.D67.K4.Pa,ND330_2026.D67.K2,THAM_CHIEU,khoan,khoản 2 và khoản 3 Điều này,R_REF_DIEU_NAY
+ND330_2026.D67.K4.Pa,ND330_2026.D67.K3,THAM_CHIEU,khoan,khoản 2 và khoản 3 Điều này,R_REF_DIEU_NAY
+ND330_2026.D67.K4.Pb,ND330_2026.D67.K3,THAM_CHIEU,khoan,khoản 3 Điều này,R_REF_DIEU_NAY
+ND330_2026.D67.K5.Pa,ND330_2026.D67.K2,THAM_CHIEU,khoan,khoản 2 Điều này,R_REF_DIEU_NAY
+ND330_2026.D67.K5.Pc,ND330_2026.D67.K3,THAM_CHIEU,khoan,khoản 3 Điều này,R_REF_DIEU_NAY
+ND330_2026.D68.K4.Pa,ND330_2026.D68.K2,THAM_CHIEU,khoan,khoản 2 và khoản 3 Điều này,R_REF_DIEU_NAY
+ND330_2026.D68.K4.Pa,ND330_2026.D68.K3,THAM_CHIEU,khoan,khoản 2 và khoản 3 Điều này,R_REF_DIEU_NAY
+ND330_2026.D68.K4.Pb,ND330_2026.D68.K3,THAM_CHIEU,khoan,khoản 3 Điều này,R_REF_DIEU_NAY
+ND330_2026.D68.K5.Pa,ND330_2026.D68.K2,THAM_CHIEU,khoan,khoản 2 Điều này,R_REF_DIEU_NAY
+ND330_2026.D68.K5.Pd,ND330_2026.D68.K3,THAM_CHIEU,khoan,khoản 3 Điều này,R_REF_DIEU_NAY
+ND330_2026.D69.K4.Pa,ND330_2026.D69.K2,THAM_CHIEU,khoan,khoản 2 và khoản 3 Điều này,R_REF_DIEU_NAY
+ND330_2026.D69.K4.Pa,ND330_2026.D69.K3,THAM_CHIEU,khoan,khoản 2 và khoản 3 Điều này,R_REF_DIEU_NAY
+ND330_2026.D69.K4.Pb,ND330_2026.D69.K3,THAM_CHIEU,khoan,khoản 3 Điều này,R_REF_DIEU_NAY
+ND330_2026.D69.K5.Pa,ND330_2026.D69.K1,THAM_CHIEU,khoan,khoản 1 Điều này,R_REF_DIEU_NAY
+ND330_2026.D69.K5.Pb,ND330_2026.D69.K2,THAM_CHIEU,khoan,khoản 2 Điều này,R_REF_DIEU_NAY
+ND330_2026.D69.K5.Pd,ND330_2026.D69.K3,THAM_CHIEU,khoan,khoản 3 Điều này,R_REF_DIEU_NAY
+ND330_2026.D70.K3.Pa,ND330_2026.D70.K2,THAM_CHIEU,khoan,khoản 2 Điều này,R_REF_DIEU_NAY
+ND330_2026.D70.K3.Pb,ND330_2026.D70.K2,THAM_CHIEU,khoan,khoản 2 Điều này,R_REF_DIEU_NAY
+ND330_2026.D70.K4.Pa,ND330_2026.D70.K2,THAM_CHIEU,khoan,khoản 2 Điều này,R_REF_DIEU_NAY
+ND330_2026.D70.K4.Pb,ND330_2026.D70.K1.Pb,THAM_CHIEU,diem,điểm b khoản 1 Điều này,R_REF_DIEU_NAY
+ND330_2026.D71.K3,ND330_2026.D71.K2,THAM_CHIEU,khoan,khoản 2 Điều này,R_REF_DIEU_NAY
+ND330_2026.D71.K4.Pa,ND330_2026.D71.K1,THAM_CHIEU,khoan,khoản 1 và khoản 2 Điều này,R_REF_DIEU_NAY
+ND330_2026.D71.K4.Pa,ND330_2026.D71.K2,THAM_CHIEU,khoan,khoản 1 và khoản 2 Điều này,R_REF_DIEU_NAY
+ND330_2026.D71.K4.Pb,ND330_2026.D71.K1.Pb,THAM_CHIEU,diem,điểm b khoản 1 Điều này,R_REF_DIEU_NAY
+ND330_2026.D72.K1.Pc,ND330_2026.D72.K1.Pb,THAM_CHIEU,diem,điểm b khoản này,R_DIEM_KHOAN_NAY
+ND330_2026.D72.K2.Pdd,ND330_2026.D5,THAM_CHIEU,dieu,Điều 5 Nghị định này,R_REF_VB_NAY
+ND330_2026.D72.K3.Pdd,ND330_2026.D5,THAM_CHIEU,dieu,Điều 5 Nghị định này,R_REF_VB_NAY
+ND330_2026.D72.K4,ND330_2026.D72.K3,THAM_CHIEU,khoan,khoản 3 Điều này,R_REF_DIEU_NAY
+ND330_2026.D72.K5.Pe,ND330_2026.D5,THAM_CHIEU,dieu,Điều 5 Nghị định này,R_REF_VB_NAY
+ND330_2026.D72.K6.Pdd,ND330_2026.D5,THAM_CHIEU,dieu,Điều 5 Nghị định này,R_REF_VB_NAY
+ND330_2026.D72.K7,ND330_2026.D72.K6,THAM_CHIEU,khoan,khoản 6 Điều này,R_REF_DIEU_NAY
+ND330_2026.D73.K1.Pdd,ND330_2026.D5,THAM_CHIEU,dieu,Điều 5 Nghị định này,R_REF_VB_NAY
+ND330_2026.D73.K2.Pdd,ND330_2026.D5,THAM_CHIEU,dieu,Điều 5 Nghị định này,R_REF_VB_NAY
+ND330_2026.D74.K1.Pc,ND330_2026.D74.K1.Pb,THAM_CHIEU,diem,điểm b khoản này,R_DIEM_KHOAN_NAY
+ND330_2026.D74.K2.Pc,ND330_2026.D74.K2.Pb,THAM_CHIEU,diem,điểm b khoản này,R_DIEM_KHOAN_NAY
+ND330_2026.D74.K3.Pdd,ND330_2026.D5,THAM_CHIEU,dieu,Điều 5 Nghị định này,R_REF_VB_NAY
+ND330_2026.D74.K4.Pdd,ND330_2026.D5,THAM_CHIEU,dieu,Điều 5 Nghị định này,R_REF_VB_NAY
+ND330_2026.D75.K1.Pc,ND330_2026.D75.K1.Pb,THAM_CHIEU,diem,điểm b khoản này,R_DIEM_KHOAN_NAY
+ND330_2026.D75.K2.Pc,ND330_2026.D75.K2.Pb,THAM_CHIEU,diem,điểm b khoản này,R_DIEM_KHOAN_NAY
+ND330_2026.D75.K3.Pc,ND330_2026.D75.K3.Pb,THAM_CHIEU,diem,điểm b khoản này,R_DIEM_KHOAN_NAY
+ND330_2026.D75.K4.Pc,ND330_2026.D75.K4.Pb,THAM_CHIEU,diem,điểm b khoản này,R_DIEM_KHOAN_NAY
+ND330_2026.D75.K4.Pd,ND330_2026.D5,THAM_CHIEU,dieu,Điều 5 Nghị định này,R_REF_VB_NAY
+ND330_2026.D75.K5.Pd,ND330_2026.D75.K5.Pb,THAM_CHIEU,diem,điểm b khoản này,R_DIEM_KHOAN_NAY
+ND330_2026.D75.K5.Pdd,ND330_2026.D5,THAM_CHIEU,dieu,Điều 5 Nghị định này,R_REF_VB_NAY
+ND330_2026.D75.K6.Pd,ND330_2026.D75.K6.Pb,THAM_CHIEU,diem,điểm b khoản này,R_DIEM_KHOAN_NAY
+ND330_2026.D75.K6.Pdd,ND330_2026.D5,THAM_CHIEU,dieu,Điều 5 Nghị định này,R_REF_VB_NAY
+ND330_2026.D76.K1.Pc,ND330_2026.D76.K1.Pb,THAM_CHIEU,diem,điểm b khoản này,R_DIEM_KHOAN_NAY
+ND330_2026.D76.K2.Pc,ND330_2026.D76.K2.Pb,THAM_CHIEU,diem,điểm b khoản này,R_DIEM_KHOAN_NAY
+ND330_2026.D76.K3.Pc,ND330_2026.D76.K3.Pb,THAM_CHIEU,diem,điểm b khoản này,R_DIEM_KHOAN_NAY
+ND330_2026.D76.K4.Pc,ND330_2026.D76.K4.Pb,THAM_CHIEU,diem,điểm b khoản này,R_DIEM_KHOAN_NAY
+ND330_2026.D76.K4.Pd,ND330_2026.D5,THAM_CHIEU,dieu,Điều 5 Nghị định này,R_REF_VB_NAY
+ND330_2026.D76.K5.Pdd,ND330_2026.D5,THAM_CHIEU,dieu,Điều 5 Nghị định này,R_REF_VB_NAY
+ND330_2026.D76.K6.Pdd,ND330_2026.D5,THAM_CHIEU,dieu,Điều 5 Nghị định này,R_REF_VB_NAY
+ND330_2026.D76.K7.Pdd,ND330_2026.D5,THAM_CHIEU,dieu,Điều 5 Nghị định này,R_REF_VB_NAY
+ND330_2026.D77.K1.Pdd,ND330_2026.D5,THAM_CHIEU,dieu,Điều 5 Nghị định này,R_REF_VB_NAY
+ND330_2026.D77.K2.Pdd,ND330_2026.D5,THAM_CHIEU,dieu,Điều 5 Nghị định này,R_REF_VB_NAY
+ND330_2026.D78.K1,ND330_2026.D72,THAM_CHIEU,dieu,Điều 72,R_REF_CUNG_VB
+ND330_2026.D78.K2,ND330_2026.D73,THAM_CHIEU,dieu,Điều 73 Nghị định này,R_REF_VB_NAY
+ND330_2026.D78.K3,ND330_2026.D74,THAM_CHIEU,dieu,Điều 74,R_REF_CUNG_VB
+ND330_2026.D78.K4,ND330_2026.D77,THAM_CHIEU,dieu,Điều 77 Nghị định này,R_REF_VB_NAY
+ND330_2026.D79.K1,ND330_2026.D72,THAM_CHIEU,dieu,Điều 72,R_REF_CUNG_VB
+ND330_2026.D79.K2,ND330_2026.D77,THAM_CHIEU,dieu,Điều 77 Nghị định này,R_REF_VB_NAY
+ND330_2026.D81.K2.Pa,ND330_2026.D81.K1,THAM_CHIEU,khoan,khoản 1 Điều này,R_REF_DIEU_NAY
+ND330_2026.D81.K2.Pb,ND330_2026.D81.K1,THAM_CHIEU,khoan,khoản 1 Điều này,R_REF_DIEU_NAY
+ND331_2026.D1,L116_2025.D8.K2,QUY_DINH_CHI_TIET,khoan,khoản 2 Điều 8,R_REF_PHAM_VI_LAN
+ND331_2026.D1,L116_2025.D9.K5,QUY_DINH_CHI_TIET,khoan,khoản 5 Điều 9,R_REF_PHAM_VI_LAN
+ND331_2026.D1,L116_2025.D10.K6,QUY_DINH_CHI_TIET,khoan,khoản 6 Điều 10,R_REF_PHAM_VI_LAN
+ND331_2026.D1,L116_2025.D12.K5,QUY_DINH_CHI_TIET,khoan,khoản 5 Điều 12 Luật An ninh mạng,R_REF_TEN_VB
+ND331_2026.D4.K1.Pc,ND331_2026.D31,THAM_CHIEU,dieu,Điều 31 Nghị định này,R_REF_VB_NAY
+ND331_2026.D4.K2,ND331_2026.D4.K1.Pb,THAM_CHIEU,diem,điểm b khoản 1 Điều này,R_REF_DIEU_NAY
+ND331_2026.D4.K3,ND331_2026.D31.K2,THAM_CHIEU,khoan,khoản 2 Điều 31 Nghị định này,R_REF_VB_NAY
+ND331_2026.D8.K1.Pb,ND331_2026.D9.K2,THAM_CHIEU,khoan,khoản 2 Điều 9 Nghị định này,R_REF_VB_NAY
+ND331_2026.D9.K2.Pdd,ND331_2026.D9.K2.Pa,THAM_CHIEU,diem,"điểm a, b, c, d khoản này",R_DIEM_KHOAN_NAY
+ND331_2026.D9.K2.Pdd,ND331_2026.D9.K2.Pb,THAM_CHIEU,diem,"điểm a, b, c, d khoản này",R_DIEM_KHOAN_NAY
+ND331_2026.D9.K2.Pdd,ND331_2026.D9.K2.Pc,THAM_CHIEU,diem,"điểm a, b, c, d khoản này",R_DIEM_KHOAN_NAY
+ND331_2026.D9.K2.Pdd,ND331_2026.D9.K2.Pd,THAM_CHIEU,diem,"điểm a, b, c, d khoản này",R_DIEM_KHOAN_NAY
+ND331_2026.D9.K2.Pe,ND331_2026.D9.K2.Pa,THAM_CHIEU,diem,"điểm a, b, c, d, đ khoản này",R_DIEM_KHOAN_NAY
+ND331_2026.D9.K2.Pe,ND331_2026.D9.K2.Pb,THAM_CHIEU,diem,"điểm a, b, c, d, đ khoản này",R_DIEM_KHOAN_NAY
+ND331_2026.D9.K2.Pe,ND331_2026.D9.K2.Pc,THAM_CHIEU,diem,"điểm a, b, c, d, đ khoản này",R_DIEM_KHOAN_NAY
+ND331_2026.D9.K2.Pe,ND331_2026.D9.K2.Pd,THAM_CHIEU,diem,"điểm a, b, c, d, đ khoản này",R_DIEM_KHOAN_NAY
+ND331_2026.D9.K2.Pe,ND331_2026.D9.K2.Pdd,THAM_CHIEU,diem,"điểm a, b, c, d, đ khoản này",R_DIEM_KHOAN_NAY
+ND331_2026.D10.K4.Pa,ND331_2026.D11,THAM_CHIEU,dieu,Điều 11,R_REF_CUNG_VB
+ND331_2026.D10.K4.Pa,ND331_2026.D16,THAM_CHIEU,dieu,Điều 16 Nghị định này,R_REF_VB_NAY
+ND331_2026.D16.K3,L116_2025.D9.K2,THAM_CHIEU,khoan,khoản 2 Điều 9 Luật An ninh mạng khi bị sự cố,R_REF_TEN_VB
+ND331_2026.D17.K1,ND331_2026.D16,THAM_CHIEU,dieu,Điều 16 Nghị định này,R_REF_VB_NAY
+ND331_2026.D17.K3,ND331_2026.D16,THAM_CHIEU,dieu,Điều 16 Nghị định này,R_REF_VB_NAY
+ND331_2026.D17.K4,ND331_2026.D21,THAM_CHIEU,dieu,Điều 21 Nghị định này,R_REF_VB_NAY
+ND331_2026.D18.K3.Pa,ND331_2026.D18.K3.Pc,THAM_CHIEU,diem,điểm c khoản 3 Điều này,R_REF_DIEU_NAY
+ND331_2026.D19.K3,ND331_2026.D21,THAM_CHIEU,dieu,Điều 21 Nghị định này,R_REF_VB_NAY
+ND331_2026.D20.K1.Pa,ND331_2026.D21,THAM_CHIEU,dieu,Điều 21 Nghị định này,R_REF_VB_NAY
+ND331_2026.D20.K1.Pb,ND331_2026.D18.K1,THAM_CHIEU,khoan,khoản 1 Điều 18 Nghị định này,R_REF_VB_NAY
+ND331_2026.D20.K1.Pc,ND331_2026.D18.K2.Pa,THAM_CHIEU,diem,điểm a khoản 2 Điều 18 Nghị định này,R_REF_VB_NAY
+ND331_2026.D20.K1.Pd,ND331_2026.D18.K3.Pc,THAM_CHIEU,diem,điểm c khoản 3 Điều 18 Nghị định này,R_REF_VB_NAY
+ND331_2026.D20.K2,ND331_2026.D23,THAM_CHIEU,dieu,Điều 23 Nghị định này,R_REF_VB_NAY
+ND331_2026.D22.K5,ND331_2026.D22.K3,THAM_CHIEU,khoan,khoản 3 Điều này,R_REF_DIEU_NAY
+ND331_2026.D22.K5.Pd,ND331_2026.D14.K2,THAM_CHIEU,khoan,khoản 2 Điều 14 Nghị định này,R_REF_VB_NAY
+ND331_2026.D26.K1,L116_2025.D12.K4,THAM_CHIEU,khoan,khoản 4 Điều 12 Luật An ninh mạng:,R_REF_TEN_VB
+ND331_2026.D27.K1.Pa,ND331_2026.D31,THAM_CHIEU,dieu,Điều 31 Nghị định này,R_REF_VB_NAY
+ND331_2026.D27.K1.Pa,ND331_2026.D31.K1,THAM_CHIEU,khoan,khoản 1 Điều 31 Nghị định này,R_REF_VB_NAY
+ND331_2026.D27.K1.Pa,ND331_2026.D31.K2.Pc,THAM_CHIEU,diem,điểm c khoản 2 Điều 31 Nghị định này,R_REF_VB_NAY
+ND331_2026.D27.K1.Pa,ND331_2026.D31.K3,THAM_CHIEU,khoan,khoản 3 Điều 31 Nghị định này,R_REF_VB_NAY
+ND331_2026.D27.K1.Pb,ND331_2026.D32,THAM_CHIEU,dieu,Điều 32 Nghị định này,R_REF_VB_NAY
+ND331_2026.D27.K1.Pc,ND331_2026.D33.K1,THAM_CHIEU,khoan,khoản 1 Điều 33 Nghị định này,R_REF_VB_NAY
+ND331_2026.D28.K4,ND331_2026.D29,THAM_CHIEU,dieu,Điều 29,R_REF_PHAM_VI_LAN
+ND331_2026.D28.K4,ND331_2026.D30,THAM_CHIEU,dieu,Điều 30 Nghị định này,R_REF_VB_NAY
+ND331_2026.D28.K5,ND331_2026.D27,THAM_CHIEU,dieu,Điều 27 Nghị định này,R_REF_VB_NAY
+ND331_2026.D28.K6,CQ:Bộ trưởng Bộ Công an,UY_QUYEN,co_quan,Bộ trưởng Bộ Công an quy định,R_UY_QUYEN_GIAO
+ND331_2026.D30.K5,ND331_2026.D6.K2,THAM_CHIEU,khoan,khoản 2 Điều 6 Nghị định này,R_REF_VB_NAY
+ND331_2026.D30.K6,ND331_2026.D29,THAM_CHIEU,dieu,Điều 29,R_REF_PHAM_VI_LAN
+ND331_2026.D33.K1,L116_2025.D10,THAM_CHIEU,dieu,Điều 10 Luật An ninh mạng,R_REF_TEN_VB
+ND331_2026.D34.K1,ND331_2026.D34.K3,THAM_CHIEU,khoan,khoản 3 Điều này,R_REF_DIEU_NAY
+ND331_2026.D34.K2.Pb,ND331_2026.D18,THAM_CHIEU,dieu,Điều 18 Nghị định này,R_REF_VB_NAY
+ND332_2026.D1.K1,L116_2025.D28.K3,QUY_DINH_CHI_TIET,khoan,khoản 3 Điều 28,R_REF_PHAM_VI_LAN
+ND332_2026.D1.K1,L116_2025.D29.K3,QUY_DINH_CHI_TIET,khoan,khoản 3 Điều 29 Luật An ninh mạng số 116/2025/QH15 gồm:,R_REF_SO_HIEU
+ND332_2026.D5.K1,ND332_2026.D3,THAM_CHIEU,dieu,Điều 3,R_REF_PHAM_VI_LAN
+ND332_2026.D5.K1,ND332_2026.D4,THAM_CHIEU,dieu,Điều 4 Nghị định này,R_REF_VB_NAY
+ND332_2026.D7.K1,ND332_2026.D6,THAM_CHIEU,dieu,Điều 6 Nghị định này,R_REF_VB_NAY
+ND332_2026.D7.K1.Pd,ND332_2026.D3.K4.Pa,THAM_CHIEU,diem,"điểm a, b, c và d khoản 4 Điều 3 Nghị định này",R_REF_VB_NAY
+ND332_2026.D7.K1.Pd,ND332_2026.D3.K4.Pb,THAM_CHIEU,diem,"điểm a, b, c và d khoản 4 Điều 3 Nghị định này",R_REF_VB_NAY
+ND332_2026.D7.K1.Pd,ND332_2026.D3.K4.Pc,THAM_CHIEU,diem,"điểm a, b, c và d khoản 4 Điều 3 Nghị định này",R_REF_VB_NAY
+ND332_2026.D7.K1.Pd,ND332_2026.D3.K4.Pd,THAM_CHIEU,diem,"điểm a, b, c và d khoản 4 Điều 3 Nghị định này",R_REF_VB_NAY
+ND332_2026.D7.K2,ND332_2026.D6,THAM_CHIEU,dieu,Điều 6 Nghị định này,R_REF_VB_NAY
+ND332_2026.D7.K2.Pd,ND332_2026.D7.K1.Pd,THAM_CHIEU,diem,điểm d khoản 1 Điều này,R_REF_DIEU_NAY
+ND332_2026.D7.K2.Pd,ND332_2026.D3.K4.Pa,THAM_CHIEU,diem,"điểm a, b, c và d khoản 4 Điều 3 Nghị định này",R_REF_VB_NAY
+ND332_2026.D7.K2.Pd,ND332_2026.D3.K4.Pb,THAM_CHIEU,diem,"điểm a, b, c và d khoản 4 Điều 3 Nghị định này",R_REF_VB_NAY
+ND332_2026.D7.K2.Pd,ND332_2026.D3.K4.Pc,THAM_CHIEU,diem,"điểm a, b, c và d khoản 4 Điều 3 Nghị định này",R_REF_VB_NAY
+ND332_2026.D7.K2.Pd,ND332_2026.D3.K4.Pd,THAM_CHIEU,diem,"điểm a, b, c và d khoản 4 Điều 3 Nghị định này",R_REF_VB_NAY
+ND332_2026.D8,ND332_2026.D6,THAM_CHIEU,dieu,Điều 6 Nghị định này,R_REF_VB_NAY
+ND332_2026.D9.K1,ND332_2026.D6,THAM_CHIEU,dieu,Điều 6,R_REF_PHAM_VI_LAN
+ND332_2026.D9.K1,ND332_2026.D7,THAM_CHIEU,dieu,Điều 7,R_REF_PHAM_VI_LAN
+ND332_2026.D9.K1,ND332_2026.D8,THAM_CHIEU,dieu,Điều 8 Nghị định này,R_REF_VB_NAY
+ND332_2026.D9.K2.Pe,ND332_2026.D3.K4.Pa,THAM_CHIEU,diem,"điểm a, b, c và d khoản 4 Điều 3 Nghị định này",R_REF_VB_NAY
+ND332_2026.D9.K2.Pe,ND332_2026.D3.K4.Pb,THAM_CHIEU,diem,"điểm a, b, c và d khoản 4 Điều 3 Nghị định này",R_REF_VB_NAY
+ND332_2026.D9.K2.Pe,ND332_2026.D3.K4.Pc,THAM_CHIEU,diem,"điểm a, b, c và d khoản 4 Điều 3 Nghị định này",R_REF_VB_NAY
+ND332_2026.D9.K2.Pe,ND332_2026.D3.K4.Pd,THAM_CHIEU,diem,"điểm a, b, c và d khoản 4 Điều 3 Nghị định này",R_REF_VB_NAY
+ND332_2026.D10.K4,ND332_2026.D9.K3,THAM_CHIEU,khoan,khoản 3 Điều 9 Nghị định này,R_REF_VB_NAY
+ND332_2026.D10.K5,ND332_2026.D9.K4,THAM_CHIEU,khoan,khoản 4 Điều 9 Nghị định này,R_REF_VB_NAY
+ND332_2026.D11.K3,ND332_2026.D9.K3,THAM_CHIEU,khoan,khoản 3 Điều 9 Nghị định này,R_REF_VB_NAY
+ND332_2026.D11.K4,ND332_2026.D9.K4,THAM_CHIEU,khoan,khoản 4 Điều 9 Nghị định này,R_REF_VB_NAY
+ND332_2026.D12.K3,ND332_2026.D9.K3,THAM_CHIEU,khoan,khoản 3 Điều 9 Nghị định này,R_REF_VB_NAY
+ND332_2026.D12.K4,ND332_2026.D9.K4,THAM_CHIEU,khoan,khoản 4 Điều 9 Nghị định này,R_REF_VB_NAY
+ND332_2026.D13.K3,ND332_2026.D3,THAM_CHIEU,dieu,Điều 3 Nghị định này,R_REF_VB_NAY
+ND332_2026.D13.K5,ND332_2026.D9.K3,THAM_CHIEU,khoan,khoản 3 Điều 9 Nghị định này,R_REF_VB_NAY
+ND332_2026.D13.K6,ND332_2026.D9.K4,THAM_CHIEU,khoan,khoản 4 Điều 9 Nghị định này,R_REF_VB_NAY
+ND332_2026.D14.K1.Pb,ND332_2026.D6,THAM_CHIEU,dieu,Điều 6,R_REF_PHAM_VI_LAN
+ND332_2026.D14.K1.Pb,ND332_2026.D7,THAM_CHIEU,dieu,Điều 7,R_REF_PHAM_VI_LAN
+ND332_2026.D14.K1.Pb,ND332_2026.D8,THAM_CHIEU,dieu,Điều 8 Nghị định này,R_REF_VB_NAY
+ND332_2026.D14.K3,ND332_2026.D14.K2,THAM_CHIEU,khoan,khoản 2 Điều này,R_REF_DIEU_NAY
+ND332_2026.D15.K2,ND332_2026.D15.K1,THAM_CHIEU,khoan,khoản 1 Điều này,R_REF_DIEU_NAY
+ND332_2026.D16.K1,ND332_2026.D3.K4.Pa,THAM_CHIEU,diem,"điểm a, b, c và d khoản 4 Điều 3 Nghị định này",R_REF_VB_NAY
+ND332_2026.D16.K1,ND332_2026.D3.K4.Pb,THAM_CHIEU,diem,"điểm a, b, c và d khoản 4 Điều 3 Nghị định này",R_REF_VB_NAY
+ND332_2026.D16.K1,ND332_2026.D3.K4.Pc,THAM_CHIEU,diem,"điểm a, b, c và d khoản 4 Điều 3 Nghị định này",R_REF_VB_NAY
+ND332_2026.D16.K1,ND332_2026.D3.K4.Pd,THAM_CHIEU,diem,"điểm a, b, c và d khoản 4 Điều 3 Nghị định này",R_REF_VB_NAY
+ND332_2026.D17.K3,ND332_2026.D19,THAM_CHIEU,dieu,Điều 19 của Nghị định này,R_REF_VB_NAY
+ND332_2026.D19.K3.Pa,ND332_2026.D19.K1,THAM_CHIEU,khoan,khoản 1 Điều này,R_REF_DIEU_NAY
+ND333_2026.D1.K1,L116_2025.D5.K1.Pa,QUY_DINH_CHI_TIET,diem,"điểm a, b, c, d, đ, g, k, l, m khoản 1 Điều 5",R_REF_PHAM_VI_LAN
+ND333_2026.D1.K1,L116_2025.D5.K1.Pb,QUY_DINH_CHI_TIET,diem,"điểm a, b, c, d, đ, g, k, l, m khoản 1 Điều 5",R_REF_PHAM_VI_LAN
+ND333_2026.D1.K1,L116_2025.D5.K1.Pc,QUY_DINH_CHI_TIET,diem,"điểm a, b, c, d, đ, g, k, l, m khoản 1 Điều 5",R_REF_PHAM_VI_LAN
+ND333_2026.D1.K1,L116_2025.D5.K1.Pd,QUY_DINH_CHI_TIET,diem,"điểm a, b, c, d, đ, g, k, l, m khoản 1 Điều 5",R_REF_PHAM_VI_LAN
+ND333_2026.D1.K1,L116_2025.D5.K1.Pdd,QUY_DINH_CHI_TIET,diem,"điểm a, b, c, d, đ, g, k, l, m khoản 1 Điều 5",R_REF_PHAM_VI_LAN
+ND333_2026.D1.K1,L116_2025.D5.K1.Pg,QUY_DINH_CHI_TIET,diem,"điểm a, b, c, d, đ, g, k, l, m khoản 1 Điều 5",R_REF_PHAM_VI_LAN
+ND333_2026.D1.K1,L116_2025.D5.K1.Pk,QUY_DINH_CHI_TIET,diem,"điểm a, b, c, d, đ, g, k, l, m khoản 1 Điều 5",R_REF_PHAM_VI_LAN
+ND333_2026.D1.K1,L116_2025.D5.K1.Pl,QUY_DINH_CHI_TIET,diem,"điểm a, b, c, d, đ, g, k, l, m khoản 1 Điều 5",R_REF_PHAM_VI_LAN
+ND333_2026.D1.K1,L116_2025.D5.K1.Pm,QUY_DINH_CHI_TIET,diem,"điểm a, b, c, d, đ, g, k, l, m khoản 1 Điều 5",R_REF_PHAM_VI_LAN
+ND333_2026.D1.K1,L116_2025.D25.K4,QUY_DINH_CHI_TIET,khoan,khoản 4 Điều 25,R_REF_PHAM_VI_LAN
+ND333_2026.D1.K1,L116_2025.D34.K5,QUY_DINH_CHI_TIET,khoan,khoản 5 Điều 34 Luật An ninh mạng gồm các nội dung sau đây:,R_REF_TEN_VB
+ND333_2026.D1.K1.Pb,L116_2025.D25.K2,THAM_CHIEU,khoan,khoản 2 và khoản 3 Điều 25 Luật An ninh mạng,R_REF_TEN_VB
+ND333_2026.D1.K1.Pb,L116_2025.D25.K3,THAM_CHIEU,khoan,khoản 2 và khoản 3 Điều 25 Luật An ninh mạng,R_REF_TEN_VB
+ND333_2026.D3.K6,ND333_2026.D7,THAM_CHIEU,dieu,Điều 7,R_REF_CUNG_VB
+ND333_2026.D3.K6,L116_2025.D13,THAM_CHIEU,dieu,Điều 13 của Luật An ninh mạng,R_REF_TEN_VB
+ND333_2026.D5.K5.Pa,ND333_2026.D5.K5.Pb,THAM_CHIEU,diem,điểm b và điểm c khoản này,R_DIEM_KHOAN_NAY
+ND333_2026.D5.K5.Pa,ND333_2026.D5.K5.Pc,THAM_CHIEU,diem,điểm b và điểm c khoản này,R_DIEM_KHOAN_NAY
+ND333_2026.D5.K7.Pa,ND333_2026.D5.K5,THAM_CHIEU,khoan,khoản 5 Điều này,R_REF_DIEU_NAY
+ND333_2026.D5.K8,ND333_2026.D5.K7.Pc,THAM_CHIEU,diem,điểm c khoản 7 Điều này,R_REF_DIEU_NAY
+ND333_2026.D6.K4,ND333_2026.D6.K3,THAM_CHIEU,khoan,khoản 3 Điều này,R_REF_DIEU_NAY
+ND333_2026.D6.K5.Pa,ND333_2026.D6.K5.Pb,THAM_CHIEU,diem,điểm b và điểm c khoản này,R_DIEM_KHOAN_NAY
+ND333_2026.D6.K5.Pa,ND333_2026.D6.K5.Pc,THAM_CHIEU,diem,điểm b và điểm c khoản này,R_DIEM_KHOAN_NAY
+ND333_2026.D6.K7.Pa,ND333_2026.D6.K5,THAM_CHIEU,khoan,khoản 5 Điều này,R_REF_DIEU_NAY
+ND333_2026.D6.K8,ND333_2026.D6.K7.Pdd,THAM_CHIEU,diem,điểm đ khoản 7 Điều này,R_REF_DIEU_NAY
+ND333_2026.D6.K9,ND333_2026.D6.K8,THAM_CHIEU,khoan,khoản 8 Điều này,R_REF_DIEU_NAY
+ND333_2026.D8.K5.Pa,ND333_2026.D8.K2.Pa,THAM_CHIEU,diem,"điểm a, b và c khoản 2 Điều này",R_REF_DIEU_NAY
+ND333_2026.D8.K5.Pa,ND333_2026.D8.K2.Pb,THAM_CHIEU,diem,"điểm a, b và c khoản 2 Điều này",R_REF_DIEU_NAY
+ND333_2026.D8.K5.Pa,ND333_2026.D8.K2.Pc,THAM_CHIEU,diem,"điểm a, b và c khoản 2 Điều này",R_REF_DIEU_NAY
+ND333_2026.D9.K4,ND333_2026.D9.K3.Pc,THAM_CHIEU,diem,điểm c và điểm đ khoản 3 Điều này,R_REF_DIEU_NAY
+ND333_2026.D9.K4,ND333_2026.D9.K3.Pdd,THAM_CHIEU,diem,điểm c và điểm đ khoản 3 Điều này,R_REF_DIEU_NAY
+ND333_2026.D11.K1.Pc,L116_2025.D7.K2,THAM_CHIEU,khoan,khoản 2 Điều 7 Luật An ninh mạng theo quy định của pháp luật,R_REF_TEN_VB
+ND333_2026.D11.K2.Pa,ND333_2026.D11.K1,THAM_CHIEU,khoan,khoản 1 Điều này,R_REF_DIEU_NAY
+ND333_2026.D11.K2.Pb,ND333_2026.D11.K1,THAM_CHIEU,khoan,khoản 1 Điều này,R_REF_DIEU_NAY
+ND333_2026.D11.K3,ND333_2026.D11.K1,THAM_CHIEU,khoan,khoản 1 Điều này,R_REF_DIEU_NAY
+ND333_2026.D12.K3.Pb,ND333_2026.D12.K2,THAM_CHIEU,khoan,khoản 2 Điều này,R_REF_DIEU_NAY
+ND333_2026.D12.K3.Pc,ND333_2026.D12.K2,THAM_CHIEU,khoan,khoản 2 Điều này,R_REF_DIEU_NAY
+ND333_2026.D13.K4.Pe,ND333_2026.D13.K1,THAM_CHIEU,khoan,khoản 1 Điều này,R_REF_DIEU_NAY
+ND333_2026.D13.K5,ND333_2026.D13.K2,THAM_CHIEU,khoan,khoản 2 Điều này,R_REF_DIEU_NAY
+ND333_2026.D16.K4.Pb,ND333_2026.D16.K4.Pa,THAM_CHIEU,diem,điểm a khoản này,R_DIEM_KHOAN_NAY
+ND333_2026.D16.K5,L116_2025.D13.K1,THAM_CHIEU,khoan,"các khoản 1, 2 và 3 Điều 13",R_REF_PHAM_VI_LAN
+ND333_2026.D16.K5,L116_2025.D13.K2,THAM_CHIEU,khoan,"các khoản 1, 2 và 3 Điều 13",R_REF_PHAM_VI_LAN
+ND333_2026.D16.K5,L116_2025.D13.K3,THAM_CHIEU,khoan,"các khoản 1, 2 và 3 Điều 13",R_REF_PHAM_VI_LAN
+ND333_2026.D16.K5,L116_2025.D14.K2,THAM_CHIEU,khoan,khoản 2 Điều 14 của Luật An ninh mạng khi có yêu cầu của lực lượng chuyên trách bảo v,R_REF_TEN_VB
+ND333_2026.D17.K3,ND333_2026.D15,THAM_CHIEU,dieu,Điều 15 của Nghị định này,R_REF_VB_NAY
+ND333_2026.D19.K2,ND333_2026.D19.K1,THAM_CHIEU,khoan,khoản 1 Điều này,R_REF_DIEU_NAY
+ND333_2026.D19.K3.Pa,ND333_2026.D19.K1,THAM_CHIEU,khoan,khoản 1 Điều này,R_REF_DIEU_NAY
+ND333_2026.D19.K4,ND333_2026.D19.K1,THAM_CHIEU,khoan,khoản 1 Điều này,R_REF_DIEU_NAY
+ND333_2026.D19.K6.Pc,ND333_2026.D19.K3.Pa,THAM_CHIEU,diem,điểm a khoản 3 Điều này,R_REF_DIEU_NAY
+ND333_2026.D20.K1,ND333_2026.D19,THAM_CHIEU,dieu,Điều 19 Nghị định này,R_REF_VB_NAY
+ND333_2026.D20.K2,ND333_2026.D19,THAM_CHIEU,dieu,Điều 19 Nghị định này,R_REF_VB_NAY
+ND333_2026.D20.K3,L116_2025.D25.K2.Pb,THAM_CHIEU,diem,điểm b khoản 2 Điều 25 của Luật An ninh mạng được lưu trữ tối thiểu là 12 tháng,R_REF_TEN_VB
+ND333_2026.D22.K3,ND333_2026.D22.K2,THAM_CHIEU,khoan,khoản 2 Điều này,R_REF_DIEU_NAY
+ND333_2026.D24.K1,L116_2025.D34.K1,THAM_CHIEU,khoan,khoản 1 Điều 34 của Luật An ninh mạng được xác định đáp ứng yêu cầu về kiến thức,R_REF_TEN_VB
+ND333_2026.D24.K1.Pb,ND333_2026.D24.K5,THAM_CHIEU,khoan,khoản 5 Điều này,R_REF_DIEU_NAY
+ND333_2026.D24.K1.Pd,ND333_2026.D24.K2,THAM_CHIEU,khoan,khoản 2 Điều này,R_REF_DIEU_NAY
+ND333_2026.D24.K2,L116_2025.D34.K2,THAM_CHIEU,khoan,khoản 2 Điều 34 của Luật An ninh mạng phải được tập huấn kiến thức,R_REF_TEN_VB
+ND333_2026.D24.K2,ND333_2026.D24.K3,THAM_CHIEU,khoan,khoản 3 Điều này,R_REF_DIEU_NAY
+ND333_2026.D24.K2,ND333_2026.D24.K4,THAM_CHIEU,khoan,khoản 4 Điều này,R_REF_DIEU_NAY
+ND333_2026.D24.K5,ND333_2026.D24.K4,THAM_CHIEU,khoan,khoản 4 Điều này,R_REF_DIEU_NAY
+ND333_2026.D24.K5,ND333_2026.D24.K3,THAM_CHIEU,khoan,khoản 3 Điều này,R_REF_DIEU_NAY
+ND333_2026.D24.K6,ND333_2026.D24.K4,THAM_CHIEU,khoan,khoản 4 Điều này,R_REF_DIEU_NAY
+ND333_2026.D24.K6,CQ:Bộ trưởng Bộ Công an,UY_QUYEN,co_quan,Bộ trưởng Bộ Công an ban hành,R_UY_QUYEN_GIAO
+ND333_2026.D24.K8,ND333_2026.D24.K1,THAM_CHIEU,khoan,khoản 1 Điều này,R_REF_DIEU_NAY
+ND333_2026.D24.K8.Pa,L116_2025.D34.K1,THAM_CHIEU,khoan,khoản 1 Điều 34 Luật An ninh mạng,R_REF_TEN_VB
+ND333_2026.D24.K8.Pb,L116_2025.D34.K2,THAM_CHIEU,khoan,khoản 2 Điều 34 Luật An ninh mạng thuộc phạm vi quản lý bố trí kinh phí,R_REF_TEN_VB
+ND333_2026.D25.K1,L116_2025.D34,THAM_CHIEU,dieu,Điều 34 của Luật An ninh mạng khi đáp ứng đầy đủ các điều kiện sau đây:,R_REF_TEN_VB
+ND333_2026.D25.K1.Pc,ND333_2026.D24,THAM_CHIEU,dieu,Điều 24,R_REF_CUNG_VB
+ND333_2026.D25.K1.Pc,ND333_2026.D27,THAM_CHIEU,dieu,Điều 27 của Nghị định này,R_REF_VB_NAY
+ND333_2026.D28.K4,L116_2025.D34.K2,THAM_CHIEU,khoan,khoản 2 Điều 34 của Luật An ninh mạng,R_REF_TEN_VB
+ND341_2026.D6.K2,ND341_2026.D5.K3,THAM_CHIEU,khoan,khoản 3 Điều 5 Nghị định này,R_REF_VB_NAY
+ND341_2026.D7.K2,ND341_2026.D5.K3,THAM_CHIEU,khoan,khoản 3 Điều 5 Nghị định này,R_REF_VB_NAY
+ND341_2026.D7.K2.Pb,ND341_2026.D5.K2.Pc,THAM_CHIEU,diem,điểm c khoản 2 Điều 5 Nghị định này,R_REF_VB_NAY
+ND341_2026.D8.K1.Pb,ND341_2026.D5.K1,THAM_CHIEU,khoan,khoản 1 Điều 5 Nghị định này,R_REF_VB_NAY
+ND341_2026.D8.K2.Pdd,ND341_2026.D8.K1,THAM_CHIEU,khoan,khoản 1 Điều này,R_REF_DIEU_NAY
+ND341_2026.D8.K3,ND341_2026.D8.K2,THAM_CHIEU,khoan,khoản 2 Điều này,R_REF_DIEU_NAY
+ND341_2026.D10.K2,ND341_2026.D5.K3,THAM_CHIEU,khoan,khoản 3 Điều 5 Nghị định này,R_REF_VB_NAY
+ND341_2026.D11.K2,ND341_2026.D11.K1,THAM_CHIEU,khoan,khoản 1 Điều này,R_REF_DIEU_NAY
+ND341_2026.D16.K3,ND341_2026.D16.K1,THAM_CHIEU,khoan,khoản 1 Điều này,R_REF_DIEU_NAY
+ND343_2026.D1.K1.Pa,ND343_2026.D5.K1,THAM_CHIEU,khoan,khoản 1 Điều 5,R_REF_CUNG_VB
+ND343_2026.D1.K1.Pa,ND343_2026.D8.K2,THAM_CHIEU,khoan,khoản 2 Điều 8,R_REF_CUNG_VB
+ND343_2026.D1.K1.Pa,ND343_2026.D25.K4,THAM_CHIEU,khoan,khoản 4 Điều 25,R_REF_CUNG_VB
+ND343_2026.D1.K1.Pa,ND343_2026.D26.K3,THAM_CHIEU,khoan,khoản 3 Điều 26,R_REF_CUNG_VB
+ND343_2026.D1.K1.Pa,ND343_2026.D29.K3,THAM_CHIEU,khoan,khoản 3 Điều 29,R_REF_CUNG_VB
+ND343_2026.D1.K1.Pa,ND343_2026.D30.K2,THAM_CHIEU,khoan,khoản 2 Điều 30,R_REF_CUNG_VB
+ND343_2026.D1.K1.Pb,ND343_2026.D22,THAM_CHIEU,dieu,Điều 22,R_REF_CUNG_VB
+ND343_2026.D2.K1,ND343_2026.D1.K1.Pa,THAM_CHIEU,diem,điểm a khoản 1 Điều 1 Nghị định này,R_REF_VB_NAY
+ND343_2026.D2.K2,ND343_2026.D1.K1.Pb,THAM_CHIEU,diem,điểm b khoản 1 Điều 1 Nghị định này,R_REF_VB_NAY
+ND343_2026.D3,L116_2025.D5.K1.Pe,THAM_CHIEU,diem,"điểm e, h, i, k, m khoản 1 Điều 5 Luật An ninh mạng",R_REF_TEN_VB
+ND343_2026.D3,L116_2025.D5.K1.Ph,THAM_CHIEU,diem,"điểm e, h, i, k, m khoản 1 Điều 5 Luật An ninh mạng",R_REF_TEN_VB
+ND343_2026.D3,L116_2025.D5.K1.Pi,THAM_CHIEU,diem,"điểm e, h, i, k, m khoản 1 Điều 5 Luật An ninh mạng",R_REF_TEN_VB
+ND343_2026.D3,L116_2025.D5.K1.Pk,THAM_CHIEU,diem,"điểm e, h, i, k, m khoản 1 Điều 5 Luật An ninh mạng",R_REF_TEN_VB
+ND343_2026.D3,L116_2025.D5.K1.Pm,THAM_CHIEU,diem,"điểm e, h, i, k, m khoản 1 Điều 5 Luật An ninh mạng",R_REF_TEN_VB
+ND343_2026.D9.K1.Pb,ND343_2026.D9.K1.Pa,THAM_CHIEU,diem,điểm a khoản 1 Điều này,R_REF_DIEU_NAY
+ND343_2026.D11.K1.Pb,ND343_2026.D11.K1.Pa,THAM_CHIEU,diem,điểm a khoản 1 Điều này,R_REF_DIEU_NAY
+ND343_2026.D17.K3,ND343_2026.D17.K1,THAM_CHIEU,khoan,khoản 1 Điều này,R_REF_DIEU_NAY
+ND343_2026.D23.K4,L116_2025.D5.K1,THAM_CHIEU,khoan,khoản 1 Điều 5 Luật An ninh mạng để phục vụ phòng ngừa,R_REF_TEN_VB
+ND343_2026.D23.K5,L116_2025.D5.K1,THAM_CHIEU,khoan,khoản 1 Điều 5 Luật An ninh mạng phù hợp với hoạt động tác chiến không gian mạng,R_REF_TEN_VB
+ND343_2026.D23.K6,L116_2025.D5.K1,THAM_CHIEU,khoan,khoản 1 Điều 5 Luật An ninh mạng của lực lượng chuyên trách bảo vệ an ninh mạng,R_REF_TEN_VB
+ND343_2026.D24.K2,L116_2025.D25.K2,THAM_CHIEU,khoan,các khoản 2 và khoản 3 Điều 25 Luật An ninh mạng thông qua lực lượng chuyên trách bảo vệ an ninh,R_REF_TEN_VB
+ND343_2026.D24.K2,L116_2025.D25.K3,THAM_CHIEU,khoan,các khoản 2 và khoản 3 Điều 25 Luật An ninh mạng thông qua lực lượng chuyên trách bảo vệ an ninh,R_REF_TEN_VB
+ND343_2026.D30.K2,ND343_2026.D41.K1,THAM_CHIEU,khoan,khoản 1 Điều 41,R_REF_PHAM_VI_LAN
+ND343_2026.D30.K2,ND343_2026.D42.K1,THAM_CHIEU,khoan,khoản 1 Điều 42 Nghị định này,R_REF_VB_NAY
+ND343_2026.D35.K3,ND343_2026.D41.K1,THAM_CHIEU,khoan,khoản 1 Điều 41,R_REF_PHAM_VI_LAN
+ND343_2026.D35.K3,ND343_2026.D42.K1,THAM_CHIEU,khoan,khoản 1 Điều 42 Nghị định này,R_REF_VB_NAY
+ND343_2026.D37.K3,ND343_2026.D37.K1,THAM_CHIEU,khoan,"khoản 1, 2 Điều này",R_REF_DIEU_NAY
+ND343_2026.D37.K3,ND343_2026.D37.K2,THAM_CHIEU,khoan,"khoản 1, 2 Điều này",R_REF_DIEU_NAY
+ND343_2026.D37.K4,ND343_2026.D37.K1,THAM_CHIEU,khoan,"khoản 1, 2 Điều này",R_REF_DIEU_NAY
+ND343_2026.D37.K4,ND343_2026.D37.K2,THAM_CHIEU,khoan,"khoản 1, 2 Điều này",R_REF_DIEU_NAY
+ND343_2026.D38.K4,ND343_2026.D41.K1,THAM_CHIEU,khoan,khoản 1 Điều 41,R_REF_PHAM_VI_LAN
+ND343_2026.D38.K4,ND343_2026.D42.K1,THAM_CHIEU,khoan,khoản 1 Điều 42 Nghị định này,R_REF_VB_NAY
+ND343_2026.D41.K3,ND343_2026.D41.K1,THAM_CHIEU,khoan,khoản 1 Điều này,R_REF_DIEU_NAY
+ND343_2026.D49.K1,CQ:Chính phủ,UY_QUYEN,co_quan,Chính phủ quy định,R_UY_QUYEN_GIAO
+ND356_2025.D1,ND356_2025.D2.K3,THAM_CHIEU,khoan,khoản 3 Điều 2,R_REF_CUNG_VB
+ND356_2025.D1,ND356_2025.D6.K3,THAM_CHIEU,khoan,khoản 3 Điều 6,R_REF_CUNG_VB
+ND356_2025.D1,ND356_2025.D17.K3,THAM_CHIEU,khoan,khoản 3 Điều 17,R_REF_CUNG_VB
+ND356_2025.D1,ND356_2025.D21.K7,THAM_CHIEU,khoan,khoản 7 Điều 21,R_REF_CUNG_VB
+ND356_2025.D1,ND356_2025.D22.K4,THAM_CHIEU,khoan,khoản 4 Điều 22,R_REF_CUNG_VB
+ND356_2025.D1,ND356_2025.D23.K5,THAM_CHIEU,khoan,khoản 5 Điều 23,R_REF_CUNG_VB
+ND356_2025.D1,ND356_2025.D27.K3,THAM_CHIEU,khoan,khoản 3 Điều 27,R_REF_CUNG_VB
+ND356_2025.D1,ND356_2025.D33.K3,THAM_CHIEU,khoan,khoản 3 Điều 33,R_REF_CUNG_VB
+ND356_2025.D1,ND356_2025.D35,THAM_CHIEU,dieu,Điều 35,R_REF_CUNG_VB
+ND356_2025.D1,L91_2025.D38.K4,THAM_CHIEU,khoan,khoản 4 Điều 38 Luật Bảo vệ dữ liệu cá nhân và quy định các biện pháp để tổ chức,R_REF_TEN_VB
+ND356_2025.D3.K11,ND356_2025.D4,THAM_CHIEU,dieu,Điều 4 Nghị định này,R_REF_VB_NAY
+ND356_2025.D5.K1,L91_2025.D4.K1,THAM_CHIEU,khoan,khoản 1 Điều 4 của Luật Bảo vệ dữ liệu cá nhân,R_REF_TEN_VB
+ND356_2025.D5.K2,L91_2025.D19,THAM_CHIEU,dieu,Điều 19 Luật Bảo vệ dữ liệu cá nhân,R_REF_TEN_VB
+ND356_2025.D7.K1,L91_2025.D17.K1.Pd,THAM_CHIEU,diem,điểm d khoản 1 Điều 17 của Luật Bảo vệ dữ liệu cá nhân phải xác lập thỏa thuận về việc chuyể,R_REF_TEN_VB
+ND356_2025.D7.K3,L91_2025.D17.K1.Pd,THAM_CHIEU,diem,điểm d khoản 1 Điều 17 của Luật Bảo vệ dữ liệu cá nhân có thu phí để cung cấp dịch vụ cho ch,R_REF_TEN_VB
+ND356_2025.D7.K6,L91_2025.D15.K2,THAM_CHIEU,khoan,khoản 2 Điều 15 của Luật Bảo vệ dữ liệu cá nhân dựa trên từng yêu cầu cụ thể của chủ,R_REF_TEN_VB
+ND356_2025.D8.K3,ND356_2025.D28.K1,THAM_CHIEU,khoan,khoản 1 Điều 28 Nghị định này,R_REF_VB_NAY
+ND356_2025.D13.K3,ND356_2025.D13.K2,THAM_CHIEU,khoan,khoản 2 Điều này,R_REF_DIEU_NAY
+ND356_2025.D15.K1,ND356_2025.D15.K2,THAM_CHIEU,khoan,khoản 2 Điều này,R_REF_DIEU_NAY
+ND356_2025.D15.K3,ND356_2025.D15.K2,THAM_CHIEU,khoan,khoản 2 Điều này,R_REF_DIEU_NAY
+ND356_2025.D16.K1.Pb,ND356_2025.D15.K2,THAM_CHIEU,khoan,khoản 2 Điều 15 Nghị định này,R_REF_VB_NAY
+ND356_2025.D17.K3,L91_2025.D20.K6.Pa,THAM_CHIEU,diem,"điểm a, b, c khoản 6 Điều 20 Luật Bảo vệ dữ liệu cá nhân không phải thực hiện quy định về đánh",R_REF_TEN_VB
+ND356_2025.D17.K3,L91_2025.D20.K6.Pb,THAM_CHIEU,diem,"điểm a, b, c khoản 6 Điều 20 Luật Bảo vệ dữ liệu cá nhân không phải thực hiện quy định về đánh",R_REF_TEN_VB
+ND356_2025.D17.K3,L91_2025.D20.K6.Pc,THAM_CHIEU,diem,"điểm a, b, c khoản 6 Điều 20 Luật Bảo vệ dữ liệu cá nhân không phải thực hiện quy định về đánh",R_REF_TEN_VB
+ND356_2025.D18.K1,L91_2025.D20.K1,THAM_CHIEU,khoan,khoản 1 Điều 20 Luật Bảo vệ dữ liệu cá nhân phải lập hồ sơ đánh giá tác động chuy,R_REF_TEN_VB
+ND356_2025.D18.K7,ND356_2025.D20,THAM_CHIEU,dieu,Điều 20 Nghị định này,R_REF_VB_NAY
+ND356_2025.D19.K7,ND356_2025.D20,THAM_CHIEU,dieu,Điều 20 Nghị định này,R_REF_VB_NAY
+ND356_2025.D22.K2.Pc,ND356_2025.D13.K2,THAM_CHIEU,khoan,khoản 2 Điều 13 Nghị định này,R_REF_VB_NAY
+ND356_2025.D25.K1.Pdd,ND356_2025.D22.K2.Pc,THAM_CHIEU,diem,điểm c khoản 2 Điều 22 Nghị định này,R_REF_VB_NAY
+ND356_2025.D25.K1.Pe,ND356_2025.D25.K1.Pb,THAM_CHIEU,diem,điểm b khoản này,R_DIEM_KHOAN_NAY
+ND356_2025.D26.K2.Pb,ND356_2025.D26.K2.Pa,THAM_CHIEU,diem,điểm a khoản này,R_DIEM_KHOAN_NAY
+ND356_2025.D27.K1.Pa,ND356_2025.D26.K2,THAM_CHIEU,khoan,khoản 2 Điều 26 Nghị định này,R_REF_VB_NAY
+ND356_2025.D29.K1.Pb,ND356_2025.D28,THAM_CHIEU,dieu,Điều 28 Nghị định này,R_REF_VB_NAY
+ND356_2025.D29.K2,ND356_2025.D29.K1.Pa,THAM_CHIEU,diem,điểm a khoản 1 Điều này,R_REF_DIEU_NAY
+ND356_2025.D29.K3,ND356_2025.D29.K1,THAM_CHIEU,khoan,khoản 1 Điều này,R_REF_DIEU_NAY
+ND356_2025.D31.K4,ND356_2025.D31.K2,THAM_CHIEU,khoan,khoản 2 Điều này,R_REF_DIEU_NAY
+ND356_2025.D31.K5,ND356_2025.D31.K3,THAM_CHIEU,khoan,khoản 3 Điều này,R_REF_DIEU_NAY
+ND356_2025.D41.K1,L91_2025.D21,THAM_CHIEU,dieu,Điều 21,R_REF_PHAM_VI_LAN
+ND356_2025.D41.K1,L91_2025.D22,THAM_CHIEU,dieu,Điều 22,R_REF_PHAM_VI_LAN
+ND356_2025.D41.K1,L91_2025.D33.K2,THAM_CHIEU,khoan,khoản 2 Điều 33 của Luật Bảo vệ dữ liệu cá nhân trong thời gian 05 năm kể từ ngày Luậ,R_REF_TEN_VB
+ND356_2025.D41.K2,L91_2025.D21,THAM_CHIEU,dieu,Điều 21,R_REF_PHAM_VI_LAN
+ND356_2025.D41.K2,L91_2025.D22,THAM_CHIEU,dieu,Điều 22,R_REF_PHAM_VI_LAN
+ND356_2025.D41.K2,L91_2025.D33.K2,THAM_CHIEU,khoan,khoản 2 Điều 33 của Luật Bảo vệ dữ liệu cá nhân,R_REF_TEN_VB
+ND356_2025.D42.K3,CQ:Chính phủ,UY_QUYEN,co_quan,Chính phủ quy định chi tiết,R_UY_QUYEN_GIAO
