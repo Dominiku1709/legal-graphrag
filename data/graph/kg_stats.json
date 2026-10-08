@@ -1,0 +1,264 @@
+{
+  "phien_ban": "kg-v1.0",
+  "commit": "47904ba25df9382168ed3eddaa6d35d7f6b93d4f",
+  "dirty": false,
+  "so_file_chua_commit": 0,
+  "thoi_diem_tao": "2026-10-08T17:53:49+07:00",
+  "node": {
+    "tong": 4559,
+    "theo_nhan": {
+      "VanBan": 12,
+      "Chuong": 57,
+      "Muc": 16,
+      "Dieu": 411,
+      "Khoan": 1680,
+      "Diem": 2323,
+      "KhaiNiem": 54,
+      "CoQuan": 6
+    },
+    "theo_nhan_va_van_ban": {
+      "VanBan": {
+        "L116_2025": 1,
+        "L91_2025": 1,
+        "ND327_2026": 1,
+        "ND329_2026": 1,
+        "ND330_2026": 1,
+        "ND331_2026": 1,
+        "ND332_2026": 1,
+        "ND333_2026": 1,
+        "ND341_2026": 1,
+        "ND343_2026": 1,
+        "ND356_2025": 1,
+        "TT47_2026": 1
+      },
+      "Chuong": {
+        "L116_2025": 8,
+        "L91_2025": 5,
+        "ND327_2026": 5,
+        "ND329_2026": 4,
+        "ND330_2026": 4,
+        "ND331_2026": 6,
+        "ND332_2026": 4,
+        "ND333_2026": 6,
+        "ND341_2026": 5,
+        "ND343_2026": 5,
+        "ND356_2025": 5
+      },
+      "Muc": {
+        "L91_2025": 2,
+        "ND330_2026": 6,
+        "ND343_2026": 8
+      },
+      "Dieu": {
+        "L116_2025": 45,
+        "L91_2025": 39,
+        "ND327_2026": 16,
+        "ND329_2026": 21,
+        "ND330_2026": 82,
+        "ND331_2026": 40,
+        "ND332_2026": 22,
+        "ND333_2026": 32,
+        "ND341_2026": 19,
+        "ND343_2026": 50,
+        "ND356_2025": 42,
+        "TT47_2026": 3
+      },
+      "Khoan": {
+        "L116_2025": 207,
+        "L91_2025": 170,
+        "ND327_2026": 76,
+        "ND329_2026": 96,
+        "ND330_2026": 344,
+        "ND331_2026": 149,
+        "ND332_2026": 82,
+        "ND333_2026": 150,
+        "ND341_2026": 46,
+        "ND343_2026": 163,
+        "ND356_2025": 195,
+        "TT47_2026": 2
+      },
+      "Diem": {
+        "L116_2025": 282,
+        "L91_2025": 119,
+        "ND327_2026": 89,
+        "ND329_2026": 89,
+        "ND330_2026": 910,
+        "ND331_2026": 171,
+        "ND332_2026": 80,
+        "ND333_2026": 221,
+        "ND341_2026": 45,
+        "ND343_2026": 135,
+        "ND356_2025": 182
+      },
+      "KhaiNiem": {
+        "(khong thuoc van ban)": 54
+      },
+      "CoQuan": {
+        "(khong thuoc van ban)": 6
+      }
+    }
+  },
+  "canh": {
+    "tong": 8948,
+    "theo_loai": {
+      "BAN_HANH": 12,
+      "CAN_CU": 1,
+      "DINH_NGHIA": 54,
+      "HUONG_DAN": 11,
+      "KE_TIEP": 3452,
+      "QUY_DINH_CHI_TIET": 62,
+      "THAM_CHIEU": 825,
+      "THUOC": 4487,
+      "UY_QUYEN": 44
+    },
+    "THAM_CHIEU": {
+      "cung_van_ban": 755,
+      "lien_van_ban": 70
+    }
+  },
+  "cap_dich": {
+    "theo_loai_canh": {
+      "QUY_DINH_CHI_TIET": {
+        "diem": 24,
+        "dieu": 2,
+        "khoan": 36
+      },
+      "THAM_CHIEU": {
+        "diem": 224,
+        "dieu": 93,
+        "khoan": 508
+      },
+      "UY_QUYEN": {
+        "co_quan": 44
+      }
+    },
+    "THAM_CHIEU_dich_co_cap_con": {
+      "so": 460,
+      "tren": 825,
+      "ty_le": 0.5576
+    }
+  },
+  "unresolved": {
+    "tong": 117,
+    "theo_ly_do": {
+      "khong ton tai trong corpus": 2,
+      "van ban ngoai corpus": 115
+    },
+    "theo_van_ban_nguon": {
+      "L116_2025": {
+        "khong ton tai trong corpus": 1,
+        "van ban ngoai corpus": 97
+      },
+      "L91_2025": {
+        "van ban ngoai corpus": 2
+      },
+      "ND330_2026": {
+        "khong ton tai trong corpus": 1,
+        "van ban ngoai corpus": 9
+      },
+      "ND331_2026": {
+        "van ban ngoai corpus": 1
+      },
+      "ND333_2026": {
+        "van ban ngoai corpus": 2
+      },
+      "ND343_2026": {
+        "van ban ngoai corpus": 1
+      },
+      "ND356_2025": {
+        "van ban ngoai corpus": 3
+      }
+    }
+  },
+  "do_phu": {
+    "Khoan": {
+      "so": 217,
+      "tren": 1680,
+      "ty_le": 0.1292
+    },
+    "Diem": {
+      "so": 309,
+      "tren": 2323,
+      "ty_le": 0.133
+    },
+    "Khoan_va_Diem": {
+      "so": 526,
+      "tren": 4003,
+      "ty_le": 0.1314
+    }
+  },
+  "top10_duoc_tham_chieu": [
+    {
+      "id": "ND330_2026.D5",
+      "nhan": "Dieu",
+      "so_canh_THAM_CHIEU_vao": 17
+    },
+    {
+      "id": "L116_2025.D13.K1",
+      "nhan": "Khoan",
+      "so_canh_THAM_CHIEU_vao": 12
+    },
+    {
+      "id": "L116_2025.D13.K2",
+      "nhan": "Khoan",
+      "so_canh_THAM_CHIEU_vao": 11
+    },
+    {
+      "id": "L116_2025.D13.K3",
+      "nhan": "Khoan",
+      "so_canh_THAM_CHIEU_vao": 11
+    },
+    {
+      "id": "ND330_2026.D17.K1",
+      "nhan": "Khoan",
+      "so_canh_THAM_CHIEU_vao": 10
+    },
+    {
+      "id": "ND330_2026.D17.K2",
+      "nhan": "Khoan",
+      "so_canh_THAM_CHIEU_vao": 10
+    },
+    {
+      "id": "L91_2025.D19.K1",
+      "nhan": "Khoan",
+      "so_canh_THAM_CHIEU_vao": 7
+    },
+    {
+      "id": "L91_2025.D22",
+      "nhan": "Dieu",
+      "so_canh_THAM_CHIEU_vao": 6
+    },
+    {
+      "id": "ND330_2026.D11.K3",
+      "nhan": "Khoan",
+      "so_canh_THAM_CHIEU_vao": 6
+    },
+    {
+      "id": "L116_2025.D5.K1",
+      "nhan": "Khoan",
+      "so_canh_THAM_CHIEU_vao": 5
+    }
+  ],
+  "chuoi_THAM_CHIEU": {
+    "co_huong": {
+      "1": 825,
+      "2": 48,
+      "3": 2
+    },
+    "vo_huong": {
+      "1": 823,
+      "2": 923,
+      "3": 275
+    }
+  },
+  "dinh_nghia": {
+    "THAM_CHIEU": "chi canh loai THAM_CHIEU trong edges.csv (khong gom QUY_DINH_CHI_TIET, THAM_CHIEU_VB, UY_QUYEN)",
+    "cung_lien_van_ban": "so sanh tien to doc_id cua nguon va dich",
+    "node_theo_van_ban": "VanBan tinh theo chinh id; Chuong..Diem theo cot doc_id; KhaiNiem, CoQuan dung chung cho ca corpus nen xep vao '(khong thuoc van ban)'",
+    "dich_co_cap_con": "dong THAM_CHIEU trong refs.csv co dich la cha (dich cua canh THUOC) cua it nhat mot don vi",
+    "do_phu": "ty le node Khoan / Diem co it nhat 1 canh THAM_CHIEU ra",
+    "top10": "xep theo so canh THAM_CHIEU vao, hoa thi xep theo id",
+    "chuoi_co_huong": "so cap co thu tu (u, v), u != v, duong NGAN NHAT theo chieu canh THAM_CHIEU dai dung k",
+    "chuoi_vo_huong": "so cap khong thu tu {u, v}, duong NGAN NHAT khi bo chieu canh THAM_CHIEU dai dung k"
+  }
+}

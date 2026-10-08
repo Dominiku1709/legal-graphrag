@@ -2,7 +2,7 @@
 
 ## kg-v1.0 (2026-10-08) – R1: bỏ quan hệ thay thế, sửa phạm vi văn bản của dẫn chiếu, đóng băng đồ thị
 
-Bản đồ thị dùng cho mọi phép đo về sau (chấm cạnh R2–R5, phân tích R6–R7). Từ bản này **không sửa luật trích nữa**. `units.jsonl` không đổi: vẫn 4.487 đơn vị, cùng nội dung. Số liệu chính thức: `data/graph/kg_stats.json` (`python scripts/kg_stats.py`). Kiểm tra toàn vẹn: `python scripts/check_integrity.py` (8/8 ĐẠT). Tag gắn khi `kiem_tra_truoc_tag.py` còn hạng mục 5–7 chưa đạt (kiểm tra thủ công chéo, nguồn hiệu lực thứ 2, biên bản đối chiếu OCR). Ba hạng mục này có từ trước R1 và thuộc cổng của tag corpus; nhóm chọn không để chúng chặn việc đóng băng đồ thị.
+Bản đồ thị dùng cho mọi phép đo về sau (chấm cạnh R2–R5, phân tích R6–R7). Từ bản này **không sửa luật trích nữa**. `units.jsonl` không đổi: vẫn 4.487 đơn vị, cùng nội dung. Số liệu chính thức: `data/graph/kg_stats.json` (`python scripts/kg_stats.py`, sinh trên working tree sạch tại commit `47904ba`, `dirty: false`). Kiểm tra toàn vẹn: `python scripts/check_integrity.py` (8/8 ĐẠT). Tag gắn khi `kiem_tra_truoc_tag.py` còn hạng mục 5–7 chưa đạt (kiểm tra thủ công chéo, nguồn hiệu lực thứ 2, biên bản đối chiếu OCR). Ba hạng mục này có từ trước R1 và thuộc cổng của tag corpus; nhóm chọn không để chúng chặn việc đóng băng đồ thị.
 
 - **Thay đổi 1 – Bỏ quan hệ thay thế (theo quyết định của nhóm; RQ4 đã bỏ khỏi bài toán).**
   - `csv_to_inventory.py` không còn tự thêm 4 dòng lớp lịch sử (L24_2018, L86_2015, ND13_2023, ND142_2016) và không chuyển cột `thay_the`. Bảng kiểm kê gốc của nhóm vốn chỉ có 12 văn bản. `inventory.xlsx` còn 12 dòng.
@@ -30,7 +30,7 @@ Bản đồ thị dùng cho mọi phép đo về sau (chấm cạnh R2–R5, ph�
   - Phát hiện khi chạy lại: bản sửa đầu tiên làm sai `ND333_2026.D25.K1.Pc → Điều 24` (câu dẫn chỉ *nhắc* "Điều 34 của Luật An ninh mạng"); đã thu hẹp `R_SCOPE_INHERIT_TEN` về câu dẫn có "quy định chi tiết / hướng dẫn" và thêm test.
 - **Cột `rule_id`** ở `refs.csv` và `unresolved.csv`: luật trích nào sinh ra dòng đó. Danh sách và mô tả: `docs/rules.md`. Không dòng nào để trống.
 - **Công cụ mới:** `scripts/check_integrity.py` (8 hạng mục, thoát mã 1 nếu có lỗi), `scripts/kg_stats.py`, `scripts/r1_khao_sat_pham_vi.py`, `scripts/r1_khong_ton_tai.py`, `scripts/r1_so_sanh_thay_doi_3.py` (in mọi dòng thêm/mất so với bản lưu `reports/R1_*_truoc_thay_doi_3.csv`), `scripts/r1_phieu_doc_tay.py` (sinh `reports/R1_phieu_doc_tay.md`). Hai script khảo sát không ghi đè `reports/R1_d43_before.csv` và `reports/R1_khong_ton_tai_con_lai.csv` (bản lưu trước khi sửa và kết quả đọc tay), trừ khi chạy với `--ghi-de`. Test mới: `tests/test_pham_vi_ke_thua.py`, `tests/test_danh_sach_dan_chieu.py` (câu nguyên văn trong corpus).
-- **Tái lập trên Windows:** các script ghi `.md`, `.json`, `.jsonl`, `.txt` dùng xuống dòng LF, nên chạy lại toàn chuỗi cho ra file giống hệt từng byte.
+- **Tái lập trên Windows:** các script ghi `.md`, `.json`, `.jsonl`, `.txt` dùng xuống dòng LF. Chạy lại toàn chuỗi (`csv_to_inventory → inventory_to_json → parse_legal all → build_tree → extract_refs → build_graph`) trên working tree sạch cho ra mọi file giống hệt từng byte, trừ `inventory.xlsx`: nội dung các sheet giống hệt, chỉ khác dấu thời gian lưu file (openpyxl ghi giờ hiện tại vào `docProps/core.xml` và các mục zip).
 
 | Chỉ số | Trước R1 | Sau thay đổi 1–2 | kg-v1.0 |
 |---|---|---|---|
