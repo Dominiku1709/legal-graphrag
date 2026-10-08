@@ -1,5 +1,47 @@
 # CHANGELOG
 
+## kg-v1.0 (2026-10-08) – R1: bỏ quan hệ thay thế, sửa phạm vi văn bản của dẫn chiếu, đóng băng đồ thị
+
+Bản đồ thị dùng cho mọi phép đo về sau (chấm cạnh R2–R5, phân tích R6–R7). Từ bản này **không sửa luật trích nữa**. `units.jsonl` không đổi: vẫn 4.487 đơn vị, cùng nội dung. Số liệu chính thức: `data/graph/kg_stats.json` (`python scripts/kg_stats.py`). Kiểm tra toàn vẹn: `python scripts/check_integrity.py` (8/8 ĐẠT). Tag gắn khi `kiem_tra_truoc_tag.py` còn hạng mục 5–7 chưa đạt (kiểm tra thủ công chéo, nguồn hiệu lực thứ 2, biên bản đối chiếu OCR). Ba hạng mục này có từ trước R1 và thuộc cổng của tag corpus; nhóm chọn không để chúng chặn việc đóng băng đồ thị.
+
+- **Thay đổi 1 – Bỏ quan hệ thay thế (theo quyết định của nhóm; RQ4 đã bỏ khỏi bài toán).**
+  - `csv_to_inventory.py` không còn tự thêm 4 dòng lớp lịch sử (L24_2018, L86_2015, ND13_2023, ND142_2016) và không chuyển cột `thay_the`. Bảng kiểm kê gốc của nhóm vốn chỉ có 12 văn bản. `inventory.xlsx` còn 12 dòng.
+  - `inventory_to_json.py` không sinh `replaces` / `replaced_by`. `documents.json` còn 12 mục, không mục nào có hai trường này.
+  - `build_graph.py` bỏ cạnh `THAY_THE` (loại cạnh này không còn trong đồ thị).
+  - Bỏ phần kiểm tra lớp lịch sử và quan hệ thay thế ở `kiem_tra_ban_giao.py`, `kiem_tra_truoc_tag.py`, `build_tree.py`, `answer_gen.py`. Bỏ `pipeline.luu_y_hieu_luc`.
+  - Kết quả: node 4.563 → 4.559 (VanBan 16 → 12); mất 4 `THAY_THE`, 4 `BAN_HANH`, 4 `THAM_CHIEU_VB`; 4 dẫn chiếu tới NĐ 13/2023 và NĐ 142/2016 chuyển sang unresolved, lý do `van ban ngoai corpus` (76 → 80).
+- **Thay đổi 2 – Phạm vi văn bản ở điều sửa đổi luật khác (`extract_refs.py`).**
+  - Lỗi: `L116_2025.D43` sửa đổi các luật khác, câu dẫn mỗi khoản ghi rõ luật bị sửa, nhưng bộ trích gán mọi dẫn chiếu bên dưới vào L116. Có 19 cạnh sai (`reports/R1_d43_before.csv`), ví dụ `L116_2025.D43.K2.Pa → L116_2025.D19.K1`.
+  - Quy tắc mới (`R_SCOPE_INHERIT`): nếu câu dẫn của đơn vị hoặc của cấp cha gần nhất có cụm "của Luật/Bộ luật/Nghị định/Thông tư … số X", thì dẫn chiếu không ghi tên văn bản bên dưới thuộc văn bản X. X ngoài corpus thì vào unresolved với `dich = NGOAI:X`. Dẫn chiếu tự ghi tên văn bản được ưu tiên. Chỉ đọc câu dẫn (`lead`), không đọc nội dung (`text`). Khảo sát mọi chỗ khớp: `reports/R1_scope_matches.csv` (37 chỗ, đọc tay, không khớp nhầm).
+  - Dẫn chiếu ngoài corpus có số hiệu nay ghi đúng dạng `NGOAI:<số hiệu>` (trước có 21 dòng dạng `NGOAI:của Luật … số …`).
+  - Kết quả: cả 19 cạnh sai đã ra khỏi `refs.csv`; `THAM_CHIEU` 825 → 806 (cùng văn bản 757 → 738, liên văn bản 68 → 68); unresolved `khong ton tai trong corpus` 41 → 24, `van ban ngoai corpus` 80 → 115. Không dòng nào ngoài `L116_2025.D43` thay đổi.
+  - Còn 24 dòng `khong ton tai`, không thuộc lỗi này; xem Thay đổi 3.
+- **Thay đổi 3 – Phạm vi văn bản của danh sách dẫn chiếu (`extract_refs.py`).**
+  - Phát hiện khi đọc tay 24 dòng `khong ton tai` còn lại (đối chiếu bản TVPL trong `data/raw`): cùng các câu đó, bộ trích còn để **19 cạnh sai trong `refs.csv`** mà không kiểm tra tự động nào bắt được, vì đích sai có thật. Ví dụ `ND356_2025.D1 → ND356_2025.D6.K3`, đúng là `L91_2025.D6.K3`. Hệ quả: Luật 91 có 0 cạnh `QUY_DINH_CHI_TIET`, dù ND356 Điều 1 quy định chi tiết 16 điểm của Luật 91. Danh sách và đối chiếu: `reports/R1_loi_an_trong_refs.csv`, `reports/R1_phieu_doc_tay.md`.
+  - Sửa luật, không sửa tay dữ liệu (mô tả đầy đủ trong `docs/rules.md`):
+    - `R_REF_PHAM_VI_LAN` lan tên văn bản qua dấu ";" và "hoặc" khi giữa hai cụm không có chữ khác (ND356.D1, ND333.D3.K6).
+    - Luật mới `R_SCOPE_INHERIT_TEN`: câu dẫn "quy định chi tiết … của Luật <tên>" không có số hiệu cũng tạo phạm vi kế thừa (ND343.D1.K1).
+    - Nhận "Điểm"/"Khoản" viết hoa đầu câu; nhận phạm vi sau "và biện pháp thi hành" (ND341.D1).
+    - Các mục "[điểm …] khoản N," đứng trước một cụm có "Điều" thuộc cùng Điều đó ("khoản 2, khoản 3 Điều 2"; "điểm a khoản 1, điểm c khoản 2, khoản 3 Điều 28").
+    - "điểm P khoản A và khoản B": điểm P thuộc khoản A; khoản B chỉ nhận điểm P khi có đủ các điểm đó, thiếu thì lấy cả khoản B (ND330 Điều 35, 43, 58, 61). Điều 11 và Điều 37 (khoản B có đủ điểm) giữ cách đọc phân phối, đã đối chiếu nghĩa trên bản gốc.
+    - Danh sách sau "quy định chi tiết" được tính là một mệnh đề, nên mọi mục trong danh sách là `QUY_DINH_CHI_TIET`, kể cả khi cách nhau bằng ";".
+  - Kết quả: cả 19 cạnh sai ra khỏi `refs.csv`; `refs.csv` mất 20 dòng (19 cạnh sai + `ND356.D1 → L91.D38.K4` đổi loại sang `QUY_DINH_CHI_TIET`), thêm 83 dòng, không dòng nào khác đổi. `QUY_DINH_CHI_TIET` 18 → 62 (tới L91: 0 → 16; tới L116: 18 → 46). `THAM_CHIEU` 806 → 825. Unresolved `khong ton tai trong corpus` 24 → 2.
+  - Hai dòng `khong ton tai` còn lại là giới hạn đã biết: `ND330_2026.D11.K4 → D11.K1.Pdd` (văn bản gốc ghi "điểm d, đ khoản 1" nhưng khoản 1 chỉ có điểm a–d, lỗi soạn thảo của nghị định); `L116_2025.D43.K14 → D29.K8` (tên "Luật Hóa chất số 69/2025/QH15" đứng sau một mệnh đề khác, đích đúng là `NGOAI:69/2025/QH15`).
+  - Phát hiện khi chạy lại: bản sửa đầu tiên làm sai `ND333_2026.D25.K1.Pc → Điều 24` (câu dẫn chỉ *nhắc* "Điều 34 của Luật An ninh mạng"); đã thu hẹp `R_SCOPE_INHERIT_TEN` về câu dẫn có "quy định chi tiết / hướng dẫn" và thêm test.
+- **Cột `rule_id`** ở `refs.csv` và `unresolved.csv`: luật trích nào sinh ra dòng đó. Danh sách và mô tả: `docs/rules.md`. Không dòng nào để trống.
+- **Công cụ mới:** `scripts/check_integrity.py` (8 hạng mục, thoát mã 1 nếu có lỗi), `scripts/kg_stats.py`, `scripts/r1_khao_sat_pham_vi.py`, `scripts/r1_khong_ton_tai.py`, `scripts/r1_so_sanh_thay_doi_3.py` (in mọi dòng thêm/mất so với bản lưu `reports/R1_*_truoc_thay_doi_3.csv`), `scripts/r1_phieu_doc_tay.py` (sinh `reports/R1_phieu_doc_tay.md`). Hai script khảo sát không ghi đè `reports/R1_d43_before.csv` và `reports/R1_khong_ton_tai_con_lai.csv` (bản lưu trước khi sửa và kết quả đọc tay), trừ khi chạy với `--ghi-de`. Test mới: `tests/test_pham_vi_ke_thua.py`, `tests/test_danh_sach_dan_chieu.py` (câu nguyên văn trong corpus).
+- **Tái lập trên Windows:** các script ghi `.md`, `.json`, `.jsonl`, `.txt` dùng xuống dòng LF, nên chạy lại toàn chuỗi cho ra file giống hệt từng byte.
+
+| Chỉ số | Trước R1 | Sau thay đổi 1–2 | kg-v1.0 |
+|---|---|---|---|
+| Node | 4.563 | 4.559 | 4.559 |
+| Cạnh | 8.916 | 8.885 | 8.948 |
+| `THAM_CHIEU` (cùng / liên văn bản) | 825 (757 / 68) | 806 (738 / 68) | 825 (755 / 70) |
+| `THAM_CHIEU` có đích có cấp con | 458/825 | 448/806 | 460/825 |
+| `QUY_DINH_CHI_TIET` (tới L91 / L116) | 18 (0 / 18) | 18 (0 / 18) | 62 (16 / 46) |
+| `THAM_CHIEU_VB` / `THAY_THE` | 4 / 4 | 0 / 0 | 0 / 0 |
+| Unresolved (ngoài corpus / không tồn tại) | 117 (76 / 41) | 139 (115 / 24) | 117 (115 / 2) |
+
 ## corpus-v1.0-rc6 (2026-10-05) – sửa theo góp ý rà soát corpus và yêu cầu GVHD (gói `legal-graphrag_rc7`)
 
 Bảng phản hồi từng góp ý: `docs/phan_hoi_gop_y_corpus.md`. Nội dung `units.jsonl` **không đổi** so với rc5: cùng mã băm `1b8d3f34…`, 4.487 đơn vị.
