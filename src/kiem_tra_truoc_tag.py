@@ -42,7 +42,6 @@ def chay(*cmd):
 
 def main(tag="corpus-v1.0"):
     docs = {d["doc_id"]: d for d in json.loads((CORPUS / "documents.json").read_text(encoding="utf-8"))}
-    toan_van = {d: m for d, m in docs.items() if m.get("layer") != "lich_su"}
     kq = []                                                        # (nhom, ten, dat, chi_tiet)
 
     rc, out = chay("src/checksum.py", "--verify")
@@ -57,10 +56,10 @@ def main(tag="corpus-v1.0"):
     rc, out = chay("src/kiem_tra_ban_giao.py")
     kq.append(("A", "3. Kiểm tra tự động: validate 0 lỗi + kiem_tra_ban_giao.py ĐẠT", bool(m and m.group(1) == "0") and rc == 0,
                f"validate: {m.group(1) if m else '?'} lỗi; kiem_tra_ban_giao: {'ĐẠT' if rc == 0 else 'LỖI'}"))
-    thieu = [d for d, x in toan_van.items() if x.get("has_text_layer") in ("khong", "mot_phan")
+    thieu = [d for d, x in docs.items() if x.get("has_text_layer") in ("khong", "mot_phan")
              and not (x.get("doi_chieu_pdf") and x["doi_chieu_pdf"]["trang_thai"] == "da_doi_chieu")]
     kq.append(("A", "4. Chương 6: mọi văn bản PDF quét đã đối chiếu, không còn chỗ chưa soát", not thieu,
-               f"chưa xong: {thieu}" if thieu else f"{len(toan_van)} văn bản đã đối chiếu"))
+               f"chưa xong: {thieu}" if thieu else f"{len(docs)} văn bản đã đối chiếu"))
 
     # 5. review sheet
     rs = list(csv.DictReader(open(CORPUS / "review_sheet.csv", encoding="utf-8-sig")))
@@ -88,15 +87,15 @@ def main(tag="corpus-v1.0"):
     # 6. hieu luc 2 nguon
     if inv.exists():
         rows = {r["doc_id"]: r for r in csv.DictReader(open(inv, encoding="utf-8-sig"))}
-        thieu2 = [d for d in toan_van if not (rows.get(d, {}).get("xac_nhan_hieu_luc_nguon_1", "").strip()
+        thieu2 = [d for d in docs if not (rows.get(d, {}).get("xac_nhan_hieu_luc_nguon_1", "").strip()
                                              and rows.get(d, {}).get("xac_nhan_hieu_luc_nguon_2", "").strip())]
     else:
-        thieu2 = list(toan_van)
+        thieu2 = list(docs)
     kq.append(("B", "6. Hiệu lực xác nhận trên 2 nguồn (bảng kiểm kê)", not thieu2,
                f"thiếu nguồn 2: {len(thieu2)} văn bản" if thieu2 else "đủ"))
     # 7. Chuong 6 ky + corrections
     chua_ky = []
-    for d in toan_van:
+    for d in docs:
         bb = ROOT / "docs" / "ch06" / f"doi_chieu_{d}.md"
         if bb.exists():
             dong = next((x for x in bb.read_text(encoding="utf-8").splitlines() if "Người kiểm tra lại (nhóm)" in x), "")

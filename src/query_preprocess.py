@@ -24,7 +24,8 @@ ABBR = {  # viet tat thuong gap -> day du (khop ca tu, khong phan biet hoa thuon
     "dlcn": "dữ liệu cá nhân", "bvdlcn": "bảo vệ dữ liệu cá nhân", "anm": "an ninh mạng",
     "nđ": "nghị định", "nđ-cp": "nghị định", "cccd": "căn cước công dân", "cty": "công ty", "dn": "doanh nghiệp",
 }
-DOC_HINTS = [  # (bieu thuc, doc_id) - du 12 van ban cua corpus-v1.0 + van ban cu hay bi hoi (RQ4). Thu tu quan trong.
+DOC_HINTS = [  # (bieu thuc, doc_id) - du 12 van ban cua corpus-v1.0 + van ban cu (ngoai corpus) hay bi hoi: giu de
+    # cau hoi ve van ban cu KHONG bi gan nham sang van ban moi cung ten (vd 'Luật an ninh mạng 2018' != L116). Thu tu quan trong.
     (r"luật (bảo vệ dữ liệu cá nhân|bvdlcn)|luật (số )?91", "L91_2025"),
     (r"luật an ninh mạng (năm )?2018|luật (số )?24/2018", "L24_2018"),
     (r"luật an toàn thông tin mạng|luật (số )?86/2015", "L86_2015"),

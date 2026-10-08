@@ -95,17 +95,6 @@ class LegalQA:
             self._status_t[t] = {pid: "con_hieu_luc" if self.valid_at(pid, t) else "het_hieu_luc" for pid in self.ids}
         return self._status_t[t]
 
-    def luu_y_hieu_luc(self, info):
-        """Cau hoi nhac toi van ban KHONG con hieu luc tai ngay ap dung (vd Luat ANM 2018, NĐ 13/2023 - lop lich su,
-        chi co metadata) -> cau luu y neu ro ngay het hieu luc va van ban thay the (RQ4)."""
-        d = self.docs.get(info.get("doc_hint") or "")
-        t = info.get("as_of")
-        if not d or not t or (d.get("effective_to") is None or t < d["effective_to"]):
-            return ""
-        moi = [self.docs[x]["title"] for x in d.get("replaced_by", []) if x in self.docs]
-        return (f"Lưu ý: {d['title']} đã hết hiệu lực từ ngày {d['effective_to']}"
-                + (f", được thay thế bởi {', '.join(moi)}" if moi else "") + ". Câu trả lời dưới đây theo văn bản đang có hiệu lực.")
-
     def first_stage(self, q, k=50):
         if not self.dense:
             return self.bm25.search(q, k)
@@ -162,7 +151,6 @@ class LegalQA:
             ans = generate_extractive(question, ctx)
             rep = check(ans, cset, self.g, self.vt, hl)
             fallback = True
-        luu_y = self.luu_y_hieu_luc(info)
         refused = REFUSAL in ans
         trang_thai = "tu_choi" if refused else ("du_phong" if fallback or self.cfg["generator"] != "llm" else "tra_loi")
         nguon = {c["id"]: c for c in ctx_ids}
@@ -175,8 +163,7 @@ class LegalQA:
                          "hieu_luc_tu": doc.get("effective_from"), "nguon": c.get("nguon"), "ly_do": c.get("ly_do")})
         out = {
             "question": question, "as_of": info["as_of"], "trang_thai": trang_thai,
-            "answer": (luu_y + "\n\n" if luu_y else "") + ans + ("" if refused else f"\n\n{DISCLAIMER}"),
-            "luu_y_hieu_luc": luu_y,
+            "answer": ans + ("" if refused else f"\n\n{DISCLAIMER}"),
             "citations": cits, "context": ctx_ids, "analysis": info, "check": rep, "first": first,
             "tries": tries, "fallback": fallback, "usage": usage,
             "ms": {"retrieval": round((t1 - t0) * 1000, 1), "total": round((time.perf_counter() - t0) * 1000, 1)},

@@ -43,9 +43,8 @@ QUY TẮC BẮT BUỘC:
 
 
 def danh_sach_van_ban(docs):
-    """docs: data/corpus/documents.json -> mot dong / van ban cho prompt B0. Chi van ban co toan van trong corpus
-    (bo lop lich_su chi co metadata) - de B0, B1, P cung pham vi van ban."""
-    return "\n".join(f"- {d['doc_id']}: {d['title']}" for d in docs if d.get("layer") != "lich_su")
+    """docs: data/corpus/documents.json -> mot dong / van ban cho prompt B0 - de B0, B1, P cung pham vi van ban."""
+    return "\n".join(f"- {d['doc_id']}: {d['title']}" for d in docs)
 
 
 def build_prompt_closed(question, docs, as_of=None):

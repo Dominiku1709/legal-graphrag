@@ -47,9 +47,6 @@ def build():
         for t in d.get("guides", []):
             if t in G:
                 G.add_edge(d["doc_id"], t, loai="HUONG_DAN")
-        for t in d.get("replaces", []):
-            if t in G:
-                G.add_edge(d["doc_id"], t, loai="THAY_THE")
         for t in d.get("can_cu", []):                 # can cu ban hanh (tu dong 'Căn cứ ...' cua van ban)
             if t in G and t not in d.get("guides", []):
                 G.add_edge(d["doc_id"], t, loai="CAN_CU")

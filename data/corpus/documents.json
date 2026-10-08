@@ -11,8 +11,6 @@
     "effective_to": null,
     "status": "con_hieu_luc",
     "layer": "chinh",
-    "replaces": [],
-    "replaced_by": [],
     "guides": [],
     "guided_by": [
       "ND356_2025",
@@ -68,11 +66,6 @@
     "effective_to": null,
     "status": "con_hieu_luc",
     "layer": "chinh",
-    "replaces": [
-      "L86_2015",
-      "L24_2018"
-    ],
-    "replaced_by": [],
     "guides": [],
     "guided_by": [
       "ND330_2026",
@@ -136,10 +129,6 @@
     "effective_to": null,
     "status": "con_hieu_luc",
     "layer": "chinh",
-    "replaces": [
-      "ND13_2023"
-    ],
-    "replaced_by": [],
     "guides": [
       "L91_2025"
     ],
@@ -198,8 +187,6 @@
     "effective_to": null,
     "status": "con_hieu_luc",
     "layer": "chinh",
-    "replaces": [],
-    "replaced_by": [],
     "guides": [
       "L91_2025",
       "L116_2025"
@@ -266,8 +253,6 @@
     "effective_to": null,
     "status": "con_hieu_luc",
     "layer": "chinh",
-    "replaces": [],
-    "replaced_by": [],
     "guides": [
       "L116_2025"
     ],
@@ -325,8 +310,6 @@
     "effective_to": null,
     "status": "con_hieu_luc",
     "layer": "chinh",
-    "replaces": [],
-    "replaced_by": [],
     "guides": [
       "L116_2025"
     ],
@@ -383,8 +366,6 @@
     "effective_to": null,
     "status": "con_hieu_luc",
     "layer": "tuy_chon",
-    "replaces": [],
-    "replaced_by": [],
     "guides": [
       "L116_2025"
     ],
@@ -447,8 +428,6 @@
     "effective_to": null,
     "status": "con_hieu_luc",
     "layer": "tuy_chon",
-    "replaces": [],
-    "replaced_by": [],
     "guides": [
       "L116_2025"
     ],
@@ -505,8 +484,6 @@
     "effective_to": null,
     "status": "con_hieu_luc",
     "layer": "tuy_chon",
-    "replaces": [],
-    "replaced_by": [],
     "guides": [
       "L116_2025"
     ],
@@ -567,10 +544,6 @@
     "effective_to": null,
     "status": "con_hieu_luc",
     "layer": "tuy_chon",
-    "replaces": [
-      "ND142_2016"
-    ],
-    "replaced_by": [],
     "guides": [
       "L116_2025"
     ],
@@ -630,8 +603,6 @@
     "effective_to": null,
     "status": "con_hieu_luc",
     "layer": "tuy_chon",
-    "replaces": [],
-    "replaced_by": [],
     "guides": [
       "L116_2025"
     ],
@@ -688,8 +659,6 @@
     "effective_to": null,
     "status": "con_hieu_luc",
     "layer": "tuy_chon",
-    "replaces": [],
-    "replaced_by": [],
     "guides": [
       "L116_2025"
     ],
@@ -743,137 +712,5 @@
       "bien_ban": "docs/ch06/doi_chieu_TT47_2026.md",
       "nguoi_kiem_tra_lai": null
     }
-  },
-  {
-    "doc_id": "L24_2018",
-    "title": "Luật An ninh mạng số 24/2018/QH14",
-    "short_title": "Luật ANM 2018",
-    "number": "24/2018/QH14",
-    "type": "Luật",
-    "issuer": "Quốc hội",
-    "issued": "2018-06-12",
-    "effective_from": "2019-01-01",
-    "effective_to": "2026-07-01",
-    "status": "het_hieu_luc",
-    "layer": "lich_su",
-    "replaces": [],
-    "replaced_by": [
-      "L116_2025"
-    ],
-    "guides": [],
-    "guided_by": [],
-    "source_url": null,
-    "text_source_url": "https://thuvienphapluat.vn/van-ban/Cong-nghe-thong-tin/Luat-an-ninh-mang-2018-351416.aspx",
-    "source_format": null,
-    "has_text_layer": null,
-    "sha256": null,
-    "expected_articles": null,
-    "notes": "Lớp lịch sử: CHỈ CÓ METADATA, không đưa toàn văn vào corpus (văn bản đã hết hiệu lực – nhóm quyết định 2026-10-05); không có file trong data/raw, không có đơn vị trong units.jsonl. Dùng cho cạnh THAY_THE trong đồ thị và lọc hiệu lực (RQ4). Thêm theo góp ý rà soát corpus 2026-10-05",
-    "downloaded_by": null,
-    "downloaded_at": null,
-    "preamble_bases": [],
-    "closing": [],
-    "can_cu": [],
-    "kiem_tra_pdf": null,
-    "doi_chieu_pdf": null
-  },
-  {
-    "doc_id": "L86_2015",
-    "title": "Luật An toàn thông tin mạng số 86/2015/QH13",
-    "short_title": "Luật ATTTM 2015",
-    "number": "86/2015/QH13",
-    "type": "Luật",
-    "issuer": "Quốc hội",
-    "issued": "2015-11-19",
-    "effective_from": "2016-07-01",
-    "effective_to": "2026-07-01",
-    "status": "het_hieu_luc",
-    "layer": "lich_su",
-    "replaces": [],
-    "replaced_by": [
-      "L116_2025"
-    ],
-    "guides": [],
-    "guided_by": [],
-    "source_url": null,
-    "text_source_url": "https://thuvienphapluat.vn/van-ban/cong-nghe-thong-tin/Luat-an-toan-thong-tin-mang-2015-298365.aspx",
-    "source_format": null,
-    "has_text_layer": null,
-    "sha256": null,
-    "expected_articles": null,
-    "notes": "Lớp lịch sử: CHỈ CÓ METADATA, không đưa toàn văn vào corpus (văn bản đã hết hiệu lực – nhóm quyết định 2026-10-05); không có file trong data/raw, không có đơn vị trong units.jsonl. Dùng cho cạnh THAY_THE trong đồ thị và lọc hiệu lực (RQ4). Thêm theo góp ý rà soát corpus 2026-10-05",
-    "downloaded_by": null,
-    "downloaded_at": null,
-    "preamble_bases": [],
-    "closing": [],
-    "can_cu": [],
-    "kiem_tra_pdf": null,
-    "doi_chieu_pdf": null
-  },
-  {
-    "doc_id": "ND13_2023",
-    "title": "Nghị định số 13/2023/NĐ-CP về bảo vệ dữ liệu cá nhân",
-    "short_title": "NĐ 13/2023",
-    "number": "13/2023/NĐ-CP",
-    "type": "Nghị định",
-    "issuer": "Chính phủ",
-    "issued": "2023-04-17",
-    "effective_from": "2023-07-01",
-    "effective_to": "2026-01-01",
-    "status": "het_hieu_luc",
-    "layer": "lich_su",
-    "replaces": [],
-    "replaced_by": [
-      "ND356_2025"
-    ],
-    "guides": [],
-    "guided_by": [],
-    "source_url": null,
-    "text_source_url": "https://thuvienphapluat.vn/van-ban/Cong-nghe-thong-tin/Nghi-dinh-13-2023-ND-CP-bao-ve-du-lieu-ca-nhan-465185.aspx",
-    "source_format": null,
-    "has_text_layer": null,
-    "sha256": null,
-    "expected_articles": null,
-    "notes": "Lớp lịch sử: CHỈ CÓ METADATA, không đưa toàn văn vào corpus (văn bản đã hết hiệu lực – nhóm quyết định 2026-10-05); không có file trong data/raw, không có đơn vị trong units.jsonl. Dùng cho cạnh THAY_THE trong đồ thị và lọc hiệu lực (RQ4). Thêm theo góp ý rà soát corpus 2026-10-05",
-    "downloaded_by": null,
-    "downloaded_at": null,
-    "preamble_bases": [],
-    "closing": [],
-    "can_cu": [],
-    "kiem_tra_pdf": null,
-    "doi_chieu_pdf": null
-  },
-  {
-    "doc_id": "ND142_2016",
-    "title": "Nghị định số 142/2016/NĐ-CP quy định về ngăn chặn xung đột thông tin trên mạng",
-    "short_title": "NĐ 142/2016",
-    "number": "142/2016/NĐ-CP",
-    "type": "Nghị định",
-    "issuer": "Chính phủ",
-    "issued": "2016-10-14",
-    "effective_from": "2016-12-01",
-    "effective_to": "2026-09-03",
-    "status": "het_hieu_luc",
-    "layer": "lich_su",
-    "replaces": [],
-    "replaced_by": [
-      "ND343_2026"
-    ],
-    "guides": [],
-    "guided_by": [],
-    "source_url": null,
-    "text_source_url": "https://caselaw.vn/van-ban-phap-luat/116372-nghi-dinh-142-2016-nd-cp-ve-ngan-chan-xung-dot-thong-tin-tren-mang",
-    "source_format": null,
-    "has_text_layer": null,
-    "sha256": null,
-    "expected_articles": null,
-    "notes": "Lớp lịch sử: CHỈ CÓ METADATA, không đưa toàn văn vào corpus (văn bản đã hết hiệu lực – nhóm quyết định 2026-10-05); không có file trong data/raw, không có đơn vị trong units.jsonl. Dùng cho cạnh THAY_THE trong đồ thị và lọc hiệu lực (RQ4). Thêm theo góp ý rà soát corpus 2026-10-05",
-    "downloaded_by": null,
-    "downloaded_at": null,
-    "preamble_bases": [],
-    "closing": [],
-    "can_cu": [],
-    "kiem_tra_pdf": null,
-    "doi_chieu_pdf": null
   }
 ]

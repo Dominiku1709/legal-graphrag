@@ -37,7 +37,7 @@ TREE_TXT = pl.XEM_CAY / "corpus_cay.txt"
 
 DOC_FIELDS = [  # documents.json -> ten truong trong cay (giu ten tieng Anh de khop cac chuong sau)
     "doc_id", "number", "title", "short_title", "type", "issuer", "issued", "effective_from",
-    "effective_to", "status", "layer", "replaces", "replaced_by", "guides", "guided_by",
+    "effective_to", "status", "layer", "guides", "guided_by",
     "preamble_bases", "source_url", "text_source_url", "expected_articles", "notes"]
 
 

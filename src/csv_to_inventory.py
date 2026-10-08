@@ -44,13 +44,10 @@ LY_DO_SO_DIEU = ("Đếm trên bản text: Điều 1 → Điều cuối liên t�
 SUA = [
     ("L116_2025", "bi_thay_the_boi", "",
      "Điền nhầm cột: Luật 116 THAY THẾ Luật 86/2015 và Luật 24/2018 (khoản 2 Điều 44 Luật 116), không phải bị thay thế"),
-    ("L116_2025", "thay_the", "L86_2015; L24_2018", "Chuyển từ cột bi_thay_the_boi sang, viết bằng doc_id"),
     ("ND356_2025", "bi_thay_the_boi", "",
      "Điền nhầm cột: NĐ 356 THAY THẾ NĐ 13/2023 (khoản 2 điều hiệu lực của NĐ 356)"),
-    ("ND356_2025", "thay_the", "ND13_2023", "Chuyển từ cột bi_thay_the_boi sang, viết bằng doc_id"),
     ("ND343_2026", "bi_thay_the_boi", "",
      "Điền nhầm cột: NĐ 343 THAY THẾ NĐ 142/2016 (khoản 1 điều hiệu lực của NĐ 343)"),
-    ("ND343_2026", "thay_the", "ND142_2016", "Chuyển từ cột bi_thay_the_boi sang, viết bằng doc_id"),
     ("ND327_2026", "ten_day_du",
      "Nghị định số 327/2026/NĐ-CP quy định về phòng ngừa, xử lý thông tin và hành vi sử dụng công nghệ thông tin, "
      "mạng máy tính, mạng viễn thông, phương tiện điện tử xâm phạm an ninh quốc gia, trật tự, an toàn xã hội trên "
@@ -110,7 +107,7 @@ NHOM_CAN_LAM = [
      "Chương 6 đã đối chiếu với PDF bản quét nhóm tải từ thuvienphapluat.vn. Nếu GVHD yêu cầu đúng PDF ký số trên Cổng TTĐT "
      "Chính phủ: tải 4 file theo cột nguon_chinh_thuc_url, gửi để chạy check_pdf.py và so khớp với bản quét đã dùng"),
     ("(số văn bản)", "(báo cáo, tin nhắn)",
-     "documents.json có 12 văn bản có toàn văn (+ 4 văn bản lịch sử chỉ có metadata). Nếu ở đâu đó ghi '13 văn bản' thì "
+     "documents.json có 12 văn bản có toàn văn. Nếu ở đâu đó ghi '13 văn bản' thì "
      "xác nhận văn bản thứ 13 là gì: nếu có, gửi .docx + PDF để bổ sung; nếu không, sửa con số thành 12"),
     ("ND332_2026, ND341_2026, TT47_2026", "(phụ lục)",
      "Báo GVHD: danh mục sản phẩm ANM (NĐ 332 PL II), danh mục mật mã dân sự (NĐ 341 PL I, II), QCVN 12:2026/BCA – "
@@ -119,12 +116,6 @@ NHOM_CAN_LAM = [
      "Đã chốt theo văn bản: TT 47 hướng dẫn Luật 116 (thực hiện khoản 5 Điều 27 Luật 116: Bộ trưởng Bộ Công an ban hành "
      "quy chuẩn kỹ thuật quốc gia về an ninh mạng); Luật 91 chỉ là căn cứ ban hành (trường can_cu trong documents.json). "
      "Nhóm xác nhận lại trên lược đồ thuvienphapluat"),
-    ("L24_2018, ND13_2023", "(lớp lịch sử – toàn văn)",
-     "ĐÃ QUYẾT (nhóm, 2026-10-05): KHÔNG đưa toàn văn vì đã hết hiệu lực; lớp lịch sử chỉ giữ metadata "
-     "(lop = lich_su, trang_thai = het_hieu_luc) cho quan hệ thay thế và lọc hiệu lực. Không cần làm thêm"),
-    ("ND142_2016", "ngay_ban_hanh",
-     "NĐ 343 (khoản 1 Điều 49) ghi 'Nghị định số 142/2016/NĐ-CP ngày 01 tháng 12 năm 2016' – trùng ngày HIỆU LỰC; "
-     "caselaw.vn, luatvietnam.vn ghi ban hành 14/10/2016. Kiểm tra trên vbpl.vn"),
     ("ND330_2026, ND332_2026, ND333_2026, ND343_2026", "(không sửa)",
      "Bản text thiếu dấu chấm cuối ở 4 đơn vị (ND330 D82.K2, ND332 D22.K2, ND333 D16.K4.Pd, ND343 D26.K2). "
      "Theo hướng dẫn KHÔNG sửa dấu câu; chỉ sửa qua corrections nếu PDF chính thức có dấu chấm"),
@@ -148,39 +139,6 @@ DOI_CUM_GHI_CHU = [
      "Chốt theo nội dung văn bản: Luật 116 có điều khoản giao quyền mà TT 47 thực hiện; Luật 91 không giao (khoản 3 Điều 34 "
      "Luật 91 dẫn về pháp luật tiêu chuẩn, quy chuẩn kỹ thuật). Giữ lop = tuy_chon theo góp ý"),
 ]
-# 4 van ban lop lich su (chi metadata). Ngay het hieu luc lay tu dieu khoan hieu luc cua van ban THAY THE trong corpus;
-# ngay ban hanh / hieu luc doi chieu caselaw.vn, thuvienphapluat.vn, luatvietnam.vn (tra 2026-10-05).
-LICH_SU = [
-    {"doc_id": "L24_2018", "ten_day_du": "Luật An ninh mạng số 24/2018/QH14", "so_hieu": "24/2018/QH14",
-     "ten_rut_gon": "Luật ANM 2018", "loai": "Luật", "co_quan": "Quốc hội", "ngay_ban_hanh": "2018-06-12",
-     "ngay_hieu_luc": "2019-01-01", "ngay_het_hieu_luc": "2026-07-01", "bi_thay_the_boi": "L116_2025",
-     "nguon_ban_text_url": "https://thuvienphapluat.vn/van-ban/Cong-nghe-thong-tin/Luat-an-ninh-mang-2018-351416.aspx",
-     "xac_nhan_hieu_luc_nguon_1": "Luật 116/2025 khoản 2 Điều 44: hết hiệu lực từ ngày Luật 116 có hiệu lực (01/7/2026)",
-     "xac_nhan_hieu_luc_nguon_2": "thuvienphapluat.vn: ban hành 12/6/2018, hiệu lực 01/01/2019; tra 2026-10-05"},
-    {"doc_id": "L86_2015", "ten_day_du": "Luật An toàn thông tin mạng số 86/2015/QH13", "so_hieu": "86/2015/QH13",
-     "ten_rut_gon": "Luật ATTTM 2015", "loai": "Luật", "co_quan": "Quốc hội", "ngay_ban_hanh": "2015-11-19",
-     "ngay_hieu_luc": "2016-07-01", "ngay_het_hieu_luc": "2026-07-01", "bi_thay_the_boi": "L116_2025",
-     "nguon_ban_text_url": "https://thuvienphapluat.vn/van-ban/cong-nghe-thong-tin/Luat-an-toan-thong-tin-mang-2015-298365.aspx",
-     "xac_nhan_hieu_luc_nguon_1": "Luật 116/2025 khoản 2 Điều 44: hết hiệu lực (kể cả phần sửa đổi bởi Luật 35/2018/QH14) "
-                                  "từ 01/7/2026",
-     "xac_nhan_hieu_luc_nguon_2": "caselaw.vn: thông qua 19/11/2015, hiệu lực 01/7/2016 (Điều 53); tra 2026-10-05"},
-    {"doc_id": "ND13_2023", "ten_day_du": "Nghị định số 13/2023/NĐ-CP về bảo vệ dữ liệu cá nhân", "so_hieu": "13/2023/NĐ-CP",
-     "ten_rut_gon": "NĐ 13/2023", "loai": "Nghị định", "co_quan": "Chính phủ", "ngay_ban_hanh": "2023-04-17",
-     "ngay_hieu_luc": "2023-07-01", "ngay_het_hieu_luc": "2026-01-01", "bi_thay_the_boi": "ND356_2025",
-     "nguon_ban_text_url": "https://thuvienphapluat.vn/van-ban/Cong-nghe-thong-tin/Nghi-dinh-13-2023-ND-CP-bao-ve-du-lieu-ca-nhan-465185.aspx",
-     "xac_nhan_hieu_luc_nguon_1": "NĐ 356/2025 khoản 2 Điều 42: hết hiệu lực từ ngày NĐ 356 có hiệu lực (01/01/2026)",
-     "xac_nhan_hieu_luc_nguon_2": "thuvienphapluat.vn: ban hành 17/4/2023, hiệu lực 01/7/2023 (khoản 1 Điều 43); tra 2026-10-05"},
-    {"doc_id": "ND142_2016", "ten_day_du": "Nghị định số 142/2016/NĐ-CP quy định về ngăn chặn xung đột thông tin trên mạng",
-     "so_hieu": "142/2016/NĐ-CP", "ten_rut_gon": "NĐ 142/2016", "loai": "Nghị định", "co_quan": "Chính phủ",
-     "ngay_ban_hanh": "2016-10-14", "ngay_hieu_luc": "2016-12-01", "ngay_het_hieu_luc": "2026-09-03",
-     "bi_thay_the_boi": "ND343_2026",
-     "nguon_ban_text_url": "https://caselaw.vn/van-ban-phap-luat/116372-nghi-dinh-142-2016-nd-cp-ve-ngan-chan-xung-dot-thong-tin-tren-mang",
-     "xac_nhan_hieu_luc_nguon_1": "NĐ 343/2026 khoản 1 Điều 49: hết hiệu lực từ khi NĐ 343 có hiệu lực (03/9/2026)",
-     "xac_nhan_hieu_luc_nguon_2": "caselaw.vn, luatvietnam.vn: ban hành 14/10/2016, hiệu lực 01/12/2016; tra 2026-10-05"},
-]
-GHI_CHU_LICH_SU = ("Lớp lịch sử: CHỈ CÓ METADATA, không đưa toàn văn vào corpus (văn bản đã hết hiệu lực – nhóm quyết định "
-                   "2026-10-05); không có file trong data/raw, không có đơn vị trong units.jsonl. Dùng cho cạnh THAY_THE trong "
-                   "đồ thị và lọc hiệu lực (RQ4). Thêm theo góp ý rà soát corpus 2026-10-05")
 
 
 def sha256(p):
@@ -266,7 +224,7 @@ def main():
                     v = r[col].replace(old, new)
                     log.append([r["doc_id"], col, r[col], v, why])
                     r[col] = v
-    # dot ra soat 3 (2026-10-05): ghi chu loi thoi, lop chu theo check_pdf.py, them lop lich su
+    # dot ra soat 3 (2026-10-05): ghi chu loi thoi, lop chu theo check_pdf.py
     import json
     for r in rows:
         for d, cu, moi, why in DOI_CUM_GHI_CHU:
@@ -284,18 +242,6 @@ def main():
                                    f"(trang {k['trang_co_chu'][0]}–{k['trang_co_chu'][-1]})" if k["trang_co_chu"] else
                             DOT3 + f"check_pdf.py ({k['ngay_kiem']})"])
                 r["co_lop_chu"] = k["co_lop_chu"]
-    co_san = {r["doc_id"] for r in rows}
-    for x in LICH_SU:
-        if x["doc_id"] in co_san:                  # nhom da tu them dong -> giu nguyen ban cua nhom
-            continue
-        r = {h: "" for h in head}
-        r.update(x)
-        r.update({"trang_thai": "het_hieu_luc", "lop": "lich_su", "ghi_chu": GHI_CHU_LICH_SU})
-        rows.append(r)
-        log.append([x["doc_id"], "(dòng mới)", "", f"{x['ten_rut_gon']}: hiệu lực {x['ngay_hieu_luc']} → "
-                    f"hết {x['ngay_het_hieu_luc']}, bị thay thế bởi {x['bi_thay_the_boi']}",
-                    DOT3 + "Góp ý rà soát corpus: thêm metadata lớp lịch sử để quan hệ thay thế hai chiều và đo được RQ4. "
-                    + x["xac_nhan_hieu_luc_nguon_1"]])
     # file_raw + sha256 tu data/raw
     for r in rows:
         f = RAW / f"{r['doc_id']}__text_tvpl.docx"
@@ -333,10 +279,10 @@ def main():
             v = r[h]
             if h in ("nguon_chinh_thuc_url", "nguon_ban_text_url") and v.startswith("http"):
                 ws.cell(row=ws.max_row, column=j).hyperlink = v
-            if (r["doc_id"], h) in changed or (r["doc_id"], "(dòng mới)") in changed:
+            if (r["doc_id"], h) in changed:
                 c = ws.cell(row=ws.max_row, column=j)
                 c.fill = cam
-                L = changed.get((r["doc_id"], h)) or changed[(r["doc_id"], "(dòng mới)")]
+                L = changed[(r["doc_id"], h)]
                 lan = "2026-10-05" if L[4].startswith(DOT3) else "2026-09-30"
                 c.comment = Comment(f"Rà soát {lan}: {L[4].replace(DOT3, '')}\nGiá trị cũ: {L[2] or '(trống)'}", "ra_soat")
     for name in ("Ra_soat", "Nhom_can_lam"):

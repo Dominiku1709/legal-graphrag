@@ -8,7 +8,7 @@ Chạy: `python src/kiem_tra_ban_giao.py`. Đọc file .docx gốc bằng zipfil
 - **Cây = phẳng**: bản xem `corpus_cay.json` và `units.jsonl` cùng mã, thứ tự, cấp, số, tên, nội dung, cha.
 - **Nguyên văn**: tên và nội dung của mọi đơn vị có nguyên văn trong file gốc (sau chuẩn hoá `text_norm` và các dòng sửa trong `data/corrections/`).
 - **Định dạng** (theo GVHD): corpus chính thức là **một** `units.jsonl` + **một** `documents.json`; `data/corpus` không có file tách theo từng văn bản; văn bản nào có toàn văn thì có đơn vị trong `units.jsonl`.
-- **Metadata**: quan hệ thay thế/hướng dẫn khai báo hai chiều, không trỏ ra ngoài `documents.json`; văn bản lớp lịch sử có `status = het_hieu_luc` và ngày hết hiệu lực. Kết quả 6–7: ĐẠT (16 văn bản trong documents.json, 4 văn bản lịch sử chỉ có metadata).
+- **Metadata**: quan hệ hướng dẫn khai báo hai chiều, không trỏ ra ngoài `documents.json`. Kết quả 6–7: ĐẠT (12 văn bản trong documents.json).
 
 | Văn bản | Phần | Chương | Mục | Tiểu mục | Điều | Điều (kiểm kê) | Khoản | Điểm | Tổng đơn vị | Nguyên văn | Dòng sửa | Mã băm | Kết quả |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|

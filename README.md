@@ -29,7 +29,7 @@ Corpus 12 văn bản pháp luật về bảo vệ dữ liệu cá nhân và an n
 | File | Là gì |
 |---|---|
 | `data/corpus/units.jsonl` | **Corpus chính thức – MỘT file** cho cả 12 văn bản, mỗi dòng một đơn vị (Chương/Mục/Điều/Khoản/Điểm), lồng nhau qua `parent_id`, `path`, `order`. Các chương sau (QA, đồ thị, truy hồi) đọc file này |
-| `data/corpus/documents.json` | **MỘT file** thông tin văn bản: 12 văn bản + 4 văn bản lớp lịch sử (chỉ metadata); hiệu lực, quan hệ hai chiều, căn cứ, nguồn, kết quả kiểm tra PDF và đối chiếu |
+| `data/corpus/documents.json` | **MỘT file** thông tin 12 văn bản: hiệu lực, quan hệ hướng dẫn hai chiều, căn cứ, nguồn, kết quả kiểm tra PDF và đối chiếu |
 | `data/corpus/corpus_stats.md` | Thống kê + kết quả kiểm tra tự động (0 lỗi) + mục "đoạn dài" so với giới hạn PhoBERT |
 | `data/corpus/kiem_tra_ban_giao.md` | Kiểm tra độc lập khi bàn giao: thứ bậc, số liên tục, số Điều, cây = phẳng, nguyên văn, định dạng một file, metadata (0 lỗi) |
 | `data/corpus/review_sheet.csv` | Phiếu kiểm tra thủ công: 10 Điều ngẫu nhiên mỗi văn bản (seed 42) + trường hợp khó, có cột trang PDF. **Nhóm điền**; chạy lại không mất kết quả |

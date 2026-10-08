@@ -20,8 +20,6 @@ Corpus chính thức = **một** file `data/corpus/units.jsonl` (mỗi dòng m�
 Tổng số đơn vị: 4487 (của 12 văn bản có toàn văn)
 Số lỗi: 0
 
-Văn bản chỉ có metadata trong documents.json (không có đơn vị): L24_2018 (lich_su, het_hieu_luc), L86_2015 (lich_su, het_hieu_luc), ND13_2023 (lich_su, het_hieu_luc), ND142_2016 (lich_su, het_hieu_luc)
-
 ## Đoạn dài so với giới hạn PhoBERT (256 token)
 
 Tính trên `text_with_context` của Khoản/Điểm, là chuỗi đưa vào mô hình truy hồi. "Từ" = âm tiết (tách theo dấu cách); số token PhoBERT sau tách từ thường ít hơn số âm tiết, nhưng dấu câu và từ hiếm làm tăng lại (ước lượng chi tiết: `thu_nghiem/ket_qua/token.md`). **Chưa sửa corpus**; xử lý ở Chương 15.

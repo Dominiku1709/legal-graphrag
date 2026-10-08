@@ -193,8 +193,6 @@ L91_2025.D38.K3,L91_2025.D33.K2,THAM_CHIEU,khoan,khoản 2 Điều 33 của Lu�
 L91_2025.D38.K4,L91_2025.D38.K2,THAM_CHIEU,khoan,khoản 2 và khoản 3 Điều này
 L91_2025.D38.K4,L91_2025.D38.K3,THAM_CHIEU,khoan,khoản 2 và khoản 3 Điều này
 L91_2025.D38.K4,CQ:Chính phủ,UY_QUYEN,co_quan,Chính phủ quy định chi tiết
-L91_2025.D39.K1,ND13_2023,THAM_CHIEU_VB,van_ban,Nghị định số 13/2023/NĐ-CP
-L91_2025.D39.K2,ND13_2023,THAM_CHIEU_VB,van_ban,Nghị định số 13/2023/NĐ-CP
 ND327_2026.D1,L116_2025.D14,QUY_DINH_CHI_TIET,dieu,Điều 14 Luật An ninh mạng
 ND327_2026.D5.K2,ND327_2026.D7,THAM_CHIEU,dieu,Điều 7 của Nghị định này
 ND327_2026.D6.K1,L116_2025.D13,THAM_CHIEU,dieu,Điều 13 Luật An ninh mạng
@@ -843,7 +841,6 @@ ND343_2026.D37.K4,ND343_2026.D37.K2,THAM_CHIEU,khoan,"khoản 1, 2 Điều này"
 ND343_2026.D38.K4,ND343_2026.D41.K1,THAM_CHIEU,khoan,khoản 1 Điều 41
 ND343_2026.D38.K4,ND343_2026.D42.K1,THAM_CHIEU,khoan,khoản 1 Điều 42 Nghị định này
 ND343_2026.D41.K3,ND343_2026.D41.K1,THAM_CHIEU,khoan,khoản 1 Điều này
-ND343_2026.D49.K1,ND142_2016,THAM_CHIEU_VB,van_ban,Nghị định số 142/2016/NĐ-CP
 ND343_2026.D49.K1,CQ:Chính phủ,UY_QUYEN,co_quan,Chính phủ quy định
 ND356_2025.D1,ND356_2025.D2.K3,THAM_CHIEU,khoan,khoản 3 Điều 2
 ND356_2025.D1,ND356_2025.D6.K3,THAM_CHIEU,khoan,khoản 3 Điều 6
@@ -888,5 +885,4 @@ ND356_2025.D41.K1,L91_2025.D33.K2,THAM_CHIEU,khoan,khoản 2 Điều 33 của Lu
 ND356_2025.D41.K2,L91_2025.D21,THAM_CHIEU,dieu,Điều 21
 ND356_2025.D41.K2,L91_2025.D22,THAM_CHIEU,dieu,Điều 22
 ND356_2025.D41.K2,L91_2025.D33.K2,THAM_CHIEU,khoan,khoản 2 Điều 33 của Luật Bảo vệ dữ liệu cá nhân
-ND356_2025.D42.K2,ND13_2023,THAM_CHIEU_VB,van_ban,Nghị định số 13/2023/NĐ-CP
 ND356_2025.D42.K3,CQ:Chính phủ,UY_QUYEN,co_quan,Chính phủ quy định chi tiết

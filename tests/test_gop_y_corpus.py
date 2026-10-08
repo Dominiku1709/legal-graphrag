@@ -1,11 +1,10 @@
 """Theo bang gop y ra soat corpus (2026-10-05) va yeu cau GVHD 'MOT file units.jsonl + documents.json':
-dinh dang, lop lich su + quan he hai chieu, can cu ban hanh, phieu kiem tra giu ket qua, luu y hieu luc."""
+dinh dang, quan he hai chieu (khong con quan he thay the - R1), can cu ban hanh, phieu kiem tra giu ket qua."""
 import csv
 import json
 import shutil
 import sys
 from pathlib import Path
-from types import SimpleNamespace
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "src"))
@@ -19,18 +18,15 @@ def test_mot_file_units_va_documents():
     units = [json.loads(x) for x in open(ROOT / "data" / "corpus" / "units.jsonl", encoding="utf-8")]
     assert kiem_dinh_dang(DOCS, units) == []
     assert not [p for p in (ROOT / "data" / "corpus").iterdir() if p.is_dir()]           # khong co thu muc tach van ban
-    assert {u["doc_id"] for u in units} == {d for d, m in DOCS.items() if m["layer"] != "lich_su"}
+    assert {u["doc_id"] for u in units} == set(DOCS)
 
 
-def test_lop_lich_su_va_quan_he_hai_chieu():
+def test_quan_he_hai_chieu_khong_con_thay_the():
     from kiem_tra_ban_giao import kiem_metadata
     assert kiem_metadata(DOCS) == []
-    ls = {d: m for d, m in DOCS.items() if m["layer"] == "lich_su"}
-    assert set(ls) == {"L24_2018", "L86_2015", "ND13_2023", "ND142_2016"}
-    assert all(m["status"] == "het_hieu_luc" and m["effective_to"] for m in ls.values())
-    assert DOCS["L24_2018"]["effective_to"] == DOCS["L116_2025"]["effective_from"] == "2026-07-01"
-    assert DOCS["ND13_2023"]["effective_to"] == DOCS["ND356_2025"]["effective_from"]
-    assert DOCS["ND142_2016"]["replaced_by"] == ["ND343_2026"]
+    assert not [d for d, m in DOCS.items() if "replaces" in m or "replaced_by" in m]
+    assert {m["layer"] for m in DOCS.values()} == {"chinh", "tuy_chon"}
+    assert not {"L24_2018", "L86_2015", "ND13_2023", "ND142_2016"} & set(DOCS)
 
 
 def test_can_cu_ban_hanh_va_tt47():
@@ -44,8 +40,6 @@ def test_can_cu_ban_hanh_va_tt47():
 
 def test_metadata_nguon_va_doi_chieu_pdf():
     for d, m in DOCS.items():
-        if m["layer"] == "lich_su":
-            continue
         assert m["kiem_tra_pdf"]["co_lop_chu"] == m["has_text_layer"]
         assert m["doi_chieu_pdf"]["trang_thai"] == "da_doi_chieu"
         assert "chưa đối chiếu OCR" not in m["notes"] and "cần chạy check_pdf" not in m["notes"]
@@ -70,15 +64,6 @@ def test_phieu_kiem_tra_giu_ket_qua_da_dien(tmp_path, monkeypatch):
     assert moi[rows[0]["id"]]["ket_qua"] == "dat" and moi[rows[0]["id"]]["nguoi_kiem_tra"] == "Minh"
     assert moi[rows[1]["id"]]["loai_loi"] == "nhe" and moi[rows[1]["id"]]["ghi_chu"].startswith("[NỘI DUNG ĐÃ ĐỔI")
     assert len(moi) >= 12 * 3 and any("giai_thich_tu_ngu" in r["ly_do_chon"] for r in moi.values())
-
-
-def test_luu_y_van_ban_het_hieu_luc():
-    from pipeline import LegalQA
-    fake = SimpleNamespace(docs=DOCS)
-    note = LegalQA.luu_y_hieu_luc(fake, {"doc_hint": "L24_2018", "as_of": "2026-10-05"})
-    assert "đã hết hiệu lực từ ngày 2026-07-01" in note and "116/2025/QH15" in note
-    assert LegalQA.luu_y_hieu_luc(fake, {"doc_hint": "L24_2018", "as_of": "2025-12-31"}) == ""   # luc do con hieu luc
-    assert LegalQA.luu_y_hieu_luc(fake, {"doc_hint": "L116_2025", "as_of": "2026-10-05"}) == ""
 
 
 def test_thong_ke_doan_dai():

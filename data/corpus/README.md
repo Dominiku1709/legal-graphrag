@@ -5,7 +5,7 @@ Theo yêu cầu của GVHD: **nhóm dùng MỘT file `units.jsonl` cho toàn b�
 | File | Là gì | Ai sinh |
 |---|---|---|
 | `units.jsonl` | **Một** file cho cả 12 văn bản. Mỗi dòng là một đơn vị: Chương, Mục, Điều, Khoản hoặc Điểm (4.487 dòng) | `parse_legal.py` |
-| `documents.json` | **Một** file, mỗi văn bản một mục: 12 văn bản có toàn văn + 4 văn bản lớp lịch sử chỉ có metadata | `inventory_to_json.py` + `parse_legal.py` |
+| `documents.json` | **Một** file, mỗi văn bản một mục: 12 văn bản có toàn văn | `inventory_to_json.py` + `parse_legal.py` |
 | `corpus_stats.md` | Thống kê, kết quả kiểm tra tự động, mục "đoạn dài" | `parse_legal.py validate` |
 | `review_sheet.csv` | Phiếu kiểm tra thủ công chéo (nhóm điền) | `parse_legal.py sample` |
 | `kiem_tra_ban_giao.md` | Kiểm tra độc lập với bộ tách | `kiem_tra_ban_giao.py` |
@@ -43,8 +43,8 @@ Quan hệ lồng nhau Văn bản > Chương > Mục > Điều > Khoản > Điể
 |---|---|
 | Định danh | `doc_id`, `title`, `short_title`, `number`, `type`, `issuer` |
 | Hiệu lực | `issued`, `effective_from`, `effective_to`, `status` |
-| Lớp | `layer`: `chinh` / `tuy_chon` (có toàn văn) hoặc `lich_su` (chỉ metadata, đã hết hiệu lực) |
-| Quan hệ (khai báo hai chiều) | `replaces` / `replaced_by`, `guides` / `guided_by` |
+| Lớp | `layer`: `chinh` / `tuy_chon` |
+| Quan hệ (khai báo hai chiều) | `guides` / `guided_by` |
 | Căn cứ ban hành | `can_cu` (văn bản trong corpus được nêu ở dòng "Căn cứ …"), `preamble_bases`, `closing` |
 | Nguồn | `source_url` (chính thức), `text_source_url` (bản text), `source_format`, `has_text_layer`, `sha256`, `downloaded_by`, `downloaded_at` |
 | Kiểm chứng | `kiem_tra_pdf` (kết quả `check_pdf.py`), `doi_chieu_pdf` (kết quả Chương 6, biên bản) |

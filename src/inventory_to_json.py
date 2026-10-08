@@ -7,7 +7,7 @@ documents.json la MOT file cho moi van ban cua corpus (kem units.jsonl la MOT fi
 Ngoai cac truong cua bang kiem ke, script gan them (neu co du lieu):
   kiem_tra_pdf  : ket qua check_pdf.py tren PDF ban goc (docs/check_pdf.json): so trang, co_lop_chu, ngay kiem
   doi_chieu_pdf : ket qua Chuong 6 (docs/ch06/tong_hop.json): so cho lech theo ket luan, so loi ban text da sua, bien ban
-Van ban lop lich_su chi co metadata (khong co file goc, khong co don vi) - dung cho THAY_THE va loc hieu luc (RQ4).
+Khong dua quan he thay the (cot thay_the / bi_thay_the_boi) vao documents.json: do thi khong dung quan he nay (R1).
 """
 import json
 import re
@@ -54,7 +54,6 @@ def main():
             "issued": val(d["ngay_ban_hanh"]), "effective_from": val(d["ngay_hieu_luc"]),
             "effective_to": val(d["ngay_het_hieu_luc"]), "status": val(d["trang_thai"]),
             "layer": "chinh" if str(d["lop"] or "").startswith("chinh") else val(d["lop"]),
-            "replaces": lst(d["thay_the"]), "replaced_by": lst(d["bi_thay_the_boi"]),
             "guides": lst(d["huong_dan"]), "guided_by": lst(d["duoc_huong_dan_boi"]),
             "source_url": val(d["nguon_chinh_thuc_url"]), "text_source_url": val(d["nguon_ban_text_url"]),
             "source_format": val(d["dinh_dang_goc"]), "has_text_layer": val(d["co_lop_chu"]),
@@ -64,8 +63,6 @@ def main():
             "downloaded_by": val(d.get("nguoi_tai")), "downloaded_at": val(d.get("ngay_tai")),
             "preamble_bases": [], "closing": [], "can_cu": [],     # parse_legal.py dien cho van ban co toan van
         }
-        if doc["layer"] == "lich_su" and doc["status"] != "het_hieu_luc":
-            warns.append(f"{doc['doc_id']}: lop lich_su nhung trang_thai = {doc['status']}")
         for k in ("issued", "effective_from", "effective_to"):
             if doc[k] and not DATE.match(doc[k]):
                 errors.append(f"{doc['doc_id']}: {k}='{doc[k]}' khong dung dang YYYY-MM-DD")
@@ -88,17 +85,16 @@ def main():
                                  "loi_ban_text_da_sua": c["dem"].get("text_sai", 0), "cer_ocr": round(c["cer"], 4),
                                  "bien_ban": f"docs/ch06/doi_chieu_{doc['doc_id']}.md",
                                  "nguoi_kiem_tra_lai": None} if c else None)
-        if doc["layer"] != "lich_su" and doc["has_text_layer"] == "khong" and not c:
+        if doc["has_text_layer"] == "khong" and not c:
             warns.append(f"{doc['doc_id']}: PDF khong co lop chu nhung chua doi chieu (Chuong 6)")
     ids = {d["doc_id"] for d in docs}
     by = {d["doc_id"]: d for d in docs}
-    for d in docs:   # quan he hai chieu
-        for a, b in (("replaces", "replaced_by"), ("guides", "guided_by")):
-            for t in d[a]:
-                if t not in ids:
-                    warns.append(f"{d['doc_id']}.{a} -> {t}: chua co trong bang")
-                elif d["doc_id"] not in by[t][b]:
-                    errors.append(f"{d['doc_id']}.{a} co {t} nhung {t}.{b} thieu {d['doc_id']}")
+    for d in docs:   # quan he huong dan hai chieu
+        for t in d["guides"]:
+            if t not in ids:
+                warns.append(f"{d['doc_id']}.guides -> {t}: chua co trong bang")
+            elif d["doc_id"] not in by[t]["guided_by"]:
+                errors.append(f"{d['doc_id']}.guides co {t} nhung {t}.guided_by thieu {d['doc_id']}")
     out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text(json.dumps(docs, ensure_ascii=False, indent=2), encoding="utf-8", newline="\n")
     print(f"Da ghi {len(docs)} van ban -> {out}")

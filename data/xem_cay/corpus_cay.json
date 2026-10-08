@@ -13,8 +13,6 @@
       "effective_to": null,
       "status": "con_hieu_luc",
       "layer": "chinh",
-      "replaces": [],
-      "replaced_by": [],
       "guides": [],
       "guided_by": [
         "ND356_2025",
@@ -1885,11 +1883,6 @@
       "effective_to": null,
       "status": "con_hieu_luc",
       "layer": "chinh",
-      "replaces": [
-        "L86_2015",
-        "L24_2018"
-      ],
-      "replaced_by": [],
       "guides": [],
       "guided_by": [
         "ND330_2026",
@@ -4864,10 +4857,6 @@
       "effective_to": null,
       "status": "con_hieu_luc",
       "layer": "chinh",
-      "replaces": [
-        "ND13_2023"
-      ],
-      "replaced_by": [],
       "guides": [
         "L91_2025"
       ],
@@ -7205,8 +7194,6 @@
       "effective_to": null,
       "status": "con_hieu_luc",
       "layer": "chinh",
-      "replaces": [],
-      "replaced_by": [],
       "guides": [
         "L91_2025",
         "L116_2025"
@@ -14648,8 +14635,6 @@
       "effective_to": null,
       "status": "con_hieu_luc",
       "layer": "chinh",
-      "replaces": [],
-      "replaced_by": [],
       "guides": [
         "L116_2025"
       ],
@@ -16918,8 +16903,6 @@
       "effective_to": null,
       "status": "con_hieu_luc",
       "layer": "chinh",
-      "replaces": [],
-      "replaced_by": [],
       "guides": [
         "L116_2025"
       ],
@@ -18979,8 +18962,6 @@
       "effective_to": null,
       "status": "con_hieu_luc",
       "layer": "tuy_chon",
-      "replaces": [],
-      "replaced_by": [],
       "guides": [
         "L116_2025"
       ],
@@ -20072,8 +20053,6 @@
       "effective_to": null,
       "status": "con_hieu_luc",
       "layer": "tuy_chon",
-      "replaces": [],
-      "replaced_by": [],
       "guides": [
         "L116_2025"
       ],
@@ -21259,8 +21238,6 @@
       "effective_to": null,
       "status": "con_hieu_luc",
       "layer": "tuy_chon",
-      "replaces": [],
-      "replaced_by": [],
       "guides": [
         "L116_2025"
       ],
@@ -21960,10 +21937,6 @@
       "effective_to": null,
       "status": "con_hieu_luc",
       "layer": "tuy_chon",
-      "replaces": [
-        "ND142_2016"
-      ],
-      "replaced_by": [],
       "guides": [
         "L116_2025"
       ],
@@ -24002,8 +23975,6 @@
       "effective_to": null,
       "status": "con_hieu_luc",
       "layer": "tuy_chon",
-      "replaces": [],
-      "replaced_by": [],
       "guides": [
         "L116_2025"
       ],
@@ -25043,8 +25014,6 @@
       "effective_to": null,
       "status": "con_hieu_luc",
       "layer": "tuy_chon",
-      "replaces": [],
-      "replaced_by": [],
       "guides": [
         "L116_2025"
       ],

@@ -8,9 +8,7 @@ from extract_refs import extract  # noqa: E402
 
 DOCS = [{"doc_id": "L91_2025", "title": "Luật Bảo vệ dữ liệu cá nhân", "number": "91/2025/QH15", "layer": "chinh"},
         {"doc_id": "ND356_2025", "title": "Nghị định quy định chi tiết Luật Bảo vệ dữ liệu cá nhân",
-         "number": "356/2025/NĐ-CP", "layer": "chinh"},
-        {"doc_id": "ND13_2023", "title": "Nghị định về bảo vệ dữ liệu cá nhân", "number": "13/2023/NĐ-CP",
-         "layer": "lich_su"}]
+         "number": "356/2025/NĐ-CP", "layer": "chinh"}]
 
 
 def U(uid, text, level="khoan"):
@@ -56,8 +54,16 @@ def test_uy_quyen_dang_theo_quy_dinh():
 
 
 def test_van_ban_theo_so_hieu():
-    got, _, _ = run("L91_2025.D39.K1", "theo quy định của Nghị định số 13/2023/NĐ-CP ngày 17 tháng 4 năm 2023")
-    assert ("ND13_2023", "THAM_CHIEU_VB") in got
+    got, _, _ = run("L91_2025.D39.K1", "theo quy định của Nghị định số 356/2025/NĐ-CP")
+    assert ("ND356_2025", "THAM_CHIEU_VB") in got
+
+
+def test_van_ban_ngoai_corpus_theo_so_hieu():
+    # NĐ 13/2023 da het hieu luc, khong co trong corpus -> chua giai quyet, khong tao canh
+    got, unres, _ = run("L91_2025.D39.K1", "theo quy định của Nghị định số 13/2023/NĐ-CP ngày 17 tháng 4 năm 2023")
+    assert not [d for d, loai in got if loai == "THAM_CHIEU_VB"]
+    assert {(r["dich"], r["ly_do"]) for r in unres if r["loai"] == "THAM_CHIEU_VB"} == \
+        {("NGOAI:13/2023/NĐ-CP", "van ban ngoai corpus")}
 
 
 def test_nghi_dinh_dan_luat_khong_co_chu_cua():

@@ -15,8 +15,7 @@ trich xuat cua parser), tu duyet ban cay data/xem_cay/corpus_cay.json, roi kiem 
   + Ma bam file goc khop documents.json.
   6. Dinh dang : corpus chinh thuc la MOT file units.jsonl + MOT file documents.json (theo GVHD); data/corpus khong co
                  file don vi tach theo tung van ban; moi van ban co toan van deu co don vi trong units.jsonl.
-  7. Metadata  : quan he thay the / huong dan khai bao HAI CHIEU, khong tro toi van ban ngoai documents.json;
-                 van ban lop lich_su co trang_thai het_hieu_luc va ngay het hieu luc.
+  7. Metadata  : quan he huong dan khai bao HAI CHIEU, khong tro toi van ban ngoai documents.json.
 Chay truoc MOI lan gan tag corpus (src/kiem_tra_truoc_tag.py goi script nay).
 Chay: python src/kiem_tra_ban_giao.py  -> in bang + ghi data/corpus/kiem_tra_ban_giao.md; loi thi thoat ma 1.
 """
@@ -54,10 +53,8 @@ def kiem_dinh_dang(docs, units):
         loi.append(f"data/corpus có file/thư mục ngoài định dạng chuẩn (chỉ units.jsonl + documents.json): {thua}")
     co_don_vi = {u["doc_id"] for u in units}
     for d, m in docs.items():
-        if m.get("layer") != "lich_su" and d not in co_don_vi:
+        if d not in co_don_vi:
             loi.append(f"{d}: văn bản lớp {m.get('layer')} nhưng không có đơn vị nào trong units.jsonl")
-        if m.get("layer") == "lich_su" and d in co_don_vi and m.get("status") != "het_hieu_luc":
-            loi.append(f"{d}: lớp lịch sử có đơn vị nhưng status khác het_hieu_luc")
     la = sorted(co_don_vi - set(docs))
     if la:
         loi.append(f"units.jsonl có đơn vị của văn bản không có trong documents.json: {la}")
@@ -65,18 +62,15 @@ def kiem_dinh_dang(docs, units):
 
 
 def kiem_metadata(docs):
-    """(7) quan he hai chieu, khong tro ra ngoai; lop lich su het hieu luc."""
+    """(7) quan he huong dan hai chieu, khong tro ra ngoai."""
     loi = []
     for d, m in docs.items():
-        for a, b in (("replaces", "replaced_by"), ("replaced_by", "replaces"), ("guides", "guided_by"),
-                     ("guided_by", "guides")):
+        for a, b in (("guides", "guided_by"), ("guided_by", "guides")):
             for t in m.get(a) or []:
                 if t not in docs:
                     loi.append(f"{d}.{a} → {t}: không có trong documents.json (quan hệ một chiều)")
                 elif d not in (docs[t].get(b) or []):
                     loi.append(f"{d}.{a} có {t} nhưng {t}.{b} thiếu {d}")
-        if m.get("layer") == "lich_su" and (m.get("status") != "het_hieu_luc" or not m.get("effective_to")):
-            loi.append(f"{d}: lớp lịch sử phải có status = het_hieu_luc và effective_to")
     return loi
 
 LEVELS = ("phan", "chuong", "muc", "tieu_muc", "dieu", "khoan", "diem")
@@ -259,10 +253,8 @@ def main():
           "(sau chuẩn hoá `text_norm` và các dòng sửa trong `data/corrections/`).",
           "- **Định dạng** (theo GVHD): corpus chính thức là **một** `units.jsonl` + **một** `documents.json`; "
           "`data/corpus` không có file tách theo từng văn bản; văn bản nào có toàn văn thì có đơn vị trong `units.jsonl`.",
-          "- **Metadata**: quan hệ thay thế/hướng dẫn khai báo hai chiều, không trỏ ra ngoài `documents.json`; "
-          f"văn bản lớp lịch sử có `status = het_hieu_luc` và ngày hết hiệu lực. Kết quả 6–7: "
-          f"{'ĐẠT' if not loi_67 else f'{len(loi_67)} LỖI'} ({len(docs)} văn bản trong documents.json, "
-          f"{sum(1 for m in docs.values() if m.get('layer') == 'lich_su')} văn bản lịch sử chỉ có metadata).", "",
+          "- **Metadata**: quan hệ hướng dẫn khai báo hai chiều, không trỏ ra ngoài `documents.json`. Kết quả 6–7: "
+          f"{'ĐẠT' if not loi_67 else f'{len(loi_67)} LỖI'} ({len(docs)} văn bản trong documents.json).", "",
           "| " + " | ".join(head) + " |", "|" + "---|" * len(head)]
     md += ["| " + " | ".join(str(x) for x in h) + " |" for h in hang]
     md += [f"| **Tổng** | {tong[0]} | {tong[1]} | {tong[2]} | {tong[3]} | {tong[4]} | | "
