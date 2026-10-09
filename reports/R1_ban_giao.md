@@ -64,11 +64,8 @@ Kiểm tra cuối (2026-10-08, worktree sạch tại `47904ba`):
 - `inventory.xlsx` không tái lập được từng byte (dấu thời gian openpyxl). Không ảnh hưởng dữ liệu; nếu cần thì cố định `wb.properties.modified` và ngày trong zip.
 
 ## Việc còn lại
-1. **Phúc duyệt 2 CSV đọc tay** (đọc `reports/R1_phieu_doc_tay.md`):
-   - `R1_khong_ton_tai_con_lai.csv`: cột `trang_thai_duyet` → `Phúc đã duyệt` / `Phúc đã sửa`. Chỉ 2 dòng còn trong unresolved cần đọc kỹ.
-   - `R1_loi_an_trong_refs.csv`: cột `xac_nhan_doc_tay` → `dung` / `sai - …` / `mo_ho - …`.
-   - Sau đó Claude kiểm không còn ô trống / dòng "chờ", rồi commit hai CSV (`python scripts/r1_phieu_doc_tay.py` nếu cần sinh lại phiếu). Việc này không đổi dữ liệu graph, không cần sinh lại `kg_stats.json`.
-2. **Minh duyệt R1**: CHANGELOG mục `kg-v1.0`, `data/graph/kg_stats.json`, `python scripts/check_integrity.py`, 2 CSV đọc tay; đồng ý phương án b (quyết định 9).
+1. ~~Phúc duyệt 2 CSV đọc tay~~ **Xong 2026-10-09** (`c419c05`): 24/24 + 24/24 dòng duyệt, không dòng nào sai / mơ hồ; graph và `kg_stats.json` không đổi.
+2. **Minh duyệt R1** theo `reports/R1_huong_dan_duyet_Minh.md`: chạy kiểm tra, đọc CHANGELOG, kiểm độc lập 31 cạnh mới ngoài phiếu đọc tay, đồng ý 6 điểm. Điểm 6 chưa chốt: `ND330_2026.D16.K4.Pc → ND330_2026.D16.K1` thô hơn câu gốc ("điểm a, b, c, d, đ, e, khoản 1" có dấu phẩy thừa; khoản 1 có điểm a–g) - ghi giới hạn hay sửa luật trước tag.
 3. **Người dùng gắn tag** (sau bước 1–2): `git tag -a kg-v1.0 -m "kg-v1.0"` rồi `git push origin kg-v1.0`. Không tự gắn tag.
 4. Sau đó mới làm **R2** (`Huong_dan_viet_paper_KG_v3/02_R2_Script_lay_mau_va_sheet_cham.docx`). Lưu ý cho R2:
    - Chỉ bắt đầu khi `git describe` = `kg-v1.0` và working tree sạch ở các đường dẫn dữ liệu (R2 ghi commit hash vào `sampling_log.json`).
