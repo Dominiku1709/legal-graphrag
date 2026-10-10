@@ -1,0 +1,72 @@
+{
+  "phien_ban": "kg-v1.0",
+  "commit": "c19cf7dc2b0950960c4f082b9bd41dc68a0f947e",
+  "chay_thu": false,
+  "seed": 20261007,
+  "tong_the": {
+    "THAM_CHIEU_cung_vb": 755,
+    "THAM_CHIEU_lien_vb": 70,
+    "UY_QUYEN": 44,
+    "QUY_DINH_CHI_TIET": 62,
+    "DINH_NGHIA": 54,
+    "unresolved_ngoai_corpus": 114,
+    "unresolved_khong_ton_tai": 2,
+    "recall_don_vi_khoan_diem_co_noi_dung": 4003
+  },
+  "so_mau": {
+    "THAM_CHIEU_cung_vb": 150,
+    "THAM_CHIEU_lien_vb": 70,
+    "UY_QUYEN": 44,
+    "QUY_DINH_CHI_TIET": 62,
+    "DINH_NGHIA": 54,
+    "unresolved_ngoai_corpus": 40,
+    "unresolved_khong_ton_tai": 2,
+    "recall": 100
+  },
+  "cach_cham": {
+    "THAM_CHIEU_cung_vb": "lay mau",
+    "THAM_CHIEU_lien_vb": "toan bo",
+    "UY_QUYEN": "toan bo",
+    "QUY_DINH_CHI_TIET": "toan bo",
+    "DINH_NGHIA": "toan bo",
+    "unresolved_ngoai_corpus": "lay mau",
+    "unresolved_khong_ton_tai": "toan bo"
+  },
+  "precision_tong_dong": 380,
+  "pilot": {
+    "so_dong": 20,
+    "moi_tang": 4,
+    "sample_id": [
+      "P001",
+      "P002",
+      "P003",
+      "P004",
+      "P005",
+      "P006",
+      "P007",
+      "P008",
+      "P009",
+      "P010",
+      "P011",
+      "P012",
+      "P013",
+      "P014",
+      "P015",
+      "P016",
+      "P017",
+      "P018",
+      "P019",
+      "P020"
+    ]
+  },
+  "recall_chia": {
+    "chung": 20,
+    "Minh": 40,
+    "Bac": 40,
+    "moi_nguoi_cham": 60
+  },
+  "nguoi_cham": [
+    "Minh",
+    "Bac"
+  ]
+}

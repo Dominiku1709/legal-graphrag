@@ -1,0 +1,43 @@
+﻿sample_id,nguon,dich,loai,cap_dich,cum_goc,ly_do,rule_id
+U001,L116_2025.D43.K2.Pa,NGOAI:19/2023/QH15,THAM_CHIEU,ngoai_corpus,điểm d khoản 1 Điều 16,van ban ngoai corpus,R_SCOPE_INHERIT
+U002,L116_2025.D43.K9,NGOAI:43/2024/QH15,THAM_CHIEU_VB,van_ban,Luật số 43/2024/QH15,van ban ngoai corpus,R_VB_SO_HIEU
+U003,L116_2025.D43.K11,NGOAI:09/2022/QH15,THAM_CHIEU_VB,van_ban,Luật số 09/2022/QH15,van ban ngoai corpus,R_VB_SO_HIEU
+U004,L116_2025.D43.K11,NGOAI:11/2022/QH15,THAM_CHIEU_VB,van_ban,Luật số 11/2022/QH15,van ban ngoai corpus,R_VB_SO_HIEU
+U005,L116_2025.D43.K8.Pb,NGOAI:20/2023/QH15,THAM_CHIEU,ngoai_corpus,khoản 1 Điều 5,van ban ngoai corpus,R_SCOPE_INHERIT
+U006,L116_2025.D45.K2,NGOAI:35/2018/QH14,THAM_CHIEU_VB,van_ban,Luật số 35/2018/QH14,van ban ngoai corpus,R_VB_SO_HIEU
+U007,L116_2025.D43.K8.Pc,NGOAI:20/2023/QH15,THAM_CHIEU,ngoai_corpus,điểm a khoản 4 Điều 46,van ban ngoai corpus,R_SCOPE_INHERIT
+U008,L116_2025.D43.K10,NGOAI:84/2025/QH15,THAM_CHIEU_VB,van_ban,Luật số 84/2025/QH15,van ban ngoai corpus,R_VB_SO_HIEU
+U009,L116_2025.D43.K8.Pc,NGOAI:20/2023/QH15,THAM_CHIEU,ngoai_corpus,khoản 4 Điều 44,van ban ngoai corpus,R_SCOPE_INHERIT
+U010,L116_2025.D43.K11,NGOAI:88/2025/QH15,THAM_CHIEU_VB,van_ban,Luật số 88/2025/QH15,van ban ngoai corpus,R_VB_SO_HIEU
+U011,ND330_2026.D4.K4,NGOAI:của Luật Xử lý vi phạm hành chính,THAM_CHIEU,ngoai_corpus,Điều 63 của Luật Xử lý vi phạm hành chính,van ban ngoai corpus,R_REF_TEN_VB
+U012,L116_2025.D43.K8.Pd,NGOAI:20/2023/QH15,THAM_CHIEU,ngoai_corpus,điểm a khoản 1 Điều 47,van ban ngoai corpus,R_SCOPE_INHERIT
+U013,ND343_2026.D49.K1,NGOAI:142/2016/NĐ-CP,THAM_CHIEU_VB,van_ban,Nghị định số 142/2016/NĐ-CP,van ban ngoai corpus,R_VB_SO_HIEU
+U014,L116_2025.D43.K1.Pb,NGOAI:33/2024/QH15,THAM_CHIEU,ngoai_corpus,khoản 4 Điều 58,van ban ngoai corpus,R_SCOPE_INHERIT
+U015,L116_2025.D43.K4.Pa,NGOAI:71/2025/QH15,THAM_CHIEU,ngoai_corpus,điểm a khoản 1 Điều 25,van ban ngoai corpus,R_SCOPE_INHERIT
+U016,L116_2025.D43.K3,NGOAI:89/2025/QH15,THAM_CHIEU_VB,van_ban,Luật số 89/2025/QH15,van ban ngoai corpus,R_VB_SO_HIEU
+U017,L116_2025.D43.K13,NGOAI:94/2025/QH15,THAM_CHIEU_VB,van_ban,Luật số 94/2025/QH15,van ban ngoai corpus,R_VB_SO_HIEU
+U018,L116_2025.D43.K3,NGOAI:118/2025/QH15,THAM_CHIEU_VB,van_ban,Luật số 118/2025/QH15,van ban ngoai corpus,R_VB_SO_HIEU
+U019,L116_2025.D43.K15,NGOAI:90/2025/QH15,THAM_CHIEU_VB,van_ban,Luật số 90/2025/QH15,van ban ngoai corpus,R_VB_SO_HIEU
+U020,L116_2025.D43.K3,NGOAI:94/2025/QH15,THAM_CHIEU_VB,van_ban,Luật số 94/2025/QH15,van ban ngoai corpus,R_VB_SO_HIEU
+U021,L116_2025.D43.K15,NGOAI:18/2023/QH15,THAM_CHIEU,ngoai_corpus,điểm e khoản 1 Điều 23 của Luật Phòng thủ dân sự số 18/2023/QH15 đã được sửa đổi,van ban ngoai corpus,R_REF_SO_HIEU
+U022,L116_2025.D43.K8.Pc,NGOAI:20/2023/QH15,THAM_CHIEU,ngoai_corpus,điểm c khoản 1 Điều 20,van ban ngoai corpus,R_SCOPE_INHERIT
+U023,L116_2025.D43.K14,L116_2025.D29.K8,THAM_CHIEU,khoan,khoản 8 Điều 29,khong ton tai trong corpus,R_REF_CUNG_VB
+U024,L116_2025.D43.K2.Pa,NGOAI:19/2023/QH15,THAM_CHIEU,ngoai_corpus,khoản 1 và khoản 3 Điều 19,van ban ngoai corpus,R_SCOPE_INHERIT
+U025,ND330_2026.D8.K4,NGOAI:190/2025/NĐ-CP,THAM_CHIEU_VB,van_ban,Nghị định số 190/2025/NĐ-CP,van ban ngoai corpus,R_VB_SO_HIEU
+U026,ND356_2025.D42.K3,NGOAI:165/2025/NĐ-CP,THAM_CHIEU,ngoai_corpus,khoản 2 Điều 16 của Nghị định số 165/2025/NĐ-CP,van ban ngoai corpus,R_REF_SO_HIEU
+U027,L116_2025.D43.K3,NGOAI:72/2020/QH14,THAM_CHIEU_VB,van_ban,Luật số 72/2020/QH14,van ban ngoai corpus,R_VB_SO_HIEU
+U028,L116_2025.D43.K9,NGOAI:67/2025/QH15,THAM_CHIEU,ngoai_corpus,điểm b khoản 2 Điều 12 của Luật Thuế thu nhập doanh nghiệp số 67/2025/QH15,van ban ngoai corpus,R_REF_SO_HIEU
+U029,L116_2025.D43.K8.Pd,NGOAI:20/2023/QH15,THAM_CHIEU,ngoai_corpus,điểm d khoản 1 Điều 42,van ban ngoai corpus,R_SCOPE_INHERIT
+U030,L116_2025.D43.K9,NGOAI:84/2025/QH15,THAM_CHIEU_VB,van_ban,Luật số 84/2025/QH15,van ban ngoai corpus,R_VB_SO_HIEU
+U031,L116_2025.D43.K1.Pa,NGOAI:33/2024/QH15,THAM_CHIEU,ngoai_corpus,điểm b khoản 2 Điều 36,van ban ngoai corpus,R_SCOPE_INHERIT
+U032,L116_2025.D43.K12,NGOAI:21/2023/QH15,THAM_CHIEU_VB,van_ban,Luật số 21/2023/QH15,van ban ngoai corpus,R_VB_SO_HIEU
+U033,ND330_2026.D11.K4,ND330_2026.D11.K1.Pdd,THAM_CHIEU,diem,"điểm d, đ khoản 1 và khoản 2 Điều này",khong ton tai trong corpus,R_REF_DIEU_NAY
+U034,L116_2025.D43.K6,NGOAI:84/2025/QH15,THAM_CHIEU_VB,van_ban,Luật số 84/2025/QH15,van ban ngoai corpus,R_VB_SO_HIEU
+U035,ND330_2026.D76.K3.Pd,NGOAI:của Luật Xử lý vi phạm hành chính,THAM_CHIEU,ngoai_corpus,điểm a và e khoản 1 Điều 28 của Luật Xử lý vi phạm hành chính,van ban ngoai corpus,R_REF_TEN_VB
+U036,L116_2025.D43.K3,NGOAI:20/2023/QH15,THAM_CHIEU_VB,van_ban,Luật số 20/2023/QH15,van ban ngoai corpus,R_VB_SO_HIEU
+U037,ND330_2026.D75.K2.Pd,NGOAI:của Luật Xử lý vi phạm hành chính,THAM_CHIEU,ngoai_corpus,điểm a và e khoản 1 Điều 28 của Luật Xử lý vi phạm hành chính,van ban ngoai corpus,R_REF_TEN_VB
+U038,L116_2025.D43.K9,NGOAI:58/2024/QH15,THAM_CHIEU_VB,van_ban,Luật số 58/2024/QH15,van ban ngoai corpus,R_VB_SO_HIEU
+U039,L116_2025.D43.K13,NGOAI:81/2025/QH15,THAM_CHIEU_VB,van_ban,Luật số 81/2025/QH15,van ban ngoai corpus,R_VB_SO_HIEU
+U040,L116_2025.D43.K5.Pdd,NGOAI:60/2024/QH15,THAM_CHIEU,ngoai_corpus,khoản 4 Điều 43,van ban ngoai corpus,R_SCOPE_INHERIT
+U041,L116_2025.D43.K5.Pa,NGOAI:60/2024/QH15,THAM_CHIEU,ngoai_corpus,khoản 4 Điều 25,van ban ngoai corpus,R_SCOPE_INHERIT
+U042,ND330_2026.D81.K2.Pb,NGOAI:của Luật Xử lý vi phạm hành chính,THAM_CHIEU,ngoai_corpus,điểm c khoản 1 Điều 65 của Luật Xử lý vi phạm hành chính,van ban ngoai corpus,R_REF_TEN_VB

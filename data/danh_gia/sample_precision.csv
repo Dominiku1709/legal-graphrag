@@ -1,0 +1,381 @@
+﻿sample_id,dot,tang,nguon,dich,loai,cap_dich,cum_goc,rule_id
+P001,pilot,THAM_CHIEU_cung_vb,ND332_2026.D9.K1,ND332_2026.D6,THAM_CHIEU,dieu,Điều 6,R_REF_PHAM_VI_LAN
+P002,pilot,THAM_CHIEU_lien_vb,ND356_2025.D7.K3,L91_2025.D17.K1.Pd,THAM_CHIEU,diem,điểm d khoản 1 Điều 17 của Luật Bảo vệ dữ liệu cá nhân có thu phí để cung cấp dịch vụ cho ch,R_REF_TEN_VB
+P003,pilot,QUY_DINH_CHI_TIET,ND331_2026.D1,L116_2025.D10.K6,QUY_DINH_CHI_TIET,khoan,khoản 6 Điều 10,R_REF_PHAM_VI_LAN
+P004,pilot,UY_QUYEN,ND333_2026.D24.K6,CQ:Bộ trưởng Bộ Công an,UY_QUYEN,co_quan,Bộ trưởng Bộ Công an ban hành,R_UY_QUYEN_GIAO
+P005,pilot,DINH_NGHIA,L116_2025.D2.K5,KN:không gian mạng,DINH_NGHIA,khai_niem,,(build_graph: Giai thich tu ngu)
+P006,pilot,THAM_CHIEU_cung_vb,ND330_2026.D34.K3,ND330_2026.D34.K1,THAM_CHIEU,khoan,"khoản 1, 2 Điều này",R_REF_DIEU_NAY
+P007,pilot,UY_QUYEN,L91_2025.D33.K3,CQ:Chính phủ,UY_QUYEN,co_quan,Chính phủ quy định,R_UY_QUYEN_GIAO
+P008,pilot,QUY_DINH_CHI_TIET,ND343_2026.D1.K1.Pa,L116_2025.D5.K1.Pi,QUY_DINH_CHI_TIET,diem,"Điểm a, b, c, d, đ, e, g, h, i, k, l, m khoản 1 Điều 5",R_SCOPE_INHERIT_TEN
+P009,pilot,THAM_CHIEU_lien_vb,ND330_2026.D29.K2.Pb,L116_2025.D14.K1,THAM_CHIEU,khoan,khoản 1 và khoản 2 Điều 14 của Luật An ninh mạng,R_REF_TEN_VB
+P010,pilot,QUY_DINH_CHI_TIET,ND356_2025.D1,L91_2025.D31.K4.Pb,QUY_DINH_CHI_TIET,diem,điểm b khoản 4 Điều 31,R_REF_PHAM_VI_LAN
+P011,pilot,THAM_CHIEU_cung_vb,ND341_2026.D8.K1.Pb,ND341_2026.D5.K1,THAM_CHIEU,khoan,khoản 1 Điều 5 Nghị định này,R_REF_VB_NAY
+P012,pilot,UY_QUYEN,L116_2025.D31.K2,CQ:Chính phủ,UY_QUYEN,co_quan,Chính phủ quy định,R_UY_QUYEN_GIAO
+P013,pilot,DINH_NGHIA,L91_2025.D2.K10,KN:bên thứ ba,DINH_NGHIA,khai_niem,,(build_graph: Giai thich tu ngu)
+P014,pilot,THAM_CHIEU_lien_vb,ND343_2026.D23.K5,L116_2025.D5.K1,THAM_CHIEU,khoan,khoản 1 Điều 5 Luật An ninh mạng phù hợp với hoạt động tác chiến không gian mạng,R_REF_TEN_VB
+P015,pilot,THAM_CHIEU_lien_vb,ND330_2026.D30.K1.Pc,L116_2025.D13.K2,THAM_CHIEU,khoan,"các khoản 1, 2, 3 Điều 13 Luật An ninh mạng trên hệ thống thông tin thuộc phạm vi quản lý k",R_REF_TEN_VB
+P016,pilot,QUY_DINH_CHI_TIET,ND331_2026.D1,L116_2025.D8.K2,QUY_DINH_CHI_TIET,khoan,khoản 2 Điều 8,R_REF_PHAM_VI_LAN
+P017,pilot,THAM_CHIEU_cung_vb,ND331_2026.D30.K6,ND331_2026.D29,THAM_CHIEU,dieu,Điều 29,R_REF_PHAM_VI_LAN
+P018,pilot,DINH_NGHIA,L116_2025.D2.K21,KN:sản phẩm an ninh mạng,DINH_NGHIA,khai_niem,,(build_graph: Giai thich tu ngu)
+P019,pilot,DINH_NGHIA,ND331_2026.D3.K4,KN:cấp độ an ninh mạng hệ thống thông tin được hiểu,DINH_NGHIA,khai_niem,,(build_graph: Giai thich tu ngu)
+P020,pilot,UY_QUYEN,L91_2025.D23.K5,CQ:Chính phủ,UY_QUYEN,co_quan,Chính phủ quy định,R_UY_QUYEN_GIAO
+P021,chinh,THAM_CHIEU_cung_vb,ND332_2026.D10.K4,ND332_2026.D9.K3,THAM_CHIEU,khoan,khoản 3 Điều 9 Nghị định này,R_REF_VB_NAY
+P022,chinh,THAM_CHIEU_lien_vb,ND330_2026.D64.K1.Pe,L91_2025.D9,THAM_CHIEU,dieu,Điều 9 Luật Bảo vệ dữ liệu cá nhân,R_REF_TEN_VB
+P023,chinh,DINH_NGHIA,L116_2025.D2.K13,KN:tấn công mạng,DINH_NGHIA,khai_niem,,(build_graph: Giai thich tu ngu)
+P024,chinh,THAM_CHIEU_lien_vb,ND343_2026.D23.K6,L116_2025.D5.K1,THAM_CHIEU,khoan,khoản 1 Điều 5 Luật An ninh mạng của lực lượng chuyên trách bảo vệ an ninh mạng,R_REF_TEN_VB
+P025,chinh,THAM_CHIEU_cung_vb,ND356_2025.D25.K1.Pdd,ND356_2025.D22.K2.Pc,THAM_CHIEU,diem,điểm c khoản 2 Điều 22 Nghị định này,R_REF_VB_NAY
+P026,chinh,THAM_CHIEU_cung_vb,ND330_2026.D18.K2,ND330_2026.D18.K1,THAM_CHIEU,khoan,khoản 1 Điều này,R_REF_DIEU_NAY
+P027,chinh,THAM_CHIEU_cung_vb,ND330_2026.D43.K3,ND330_2026.D43.K1.Pa,THAM_CHIEU,diem,"điểm a, c khoản 1, khoản 2 Điều này",R_REF_DIEU_NAY
+P028,chinh,THAM_CHIEU_cung_vb,ND330_2026.D74.K2.Pc,ND330_2026.D74.K2.Pb,THAM_CHIEU,diem,điểm b khoản này,R_DIEM_KHOAN_NAY
+P029,chinh,THAM_CHIEU_cung_vb,ND330_2026.D54.K5.Pa,ND330_2026.D54.K3,THAM_CHIEU,khoan,khoản 3 Điều này,R_REF_DIEU_NAY
+P030,chinh,THAM_CHIEU_cung_vb,L116_2025.D25.K1,L116_2025.D13.K3,THAM_CHIEU,khoan,"các khoản 1, 2, 3 Điều 13",R_REF_PHAM_VI_LAN
+P031,chinh,UY_QUYEN,L116_2025.D29.K3,CQ:Chính phủ,UY_QUYEN,co_quan,Chính phủ quy định,R_UY_QUYEN_GIAO
+P032,chinh,THAM_CHIEU_cung_vb,ND330_2026.D11.K5.Pb,ND330_2026.D11.K3,THAM_CHIEU,khoan,khoản 3 Điều này,R_REF_DIEU_NAY
+P033,chinh,UY_QUYEN,ND329_2026.D11.K4.Pa,CQ:Bộ trưởng Bộ Công an quyết định hoặc ủy quyền việc,UY_QUYEN,co_quan,Bộ trưởng Bộ Công an quyết định hoặc ủy quyền việc ban hành,R_UY_QUYEN_GIAO
+P034,chinh,QUY_DINH_CHI_TIET,ND356_2025.D1,L91_2025.D17.K3,QUY_DINH_CHI_TIET,khoan,khoản 3 Điều 17,R_REF_PHAM_VI_LAN
+P035,chinh,THAM_CHIEU_cung_vb,ND330_2026.D67.K4.Pa,ND330_2026.D67.K3,THAM_CHIEU,khoan,khoản 2 và khoản 3 Điều này,R_REF_DIEU_NAY
+P036,chinh,THAM_CHIEU_lien_vb,ND333_2026.D24.K2,L116_2025.D34.K2,THAM_CHIEU,khoan,khoản 2 Điều 34 của Luật An ninh mạng phải được tập huấn kiến thức,R_REF_TEN_VB
+P037,chinh,THAM_CHIEU_lien_vb,ND356_2025.D18.K1,L91_2025.D20.K1,THAM_CHIEU,khoan,khoản 1 Điều 20 Luật Bảo vệ dữ liệu cá nhân phải lập hồ sơ đánh giá tác động chuy,R_REF_TEN_VB
+P038,chinh,THAM_CHIEU_lien_vb,ND356_2025.D41.K1,L91_2025.D33.K2,THAM_CHIEU,khoan,khoản 2 Điều 33 của Luật Bảo vệ dữ liệu cá nhân trong thời gian 05 năm kể từ ngày Luậ,R_REF_TEN_VB
+P039,chinh,THAM_CHIEU_cung_vb,ND330_2026.D11.K6.Pc,ND330_2026.D11.K1,THAM_CHIEU,khoan,"khoản 1, 2, 3 Điều này",R_REF_DIEU_NAY
+P040,chinh,QUY_DINH_CHI_TIET,ND343_2026.D1.K1.Pa,L116_2025.D5.K1.Pm,QUY_DINH_CHI_TIET,diem,"Điểm a, b, c, d, đ, e, g, h, i, k, l, m khoản 1 Điều 5",R_SCOPE_INHERIT_TEN
+P041,chinh,THAM_CHIEU_cung_vb,L116_2025.D25.K1,L116_2025.D15.K1,THAM_CHIEU,khoan,khoản 1 Điều 15 của Luật này,R_REF_VB_NAY
+P042,chinh,QUY_DINH_CHI_TIET,ND331_2026.D1,L116_2025.D12.K5,QUY_DINH_CHI_TIET,khoan,khoản 5 Điều 12 Luật An ninh mạng,R_REF_TEN_VB
+P043,chinh,THAM_CHIEU_lien_vb,ND356_2025.D7.K6,L91_2025.D15.K2,THAM_CHIEU,khoan,khoản 2 Điều 15 của Luật Bảo vệ dữ liệu cá nhân dựa trên từng yêu cầu cụ thể của chủ,R_REF_TEN_VB
+P044,chinh,THAM_CHIEU_lien_vb,ND330_2026.D60.K1.Pb,L91_2025.D19.K1,THAM_CHIEU,khoan,khoản 1 Điều 19 Luật Bảo vệ dữ liệu cá nhân,R_REF_TEN_VB
+P045,chinh,THAM_CHIEU_cung_vb,L91_2025.D8.K2,L91_2025.D8.K6,THAM_CHIEU,khoan,"các khoản 3, 4, 5, 6 và 7 Điều này",R_REF_DIEU_NAY
+P046,chinh,THAM_CHIEU_lien_vb,ND343_2026.D24.K2,L116_2025.D25.K3,THAM_CHIEU,khoan,các khoản 2 và khoản 3 Điều 25 Luật An ninh mạng thông qua lực lượng chuyên trách bảo vệ an ninh,R_REF_TEN_VB
+P047,chinh,UY_QUYEN,L116_2025.D5.K2,CQ:Chính phủ,UY_QUYEN,co_quan,Chính phủ quy định chi tiết,R_UY_QUYEN_GIAO
+P048,chinh,UY_QUYEN,L116_2025.D30.K2,CQ:Chính phủ,UY_QUYEN,co_quan,Chính phủ quy định chi tiết,R_UY_QUYEN_GIAO
+P049,chinh,UY_QUYEN,L91_2025.D21.K7,CQ:Chính phủ,UY_QUYEN,co_quan,Chính phủ quy định,R_UY_QUYEN_GIAO
+P050,chinh,THAM_CHIEU_cung_vb,L116_2025.D7.K2.Pg,L116_2025.D7.K1,THAM_CHIEU,khoan,khoản 1 Điều này,R_REF_DIEU_NAY
+P051,chinh,QUY_DINH_CHI_TIET,ND333_2026.D1.K1,L116_2025.D25.K4,QUY_DINH_CHI_TIET,khoan,khoản 4 Điều 25,R_REF_PHAM_VI_LAN
+P052,chinh,THAM_CHIEU_cung_vb,ND330_2026.D17.K4.Pg,ND330_2026.D17.K1,THAM_CHIEU,khoan,"khoản 1, 2 Điều này",R_REF_DIEU_NAY
+P053,chinh,THAM_CHIEU_lien_vb,ND330_2026.D45.K1.Pb,L91_2025.D19,THAM_CHIEU,dieu,Điều 19 Luật Bảo vệ dữ liệu cá nhân,R_REF_TEN_VB
+P054,chinh,UY_QUYEN,L91_2025.D17.K3,CQ:Chính phủ,UY_QUYEN,co_quan,Chính phủ quy định chi tiết,R_UY_QUYEN_GIAO
+P055,chinh,THAM_CHIEU_cung_vb,ND333_2026.D9.K4,ND333_2026.D9.K3.Pdd,THAM_CHIEU,diem,điểm c và điểm đ khoản 3 Điều này,R_REF_DIEU_NAY
+P056,chinh,THAM_CHIEU_lien_vb,ND343_2026.D3,L116_2025.D5.K1.Pi,THAM_CHIEU,diem,"điểm e, h, i, k, m khoản 1 Điều 5 Luật An ninh mạng",R_REF_TEN_VB
+P057,chinh,DINH_NGHIA,L116_2025.D2.K8,KN:chủ quản hệ thống thông tin,DINH_NGHIA,khai_niem,,(build_graph: Giai thich tu ngu)
+P058,chinh,QUY_DINH_CHI_TIET,ND343_2026.D1.K1.Pa,L116_2025.D26.K3,QUY_DINH_CHI_TIET,khoan,khoản 3 Điều 26,R_SCOPE_INHERIT_TEN
+P059,chinh,DINH_NGHIA,L116_2025.D2.K22,KN:dịch vụ an ninh mạng,DINH_NGHIA,khai_niem,,(build_graph: Giai thich tu ngu)
+P060,chinh,THAM_CHIEU_cung_vb,ND333_2026.D6.K4,ND333_2026.D6.K3,THAM_CHIEU,khoan,khoản 3 Điều này,R_REF_DIEU_NAY
+P061,chinh,QUY_DINH_CHI_TIET,ND333_2026.D1.K1,L116_2025.D34.K5,QUY_DINH_CHI_TIET,khoan,khoản 5 Điều 34 Luật An ninh mạng gồm các nội dung sau đây:,R_REF_TEN_VB
+P062,chinh,THAM_CHIEU_lien_vb,ND330_2026.D30.K1.Pb,L116_2025.D13.K3,THAM_CHIEU,khoan,"các khoản 1, 2, 3 Điều 13 Luật An ninh mạng",R_REF_TEN_VB
+P063,chinh,THAM_CHIEU_cung_vb,L116_2025.D19.K4,L116_2025.D19.K6,THAM_CHIEU,khoan,khoản 5 và khoản 6 Điều này,R_REF_DIEU_NAY
+P064,chinh,DINH_NGHIA,L91_2025.D2.K6,KN:xử lý dữ liệu cá nhân,DINH_NGHIA,khai_niem,,(build_graph: Giai thich tu ngu)
+P065,chinh,THAM_CHIEU_cung_vb,ND330_2026.D15.K4.Pdd,ND330_2026.D15.K2,THAM_CHIEU,khoan,"khoản 1, 2 Điều này",R_REF_DIEU_NAY
+P066,chinh,THAM_CHIEU_lien_vb,ND343_2026.D23.K4,L116_2025.D5.K1,THAM_CHIEU,khoan,khoản 1 Điều 5 Luật An ninh mạng để phục vụ phòng ngừa,R_REF_TEN_VB
+P067,chinh,THAM_CHIEU_cung_vb,L116_2025.D18.K2,L116_2025.D18.K1.Pc,THAM_CHIEU,diem,"điểm a, b, c, d và e khoản 1 Điều này",R_REF_DIEU_NAY
+P068,chinh,QUY_DINH_CHI_TIET,ND333_2026.D1.K1,L116_2025.D5.K1.Pg,QUY_DINH_CHI_TIET,diem,"điểm a, b, c, d, đ, g, k, l, m khoản 1 Điều 5",R_REF_PHAM_VI_LAN
+P069,chinh,UY_QUYEN,L116_2025.D27.K5,CQ:Bộ trưởng Bộ Công an,UY_QUYEN,co_quan,Bộ trưởng Bộ Công an ban hành,R_UY_QUYEN_GIAO
+P070,chinh,DINH_NGHIA,ND327_2026.D3.K1,KN:nhà cung cấp dịch vụ,DINH_NGHIA,khai_niem,,(build_graph: Giai thich tu ngu)
+P071,chinh,THAM_CHIEU_cung_vb,ND330_2026.D75.K4.Pc,ND330_2026.D75.K4.Pb,THAM_CHIEU,diem,điểm b khoản này,R_DIEM_KHOAN_NAY
+P072,chinh,THAM_CHIEU_lien_vb,ND356_2025.D17.K3,L91_2025.D20.K6.Pa,THAM_CHIEU,diem,"điểm a, b, c khoản 6 Điều 20 Luật Bảo vệ dữ liệu cá nhân không phải thực hiện quy định về đánh",R_REF_TEN_VB
+P073,chinh,UY_QUYEN,L91_2025.D8.K7,CQ:Chính phủ,UY_QUYEN,co_quan,Chính phủ quy định,R_UY_QUYEN_GIAO
+P074,chinh,THAM_CHIEU_cung_vb,L116_2025.D25.K1,L116_2025.D13.K2,THAM_CHIEU,khoan,"các khoản 1, 2, 3 Điều 13",R_REF_PHAM_VI_LAN
+P075,chinh,THAM_CHIEU_cung_vb,ND332_2026.D13.K5,ND332_2026.D9.K3,THAM_CHIEU,khoan,khoản 3 Điều 9 Nghị định này,R_REF_VB_NAY
+P076,chinh,QUY_DINH_CHI_TIET,ND341_2026.D1,L116_2025.D28.K1.Pa,QUY_DINH_CHI_TIET,diem,"điểm a khoản 1, điểm c khoản 2, khoản 3 Điều 28",R_REF_PHAM_VI_LAN
+P077,chinh,UY_QUYEN,ND330_2026.D29.K2.Pc,CQ:Chính phủ,UY_QUYEN,co_quan,theo quy định của Chính phủ,R_UY_QUYEN_THEO_QD
+P078,chinh,UY_QUYEN,L91_2025.D6.K3,CQ:Chính phủ,UY_QUYEN,co_quan,Chính phủ quy định,R_UY_QUYEN_GIAO
+P079,chinh,QUY_DINH_CHI_TIET,ND332_2026.D1.K1,L116_2025.D29.K3,QUY_DINH_CHI_TIET,khoan,khoản 3 Điều 29 Luật An ninh mạng số 116/2025/QH15 gồm:,R_REF_SO_HIEU
+P080,chinh,THAM_CHIEU_lien_vb,ND356_2025.D7.K1,L91_2025.D17.K1.Pd,THAM_CHIEU,diem,điểm d khoản 1 Điều 17 của Luật Bảo vệ dữ liệu cá nhân phải xác lập thỏa thuận về việc chuyể,R_REF_TEN_VB
+P081,chinh,THAM_CHIEU_lien_vb,ND333_2026.D28.K4,L116_2025.D34.K1,THAM_CHIEU,khoan,"khoản 1, khoản 2 Điều 34 của Luật An ninh mạng",R_REF_TEN_VB
+P082,chinh,THAM_CHIEU_cung_vb,ND330_2026.D66.K5.Pb,ND330_2026.D66.K2,THAM_CHIEU,khoan,khoản 2 Điều này,R_REF_DIEU_NAY
+P083,chinh,QUY_DINH_CHI_TIET,ND343_2026.D1.K1.Pa,L116_2025.D5.K1.Pa,QUY_DINH_CHI_TIET,diem,"Điểm a, b, c, d, đ, e, g, h, i, k, l, m khoản 1 Điều 5",R_SCOPE_INHERIT_TEN
+P084,chinh,THAM_CHIEU_cung_vb,ND330_2026.D11.K5.Pa,ND330_2026.D11.K2,THAM_CHIEU,khoan,"khoản 1, 2, 3 Điều này",R_REF_DIEU_NAY
+P085,chinh,QUY_DINH_CHI_TIET,ND333_2026.D1.K1,L116_2025.D5.K1.Pc,QUY_DINH_CHI_TIET,diem,"điểm a, b, c, d, đ, g, k, l, m khoản 1 Điều 5",R_REF_PHAM_VI_LAN
+P086,chinh,UY_QUYEN,L116_2025.D25.K3,CQ:Chính phủ,UY_QUYEN,co_quan,theo quy định của Chính phủ,R_UY_QUYEN_THEO_QD
+P087,chinh,DINH_NGHIA,L116_2025.D2.K6,KN:không gian mạng quốc gia,DINH_NGHIA,khai_niem,,(build_graph: Giai thich tu ngu)
+P088,chinh,THAM_CHIEU_cung_vb,ND356_2025.D13.K3,ND356_2025.D13.K2,THAM_CHIEU,khoan,khoản 2 Điều này,R_REF_DIEU_NAY
+P089,chinh,DINH_NGHIA,L116_2025.D2.K15,KN:gián điệp mạng,DINH_NGHIA,khai_niem,,(build_graph: Giai thich tu ngu)
+P090,chinh,THAM_CHIEU_lien_vb,ND330_2026.D29.K2.Pb,L116_2025.D13.K1,THAM_CHIEU,khoan,"các khoản 1, 2 và 3 Điều 13",R_REF_PHAM_VI_LAN
+P091,chinh,THAM_CHIEU_lien_vb,ND356_2025.D5.K1,L91_2025.D4.K1,THAM_CHIEU,khoan,khoản 1 Điều 4 của Luật Bảo vệ dữ liệu cá nhân,R_REF_TEN_VB
+P092,chinh,QUY_DINH_CHI_TIET,ND343_2026.D1.K1.Pa,L116_2025.D5.K1.Pe,QUY_DINH_CHI_TIET,diem,"Điểm a, b, c, d, đ, e, g, h, i, k, l, m khoản 1 Điều 5",R_SCOPE_INHERIT_TEN
+P093,chinh,DINH_NGHIA,L116_2025.D2.K7,KN:hệ thống thông tin,DINH_NGHIA,khai_niem,,(build_graph: Giai thich tu ngu)
+P094,chinh,THAM_CHIEU_cung_vb,ND330_2026.D76.K3.Pc,ND330_2026.D76.K3.Pb,THAM_CHIEU,diem,điểm b khoản này,R_DIEM_KHOAN_NAY
+P095,chinh,THAM_CHIEU_cung_vb,ND341_2026.D7.K2,ND341_2026.D5.K3,THAM_CHIEU,khoan,khoản 3 Điều 5 Nghị định này,R_REF_VB_NAY
+P096,chinh,THAM_CHIEU_lien_vb,ND331_2026.D26.K1,L116_2025.D12.K4,THAM_CHIEU,khoan,khoản 4 Điều 12 Luật An ninh mạng:,R_REF_TEN_VB
+P097,chinh,DINH_NGHIA,L91_2025.D2.K8,KN:bên xử lý dữ liệu cá nhân,DINH_NGHIA,khai_niem,,(build_graph: Giai thich tu ngu)
+P098,chinh,UY_QUYEN,L116_2025.D23.K1.Pd,CQ:Chính phủ,UY_QUYEN,co_quan,theo quy định của Chính phủ,R_UY_QUYEN_THEO_QD
+P099,chinh,DINH_NGHIA,L116_2025.D2.K23,KN:hệ thống thông tin cơ yếu,DINH_NGHIA,khai_niem,,(build_graph: Giai thich tu ngu)
+P100,chinh,UY_QUYEN,L116_2025.D10.K6,CQ:Chính phủ,UY_QUYEN,co_quan,Chính phủ quy định chi tiết,R_UY_QUYEN_GIAO
+P101,chinh,DINH_NGHIA,L116_2025.D2.K1,KN:an ninh mạng,DINH_NGHIA,khai_niem,,(build_graph: Giai thich tu ngu)
+P102,chinh,THAM_CHIEU_cung_vb,ND330_2026.D41.K3.Pa,ND330_2026.D41.K1,THAM_CHIEU,khoan,khoản 1 Điều này,R_REF_DIEU_NAY
+P103,chinh,THAM_CHIEU_cung_vb,ND332_2026.D16.K1,ND332_2026.D3.K4.Pd,THAM_CHIEU,diem,"điểm a, b, c và d khoản 4 Điều 3 Nghị định này",R_REF_VB_NAY
+P104,chinh,THAM_CHIEU_cung_vb,ND330_2026.D24.K3,ND330_2026.D24.K2,THAM_CHIEU,khoan,"khoản 1, 2 Điều này",R_REF_DIEU_NAY
+P105,chinh,QUY_DINH_CHI_TIET,ND343_2026.D1.K1.Pa,L116_2025.D8.K2,QUY_DINH_CHI_TIET,khoan,khoản 2 Điều 8,R_SCOPE_INHERIT_TEN
+P106,chinh,THAM_CHIEU_cung_vb,ND343_2026.D2.K1,ND343_2026.D1.K1.Pa,THAM_CHIEU,diem,điểm a khoản 1 Điều 1 Nghị định này,R_REF_VB_NAY
+P107,chinh,THAM_CHIEU_lien_vb,ND333_2026.D24.K1,L116_2025.D34.K1,THAM_CHIEU,khoan,khoản 1 Điều 34 của Luật An ninh mạng được xác định đáp ứng yêu cầu về kiến thức,R_REF_TEN_VB
+P108,chinh,QUY_DINH_CHI_TIET,ND333_2026.D1.K1,L116_2025.D5.K1.Pk,QUY_DINH_CHI_TIET,diem,"điểm a, b, c, d, đ, g, k, l, m khoản 1 Điều 5",R_REF_PHAM_VI_LAN
+P109,chinh,DINH_NGHIA,L91_2025.D2.K5,KN:chủ thể dữ liệu cá nhân,DINH_NGHIA,khai_niem,,(build_graph: Giai thich tu ngu)
+P110,chinh,UY_QUYEN,L116_2025.D22.K4,CQ:Chính phủ,UY_QUYEN,co_quan,Chính phủ quy định chi tiết,R_UY_QUYEN_GIAO
+P111,chinh,THAM_CHIEU_lien_vb,ND330_2026.D53.K1.Pa,L91_2025.D17.K1,THAM_CHIEU,khoan,khoản 1 Điều 17 Luật Bảo vệ dữ liệu cá nhân,R_REF_TEN_VB
+P112,chinh,DINH_NGHIA,ND333_2026.D3.K2,KN:người sử dụng dịch vụ tại việt nam,DINH_NGHIA,khai_niem,,(build_graph: Giai thich tu ngu)
+P113,chinh,THAM_CHIEU_lien_vb,ND333_2026.D1.K1.Pb,L116_2025.D25.K3,THAM_CHIEU,khoan,khoản 2 và khoản 3 Điều 25 Luật An ninh mạng,R_REF_TEN_VB
+P114,chinh,QUY_DINH_CHI_TIET,ND343_2026.D1.K1.Pa,L116_2025.D5.K1.Pb,QUY_DINH_CHI_TIET,diem,"Điểm a, b, c, d, đ, e, g, h, i, k, l, m khoản 1 Điều 5",R_SCOPE_INHERIT_TEN
+P115,chinh,THAM_CHIEU_cung_vb,ND330_2026.D26.K5.Pb,ND330_2026.D26.K4,THAM_CHIEU,khoan,"khoản 2, 3, 4 Điều này",R_REF_DIEU_NAY
+P116,chinh,THAM_CHIEU_cung_vb,ND332_2026.D7.K2,ND332_2026.D6,THAM_CHIEU,dieu,Điều 6 Nghị định này,R_REF_VB_NAY
+P117,chinh,DINH_NGHIA,L116_2025.D2.K14,KN:khủng bố mạng,DINH_NGHIA,khai_niem,,(build_graph: Giai thich tu ngu)
+P118,chinh,QUY_DINH_CHI_TIET,ND343_2026.D1.K1.Pa,L116_2025.D34.K5,QUY_DINH_CHI_TIET,khoan,khoản 5 Điều 34,R_SCOPE_INHERIT_TEN
+P119,chinh,UY_QUYEN,L116_2025.D26.K3,CQ:Chính phủ,UY_QUYEN,co_quan,Chính phủ quy định chi tiết,R_UY_QUYEN_GIAO
+P120,chinh,THAM_CHIEU_cung_vb,ND330_2026.D56.K6.Pc,ND330_2026.D56.K2,THAM_CHIEU,khoan,khoản 2 và khoản 3 Điều này,R_REF_DIEU_NAY
+P121,chinh,DINH_NGHIA,L91_2025.D2.K4,KN:bảo vệ dữ liệu cá nhân,DINH_NGHIA,khai_niem,,(build_graph: Giai thich tu ngu)
+P122,chinh,UY_QUYEN,ND330_2026.D3.K3,CQ:Chính phủ,UY_QUYEN,co_quan,Chính phủ quy định chi tiết,R_UY_QUYEN_GIAO
+P123,chinh,QUY_DINH_CHI_TIET,ND356_2025.D1,L91_2025.D9.K5,QUY_DINH_CHI_TIET,khoan,khoản 5 Điều 9,R_REF_PHAM_VI_LAN
+P124,chinh,QUY_DINH_CHI_TIET,ND333_2026.D1.K1,L116_2025.D5.K1.Pdd,QUY_DINH_CHI_TIET,diem,"điểm a, b, c, d, đ, g, k, l, m khoản 1 Điều 5",R_REF_PHAM_VI_LAN
+P125,chinh,THAM_CHIEU_cung_vb,L91_2025.D10.K1,L91_2025.D19,THAM_CHIEU,dieu,Điều 19 của Luật này,R_REF_VB_NAY
+P126,chinh,UY_QUYEN,L116_2025.D8.K2,CQ:Chính phủ,UY_QUYEN,co_quan,Chính phủ quy định chi tiết,R_UY_QUYEN_GIAO
+P127,chinh,THAM_CHIEU_cung_vb,ND330_2026.D10.K3,ND330_2026.D10.K2,THAM_CHIEU,khoan,"khoản 1, 2 Điều này",R_REF_DIEU_NAY
+P128,chinh,THAM_CHIEU_cung_vb,L91_2025.D26.K2,L91_2025.D19.K1,THAM_CHIEU,khoan,khoản 1 Điều 19 của Luật này,R_REF_VB_NAY
+P129,chinh,THAM_CHIEU_lien_vb,ND329_2026.D7.K6,L116_2025.D39,THAM_CHIEU,dieu,Điều 39 Luật An ninh mạng và quy định của pháp luật có liên quan,R_REF_TEN_VB
+P130,chinh,DINH_NGHIA,L116_2025.D2.K10,KN:phần cứng độc hại,DINH_NGHIA,khai_niem,,(build_graph: Giai thich tu ngu)
+P131,chinh,THAM_CHIEU_lien_vb,ND356_2025.D41.K1,L91_2025.D21,THAM_CHIEU,dieu,Điều 21,R_REF_PHAM_VI_LAN
+P132,chinh,THAM_CHIEU_cung_vb,L91_2025.D8.K6,L91_2025.D8.K3,THAM_CHIEU,khoan,"các khoản 3, 4 và 5 Điều này",R_REF_DIEU_NAY
+P133,chinh,THAM_CHIEU_cung_vb,L116_2025.D37.K3.Pc,L116_2025.D37.K3.Pb,THAM_CHIEU,diem,điểm b khoản này,R_DIEM_KHOAN_NAY
+P134,chinh,UY_QUYEN,ND330_2026.D8.K4,CQ:Chính phủ,UY_QUYEN,co_quan,Chính phủ quy định chi tiết,R_UY_QUYEN_GIAO
+P135,chinh,UY_QUYEN,L116_2025.D25.K4,CQ:Chính phủ,UY_QUYEN,co_quan,Chính phủ quy định chi tiết,R_UY_QUYEN_GIAO
+P136,chinh,DINH_NGHIA,L116_2025.D2.K12,KN:tội phạm mạng,DINH_NGHIA,khai_niem,,(build_graph: Giai thich tu ngu)
+P137,chinh,THAM_CHIEU_cung_vb,ND327_2026.D5.K2,ND327_2026.D7,THAM_CHIEU,dieu,Điều 7 của Nghị định này,R_REF_VB_NAY
+P138,chinh,QUY_DINH_CHI_TIET,ND343_2026.D1.K1.Pa,L116_2025.D5.K1.Pk,QUY_DINH_CHI_TIET,diem,"Điểm a, b, c, d, đ, e, g, h, i, k, l, m khoản 1 Điều 5",R_SCOPE_INHERIT_TEN
+P139,chinh,DINH_NGHIA,ND333_2026.D3.K6,KN:hành vi vi phạm pháp luật về an ninh thông tin mạng,DINH_NGHIA,khai_niem,,(build_graph: Giai thich tu ngu)
+P140,chinh,THAM_CHIEU_cung_vb,ND329_2026.D11.K4.Pa,ND329_2026.D11.K3.Pa,THAM_CHIEU,diem,điểm a khoản 3 Điều này,R_REF_DIEU_NAY
+P141,chinh,THAM_CHIEU_cung_vb,L116_2025.D18.K2,L116_2025.D18.K1.Pd,THAM_CHIEU,diem,"điểm a, b, c, d và e khoản 1 Điều này",R_REF_DIEU_NAY
+P142,chinh,THAM_CHIEU_cung_vb,ND330_2026.D76.K6.Pdd,ND330_2026.D5,THAM_CHIEU,dieu,Điều 5 Nghị định này,R_REF_VB_NAY
+P143,chinh,THAM_CHIEU_cung_vb,ND330_2026.D69.K5.Pd,ND330_2026.D69.K3,THAM_CHIEU,khoan,khoản 3 Điều này,R_REF_DIEU_NAY
+P144,chinh,DINH_NGHIA,ND333_2026.D3.K8,KN:mật mã an ninh,DINH_NGHIA,khai_niem,,(build_graph: Giai thich tu ngu)
+P145,chinh,THAM_CHIEU_cung_vb,ND330_2026.D35.K5,ND330_2026.D35.K2.Pa,THAM_CHIEU,diem,"điểm a, e khoản 2, điểm b khoản 4 Điều này",R_REF_DIEU_NAY
+P146,chinh,DINH_NGHIA,L91_2025.D2.K11,KN:khử nhận dạng dữ liệu cá nhân,DINH_NGHIA,khai_niem,,(build_graph: Giai thich tu ngu)
+P147,chinh,THAM_CHIEU_cung_vb,L91_2025.D8.K2,L91_2025.D8.K5,THAM_CHIEU,khoan,"các khoản 3, 4, 5, 6 và 7 Điều này",R_REF_DIEU_NAY
+P148,chinh,THAM_CHIEU_cung_vb,ND330_2026.D60.K5.Pa,ND330_2026.D60.K2.Pb,THAM_CHIEU,diem,"điểm b, c khoản 2 Điều này",R_REF_DIEU_NAY
+P149,chinh,THAM_CHIEU_cung_vb,ND333_2026.D6.K5.Pa,ND333_2026.D6.K5.Pc,THAM_CHIEU,diem,điểm b và điểm c khoản này,R_DIEM_KHOAN_NAY
+P150,chinh,UY_QUYEN,L91_2025.D35,CQ:Chính phủ,UY_QUYEN,co_quan,theo quy định của Chính phủ,R_UY_QUYEN_THEO_QD
+P151,chinh,THAM_CHIEU_lien_vb,ND333_2026.D11.K1.Pc,L116_2025.D7.K2,THAM_CHIEU,khoan,khoản 2 Điều 7 Luật An ninh mạng theo quy định của pháp luật,R_REF_TEN_VB
+P152,chinh,THAM_CHIEU_cung_vb,ND330_2026.D31.K5.Pc,ND330_2026.D31.K2,THAM_CHIEU,khoan,khoản 2 Điều này,R_REF_DIEU_NAY
+P153,chinh,THAM_CHIEU_cung_vb,ND330_2026.D37.K8.Pa,ND330_2026.D37.K6,THAM_CHIEU,khoan,các khoản 5 và 6 Điều này,R_REF_DIEU_NAY
+P154,chinh,THAM_CHIEU_cung_vb,ND330_2026.D78.K2,ND330_2026.D73,THAM_CHIEU,dieu,Điều 73 Nghị định này,R_REF_VB_NAY
+P155,chinh,QUY_DINH_CHI_TIET,ND356_2025.D1,L91_2025.D20.K7,QUY_DINH_CHI_TIET,khoan,khoản 7 Điều 20,R_REF_PHAM_VI_LAN
+P156,chinh,THAM_CHIEU_cung_vb,ND331_2026.D34.K1,ND331_2026.D34.K3,THAM_CHIEU,khoan,khoản 3 Điều này,R_REF_DIEU_NAY
+P157,chinh,THAM_CHIEU_cung_vb,ND330_2026.D58.K4.Pb,ND330_2026.D58.K2.Pa,THAM_CHIEU,diem,"điểm a, b khoản 2 và khoản 3 Điều này",R_REF_DIEU_NAY
+P158,chinh,THAM_CHIEU_lien_vb,ND330_2026.D29.K2.Pb,L116_2025.D13.K3,THAM_CHIEU,khoan,"các khoản 1, 2 và 3 Điều 13",R_REF_PHAM_VI_LAN
+P159,chinh,THAM_CHIEU_lien_vb,ND333_2026.D1.K1.Pb,L116_2025.D25.K2,THAM_CHIEU,khoan,khoản 2 và khoản 3 Điều 25 Luật An ninh mạng,R_REF_TEN_VB
+P160,chinh,DINH_NGHIA,L91_2025.D2.K3,KN:dữ liệu cá nhân nhạy cảm,DINH_NGHIA,khai_niem,,(build_graph: Giai thich tu ngu)
+P161,chinh,THAM_CHIEU_lien_vb,ND356_2025.D41.K2,L91_2025.D21,THAM_CHIEU,dieu,Điều 21,R_REF_PHAM_VI_LAN
+P162,chinh,THAM_CHIEU_cung_vb,L91_2025.D24.K2,L91_2025.D19.K1,THAM_CHIEU,khoan,khoản 1 Điều 19 của Luật này,R_REF_VB_NAY
+P163,chinh,THAM_CHIEU_lien_vb,ND333_2026.D16.K5,L116_2025.D13.K1,THAM_CHIEU,khoan,"các khoản 1, 2 và 3 Điều 13",R_REF_PHAM_VI_LAN
+P164,chinh,QUY_DINH_CHI_TIET,ND343_2026.D1.K1.Pa,L116_2025.D10.K6,QUY_DINH_CHI_TIET,khoan,khoản 6 Điều 10,R_SCOPE_INHERIT_TEN
+P165,chinh,QUY_DINH_CHI_TIET,ND343_2026.D1.K1.Pa,L116_2025.D25.K4,QUY_DINH_CHI_TIET,khoan,khoản 4 Điều 25,R_SCOPE_INHERIT_TEN
+P166,chinh,THAM_CHIEU_cung_vb,ND341_2026.D8.K2.Pdd,ND341_2026.D8.K1,THAM_CHIEU,khoan,khoản 1 Điều này,R_REF_DIEU_NAY
+P167,chinh,UY_QUYEN,L91_2025.D2.K2,CQ:Chính phủ,UY_QUYEN,co_quan,Chính phủ ban hành,R_UY_QUYEN_GIAO
+P168,chinh,DINH_NGHIA,L116_2025.D2.K9,KN:phần mềm độc hại,DINH_NGHIA,khai_niem,,(build_graph: Giai thich tu ngu)
+P169,chinh,UY_QUYEN,ND343_2026.D49.K1,CQ:Chính phủ,UY_QUYEN,co_quan,Chính phủ quy định,R_UY_QUYEN_GIAO
+P170,chinh,THAM_CHIEU_cung_vb,ND330_2026.D60.K5.Pa,ND330_2026.D60.K2.Pc,THAM_CHIEU,diem,"điểm b, c khoản 2 Điều này",R_REF_DIEU_NAY
+P171,chinh,QUY_DINH_CHI_TIET,ND341_2026.D1,L116_2025.D29.K3,QUY_DINH_CHI_TIET,khoan,khoản 3 Điều 29 và biện pháp thi hành Luật An ninh mạng về sản phẩm mật mã dân sự,R_REF_TEN_VB
+P172,chinh,DINH_NGHIA,ND329_2026.D4.K2,"KN:mạng lưới, liên minh tham gia bảo vệ an ninh mạng",DINH_NGHIA,khai_niem,,(build_graph: Giai thich tu ngu)
+P173,chinh,THAM_CHIEU_cung_vb,L91_2025.D28.K7,L91_2025.D28.K1,THAM_CHIEU,khoan,"các khoản 1, 2, 3, 4 Điều này",R_REF_DIEU_NAY
+P174,chinh,THAM_CHIEU_cung_vb,ND330_2026.D63.K4.Pa,ND330_2026.D63.K1,THAM_CHIEU,khoan,khoản 1 và khoản 2 Điều này,R_REF_DIEU_NAY
+P175,chinh,QUY_DINH_CHI_TIET,ND356_2025.D1,L91_2025.D6.K3,QUY_DINH_CHI_TIET,khoan,khoản 3 Điều 6,R_REF_PHAM_VI_LAN
+P176,chinh,THAM_CHIEU_cung_vb,ND330_2026.D23.K4.Pa,ND330_2026.D23.K1,THAM_CHIEU,khoan,"khoản 1,2 Điều này",R_REF_DIEU_NAY
+P177,chinh,THAM_CHIEU_cung_vb,ND330_2026.D10.K5.Pb,ND330_2026.D10.K3,THAM_CHIEU,khoan,khoản 3 Điều này,R_REF_DIEU_NAY
+P178,chinh,THAM_CHIEU_cung_vb,ND330_2026.D53.K5.Pb,ND330_2026.D53.K2,THAM_CHIEU,khoan,khoản 1 và khoản 2 Điều này,R_REF_DIEU_NAY
+P179,chinh,THAM_CHIEU_cung_vb,ND330_2026.D47.K4.Pc,ND330_2026.D47.K3.Pa,THAM_CHIEU,diem,điểm a khoản 3 Điều này,R_REF_DIEU_NAY
+P180,chinh,THAM_CHIEU_cung_vb,ND330_2026.D13.K2.Pb,ND330_2026.D13.K1.Pc,THAM_CHIEU,diem,"điểm b, c khoản 1 Điều này",R_REF_DIEU_NAY
+P181,chinh,QUY_DINH_CHI_TIET,ND333_2026.D1.K1,L116_2025.D5.K1.Pb,QUY_DINH_CHI_TIET,diem,"điểm a, b, c, d, đ, g, k, l, m khoản 1 Điều 5",R_REF_PHAM_VI_LAN
+P182,chinh,QUY_DINH_CHI_TIET,ND333_2026.D1.K1,L116_2025.D5.K1.Pm,QUY_DINH_CHI_TIET,diem,"điểm a, b, c, d, đ, g, k, l, m khoản 1 Điều 5",R_REF_PHAM_VI_LAN
+P183,chinh,QUY_DINH_CHI_TIET,ND356_2025.D1,L91_2025.D22.K4,QUY_DINH_CHI_TIET,khoan,khoản 4 Điều 22,R_REF_PHAM_VI_LAN
+P184,chinh,QUY_DINH_CHI_TIET,ND343_2026.D1.K1.Pa,L116_2025.D9.K5,QUY_DINH_CHI_TIET,khoan,khoản 5 Điều 9,R_SCOPE_INHERIT_TEN
+P185,chinh,THAM_CHIEU_lien_vb,ND330_2026.D29.K2.Pb,L116_2025.D13.K2,THAM_CHIEU,khoan,"các khoản 1, 2 và 3 Điều 13",R_REF_PHAM_VI_LAN
+P186,chinh,DINH_NGHIA,ND333_2026.D3.K4,KN:dịch vụ trên mạng internet,DINH_NGHIA,khai_niem,,(build_graph: Giai thich tu ngu)
+P187,chinh,THAM_CHIEU_cung_vb,ND330_2026.D72.K6.Pdd,ND330_2026.D5,THAM_CHIEU,dieu,Điều 5 Nghị định này,R_REF_VB_NAY
+P188,chinh,THAM_CHIEU_lien_vb,ND333_2026.D16.K5,L116_2025.D14.K2,THAM_CHIEU,khoan,khoản 2 Điều 14 của Luật An ninh mạng khi có yêu cầu của lực lượng chuyên trách bảo v,R_REF_TEN_VB
+P189,chinh,DINH_NGHIA,L91_2025.D2.K9,KN:bên kiểm soát và xử lý dữ liệu cá nhân,DINH_NGHIA,khai_niem,,(build_graph: Giai thich tu ngu)
+P190,chinh,DINH_NGHIA,ND333_2026.D3.K5,KN:dịch vụ gia tăng trên không gian mạng,DINH_NGHIA,khai_niem,,(build_graph: Giai thich tu ngu)
+P191,chinh,DINH_NGHIA,L116_2025.D2.K17,KN:sự cố an ninh mạng,DINH_NGHIA,khai_niem,,(build_graph: Giai thich tu ngu)
+P192,chinh,QUY_DINH_CHI_TIET,ND343_2026.D1.K1.Pa,L116_2025.D14.K5,QUY_DINH_CHI_TIET,khoan,khoản 5 Điều 14,R_SCOPE_INHERIT_TEN
+P193,chinh,THAM_CHIEU_cung_vb,ND341_2026.D10.K2,ND341_2026.D5.K3,THAM_CHIEU,khoan,khoản 3 Điều 5 Nghị định này,R_REF_VB_NAY
+P194,chinh,THAM_CHIEU_cung_vb,ND330_2026.D51.K4.Pa,ND330_2026.D51.K2.Pb,THAM_CHIEU,diem,"điểm a, b khoản 2 Điều này",R_REF_DIEU_NAY
+P195,chinh,THAM_CHIEU_cung_vb,L116_2025.D5.K2,L116_2025.D5.K1.Po,THAM_CHIEU,diem,điểm n và điểm o khoản 1 Điều này,R_REF_DIEU_NAY
+P196,chinh,DINH_NGHIA,ND331_2026.D3.K3,KN:bộ phận chuyên trách về an ninh mạng,DINH_NGHIA,khai_niem,,(build_graph: Giai thich tu ngu)
+P197,chinh,THAM_CHIEU_lien_vb,ND330_2026.D64.K1.Pe,L91_2025.D9.K2,THAM_CHIEU,khoan,"khoản 2, Điều 9 Luật Bảo vệ dữ liệu cá nhân",R_REF_TEN_VB
+P198,chinh,THAM_CHIEU_cung_vb,ND332_2026.D7.K1.Pd,ND332_2026.D3.K4.Pc,THAM_CHIEU,diem,"điểm a, b, c và d khoản 4 Điều 3 Nghị định này",R_REF_VB_NAY
+P199,chinh,THAM_CHIEU_cung_vb,ND330_2026.D37.K9.Pb,ND330_2026.D37.K5.Pc,THAM_CHIEU,diem,điểm b và c khoản 4 và khoản 5 Điều này,R_REF_DIEU_NAY
+P200,chinh,THAM_CHIEU_lien_vb,ND327_2026.D6.K1,L116_2025.D13,THAM_CHIEU,dieu,Điều 13 Luật An ninh mạng,R_REF_TEN_VB
+P201,chinh,THAM_CHIEU_lien_vb,ND329_2026.D7.K1,L116_2025.D30.K1.Pc,THAM_CHIEU,diem,điểm c khoản 1 Điều 30 Luật An ninh mạng,R_REF_TEN_VB
+P202,chinh,THAM_CHIEU_cung_vb,ND330_2026.D9.K3.Pb,ND330_2026.D9.K1,THAM_CHIEU,khoan,"khoản 1, 2 Điều này",R_REF_DIEU_NAY
+P203,chinh,THAM_CHIEU_cung_vb,ND330_2026.D39.K4.Pb,ND330_2026.D39.K1.Pc,THAM_CHIEU,diem,"điểm a, c khoản 1, điểm b khoản 2 Điều này",R_REF_DIEU_NAY
+P204,chinh,DINH_NGHIA,ND327_2026.D3.K2,"KN:tổ chức, cá nhân sử dụng dịch vụ",DINH_NGHIA,khai_niem,,(build_graph: Giai thich tu ngu)
+P205,chinh,THAM_CHIEU_lien_vb,ND331_2026.D33.K1,L116_2025.D10,THAM_CHIEU,dieu,Điều 10 Luật An ninh mạng,R_REF_TEN_VB
+P206,chinh,UY_QUYEN,L91_2025.D20.K6.Pd,CQ:Chính phủ,UY_QUYEN,co_quan,theo quy định của Chính phủ,R_UY_QUYEN_THEO_QD
+P207,chinh,UY_QUYEN,L91_2025.D38.K4,CQ:Chính phủ,UY_QUYEN,co_quan,Chính phủ quy định chi tiết,R_UY_QUYEN_GIAO
+P208,chinh,QUY_DINH_CHI_TIET,ND356_2025.D1,L91_2025.D33.K3,QUY_DINH_CHI_TIET,khoan,khoản 3 Điều 33,R_REF_PHAM_VI_LAN
+P209,chinh,DINH_NGHIA,L91_2025.D2.K12,KN:đánh giá tác động xử lý dữ liệu cá nhân,DINH_NGHIA,khai_niem,,(build_graph: Giai thich tu ngu)
+P210,chinh,THAM_CHIEU_cung_vb,ND330_2026.D22.K3,ND330_2026.D22.K1,THAM_CHIEU,khoan,"khoản 1, 2 Điều này",R_REF_DIEU_NAY
+P211,chinh,UY_QUYEN,ND331_2026.D28.K6,CQ:Bộ trưởng Bộ Công an,UY_QUYEN,co_quan,Bộ trưởng Bộ Công an quy định,R_UY_QUYEN_GIAO
+P212,chinh,THAM_CHIEU_cung_vb,ND330_2026.D58.K5.Pc,ND330_2026.D58.K2.Pa,THAM_CHIEU,diem,"điểm a, b khoản 2 Điều này",R_REF_DIEU_NAY
+P213,chinh,THAM_CHIEU_lien_vb,ND356_2025.D41.K1,L91_2025.D22,THAM_CHIEU,dieu,Điều 22,R_REF_PHAM_VI_LAN
+P214,chinh,THAM_CHIEU_cung_vb,L91_2025.D38.K3,L91_2025.D33.K2,THAM_CHIEU,khoan,khoản 2 Điều 33 của Luật này,R_REF_VB_NAY
+P215,chinh,UY_QUYEN,ND329_2026.D11.K4.Pb,CQ:Bộ trưởng Bộ Quốc phòng quyết định hoặc ủy quyền việc,UY_QUYEN,co_quan,Bộ trưởng Bộ Quốc phòng quyết định hoặc ủy quyền việc ban hành,R_UY_QUYEN_GIAO
+P216,chinh,THAM_CHIEU_cung_vb,ND341_2026.D11.K2,ND341_2026.D11.K1,THAM_CHIEU,khoan,khoản 1 Điều này,R_REF_DIEU_NAY
+P217,chinh,THAM_CHIEU_cung_vb,ND330_2026.D44.K5,ND330_2026.D44.K3,THAM_CHIEU,khoan,khoản 2 và khoản 3 Điều này,R_REF_DIEU_NAY
+P218,chinh,THAM_CHIEU_cung_vb,ND330_2026.D75.K1.Pc,ND330_2026.D75.K1.Pb,THAM_CHIEU,diem,điểm b khoản này,R_DIEM_KHOAN_NAY
+P219,chinh,UY_QUYEN,L91_2025.D9.K5,CQ:Chính phủ,UY_QUYEN,co_quan,Chính phủ quy định chi tiết,R_UY_QUYEN_GIAO
+P220,chinh,THAM_CHIEU_lien_vb,ND330_2026.D30.K1.Pb,L116_2025.D13.K1,THAM_CHIEU,khoan,"các khoản 1, 2, 3 Điều 13 Luật An ninh mạng",R_REF_TEN_VB
+P221,chinh,QUY_DINH_CHI_TIET,ND356_2025.D1,L91_2025.D2.K3,QUY_DINH_CHI_TIET,khoan,khoản 3 Điều 2,R_REF_PHAM_VI_LAN
+P222,chinh,UY_QUYEN,L116_2025.D12.K5,CQ:Chính phủ,UY_QUYEN,co_quan,Chính phủ quy định,R_UY_QUYEN_GIAO
+P223,chinh,THAM_CHIEU_cung_vb,ND330_2026.D66.K5.Pd,ND330_2026.D66.K3,THAM_CHIEU,khoan,khoản 3 Điều này,R_REF_DIEU_NAY
+P224,chinh,UY_QUYEN,L91_2025.D22.K4,CQ:Chính phủ,UY_QUYEN,co_quan,Chính phủ quy định chi tiết,R_UY_QUYEN_GIAO
+P225,chinh,DINH_NGHIA,L116_2025.D2.K16,KN:nguy cơ đe dọa an ninh mạng,DINH_NGHIA,khai_niem,,(build_graph: Giai thich tu ngu)
+P226,chinh,THAM_CHIEU_lien_vb,ND330_2026.D30.K1.Pc,L116_2025.D13.K3,THAM_CHIEU,khoan,"các khoản 1, 2, 3 Điều 13 Luật An ninh mạng trên hệ thống thông tin thuộc phạm vi quản lý k",R_REF_TEN_VB
+P227,chinh,QUY_DINH_CHI_TIET,ND343_2026.D1.K1.Pa,L116_2025.D5.K1.Pg,QUY_DINH_CHI_TIET,diem,"Điểm a, b, c, d, đ, e, g, h, i, k, l, m khoản 1 Điều 5",R_SCOPE_INHERIT_TEN
+P228,chinh,THAM_CHIEU_cung_vb,ND331_2026.D27.K1.Pa,ND331_2026.D31.K2.Pc,THAM_CHIEU,diem,điểm c khoản 2 Điều 31 Nghị định này,R_REF_VB_NAY
+P229,chinh,THAM_CHIEU_cung_vb,ND330_2026.D73.K1.Pdd,ND330_2026.D5,THAM_CHIEU,dieu,Điều 5 Nghị định này,R_REF_VB_NAY
+P230,chinh,THAM_CHIEU_cung_vb,L116_2025.D10.K4,L116_2025.D10.K2.Pc,THAM_CHIEU,diem,điểm b và điểm c khoản 2 Điều này,R_REF_DIEU_NAY
+P231,chinh,THAM_CHIEU_lien_vb,ND330_2026.D60.K1.Pc,L91_2025.D19.K1,THAM_CHIEU,khoan,khoản 1 Điều 19 Luật Bảo vệ dữ liệu cá nhân,R_REF_TEN_VB
+P232,chinh,THAM_CHIEU_cung_vb,ND330_2026.D14.K8.Pb,ND330_2026.D14.K4,THAM_CHIEU,khoan,"khoản 1, 2, 3, 4, 5, 6 Điều này",R_REF_DIEU_NAY
+P233,chinh,THAM_CHIEU_lien_vb,ND333_2026.D24.K8.Pb,L116_2025.D34.K2,THAM_CHIEU,khoan,khoản 2 Điều 34 Luật An ninh mạng thuộc phạm vi quản lý bố trí kinh phí,R_REF_TEN_VB
+P234,chinh,THAM_CHIEU_lien_vb,ND333_2026.D3.K6,L116_2025.D7,THAM_CHIEU,dieu,Điều 7,R_REF_PHAM_VI_LAN
+P235,chinh,THAM_CHIEU_cung_vb,ND330_2026.D16.K3.Pa,ND330_2026.D16.K2,THAM_CHIEU,khoan,"khoản 1, 2 Điều này",R_REF_DIEU_NAY
+P236,chinh,THAM_CHIEU_cung_vb,ND330_2026.D37.K8.Pa,ND330_2026.D37.K5,THAM_CHIEU,khoan,các khoản 5 và 6 Điều này,R_REF_DIEU_NAY
+P237,chinh,THAM_CHIEU_cung_vb,ND330_2026.D43.K4.Pb,ND330_2026.D43.K2,THAM_CHIEU,khoan,khoản 2 Điều này,R_REF_DIEU_NAY
+P238,chinh,THAM_CHIEU_lien_vb,ND333_2026.D20.K3,L116_2025.D25.K2.Pb,THAM_CHIEU,diem,điểm b khoản 2 Điều 25 của Luật An ninh mạng được lưu trữ tối thiểu là 12 tháng,R_REF_TEN_VB
+P239,chinh,THAM_CHIEU_cung_vb,L116_2025.D14.K3,L116_2025.D13.K3,THAM_CHIEU,khoan,"các khoản 1, 2 và 3 Điều 13 của Luật này",R_REF_VB_NAY
+P240,chinh,THAM_CHIEU_cung_vb,ND332_2026.D7.K2.Pd,ND332_2026.D3.K4.Pc,THAM_CHIEU,diem,"điểm a, b, c và d khoản 4 Điều 3 Nghị định này",R_REF_VB_NAY
+P241,chinh,DINH_NGHIA,L116_2025.D2.K20,KN:mật mã dân sự,DINH_NGHIA,khai_niem,,(build_graph: Giai thich tu ngu)
+P242,chinh,THAM_CHIEU_cung_vb,ND332_2026.D8,ND332_2026.D6,THAM_CHIEU,dieu,Điều 6 Nghị định này,R_REF_VB_NAY
+P243,chinh,THAM_CHIEU_cung_vb,ND330_2026.D30.K2,ND330_2026.D30.K1,THAM_CHIEU,khoan,khoản 1 Điều này,R_REF_DIEU_NAY
+P244,chinh,QUY_DINH_CHI_TIET,ND331_2026.D1,L116_2025.D9.K5,QUY_DINH_CHI_TIET,khoan,khoản 5 Điều 9,R_REF_PHAM_VI_LAN
+P245,chinh,THAM_CHIEU_cung_vb,ND333_2026.D19.K3.Pa,ND333_2026.D19.K1,THAM_CHIEU,khoan,khoản 1 Điều này,R_REF_DIEU_NAY
+P246,chinh,THAM_CHIEU_cung_vb,L116_2025.D18.K4.Pa,L116_2025.D18.K1,THAM_CHIEU,khoan,khoản 1 Điều này,R_REF_DIEU_NAY
+P247,chinh,QUY_DINH_CHI_TIET,ND343_2026.D1.K1.Pa,L116_2025.D5.K1.Ph,QUY_DINH_CHI_TIET,diem,"Điểm a, b, c, d, đ, e, g, h, i, k, l, m khoản 1 Điều 5",R_SCOPE_INHERIT_TEN
+P248,chinh,THAM_CHIEU_cung_vb,ND330_2026.D37.K9.Pa,ND330_2026.D37.K5.Pd,THAM_CHIEU,diem,điểm d và đ khoản 5 Điều này,R_REF_DIEU_NAY
+P249,chinh,THAM_CHIEU_cung_vb,ND327_2026.D9.K1,ND327_2026.D7,THAM_CHIEU,dieu,Điều 7 của Nghị định này,R_REF_VB_NAY
+P250,chinh,THAM_CHIEU_cung_vb,ND330_2026.D65.K4.Pa,ND330_2026.D65.K1.Pb,THAM_CHIEU,diem,"điểm b, c khoản 1 Điều này",R_REF_DIEU_NAY
+P251,chinh,QUY_DINH_CHI_TIET,ND356_2025.D1,L91_2025.D27.K3,QUY_DINH_CHI_TIET,khoan,khoản 3 Điều 27,R_REF_PHAM_VI_LAN
+P252,chinh,THAM_CHIEU_cung_vb,ND330_2026.D78.K1,ND330_2026.D72,THAM_CHIEU,dieu,Điều 72,R_REF_CUNG_VB
+P253,chinh,THAM_CHIEU_lien_vb,ND330_2026.D47.K3.Pa,L91_2025.D19.K1,THAM_CHIEU,khoan,khoản 1 Điều 19 Luật Bảo vệ dữ liệu cá nhân để thu thập,R_REF_TEN_VB
+P254,chinh,THAM_CHIEU_cung_vb,ND330_2026.D61.K4.Pa,ND330_2026.D61.K1.Pd,THAM_CHIEU,diem,"điểm c, d khoản 1, điểm c, d khoản 2 và khoản 3 Điều này",R_REF_DIEU_NAY
+P255,chinh,DINH_NGHIA,L116_2025.D2.K11,KN:nhật ký hệ thống,DINH_NGHIA,khai_niem,,(build_graph: Giai thich tu ngu)
+P256,chinh,QUY_DINH_CHI_TIET,ND343_2026.D1.K1.Pa,L116_2025.D29.K3,QUY_DINH_CHI_TIET,khoan,khoản 3 Điều 29,R_SCOPE_INHERIT_TEN
+P257,chinh,QUY_DINH_CHI_TIET,ND343_2026.D1.K1.Pa,L116_2025.D30.K2,QUY_DINH_CHI_TIET,khoan,khoản 2 Điều 30,R_SCOPE_INHERIT_TEN
+P258,chinh,DINH_NGHIA,L91_2025.D2.K7,KN:bên kiểm soát dữ liệu cá nhân,DINH_NGHIA,khai_niem,,(build_graph: Giai thich tu ngu)
+P259,chinh,THAM_CHIEU_cung_vb,ND333_2026.D8.K5.Pa,ND333_2026.D8.K2.Pb,THAM_CHIEU,diem,"điểm a, b và c khoản 2 Điều này",R_REF_DIEU_NAY
+P260,chinh,THAM_CHIEU_cung_vb,ND330_2026.D58.K4.Pb,ND330_2026.D58.K3,THAM_CHIEU,khoan,"điểm a, b khoản 2 và khoản 3 Điều này",R_REF_DIEU_NAY
+P261,chinh,THAM_CHIEU_cung_vb,L116_2025.D18.K4.Pb,L116_2025.D18.K1,THAM_CHIEU,khoan,khoản 1 Điều này,R_REF_DIEU_NAY
+P262,chinh,THAM_CHIEU_lien_vb,ND343_2026.D3,L116_2025.D5.K1.Pe,THAM_CHIEU,diem,"điểm e, h, i, k, m khoản 1 Điều 5 Luật An ninh mạng",R_REF_TEN_VB
+P263,chinh,THAM_CHIEU_lien_vb,ND343_2026.D3,L116_2025.D5.K1.Pk,THAM_CHIEU,diem,"điểm e, h, i, k, m khoản 1 Điều 5 Luật An ninh mạng",R_REF_TEN_VB
+P264,chinh,THAM_CHIEU_cung_vb,L91_2025.D16.K2.Pc,L91_2025.D19.K1.Pb,THAM_CHIEU,diem,điểm b khoản 1 Điều 19 của Luật này,R_REF_VB_NAY
+P265,chinh,QUY_DINH_CHI_TIET,ND356_2025.D1,L91_2025.D30.K6,QUY_DINH_CHI_TIET,khoan,khoản 6 Điều 30,R_REF_PHAM_VI_LAN
+P266,chinh,THAM_CHIEU_lien_vb,ND330_2026.D29.K2.Pb,L116_2025.D14.K2,THAM_CHIEU,khoan,khoản 1 và khoản 2 Điều 14 của Luật An ninh mạng,R_REF_TEN_VB
+P267,chinh,QUY_DINH_CHI_TIET,ND343_2026.D1.K1.Pa,L116_2025.D28.K3,QUY_DINH_CHI_TIET,khoan,khoản 3 Điều 28,R_SCOPE_INHERIT_TEN
+P268,chinh,THAM_CHIEU_cung_vb,ND330_2026.D11.K6.Pa,ND330_2026.D11.K2,THAM_CHIEU,khoan,"khoản 1, 2, 3 Điều này",R_REF_DIEU_NAY
+P269,chinh,THAM_CHIEU_lien_vb,ND330_2026.D52.K2,L91_2025.D17.K1.Pd,THAM_CHIEU,diem,điểm d khoản 1 Điều 17 của Luật Bảo vệ dữ liệu cá nhân có thu phí để cung cấp dịch vụ cho ch,R_REF_TEN_VB
+P270,chinh,UY_QUYEN,L91_2025.D20.K7,CQ:Chính phủ,UY_QUYEN,co_quan,Chính phủ quy định chi tiết,R_UY_QUYEN_GIAO
+P271,chinh,UY_QUYEN,L116_2025.D14.K5,CQ:Chính phủ,UY_QUYEN,co_quan,Chính phủ quy định chi tiết,R_UY_QUYEN_GIAO
+P272,chinh,THAM_CHIEU_cung_vb,L91_2025.D38.K2,L91_2025.D33.K2,THAM_CHIEU,khoan,khoản 2 Điều 33 của Luật này,R_REF_VB_NAY
+P273,chinh,THAM_CHIEU_cung_vb,ND356_2025.D8.K3,ND356_2025.D28.K1,THAM_CHIEU,khoan,khoản 1 Điều 28 Nghị định này,R_REF_VB_NAY
+P274,chinh,THAM_CHIEU_lien_vb,ND330_2026.D33.K1.Pc,L116_2025.D25.K2.Pb,THAM_CHIEU,diem,điểm b khoản 2 Điều 25 của Luật An ninh mạng 2025,R_REF_TEN_VB
+P275,chinh,UY_QUYEN,L91_2025.D30.K6,CQ:Chính phủ,UY_QUYEN,co_quan,Chính phủ quy định chi tiết,R_UY_QUYEN_GIAO
+P276,chinh,THAM_CHIEU_cung_vb,L116_2025.D13.K4.Pa,L116_2025.D13.K3,THAM_CHIEU,khoan,"các khoản 1, 2 và 3 Điều này",R_REF_DIEU_NAY
+P277,chinh,THAM_CHIEU_cung_vb,ND330_2026.D37.K8.Pb,ND330_2026.D37.K5.Pb,THAM_CHIEU,diem,điểm a và b khoản 5 Điều này,R_REF_DIEU_NAY
+P278,chinh,DINH_NGHIA,ND327_2026.D3.K4,KN:địa chỉ mạng,DINH_NGHIA,khai_niem,,(build_graph: Giai thich tu ngu)
+P279,chinh,DINH_NGHIA,ND329_2026.D4.K3,KN:hợp tác tự nguyện tham gia bảo vệ an ninh mạng,DINH_NGHIA,khai_niem,,(build_graph: Giai thich tu ngu)
+P280,chinh,THAM_CHIEU_lien_vb,ND343_2026.D24.K2,L116_2025.D25.K2,THAM_CHIEU,khoan,các khoản 2 và khoản 3 Điều 25 Luật An ninh mạng thông qua lực lượng chuyên trách bảo vệ an ninh,R_REF_TEN_VB
+P281,chinh,THAM_CHIEU_lien_vb,ND333_2026.D16.K5,L116_2025.D13.K2,THAM_CHIEU,khoan,"các khoản 1, 2 và 3 Điều 13",R_REF_PHAM_VI_LAN
+P282,chinh,THAM_CHIEU_cung_vb,ND330_2026.D38.K6.Pb,ND330_2026.D38.K5,THAM_CHIEU,khoan,khoản 5 Điều này,R_REF_DIEU_NAY
+P283,chinh,THAM_CHIEU_lien_vb,ND356_2025.D17.K3,L91_2025.D20.K6.Pb,THAM_CHIEU,diem,"điểm a, b, c khoản 6 Điều 20 Luật Bảo vệ dữ liệu cá nhân không phải thực hiện quy định về đánh",R_REF_TEN_VB
+P284,chinh,THAM_CHIEU_cung_vb,ND330_2026.D67.K4.Pb,ND330_2026.D67.K3,THAM_CHIEU,khoan,khoản 3 Điều này,R_REF_DIEU_NAY
+P285,chinh,QUY_DINH_CHI_TIET,ND327_2026.D1,L116_2025.D14,QUY_DINH_CHI_TIET,dieu,Điều 14 Luật An ninh mạng,R_REF_TEN_VB
+P286,chinh,THAM_CHIEU_cung_vb,ND327_2026.D6.K4,ND327_2026.D7,THAM_CHIEU,dieu,Điều 7 của Nghị định này,R_REF_VB_NAY
+P287,chinh,DINH_NGHIA,ND333_2026.D3.K7,KN:chuyên ngành an ninh mạng,DINH_NGHIA,khai_niem,,(build_graph: Giai thich tu ngu)
+P288,chinh,QUY_DINH_CHI_TIET,ND343_2026.D1.K1.Pa,L116_2025.D12.K5,QUY_DINH_CHI_TIET,khoan,khoản 5 Điều 12,R_SCOPE_INHERIT_TEN
+P289,chinh,QUY_DINH_CHI_TIET,ND333_2026.D1.K1,L116_2025.D5.K1.Pl,QUY_DINH_CHI_TIET,diem,"điểm a, b, c, d, đ, g, k, l, m khoản 1 Điều 5",R_REF_PHAM_VI_LAN
+P290,chinh,THAM_CHIEU_lien_vb,ND330_2026.D30.K1.Pb,L116_2025.D13.K2,THAM_CHIEU,khoan,"các khoản 1, 2, 3 Điều 13 Luật An ninh mạng",R_REF_TEN_VB
+P291,chinh,THAM_CHIEU_cung_vb,ND330_2026.D66.K4.Pa,ND330_2026.D66.K2,THAM_CHIEU,khoan,khoản 2 và khoản 3 Điều này,R_REF_DIEU_NAY
+P292,chinh,QUY_DINH_CHI_TIET,ND333_2026.D1.K1,L116_2025.D5.K1.Pd,QUY_DINH_CHI_TIET,diem,"điểm a, b, c, d, đ, g, k, l, m khoản 1 Điều 5",R_REF_PHAM_VI_LAN
+P293,chinh,QUY_DINH_CHI_TIET,ND343_2026.D1.K1.Pa,L116_2025.D5.K1.Pd,QUY_DINH_CHI_TIET,diem,"Điểm a, b, c, d, đ, e, g, h, i, k, l, m khoản 1 Điều 5",R_SCOPE_INHERIT_TEN
+P294,chinh,DINH_NGHIA,L116_2025.D2.K2,KN:an ninh thông tin mạng,DINH_NGHIA,khai_niem,,(build_graph: Giai thich tu ngu)
+P295,chinh,THAM_CHIEU_cung_vb,ND330_2026.D45.K2.Pc,ND330_2026.D45.K1.Pa,THAM_CHIEU,diem,điểm a khoản 1 Điều này,R_REF_DIEU_NAY
+P296,chinh,THAM_CHIEU_cung_vb,ND330_2026.D39.K4.Pc,ND330_2026.D39.K2.Pb,THAM_CHIEU,diem,điểm b khoản 2 Điều này,R_REF_DIEU_NAY
+P297,chinh,THAM_CHIEU_lien_vb,ND331_2026.D16.K3,L116_2025.D9.K2,THAM_CHIEU,khoan,khoản 2 Điều 9 Luật An ninh mạng khi bị sự cố,R_REF_TEN_VB
+P298,chinh,THAM_CHIEU_cung_vb,L91_2025.D20.K7,L91_2025.D20.K6,THAM_CHIEU,khoan,"các khoản 1, 5 và 6 Điều này",R_REF_DIEU_NAY
+P299,chinh,THAM_CHIEU_cung_vb,L91_2025.D17.K1.Pe,L91_2025.D19.K1,THAM_CHIEU,khoan,khoản 1 Điều 19 của Luật này,R_REF_VB_NAY
+P300,chinh,THAM_CHIEU_cung_vb,ND333_2026.D19.K6.Pc,ND333_2026.D19.K3.Pa,THAM_CHIEU,diem,điểm a khoản 3 Điều này,R_REF_DIEU_NAY
+P301,chinh,THAM_CHIEU_cung_vb,ND330_2026.D50.K3.Pa,ND330_2026.D50.K1.Pc,THAM_CHIEU,diem,điểm c khoản 1 Điều này,R_REF_DIEU_NAY
+P302,chinh,QUY_DINH_CHI_TIET,ND356_2025.D1,L91_2025.D38.K4,QUY_DINH_CHI_TIET,khoan,khoản 4 Điều 38 Luật Bảo vệ dữ liệu cá nhân và quy định các biện pháp để tổ chức,R_REF_TEN_VB
+P303,chinh,UY_QUYEN,L116_2025.D34.K5,CQ:Chính phủ,UY_QUYEN,co_quan,Chính phủ quy định,R_UY_QUYEN_GIAO
+P304,chinh,QUY_DINH_CHI_TIET,ND333_2026.D1.K1,L116_2025.D5.K1.Pa,QUY_DINH_CHI_TIET,diem,"điểm a, b, c, d, đ, g, k, l, m khoản 1 Điều 5",R_REF_PHAM_VI_LAN
+P305,chinh,THAM_CHIEU_cung_vb,ND330_2026.D9.K3.Pa,ND330_2026.D9.K1,THAM_CHIEU,khoan,"khoản 1, 2 Điều này",R_REF_DIEU_NAY
+P306,chinh,THAM_CHIEU_cung_vb,ND330_2026.D21.K5.Pa,ND330_2026.D21.K3,THAM_CHIEU,khoan,"khoản 1, 2, 3, 4 Điều này",R_REF_DIEU_NAY
+P307,chinh,DINH_NGHIA,L91_2025.D2.K1,KN:dữ liệu cá nhân,DINH_NGHIA,khai_niem,,(build_graph: Giai thich tu ngu)
+P308,chinh,QUY_DINH_CHI_TIET,ND332_2026.D1.K1,L116_2025.D28.K3,QUY_DINH_CHI_TIET,khoan,khoản 3 Điều 28,R_REF_PHAM_VI_LAN
+P309,chinh,THAM_CHIEU_cung_vb,ND330_2026.D10.K5.Pa,ND330_2026.D10.K2,THAM_CHIEU,khoan,"khoản 1, 2, 3 Điều này",R_REF_DIEU_NAY
+P310,chinh,QUY_DINH_CHI_TIET,ND341_2026.D1,L116_2025.D28.K2.Pc,QUY_DINH_CHI_TIET,diem,"điểm c khoản 2, khoản 3 Điều 28",R_REF_PHAM_VI_LAN
+P311,chinh,QUY_DINH_CHI_TIET,ND343_2026.D1.K1.Pa,L116_2025.D5.K1.Pc,QUY_DINH_CHI_TIET,diem,"Điểm a, b, c, d, đ, e, g, h, i, k, l, m khoản 1 Điều 5",R_SCOPE_INHERIT_TEN
+P312,chinh,QUY_DINH_CHI_TIET,ND343_2026.D1.K1.Pa,L116_2025.D5.K1.Pl,QUY_DINH_CHI_TIET,diem,"Điểm a, b, c, d, đ, e, g, h, i, k, l, m khoản 1 Điều 5",R_SCOPE_INHERIT_TEN
+P313,chinh,UY_QUYEN,L91_2025.D27.K3,CQ:Chính phủ,UY_QUYEN,co_quan,Chính phủ quy định chi tiết,R_UY_QUYEN_GIAO
+P314,chinh,THAM_CHIEU_cung_vb,ND356_2025.D26.K2.Pb,ND356_2025.D26.K2.Pa,THAM_CHIEU,diem,điểm a khoản này,R_DIEM_KHOAN_NAY
+P315,chinh,THAM_CHIEU_cung_vb,ND330_2026.D15.K4.Pb,ND330_2026.D15.K2,THAM_CHIEU,khoan,khoản 2 Điều này,R_REF_DIEU_NAY
+P316,chinh,THAM_CHIEU_cung_vb,ND330_2026.D16.K4.Pdd,ND330_2026.D16.K1,THAM_CHIEU,khoan,"khoản 1, 2 Điều này",R_REF_DIEU_NAY
+P317,chinh,THAM_CHIEU_cung_vb,L91_2025.D20.K7,L91_2025.D20.K1,THAM_CHIEU,khoan,"các khoản 1, 5 và 6 Điều này",R_REF_DIEU_NAY
+P318,chinh,THAM_CHIEU_cung_vb,ND330_2026.D23.K3,ND330_2026.D23.K2,THAM_CHIEU,khoan,"khoản 1, 2 Điều này",R_REF_DIEU_NAY
+P319,chinh,THAM_CHIEU_cung_vb,ND330_2026.D76.K2.Pc,ND330_2026.D76.K2.Pb,THAM_CHIEU,diem,điểm b khoản này,R_DIEM_KHOAN_NAY
+P320,chinh,THAM_CHIEU_lien_vb,ND356_2025.D17.K3,L91_2025.D20.K6.Pc,THAM_CHIEU,diem,"điểm a, b, c khoản 6 Điều 20 Luật Bảo vệ dữ liệu cá nhân không phải thực hiện quy định về đánh",R_REF_TEN_VB
+P321,chinh,UY_QUYEN,ND356_2025.D42.K3,CQ:Chính phủ,UY_QUYEN,co_quan,Chính phủ quy định chi tiết,R_UY_QUYEN_GIAO
+P322,chinh,QUY_DINH_CHI_TIET,ND356_2025.D1,L91_2025.D2.K2,QUY_DINH_CHI_TIET,khoan,"khoản 2, khoản 3 Điều 2",R_REF_PHAM_VI_LAN
+P323,chinh,UY_QUYEN,L91_2025.D4.K5,CQ:Chính phủ,UY_QUYEN,co_quan,Chính phủ quy định chi tiết,R_UY_QUYEN_GIAO
+P324,chinh,DINH_NGHIA,ND331_2026.D3.K1,KN:xử lý thông tin,DINH_NGHIA,khai_niem,,(build_graph: Giai thich tu ngu)
+P325,chinh,THAM_CHIEU_cung_vb,L116_2025.D14.K4,L116_2025.D13.K3,THAM_CHIEU,khoan,"các khoản 1, 2 và 3 Điều 13 của Luật này",R_REF_VB_NAY
+P326,chinh,THAM_CHIEU_cung_vb,ND330_2026.D17.K4.Pd,ND330_2026.D17.K2,THAM_CHIEU,khoan,"khoản 1, 2 Điều này",R_REF_DIEU_NAY
+P327,chinh,QUY_DINH_CHI_TIET,ND356_2025.D1,L91_2025.D23.K5,QUY_DINH_CHI_TIET,khoan,khoản 5 Điều 23,R_REF_PHAM_VI_LAN
+P328,chinh,DINH_NGHIA,ND331_2026.D3.K5,KN:dịch vụ trực tuyến,DINH_NGHIA,khai_niem,,(build_graph: Giai thich tu ngu)
+P329,chinh,UY_QUYEN,L116_2025.D9.K5,CQ:Chính phủ,UY_QUYEN,co_quan,Chính phủ quy định chi tiết,R_UY_QUYEN_GIAO
+P330,chinh,THAM_CHIEU_lien_vb,ND356_2025.D41.K2,L91_2025.D22,THAM_CHIEU,dieu,Điều 22,R_REF_PHAM_VI_LAN
+P331,chinh,THAM_CHIEU_cung_vb,L116_2025.D10.K6,L116_2025.D10.K2,THAM_CHIEU,khoan,khoản 1 và khoản 2 Điều này,R_REF_DIEU_NAY
+P332,chinh,THAM_CHIEU_lien_vb,ND356_2025.D5.K2,L91_2025.D19,THAM_CHIEU,dieu,Điều 19 Luật Bảo vệ dữ liệu cá nhân,R_REF_TEN_VB
+P333,chinh,THAM_CHIEU_cung_vb,L116_2025.D13.K4.Pb,L116_2025.D15.K1,THAM_CHIEU,khoan,khoản 1 Điều 15 của Luật này,R_REF_VB_NAY
+P334,chinh,THAM_CHIEU_cung_vb,ND330_2026.D75.K2.Pc,ND330_2026.D75.K2.Pb,THAM_CHIEU,diem,điểm b khoản này,R_DIEM_KHOAN_NAY
+P335,chinh,THAM_CHIEU_cung_vb,L116_2025.D14.K2,L116_2025.D13.K1,THAM_CHIEU,khoan,"các khoản 1, 2 và 3 Điều 13 của Luật này",R_REF_VB_NAY
+P336,chinh,THAM_CHIEU_cung_vb,ND330_2026.D23.K4.Pc,ND330_2026.D23.K2,THAM_CHIEU,khoan,"khoản 1, 2 Điều này",R_REF_DIEU_NAY
+P337,chinh,THAM_CHIEU_cung_vb,ND330_2026.D11.K4,ND330_2026.D11.K2.Pdd,THAM_CHIEU,diem,"điểm d, đ khoản 1 và khoản 2 Điều này",R_REF_DIEU_NAY
+P338,chinh,DINH_NGHIA,ND333_2026.D3.K1,KN:người sử dụng dịch vụ,DINH_NGHIA,khai_niem,,(build_graph: Giai thich tu ngu)
+P339,chinh,DINH_NGHIA,L116_2025.D2.K3,KN:an ninh dữ liệu,DINH_NGHIA,khai_niem,,(build_graph: Giai thich tu ngu)
+P340,chinh,THAM_CHIEU_cung_vb,ND333_2026.D24.K2,ND333_2026.D24.K4,THAM_CHIEU,khoan,khoản 4 Điều này,R_REF_DIEU_NAY
+P341,chinh,QUY_DINH_CHI_TIET,ND356_2025.D1,L91_2025.D35,QUY_DINH_CHI_TIET,dieu,Điều 35,R_REF_PHAM_VI_LAN
+P342,chinh,THAM_CHIEU_cung_vb,ND330_2026.D49.K4.Pa,ND330_2026.D49.K1,THAM_CHIEU,khoan,khoản 1 Điều này,R_REF_DIEU_NAY
+P343,chinh,THAM_CHIEU_lien_vb,ND330_2026.D30.K1.Pc,L116_2025.D13.K1,THAM_CHIEU,khoan,"các khoản 1, 2, 3 Điều 13 Luật An ninh mạng trên hệ thống thông tin thuộc phạm vi quản lý k",R_REF_TEN_VB
+P344,chinh,THAM_CHIEU_cung_vb,L116_2025.D20.K4.Pa,L116_2025.D20.K3.Pb,THAM_CHIEU,diem,điểm a và điểm b khoản 3 Điều này,R_REF_DIEU_NAY
+P345,chinh,QUY_DINH_CHI_TIET,ND356_2025.D1,L91_2025.D21.K7,QUY_DINH_CHI_TIET,khoan,khoản 7 Điều 21,R_REF_PHAM_VI_LAN
+P346,chinh,THAM_CHIEU_lien_vb,ND333_2026.D3.K6,L116_2025.D13,THAM_CHIEU,dieu,Điều 13 của Luật An ninh mạng,R_REF_TEN_VB
+P347,chinh,UY_QUYEN,L91_2025.D2.K3,CQ:Chính phủ,UY_QUYEN,co_quan,Chính phủ ban hành,R_UY_QUYEN_GIAO
+P348,chinh,THAM_CHIEU_lien_vb,ND333_2026.D28.K4,L116_2025.D34.K2,THAM_CHIEU,khoan,khoản 2 Điều 34 của Luật An ninh mạng,R_REF_TEN_VB
+P349,chinh,THAM_CHIEU_lien_vb,ND333_2026.D16.K5,L116_2025.D13.K3,THAM_CHIEU,khoan,"các khoản 1, 2 và 3 Điều 13",R_REF_PHAM_VI_LAN
+P350,chinh,THAM_CHIEU_cung_vb,L91_2025.D14.K3,L91_2025.D14.K1,THAM_CHIEU,khoan,khoản 1 Điều này,R_REF_DIEU_NAY
+P351,chinh,THAM_CHIEU_cung_vb,ND330_2026.D43.K4.Pa,ND330_2026.D43.K2,THAM_CHIEU,khoan,"điểm a, c khoản 1 và khoản 2 Điều này",R_REF_DIEU_NAY
+P352,chinh,DINH_NGHIA,ND331_2026.D3.K2,KN:đơn vị chuyên trách về an ninh mạng,DINH_NGHIA,khai_niem,,(build_graph: Giai thich tu ngu)
+P353,chinh,THAM_CHIEU_cung_vb,ND330_2026.D23.K4.Pb,ND330_2026.D23.K1,THAM_CHIEU,khoan,"khoản 1, 2 Điều này",R_REF_DIEU_NAY
+P354,chinh,QUY_DINH_CHI_TIET,ND343_2026.D1.K1.Pa,L116_2025.D5.K1.Pdd,QUY_DINH_CHI_TIET,diem,"Điểm a, b, c, d, đ, e, g, h, i, k, l, m khoản 1 Điều 5",R_SCOPE_INHERIT_TEN
+P355,chinh,THAM_CHIEU_cung_vb,L116_2025.D10.K4,L116_2025.D10.K1,THAM_CHIEU,khoan,khoản 1 Điều này,R_REF_DIEU_NAY
+P356,chinh,THAM_CHIEU_lien_vb,ND327_2026.D7,L116_2025.D5.K1,THAM_CHIEU,khoan,khoản 1 Điều 5 Luật An ninh mạng,R_REF_TEN_VB
+P357,chinh,DINH_NGHIA,ND333_2026.D3.K3,KN:dịch vụ trên mạng viễn thông,DINH_NGHIA,khai_niem,,(build_graph: Giai thich tu ngu)
+P358,chinh,THAM_CHIEU_lien_vb,ND333_2026.D24.K8.Pa,L116_2025.D34.K1,THAM_CHIEU,khoan,khoản 1 Điều 34 Luật An ninh mạng,R_REF_TEN_VB
+P359,chinh,UY_QUYEN,L116_2025.D28.K3,CQ:Chính phủ,UY_QUYEN,co_quan,Chính phủ quy định chi tiết,R_UY_QUYEN_GIAO
+P360,chinh,THAM_CHIEU_cung_vb,L91_2025.D37.K3,L91_2025.D37.K2,THAM_CHIEU,khoan,khoản 1 và khoản 2 Điều này,R_REF_DIEU_NAY
+P361,chinh,THAM_CHIEU_cung_vb,ND330_2026.D13.K3.Pb,ND330_2026.D13.K1.Pc,THAM_CHIEU,diem,"điểm a, c khoản 1 Điều này",R_REF_DIEU_NAY
+P362,chinh,QUY_DINH_CHI_TIET,ND356_2025.D1,L91_2025.D4.K5,QUY_DINH_CHI_TIET,khoan,khoản 5 Điều 4,R_REF_PHAM_VI_LAN
+P363,chinh,DINH_NGHIA,L116_2025.D2.K18,KN:tình huống nguy hiểm về an ninh mạng,DINH_NGHIA,khai_niem,,(build_graph: Giai thich tu ngu)
+P364,chinh,DINH_NGHIA,L116_2025.D2.K4,KN:bảo vệ an ninh mạng,DINH_NGHIA,khai_niem,,(build_graph: Giai thich tu ngu)
+P365,chinh,QUY_DINH_CHI_TIET,ND341_2026.D1,L116_2025.D28.K3,QUY_DINH_CHI_TIET,khoan,khoản 3 Điều 28,R_REF_PHAM_VI_LAN
+P366,chinh,THAM_CHIEU_lien_vb,ND343_2026.D3,L116_2025.D5.K1.Ph,THAM_CHIEU,diem,"điểm e, h, i, k, m khoản 1 Điều 5 Luật An ninh mạng",R_REF_TEN_VB
+P367,chinh,THAM_CHIEU_cung_vb,ND330_2026.D36.K3.Pa,ND330_2026.D36.K1,THAM_CHIEU,khoan,khoản 1 Điều này,R_REF_DIEU_NAY
+P368,chinh,DINH_NGHIA,L116_2025.D2.K19,KN:tài khoản số,DINH_NGHIA,khai_niem,,(build_graph: Giai thich tu ngu)
+P369,chinh,THAM_CHIEU_lien_vb,ND356_2025.D41.K2,L91_2025.D33.K2,THAM_CHIEU,khoan,khoản 2 Điều 33 của Luật Bảo vệ dữ liệu cá nhân,R_REF_TEN_VB
+P370,chinh,THAM_CHIEU_lien_vb,ND333_2026.D25.K1,L116_2025.D34,THAM_CHIEU,dieu,Điều 34 của Luật An ninh mạng khi đáp ứng đầy đủ các điều kiện sau đây:,R_REF_TEN_VB
+P371,chinh,DINH_NGHIA,L91_2025.D2.K2,KN:dữ liệu cá nhân cơ bản,DINH_NGHIA,khai_niem,,(build_graph: Giai thich tu ngu)
+P372,chinh,THAM_CHIEU_cung_vb,ND332_2026.D9.K2.Pe,ND332_2026.D3.K4.Pa,THAM_CHIEU,diem,"điểm a, b, c và d khoản 4 Điều 3 Nghị định này",R_REF_VB_NAY
+P373,chinh,THAM_CHIEU_cung_vb,L116_2025.D34.K1,L116_2025.D30.K1.Pb,THAM_CHIEU,diem,điểm a và điểm b khoản 1 Điều 30 của Luật này,R_REF_VB_NAY
+P374,chinh,DINH_NGHIA,ND327_2026.D3.K5,KN:tình huống khẩn cấp trên không gian mạng,DINH_NGHIA,khai_niem,,(build_graph: Giai thich tu ngu)
+P375,chinh,THAM_CHIEU_lien_vb,ND343_2026.D3,L116_2025.D5.K1.Pm,THAM_CHIEU,diem,"điểm e, h, i, k, m khoản 1 Điều 5 Luật An ninh mạng",R_REF_TEN_VB
+P376,chinh,UY_QUYEN,L91_2025.D31.K4.Pb,CQ:Chính phủ,UY_QUYEN,co_quan,theo quy định của Chính phủ,R_UY_QUYEN_THEO_QD
+P377,chinh,THAM_CHIEU_cung_vb,ND332_2026.D9.K2.Pe,ND332_2026.D3.K4.Pb,THAM_CHIEU,diem,"điểm a, b, c và d khoản 4 Điều 3 Nghị định này",R_REF_VB_NAY
+P378,chinh,QUY_DINH_CHI_TIET,ND343_2026.D1.K1.Pb,L116_2025.D22.K4,QUY_DINH_CHI_TIET,khoan,Khoản 4 Điều 22,R_SCOPE_INHERIT_TEN
+P379,chinh,THAM_CHIEU_cung_vb,ND330_2026.D11.K6.Pc,ND330_2026.D11.K2,THAM_CHIEU,khoan,"khoản 1, 2, 3 Điều này",R_REF_DIEU_NAY
+P380,chinh,THAM_CHIEU_lien_vb,ND330_2026.D55.K1.Pa,L91_2025.D21,THAM_CHIEU,dieu,Điều 21 Luật Bảo vệ dữ liệu cá nhân,R_REF_TEN_VB
