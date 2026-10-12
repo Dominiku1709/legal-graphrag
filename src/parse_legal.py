@@ -1,8 +1,9 @@
 # -*- coding: utf-8 -*-
 """
-parse_legal.py (v2) - Chuan hoa van ban phap ly Viet Nam thanh corpus co cau truc.
+parse_legal.py (v2.2) - Chuan hoa van ban phap ly Viet Nam thanh corpus co cau truc.
 Thay doi so voi v1: dung text_norm dung chung; ap dung data/corrections; chon ban lam viec
 (__text_*) tu dong; ghep cau dan cap Dieu vao ngu canh; bo dau trang OCR.
+v2.1: doc .docx theo dung thu tu bang; chong tieu de Chuong/Muc gia; kiem tra do phu (xem CHANGELOG).\nv2.2: them cap Phan va Tieu muc (bo cuc day du theo Luat 64/2025: Phan > Chuong > Muc > Tieu muc > Dieu > Khoan > Diem).
 Du an: GraphRAG-Enhanced Fine-tuned PhoBERT for Legal QA
 
 Cach dung:
@@ -10,7 +11,8 @@ Cach dung:
     python src/parse_legal.py parse            # interim/ -> corpus/units.jsonl
     python src/parse_legal.py validate         # kiem tra + corpus_stats.md
     python src/parse_legal.py all              # chay ca 3 buoc tren
-    python src/parse_legal.py sample           # tao review_sheet.csv de kiem tra tay
+    python src/parse_legal.py sample           # tao / cap nhat review_sheet.csv de kiem tra tay (GIU ket qua da dien)
+Dau ra: data/corpus/units.jsonl (MOT file cho toan corpus), documents.json, corpus_stats.md, review_sheet.csv.
 """
 import csv
 import json
@@ -25,19 +27,38 @@ from text_norm import normalize_text  # noqa: E402
 ROOT = Path(__file__).resolve().parents[1]
 RAW = ROOT / "data" / "raw"
 INTERIM = ROOT / "data" / "interim"
-CORPUS = ROOT / "data" / "corpus"
+CORPUS = ROOT / "data" / "corpus"          # CHI chua corpus chinh thuc: units.jsonl (MOT file) + documents.json
 DOCS_META = CORPUS / "documents.json"
+XEM_CAY = ROOT / "data" / "xem_cay"        # ban xem dang cay, sinh tu units.jsonl (khong phai dau vao cua chuong nao)
+PHU_LUC = ROOT / "data" / "phu_luc"        # phu luc bi loai khoi corpus
 CORR = ROOT / "data" / "corrections"
 
 # ---------------------------------------------------------------- 1. EXTRACT
 def extract_docx(path):
+    """Doc doan van va bang THEO DUNG THU TU trong file (v2.1).
+    v2 cu noi moi bang xuong cuoi file; voi ban .docx cua thuvienphapluat.vn, quoc hieu va khoi chu ky
+    ('Noi nhan | TM. CHINH PHU') nam trong bang, nen parser khong thay diem dung va doc lan phu luc
+    (test tests/test_docx_thu_tu.py). Moi hang bang -> 1 dong, cac o noi bang ' | ';
+    o gop (merged) chi lay 1 lan; xuong dong trong o -> dau cach."""
     import docx
+    from docx.oxml.ns import qn
+    from docx.table import Table
+    from docx.text.paragraph import Paragraph
     d = docx.Document(str(path))
-    lines = [p.text for p in d.paragraphs]
-    # Bang trong van ban (neu co) - doc tung o, noi bang " | "
-    for t in d.tables:
-        for row in t.rows:
-            lines.append(" | ".join(c.text.strip() for c in row.cells))
+    lines = []
+    for child in d.element.body.iterchildren():
+        if child.tag == qn("w:p"):
+            lines.append(Paragraph(child, d).text)
+        elif child.tag == qn("w:tbl"):
+            for row in Table(child, d).rows:
+                seen, cells = set(), []
+                for c in row.cells:
+                    if id(c._tc) in seen:
+                        continue
+                    seen.add(id(c._tc))
+                    cells.append(" ".join(c.text.split()))
+                if any(cells):
+                    lines.append(" | ".join(cells))
     return "\n".join(lines)
 
 
@@ -156,19 +177,50 @@ def join_broken_lines(lines):
 
 
 # ------------------------------------------------------------------ 3. PARSE
+RE_PHAN = re.compile(r"^(?:PHẦN|Phần)\s+(?:THỨ|thứ)\s+([^\s.]+)\.?\s*(.*)$|^(?:PHẦN|Phần)\s+([IVXLC]+|\d+)\.?\s*(.*)$")
 RE_CHUONG = re.compile(r"^Chương\s+([IVXLC]+)\b\.?\s*(.*)$")
 RE_MUC = re.compile(r"^Mục\s+(\d+)\b\.?\s*(.*)$")
+RE_TIEU_MUC = re.compile(r"^Tiểu mục\s+(\d+)(?:\.\s*(.*))?$")   # bat buoc dau cham hoac het dong
 RE_DIEU = re.compile(r"^Điều\s+(\d+[a-z]?)\.\s*(.*)$")
 RE_KHOAN = re.compile(r"^(\d{1,2})\.\s+(.+)$")   # 1-2 chu so: tranh bat nham "2025."
 RE_DIEM = re.compile(r"^([a-zđ])\)\s+(.+)$")
 RE_END = re.compile(r"^(Luật này (đã )?được Quốc hội|Nơi nhận\s*:|TM\.\s*CHÍNH PHỦ|"
                     r"CHỦ TỊCH QUỐC HỘI|KT\.\s*BỘ TRƯỞNG|BỘ TRƯỞNG$)")
 
+RE_PREFIX = re.compile(r"^((?:PHẦN|Phần)\s+(?:(?:THỨ|thứ)\s+\S+|[IVXLC]+|\d+)\.?|Tiểu mục\s+\d+\.?|Chương\s+[IVXLC]+\.?|Mục\s+\d+\.?|Điều\s+\d+[a-z]?\.|\d{1,2}\.|[a-zđ]\))\s*")
+
 VN_LETTERS = list("abcd") + ["đ"] + list("eghiklmnopqrstuvxy")
+
+
+SO_THU_TU = {"nhất": 1, "một": 1, "hai": 2, "ba": 3, "tư": 4, "bốn": 4, "năm": 5, "sáu": 6, "bảy": 7,
+             "tám": 8, "chín": 9, "mười": 10}
+LA_MA = {"I": 1, "V": 5, "X": 10, "L": 50, "C": 100}
+
+
+def phan_number(m):
+    """'PHAN THU NHAT' -> 1; 'Phan II' -> 2; 'Phan 3' -> 3. Tra ve (so, phan_con_lai) hoac None."""
+    if m[1]:
+        n = SO_THU_TU.get(m[1].lower())
+        return (n, m[2]) if n else None
+    tok, rest = m[3], m[4]
+    if tok.isdigit():
+        return int(tok), rest
+    v = [LA_MA[c] for c in tok]
+    return sum(-a if a < b else a for a, b in zip(v, v[1:] + [0])), rest
+
+
+THU_TU_CHU = {1: "nhất", 2: "hai", 3: "ba", 4: "tư", 5: "năm", 6: "sáu", 7: "bảy", 8: "tám", 9: "chín", 10: "mười"}
 
 
 def letter_code(x):
     return "dd" if x == "đ" else x
+
+
+def is_heading_rest(rest):
+    """v2.1: phan sau 'Chuong II' / 'Muc 6' chi la tieu de khi RONG hoac VIET HOA toan bo.
+    Cau van thuong nhu 'Muc 6 Chuong II Nghi dinh nay quy dinh ...' (ND330 Dieu 7) khong phai tieu de."""
+    rest = rest.strip()
+    return rest == "" or (any(ch.isalpha() for ch in rest) and rest == rest.upper())
 
 
 class Parser:
@@ -178,7 +230,7 @@ class Parser:
         self.status = status
         self.units = []
         self.preamble = []
-        self.chuong = self.muc = self.dieu = self.khoan = self.diem = None
+        self.phan = self.chuong = self.muc = self.tieu_muc = self.dieu = self.khoan = self.diem = None
         self.in_quote = False
         self.order = 0
 
@@ -192,15 +244,16 @@ class Parser:
         return u
 
     def current(self):
-        return self.diem or self.khoan or self.dieu or self.muc or self.chuong
+        return (self.diem or self.khoan or self.dieu or self.tieu_muc or self.muc or self.chuong
+                or self.phan)
 
     def append_text(self, ln):
         u = self.current()
         if u is None:
             self.preamble.append(ln)
             return
-        # Chuong/Muc chua co tieu de o cung dong -> dong ke tiep la tieu de
-        if u["level"] in ("chuong", "muc") and not u["heading"]:
+        # Phan/Chuong/Muc/Tieu muc chua co tieu de o cung dong -> dong ke tiep la tieu de
+        if u["level"] in ("phan", "chuong", "muc", "tieu_muc") and not u["heading"]:
             u["heading"] = ln
             return
         u["text"] = (u["text"] + " " + ln).strip()
@@ -212,19 +265,30 @@ class Parser:
             if ln.count('"') % 2 == 1:
                 self.in_quote = False
             return
+        m = RE_PHAN.match(ln)                   # v2.2: cap Phan (Luat 64/2025: Phan > Chuong > ...)
+        pn = phan_number(m) if m else None
+        if pn and is_heading_rest(pn[1]) and (m[1] or ln.startswith("PHẦN")):
+            self.phan = self.new_unit("phan", str(pn[0]), f"{self.doc_id}.PH{pn[0]}", None, pn[1])
+            self.chuong = self.muc = self.tieu_muc = self.dieu = self.khoan = self.diem = None
+            return
         m = RE_CHUONG.match(ln)
-        if m:
-            self.chuong = self.new_unit("chuong", m[1], f"{self.doc_id}.C{m[1]}", None, m[2])
-            self.muc = self.dieu = self.khoan = self.diem = None
+        if m and is_heading_rest(m[2]):
+            self.chuong = self.new_unit("chuong", m[1], f"{self.doc_id}.C{m[1]}", self.phan, m[2])
+            self.muc = self.tieu_muc = self.dieu = self.khoan = self.diem = None
             return
         m = RE_MUC.match(ln)
-        if m and self.chuong:
+        if m and self.chuong and is_heading_rest(m[2]):
             self.muc = self.new_unit("muc", m[1], f"{self.chuong['id']}.M{m[1]}", self.chuong, m[2])
+            self.tieu_muc = self.dieu = self.khoan = self.diem = None
+            return
+        m = RE_TIEU_MUC.match(ln)               # v2.2: cap Tieu muc (nam trong Muc)
+        if m and self.muc:
+            self.tieu_muc = self.new_unit("tieu_muc", m[1], f"{self.muc['id']}.TM{m[1]}", self.muc, m[2] or "")
             self.dieu = self.khoan = self.diem = None
             return
         m = RE_DIEU.match(ln)
         if m:
-            parent = self.muc or self.chuong
+            parent = self.tieu_muc or self.muc or self.chuong or self.phan
             self.dieu = self.new_unit("dieu", m[1], f"{self.doc_id}.D{m[1]}", parent, m[2])
             self.khoan = self.diem = None
             return
@@ -286,6 +350,11 @@ class Parser:
         return list(reversed(chain))
 
     def _label(self, u):
+        if u["level"] == "phan":
+            n = int(u["number"])
+            return f"Phần thứ {THU_TU_CHU.get(n, n)}. {u['heading']}".strip(". ")
+        if u["level"] == "tieu_muc":
+            return f"Tiểu mục {u['number']}. {u['heading']}".strip(". ")
         if u["level"] == "chuong":
             return f"Chương {u['number']}. {u['heading']}".strip(". ")
         if u["level"] == "muc":
@@ -302,8 +371,8 @@ class Parser:
     def _context(self, u, by_id):
         parts = [self.short]
         for a in self._ancestors(u, by_id):
-            if a["level"] in ("chuong", "muc"):
-                continue                         # bo Chuong/Muc cho gon; giu Dieu tro xuong
+            if a["level"] in ("phan", "chuong", "muc", "tieu_muc"):
+                continue                         # bo Phan/Chuong/Muc/Tieu muc cho gon; giu Dieu tro xuong
             lab = self._label(a)
             if a["level"] in ("khoan", "dieu") and a["lead"]:
                 lab = (lab + ": " if lab else "") + a["lead"]
@@ -335,9 +404,24 @@ class Parser:
 def split_sections(lines):
     """Tach: phan mo dau (quoc hieu, can cu) | than van ban | phan ket."""
     start = next((i for i, l in enumerate(lines)
-                  if RE_CHUONG.match(l) or RE_DIEU.match(l)), 0)
+                  if RE_PHAN.match(l) or RE_CHUONG.match(l) or RE_DIEU.match(l)), 0)
     end = next((i for i, l in enumerate(lines) if i > start and RE_END.match(l)), len(lines))
     return lines[:start], lines[start:end], lines[end:]
+
+
+RE_SO_HIEU = re.compile(r"\b\d+/\d{4}/[A-ZĐ0-9-]+")
+
+
+def can_cu(bases, meta):
+    """Van ban trong documents.json duoc neu lam CAN CU ban hanh: so hieu DAU TIEN cua moi dong 'Căn cứ ...'
+    (bo qua cac luat sua doi liet ke sau 'được sửa đổi, bổ sung bởi')."""
+    so = {m["number"]: m["doc_id"] for m in meta if m.get("number")}
+    out = []
+    for b in bases:
+        m = RE_SO_HIEU.search(b)
+        if m and m.group(0) in so and so[m.group(0)] not in out:
+            out.append(so[m.group(0)])
+    return out
 
 
 def run_parse():
@@ -353,6 +437,7 @@ def run_parse():
         lines = txt.read_text(encoding="utf-8").split("\n")
         head, body, tail = split_sections(lines)
         m["preamble_bases"] = [l for l in head if l.startswith("Căn cứ")]
+        m["can_cu"] = can_cu(m["preamble_bases"], meta)
         m["closing"] = tail[:5]
         p = Parser(doc_id, m["short_title"], m["status"])
         for ln in body:
@@ -368,6 +453,38 @@ def run_parse():
 
 
 # --------------------------------------------------------------- 4. VALIDATE
+def doan_dai(units, nguong=(256, 320)):
+    """Muc 'doan dai' cua corpus_stats.md: do dai text_with_context (= chuoi dua vao mo hinh truy hoi) cua Khoan/Diem,
+    tach phan NOI DUNG va phan TIEN TO ngu canh (ten van ban > Dieu > cau dan). 'tu' = am tiet tach theo dau cach."""
+    import statistics as st
+    by = {}
+    for u in units:
+        if u["level"] in ("khoan", "diem"):
+            tw, t = len(u["text_with_context"].split()), len(u["text"].split())
+            by.setdefault(u["doc_id"], []).append((tw, t, tw - t, u["id"]))
+    rep = ["## Đoạn dài so với giới hạn PhoBERT (256 token)", "",
+           "Tính trên `text_with_context` của Khoản/Điểm, là chuỗi đưa vào mô hình truy hồi. \"Từ\" = âm tiết (tách theo dấu cách); "
+           "số token PhoBERT sau tách từ thường ít hơn số âm tiết, nhưng dấu câu và từ hiếm làm tăng lại "
+           "(ước lượng chi tiết: `thu_nghiem/ket_qua/token.md`). **Chưa sửa corpus**; xử lý ở Chương 15.", "",
+           f"| Văn bản | Số đoạn | TB từ | TB từ nội dung | TB từ tiền tố ngữ cảnh | Max | > {nguong[0]} từ | > {nguong[1]} từ |",
+           "|---|---|---|---|---|---|---|---|"]
+    dai = []
+    for d, v in by.items():
+        rep.append(f"| {d} | {len(v)} | {st.mean(x[0] for x in v):.1f} | {st.mean(x[1] for x in v):.1f} | "
+                   f"{st.mean(x[2] for x in v):.1f} | {max(x[0] for x in v)} | {sum(x[0] > nguong[0] for x in v)} | "
+                   f"{sum(x[0] > nguong[1] for x in v)} |")
+        dai += [x for x in v if x[0] > nguong[1]]
+    rep += ["", f"Đơn vị > {nguong[1]} từ ({len(dai)}): " + "; ".join(
+        f"`{i}` {tw} từ (nội dung {t}, tiền tố {p})" for tw, t, p, i in sorted(dai, reverse=True)) + ".", "",
+        f"Nhận xét: ở {sum(1 for x in dai if x[2] > x[1])}/{len(dai)} đơn vị trên, **tiền tố ngữ cảnh dài hơn chính nội dung** "
+        "(NĐ 327 Điều 7: tên Điều và câu dẫn cấp Điều đều dài, lặp lại ở mọi Khoản/Điểm của Điều đó); các đơn vị còn lại dài do nội dung. "
+        "Vì tiền tố đứng trước, nếu mã hoá rồi cắt phần đuôi thì mất chính nội dung đơn vị. Chương 15 nên: (a) rút gọn tiền tố "
+        "(giữ tên văn bản + số Điều + tên Điều, cắt câu dẫn dài) hoặc đặt nội dung lên trước; hoặc (b) cửa sổ trượt 256 token, "
+        "chồng 64 token, điểm đoạn = max các cửa sổ.", ""]
+    return rep
+
+
+
 def load_units():
     with open(CORPUS / "units.jsonl", encoding="utf-8") as f:
         return [json.loads(l) for l in f]
@@ -426,7 +543,11 @@ def run_validate():
     for doc_id, m in meta.items():
         du = [u for u in units if u["doc_id"] == doc_id]
         if not du:
-            errors.append(f"{doc_id}: khong co don vi nao (chua parse?)")
+            has_raw = any(f.stem.split("__")[0] == doc_id for f in RAW.iterdir() if f.is_file()) if RAW.exists() else False
+            if has_raw:
+                errors.append(f"{doc_id}: khong co don vi nao (chua parse?)")
+            else:
+                print(f"[CANH BAO] {doc_id}: chua co file goc trong data/raw (moi co metadata) -> bo qua")
             continue
         dieu = [u for u in du if u["level"] == "dieu"]
         errors += [f"{doc_id} Dieu: {e}" for e in check_sequence([d["number"] for d in dieu], "num")]
@@ -439,41 +560,114 @@ def run_validate():
             for k in ks:
                 ps = [c["number"] for c in children.get(k["id"], []) if c["level"] == "diem"]
                 errors += [f"{k['id']} Diem: {e}" for e in check_sequence(ps, "letter")]
+        # v2.1 - do phu: moi dong cua than van ban phai nam nguyen van trong mot don vi
+        # (bat loi 'nuot noi dung' ma kiem tra lien tuc khong thay, vd Muc gia o ND330 Dieu 7)
+        itxt = INTERIM / f"{doc_id}.txt"
+        if itxt.exists():
+            _, body, _ = split_sections(itxt.read_text(encoding="utf-8").split("\n"))
+            blob = "\n".join(f"{u['heading']}\n{u['text']}\n{u['lead']}" for u in du)
+            for ln in body:
+                core = RE_PREFIX.sub("", ln).strip()
+                if core and core not in blob:
+                    errors.append(f"{doc_id}: dong khong co trong corpus: {ln[:60]}")
+        for u in du:
+            if u["level"] in ("phan", "chuong", "muc") and u["heading"] != u["heading"].upper():
+                errors.append(f"{u['id']}: ten Chuong/Muc khong viet hoa (nghi tieu de gia)")
         n = lambda lv: sum(1 for u in du if u["level"] == lv)
         lens = [len(u["text_with_context"].split()) for u in du if u["level"] in ("khoan", "diem")]
-        stats.append((doc_id, n("chuong"), n("dieu"), n("khoan"), n("diem"),
+        stats.append((doc_id, m.get("layer") or "", n("chuong"), n("muc"), n("dieu"), n("khoan"), n("diem"),
                       round(sum(lens) / max(len(lens), 1), 1), max(lens or [0])))
 
-    rep = ["# Thong ke corpus", "",
-           "| Van ban | Chuong | Dieu | Khoan | Diem | TB so tu/doan | Max so tu |",
-           "|---|---|---|---|---|---|---|"]
+    chi_meta = [m for d, m in meta.items() if not any(u["doc_id"] == d for u in units)]
+    rep = ["# Thống kê corpus", "",
+           "Corpus chính thức = **một** file `data/corpus/units.jsonl` (mỗi dòng một đơn vị, của mọi văn bản) "
+           "+ `data/corpus/documents.json` (mỗi văn bản một mục).", "",
+           "| Văn bản | Lớp | Chương | Mục | Điều | Khoản | Điểm | TB số từ/đoạn | Max số từ |",
+           "|---|---|---|---|---|---|---|---|---|"]
     rep += [f"| {' | '.join(map(str, s))} |" for s in stats]
-    rep += ["", f"Tong so don vi: {len(units)}", f"So loi: {len(errors)}", ""]
-    rep += [f"- {e}" for e in errors]
+    rep += ["", f"Tổng số đơn vị: {len(units)} (của {len(stats)} văn bản có toàn văn)", f"Số lỗi: {len(errors)}", ""]
+    if chi_meta:
+        rep += [f"Văn bản chỉ có metadata trong documents.json (không có đơn vị): "
+                + ", ".join(f"{m['doc_id']} ({m.get('layer')}, {m.get('status')})" for m in chi_meta), ""]
+    rep += doan_dai(units)
+    rep += ["## Lỗi", ""] + ([f"- {e}" for e in errors] or ["Không có lỗi."])
     (CORPUS / "corpus_stats.md").write_text("\n".join(rep), encoding="utf-8")
     print("\n".join(rep))
     return len(errors) == 0
 
 
 # ------------------------------------------------ 5. MAU KIEM TRA THU CONG
+REVIEW_COLS = ["doc_id", "id", "dieu", "ly_do_chon", "trang_pdf", "doi_chieu_tu_dong", "full_text",
+               "nguoi_kiem_tra", "ket_qua", "loai_loi", "ghi_chu"]
+REVIEW_NGUOI = ["nguoi_kiem_tra", "ket_qua", "loai_loi", "ghi_chu"]     # cot NGUOI dien - khong bao gio bi ghi de
+
+
+def chon_kho(dieu, units):
+    """3 truong hop kho nhat moi van ban (huong dan buoc 1.2 muc 10.2): Dieu giai thich tu ngu; mot Dieu co diem
+    nam thang duoi Dieu (khoan ngam K0); mot Dieu co doan trich dan sua doi van ban khac (neu co)."""
+    k0 = {u["parent_id"] for u in units if u["level"] == "khoan" and u["number"] == "0"}
+    out = {}
+    for d in dieu:
+        if "giải thích từ ngữ" in d["heading"].lower() and "giai_thich_tu_ngu" not in out.values():
+            out[d["id"]] = "giai_thich_tu_ngu"
+    for d in dieu:
+        if d["id"] in k0 and d["id"] not in out and "diem_duoi_dieu" not in out.values():
+            out[d["id"]] = "diem_duoi_dieu"
+    for d in dieu:
+        if ("sửa đổi" in d["full_text"].lower() and '"' in d["full_text"] and d["id"] not in out
+                and "trich_dan_sua_doi" not in out.values()):
+            out[d["id"]] = "trich_dan_sua_doi"
+    return out
+
+
 def run_sample(k=10, seed=42):
-    """Chon ngau nhien k Dieu moi van ban, xuat review_sheet.csv de doi chieu tay."""
+    """Phieu kiem tra thu cong review_sheet.csv: k Dieu ngau nhien moi van ban (seed co dinh) + 3 truong hop kho.
+    Chay lai KHONG xoa ket qua da dien (gop theo id); neu noi dung Dieu doi sau khi da kiem, ghi canh bao vao ghi_chu.
+    Cot trang_pdf / doi_chieu_tu_dong tinh san bang review_ho_tro.py (giup mo dung trang PDF, khong thay nguoi kiem)."""
     import csv
     import random
     units = load_units()
     rnd = random.Random(seed)
+    path = CORPUS / "review_sheet.csv"
+    cu = {}
+    if path.exists():
+        for r in csv.DictReader(open(path, encoding="utf-8-sig")):
+            cu[r["id"]] = r
     rows = []
     for doc_id in sorted({u["doc_id"] for u in units}):
-        dieu = [u for u in units if u["doc_id"] == doc_id and u["level"] == "dieu"]
-        for d in sorted(rnd.sample(dieu, min(k, len(dieu))), key=lambda x: x["order"]):
-            rows.append({"doc_id": doc_id, "id": d["id"], "dieu": d["number"],
-                         "full_text": d["full_text"], "nguoi_kiem_tra": "",
-                         "ket_qua": "", "loai_loi": "", "ghi_chu": ""})
-    with open(CORPUS / "review_sheet.csv", "w", encoding="utf-8-sig", newline="") as f:
-        w = csv.DictWriter(f, fieldnames=list(rows[0].keys()))
+        dieu = sorted([u for u in units if u["doc_id"] == doc_id and u["level"] == "dieu"], key=lambda x: x["order"])
+        mau = {d["id"] for d in rnd.sample(dieu, min(k, len(dieu)))}
+        kho = chon_kho(dieu, units)
+        chon = [d for d in dieu if d["id"] in mau or d["id"] in kho]
+        try:
+            from review_ho_tro import ho_tro
+            ht = ho_tro(doc_id, [d["number"] for d in chon])
+        except Exception as e:                      # thieu OCR / bien ban Chuong 6 -> de trong
+            print(f"[CANH BAO] {doc_id}: khong tinh duoc trang PDF ({e})")
+            ht = {}
+        for d in chon:
+            ly_do = "; ".join(x for x in ("ngau_nhien" if d["id"] in mau else "", kho.get(d["id"], "")) if x)
+            r = {"doc_id": doc_id, "id": d["id"], "dieu": d["number"], "ly_do_chon": ly_do,
+                 "trang_pdf": ht.get(d["number"], ("", ""))[0], "doi_chieu_tu_dong": ht.get(d["number"], ("", ""))[1],
+                 "full_text": d["full_text"], **{c: "" for c in REVIEW_NGUOI}}
+            old = cu.get(d["id"])
+            if old:
+                for c in REVIEW_NGUOI:
+                    r[c] = old.get(c, "")
+                if old.get("full_text") and old["full_text"] != d["full_text"] and old.get("ket_qua"):
+                    r["ghi_chu"] = ("[NỘI DUNG ĐÃ ĐỔI SAU KHI KIỂM - kiểm lại] " + r["ghi_chu"]).strip()
+            rows.append(r)
+    bo = [i for i, r in cu.items() if r.get("ket_qua") and i not in {x["id"] for x in rows}]
+    with open(path, "w", encoding="utf-8-sig", newline="") as f:
+        w = csv.DictWriter(f, fieldnames=REVIEW_COLS)
         w.writeheader()
         w.writerows(rows)
-    print(f"Da tao review_sheet.csv voi {len(rows)} Dieu")
+    da = sum(1 for r in rows if r["ket_qua"])
+    kho_n = sum(r["ly_do_chon"] != "ngau_nhien" for r in rows)
+    print(f"review_sheet.csv: {len(rows)} Dieu ({sum('ngau_nhien' in r['ly_do_chon'] for r in rows)} ngau nhien + "
+          f"{kho_n} truong hop kho, {sum(';' in r['ly_do_chon'] for r in rows)} trung nhau); da kiem {da}/{len(rows)}")
+    if bo:
+        print(f"[CANH BAO] {len(bo)} dong da kiem khong con trong mau: {bo[:5]}")
 
 
 if __name__ == "__main__":

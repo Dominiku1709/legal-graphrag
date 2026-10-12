@@ -48,7 +48,20 @@ def ctx_ids(u):
     return m.group("doc"), m.group("d"), m.group("k")
 
 
-def resolve_scope(scope, doc, doc_by_number, doc_by_title):
+def title_aliases(docs):
+    """Ten van ban (chu thuong) -> doc_id. Them ten ngan cua LUAT (bo phan 'số ...'), vd 'luật an ninh mạng',
+    vi nghi dinh thuong viet 'Điều 26 Luật Bảo vệ dữ liệu cá nhân' khong kem so hieu. Chi lay van ban lop chinh."""
+    out = {}
+    for d in docs:
+        if not d.get("title") or d.get("layer", "chinh") != "chinh":
+            continue
+        out[d["title"].lower()] = d["doc_id"]
+        if d.get("type") == "Luật":
+            out[re.sub(r"\s+số\s+.*$", "", d["title"]).lower()] = d["doc_id"]
+    return out
+
+
+def resolve_scope(scope, doc, doc_by_number, doc_by_title, doc_year=None):
     """'của Luật này' -> van ban hien tai; 'Nghị định số 13/2023/NĐ-CP' -> theo so hieu;
     'Luật Bảo vệ dữ liệu cá nhân' -> theo ten; khong xac dinh duoc -> None."""
     if not scope or re.search(r"\bnày\b", scope):
@@ -58,13 +71,19 @@ def resolve_scope(scope, doc, doc_by_number, doc_by_title):
         return doc_by_number.get(num.group(1))
     low = scope.lower()
     hits = [(t, d) for t, d in doc_by_title.items() if t in low]
-    return max(hits, key=lambda h: len(h[0]))[1] if hits else None   # ten dai nhat khop truoc
+    if not hits:
+        return None
+    t, d = max(hits, key=lambda h: len(h[0]))                        # ten dai nhat khop truoc
+    years = set(re.findall(r"\b(19\d{2}|20\d{2})\b", low))
+    if doc_year and years and doc_year.get(d) not in years:            # 'Luật An ninh mạng năm 2018' != L116_2025
+        return None
+    return d
 
 
-def targets_from_match(m, doc, cur_d, cur_k, doc_by_number, doc_by_title):
+def targets_from_match(m, doc, cur_d, cur_k, doc_by_number, doc_by_title, scope=None, doc_year=None):
     d = m.group("d")
-    scope = (m.group("scope") or "").strip()
-    tdoc = resolve_scope(scope, doc, doc_by_number, doc_by_title)
+    scope = (m.group("scope") or "").strip() if scope is None else scope
+    tdoc = resolve_scope(scope, doc, doc_by_number, doc_by_title, doc_year)
     if tdoc is None:
         return [("NGOAI:" + scope, "ngoai_corpus")]
     dnum = cur_d if d == "này" else d
@@ -79,12 +98,24 @@ def targets_from_match(m, doc, cur_d, cur_k, doc_by_number, doc_by_title):
     return [(f"{base}.K{k}.P{pid(p)}", "diem") for k in ks for p in ps]
 
 
+def scopes_of(matches, text):
+    """Pham vi (van ban) cua tung cum tham chieu. Cum KHONG co pham vi rieng ma dung ngay truoc mot cum khac
+    (chi cach nhau dau phay / 'và') thi dung chung pham vi cua cum sau:
+    'khoản 5 Điều 9, khoản 6 Điều 10 và Điều 12 của Luật An ninh mạng' -> ca ba thuoc Luat An ninh mang."""
+    sc = [(m.group("scope") or "").strip() for m in matches]
+    for i in range(len(matches) - 2, -1, -1):
+        gap = text[matches[i].end():matches[i + 1].start()]
+        if not sc[i] and sc[i + 1] and matches[i].group("d") != "này" and re.fullmatch(r"\s*(,|và|,\s*và)\s*", gap):
+            sc[i] = sc[i + 1]
+    return sc
+
+
 def extract(units, docs):
     """Tra ve (canh, chua_giai_quyet, so_tham_chieu_noi_bo). Tach rieng de viet test."""
     doc_by_number = {d.get("number"): d["doc_id"] for d in docs if d.get("number")}
     # ten van ban (chu thuong) -> doc_id; chi lay van ban lop chinh de tranh nham ban cu cung ten
-    doc_by_title = {d["title"].lower(): d["doc_id"] for d in docs
-                    if d.get("title") and d.get("layer", "chinh") == "chinh"}
+    doc_by_title = title_aliases(docs)
+    doc_year = {d["doc_id"]: d["doc_id"].rsplit("_", 1)[-1] for d in docs}
     ids = {u["id"] for u in units}
     parent = {u["id"]: u["parent_id"] for u in units}
 
@@ -101,10 +132,11 @@ def extract(units, docs):
             continue
         text = u["text"]
         doc, cur_d, cur_k = ctx_ids(u)
-        for m in REF.finditer(text):
-            for tgt, gran in targets_from_match(m, doc, cur_d, cur_k, doc_by_number, doc_by_title):
+        ms = list(REF.finditer(text))
+        for m, scope in zip(ms, scopes_of(ms, text)):
+            for tgt, gran in targets_from_match(m, doc, cur_d, cur_k, doc_by_number, doc_by_title, scope, doc_year):
                 loai = "THAM_CHIEU"
-                before = text[max(0, m.start() - 40):m.start()]
+                before = re.split(r"[.;:]", text[:m.start()])[-1]      # ca menh de chua cum tham chieu
                 if not tgt.startswith("NGOAI:") and not tgt.startswith(doc + ".") and \
                         re.search(r"(quy định chi tiết|hướng dẫn)", before):
                     loai = "QUY_DINH_CHI_TIET"

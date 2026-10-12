@@ -24,16 +24,27 @@ ABBR = {  # viet tat thuong gap -> day du (khop ca tu, khong phan biet hoa thuon
     "dlcn": "dữ liệu cá nhân", "bvdlcn": "bảo vệ dữ liệu cá nhân", "anm": "an ninh mạng",
     "nđ": "nghị định", "nđ-cp": "nghị định", "cccd": "căn cước công dân", "cty": "công ty", "dn": "doanh nghiệp",
 }
-DOC_HINTS = [  # (bieu thuc, doc_id) - bo sung theo documents.json
+DOC_HINTS = [  # (bieu thuc, doc_id) - du 12 van ban cua corpus-v1.0 + van ban cu hay bi hoi (RQ4). Thu tu quan trong.
     (r"luật (bảo vệ dữ liệu cá nhân|bvdlcn)|luật (số )?91", "L91_2025"),
-    (r"nghị định (số )?356|nđ 356", "ND356_2025"),
     (r"luật an ninh mạng (năm )?2018|luật (số )?24/2018", "L24_2018"),
+    (r"luật an toàn thông tin mạng|luật (số )?86/2015", "L86_2015"),
     (r"luật an ninh mạng|luật (số )?116", "L116_2025"),
-    (r"nghị định (số )?13(/2023)?|nđ 13", "ND13_2023"),
+    (r"nghị định (số )?13(/2023)?\b|nđ 13\b", "ND13_2023"),
+    (r"nghị định (số )?356|nđ 356", "ND356_2025"),
+    (r"nghị định (số )?330|nđ 330", "ND330_2026"),
+    (r"nghị định (số )?333|nđ 333", "ND333_2026"),
+    (r"nghị định (số )?331|nđ 331", "ND331_2026"),
+    (r"nghị định (số )?332|nđ 332", "ND332_2026"),
+    (r"nghị định (số )?329|nđ 329", "ND329_2026"),
+    (r"nghị định (số )?341|nđ 341", "ND341_2026"),
+    (r"nghị định (số )?343|nđ 343", "ND343_2026"),
+    (r"nghị định (số )?142(/2016)?\b|nđ 142\b", "ND142_2016"),
+    (r"nghị định (số )?327|nđ 327", "ND327_2026"),
+    (r"thông tư (số )?47|tt 47", "TT47_2026"),
 ]
 QTYPE_RULES = [  # thu tu quan trong: luat dau tien khop se thang
     ("hieu_luc", r"hiệu lực|có còn áp dụng|bắt đầu áp dụng|từ khi nào|từ ngày nào|còn hiệu lực"),
-    ("thoi_han_con_so", r"bao lâu|trong vòng|thời hạn|mấy ngày|bao nhiêu ngày|mấy giờ"),
+    ("thoi_han_con_so", r"bao lâu|trong vòng|thời hạn|(mấy|bao nhiêu) (ngày|giờ|tháng|năm|lần|phần trăm)|tối thiểu|tối đa|bao nhiêu tiền"),
     ("che_tai", r"phạt|xử phạt|chế tài|bị xử lý"),
     ("so_sanh", r"khác nhau|khác gì|so với|phân biệt"),
     ("dinh_nghia", r"là gì|thế nào là|được gọi là|định nghĩa|còn là .* nữa không"),

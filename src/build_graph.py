@@ -50,6 +50,9 @@ def build():
         for t in d.get("replaces", []):
             if t in G:
                 G.add_edge(d["doc_id"], t, loai="THAY_THE")
+        for t in d.get("can_cu", []):                 # can cu ban hanh (tu dong 'Căn cứ ...' cua van ban)
+            if t in G and t not in d.get("guides", []):
+                G.add_edge(d["doc_id"], t, loai="CAN_CU")
     for u in units:
         G.add_node(u["id"], nhan=LABEL[u["level"]], doc_id=u["doc_id"], number=u["number"],
                    ten=u["heading"] or "", text=u["text"], status=u.get("status"), order=u["order"])
