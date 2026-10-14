@@ -5,7 +5,8 @@ r5_tinh.py - R5: kappa, hoi y, chot nhan va tinh chi so danh gia canh (Huong_dan
 Dau vao : data/danh_gia/da_cham/sheet_cham_Minh.xlsx, sheet_cham_Bac.xlsx (sheet R2 da cham, Minh / Bac gui lai)
           data/danh_gia/sample_*.csv, sampling_log.json (R2); data/graph/refs.csv, unresolved.csv (kg-v1.0)
 Hai buoc:
-  python scripts/r5_tinh.py kappa   kiem sheet hop le; kappa TRUOC hoi y -> kappa_truoc_hoi_y.json;
+  python scripts/r5_tinh.py kappa   kiem sheet hop le; kappa TRUOC hoi y -> kappa_truoc_hoi_y.json (so chinh KHONG
+                                    tinh 20 dong pilot vi hai nguoi da so sanh; them so tat_ca de tham khao);
                                     dong lech -> hoi_y_precision.csv, hoi_y_unresolved.csv, hoi_y_recall.csv
                                     (Phuc dien nhan_chot / giu + ly_do_trong_tai; chay lai KHONG mat phan da dien)
   python scripts/r5_tinh.py chot    labels_final.csv, recall_gold.csv, edge_eval.json (moi so cua muc W5)
@@ -168,13 +169,19 @@ def buoc_kappa():
     mau_p, mau_u, mau_r, s = nap()
     m, b = s["Minh"], s["Bac"]
     ids_p = sorted(mau_p)
-    kq = {"precision": {"tat_ca": {"n": len(ids_p), "kappa": kappa([m["precision"][i][0] for i in ids_p],
-                                                                   [b["precision"][i][0] for i in ids_p])}}}
+    # 20 dong pilot da duoc hai nguoi ngoi so sanh -> khong doc lap: kappa CHINH tinh tren phan con lai
+    ids_np = [i for i in ids_p if mau_p[i].get("dot") != "pilot"]
+
+    def kp(ids):
+        return {"n": len(ids), "kappa": kappa([m["precision"][i][0] for i in ids], [b["precision"][i][0] for i in ids]),
+                "dong_y": sum(m["precision"][i][0] == b["precision"][i][0] for i in ids)}
+    kq = {"precision": {"khong_pilot": kp(ids_np), "tat_ca": kp(ids_p)}}
     for t in TANG:
-        ids = [i for i in ids_p if mau_p[i]["tang"] == t]
-        k = kappa([m["precision"][i][0] for i in ids], [b["precision"][i][0] for i in ids]) if len(ids) >= 20 else None
-        kq["precision"][t] = {"n": len(ids), "kappa": k,
-                              "dong_y": sum(m["precision"][i][0] == b["precision"][i][0] for i in ids)}
+        ids = [i for i in ids_np if mau_p[i]["tang"] == t]
+        d = kp(ids)
+        if len(ids) < 20:
+            d["kappa"] = None
+        kq["precision"][t] = d
     ids_u = sorted(mau_u)
     kq["unresolved"] = {"n": len(ids_u), "kappa": kappa([m["unresolved"][i][0] for i in ids_u],
                                                         [b["unresolved"][i][0] for i in ids_u])}
@@ -189,7 +196,9 @@ def buoc_kappa():
         for v in kq[k].values():
             v["dien_giai"] = dien_giai(v["kappa"])
     kq["unresolved"]["dien_giai"] = dien_giai(kq["unresolved"]["kappa"])
-    kq["ghi_chu"] = "Tinh TRUOC hoi y. Kappa theo tang chi tinh khi tang co >= 20 dong."
+    kq["ghi_chu"] = ("Tinh TRUOC hoi y. So chinh: precision.khong_pilot (bo 20 dong pilot da duoc hai nguoi so sanh "
+                     "nen khong doc lap); tat_ca chi de tham khao. Kappa theo tang tinh tren phan khong pilot, "
+                     "chi khi tang co >= 20 dong.")
     (DG / "kappa_truoc_hoi_y.json").write_text(json.dumps(kq, ensure_ascii=False, indent=2) + "\n", encoding="utf-8",
                                                newline="\n")
 

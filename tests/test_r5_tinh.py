@@ -66,14 +66,16 @@ def test_kappa_hoi_y_chot(moi_truong):
     dg = moi_truong
     chung = next(r["unit_id"] for r in csv.DictReader(open(dg / "sample_recall.csv", encoding="utf-8-sig"))
                  if r["nhom"] == "chung")
-    _dien(dg / "da_cham" / "sheet_cham_Minh.xlsx", "Minh", sai_p={"P005"}, them_recall=(chung, "L116_2025.D5.K1"))
+    _dien(dg / "da_cham" / "sheet_cham_Minh.xlsx", "Minh", sai_p={"P005", "P100"}, them_recall=(chung, "L116_2025.D5.K1"))
     _dien(dg / "da_cham" / "sheet_cham_Bac.xlsx", "Bac")
     r5.buoc_kappa()
     kq = json.loads((dg / "kappa_truoc_hoi_y.json").read_text(encoding="utf-8"))
-    assert kq["precision"]["tat_ca"]["n"] == 380
+    assert kq["precision"]["tat_ca"]["n"] == 380 and kq["precision"]["tat_ca"]["dong_y"] == 378
+    assert kq["precision"]["khong_pilot"]["n"] == 360 and kq["precision"]["khong_pilot"]["dong_y"] == 359  # P005 la pilot
+    assert sum(kq["precision"][t]["n"] for t in r5.TANG) == 360
     hp = list(csv.DictReader(open(dg / "hoi_y_precision.csv", encoding="utf-8-sig")))
     hr = list(csv.DictReader(open(dg / "hoi_y_recall.csv", encoding="utf-8-sig")))
-    assert [r["sample_id"] for r in hp] == ["P005"] and [(r["unit_id"], r["dich"]) for r in hr] == [(chung, "L116_2025.D5.K1")]
+    assert [r["sample_id"] for r in hp] == ["P005", "P100"] and [(r["unit_id"], r["dich"]) for r in hr] == [(chung, "L116_2025.D5.K1")]
     with pytest.raises(SystemExit):                                # chua trong tai -> khong chot
         r5.buoc_chot()
     for p, cot, gia_tri in ((dg / "hoi_y_precision.csv", "nhan_chot", "DUNG"), (dg / "hoi_y_recall.csv", "giu", "co")):
@@ -92,7 +94,7 @@ def test_kappa_hoi_y_chot(moi_truong):
     assert p["THAM_CHIEU_cung_vb"]["so_cham"] == 150 and p["THAM_CHIEU_cung_vb"]["precision"] == 1.0
     assert "wilson95" in p["THAM_CHIEU_cung_vb"] and "wilson95" not in p["UY_QUYEN"]       # toan bo: khong CI
     assert p["QUY_DINH_CHI_TIET"]["tong_the"] == p["QUY_DINH_CHI_TIET"]["so_cham"] == 62
-    assert ev["trong_tai"]["precision"] == 1
+    assert ev["trong_tai"]["precision"] == 2
     assert ev["recall"]["trong_corpus"]["gold"] == 1
     labels = list(csv.DictReader(open(dg / "labels_final.csv", encoding="utf-8-sig")))
     assert len(labels) == 380 + 42 and all(x["nhan_cuoi"] for x in labels)
