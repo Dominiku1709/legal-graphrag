@@ -34,6 +34,8 @@ Corpus 12 văn bản pháp luật về bảo vệ dữ liệu cá nhân và an n
 | `data/corpus/kiem_tra_ban_giao.md` | Kiểm tra độc lập khi bàn giao: thứ bậc, số liên tục, số Điều, cây = phẳng, nguyên văn, định dạng một file, metadata (0 lỗi) |
 | `data/corpus/review_sheet.csv` | Phiếu kiểm tra thủ công: 10 Điều ngẫu nhiên mỗi văn bản (seed 42) + trường hợp khó, có cột trang PDF. **Nhóm điền**; chạy lại không mất kết quả |
 | `data/corpus/kiem_tra_truoc_tag.md` | Cổng kiểm tra trước khi gắn tag (`src/kiem_tra_truoc_tag.py`) |
+| `data/graph/` | **Đồ thị tri thức `kg-v1.0`** (tag git): `nodes.csv`, `edges.csv`, `refs.csv` (có `rule_id`), `unresolved.csv`, `kg_stats.json`. CSV là nguồn chính; luật trích ở `docs/rules.md`, thay đổi ở `CHANGELOG.md` |
+| `docs/neo4j_demo.md` | Nạp `kg-v1.0` vào Neo4j để **xem / demo** (`scripts/nap_neo4j.py`) và các câu Cypher mẫu. Neo4j chỉ để xem, không sửa dữ liệu trong đó |
 | `data/xem_cay/` | **Bản xem** dạng cây, MỘT file `corpus_cay.json` + `corpus_cay.txt` (mở bằng Notepad). Sinh từ `units.jsonl`, không phải đầu vào của chương nào |
 | `data/phu_luc/` | Phụ lục bị loại khỏi corpus, kèm `phu_luc.csv` phân loại |
 | `docs/check_pdf.json` | Lớp chữ của 12 PDF bản gốc (`check_pdf.py`) |
