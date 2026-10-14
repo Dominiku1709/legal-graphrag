@@ -42,6 +42,22 @@ Bản đồ thị dùng cho mọi phép đo về sau (chấm cạnh R2–R5, ph�
 | `THAM_CHIEU_VB` / `THAY_THE` | 4 / 4 | 0 / 0 | 0 / 0 |
 | Unresolved (ngoài corpus / không tồn tại) | 117 (76 / 41) | 139 (115 / 24) | 117 (115 / 2) |
 
+### Duyệt R1 (Minh, 2026-10-12)
+
+- Tag `kg-v1.0` = `c19cf7d`, gắn ngày 2026-10-10 trước khi Minh trả lời (quyết định của Phúc). Minh đồng ý cả 6 điểm và chọn (a) ở điểm 6, nên đồ thị và mẫu R2 giữ nguyên. Phản hồi ở `reports/phanhoi/R1_phan_hoi_Phuc/PHAN_HOI_Minh.md`. Phần đọc tay bước 3a, 3b trong phản hồi do Claude bên Minh làm (2 lượt độc lập, khớp nhau), không phải Minh tự đọc.
+- **Recall của `QUY_DINH_CHI_TIET` không độc lập.** Luật trích ở Thay đổi 3 được sửa trên chính các Điều 1 mà R6 dùng làm chuẩn đọc tay. Vì vậy việc 62/62 cặp khớp không phải recall độc lập của loại cạnh này. W5 phải nói rõ điều này. Số trước khi sửa (18/62 cặp, 0 cạnh tới Luật 91) dùng cho W7.
+- **Điều kiện của bản này:** nếu hạng mục 5–7 của `kiem_tra_truoc_tag.py` (review_sheet, nguồn hiệu lực thứ 2, biên bản đối chiếu OCR) làm đổi `units.jsonl`, phải ra `kg-v1.1` kèm danh sách cạnh bị ảnh hưởng; R3 chỉ chấm lại các cạnh đó.
+
+### Giới hạn đã biết của kg-v1.0 (ghi trước khi có nhãn R3)
+
+- Hai dòng `khong ton tai trong corpus`: xem Thay đổi 3.
+- `ND330_2026.D16.K4.Pc → ND330_2026.D16.K1` thô hơn câu gốc. Câu gốc là "điểm a, b, c, d, đ, e, khoản 1", có dấu phẩy thừa, nên bộ trích lấy cả khoản 1 (gồm điểm a–g) thay vì 6 điểm a–e. Giữ nguyên theo lựa chọn (a) của người duyệt.
+- `ND330_2026.D64.K1.Pe → L91_2025.D9` là cạnh thô có từ trước R1, sinh do dấu phẩy trong "khoản 2, Điều 9 Luật Bảo vệ dữ liệu cá nhân". Cạnh này tồn tại song song với cạnh đúng `→ L91_2025.D9.K2` (thêm ở Thay đổi 3). Cả hai cạnh nằm trong mẫu R3 (`P022`, `P197`).
+- `ND330_2026.D37.K9.Pb` ("các điểm b và c khoản 4 và khoản 5") là trường hợp mơ hồ. Bộ trích đọc theo kiểu phân phối (`K4.Pb`, `K4.Pc`, `K5.Pb`, `K5.Pc`). Người duyệt nghiêng về "điểm b, c khoản 4 và cả khoản 5", vì NĐ 330 khi muốn nói cùng các điểm ở nhiều khoản thì viết lặp chữ, và khoản 5 điểm d, đ cũng liên quan tới đầu số. Giữ nguyên. Bốn cạnh này không nằm trong mẫu R3.
+- Lỗi của văn bản gốc, bộ trích làm đúng theo chữ: `ND330_2026.D42.K3` tự dẫn chiếu "khoản 3 Điều này"; `ND356_2025.D27.K1.Pa` dẫn chiếu "điều kiện tại khoản 1, khoản 2 Điều 26", trong khi Điều 26 nói về cấp lại, cấp đổi giấy chứng nhận, còn điều kiện nằm ở Điều 22.
+- `unresolved.csv` tính theo lần nhắc: **117 lần nhắc chưa phân giải**, không phải 117 dẫn chiếu khác nhau. Ví dụ `ND333_2026.D31` nhắc NĐ 53/2022 hai lần nên có 2 dòng giống nhau.
+- Có những giới hạn phạm vi trong Điều 1 mà `refs.csv` không có chỗ ghi: NĐ 343 điểm a (chỉ phần thuộc Bộ Quốc phòng), NĐ 341 (chỉ mật mã dân sự), NĐ 332 khoản 2 (trừ mật mã dân sự). R6 ghi nhận các giới hạn này; W4 nhắc một câu.
+
 ## corpus-v1.0-rc6 (2026-10-05) – sửa theo góp ý rà soát corpus và yêu cầu GVHD (gói `legal-graphrag_rc7`)
 
 Bảng phản hồi từng góp ý: `docs/phan_hoi_gop_y_corpus.md`. Nội dung `units.jsonl` **không đổi** so với rc5: cùng mã băm `1b8d3f34…`, 4.487 đơn vị.

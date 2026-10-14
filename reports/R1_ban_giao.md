@@ -54,6 +54,7 @@ Kiểm tra cuối (2026-10-08, worktree sạch tại `47904ba`):
 - 24/24 dòng trong `R1_loi_an_trong_refs.csv` có `sau_sua_luat_trich` = đã sửa / giữ nguyên đúng.
 
 ## Giới hạn đã biết của kg-v1.0
+- Danh sách đầy đủ (cập nhật sau khi Minh duyệt): `CHANGELOG.md`, mục kg-v1.0 → "Giới hạn đã biết".
 - Hai dòng "khong ton tai trong corpus":
   - `ND330_2026.D11.K4 → D11.K1.Pdd`: văn bản gốc ghi "điểm d, đ khoản 1" nhưng khoản 1 chỉ có a–d (lỗi soạn thảo của nghị định, đã đối chiếu bản TVPL).
   - `L116_2025.D43.K14 → D29.K8`: tên "Luật Hóa chất số 69/2025/QH15" đứng sau một mệnh đề khác; đích đúng là `NGOAI:69/2025/QH15` (ngoài corpus, không mất cạnh).
@@ -65,8 +66,8 @@ Kiểm tra cuối (2026-10-08, worktree sạch tại `47904ba`):
 
 ## Việc còn lại
 1. ~~Phúc duyệt 2 CSV đọc tay~~ **Xong 2026-10-09** (`c419c05`): 24/24 + 24/24 dòng duyệt, không dòng nào sai / mơ hồ; graph và `kg_stats.json` không đổi.
-2. **Minh duyệt R1** theo `reports/R1_huong_dan_duyet_Minh.md`: chạy kiểm tra, đọc CHANGELOG, kiểm độc lập 31 cạnh mới ngoài phiếu đọc tay, đồng ý 6 điểm. Điểm 6 chưa chốt: `ND330_2026.D16.K4.Pc → ND330_2026.D16.K1` thô hơn câu gốc ("điểm a, b, c, d, đ, e, khoản 1" có dấu phẩy thừa; khoản 1 có điểm a–g) - ghi giới hạn hay sửa luật trước tag.
-3. **Người dùng gắn tag** (sau bước 1–2): `git tag -a kg-v1.0 -m "kg-v1.0"` rồi `git push origin kg-v1.0`. Không tự gắn tag.
+2. ~~Minh duyệt R1~~ **Xong 2026-10-12**: đồng ý cả 6 điểm, điểm 6 chọn (a); 4 điều kiện đã ghi vào CHANGELOG (mục "Duyệt R1" và "Giới hạn đã biết"). Phản hồi: `reports/phanhoi/R1_phan_hoi_Phuc/PHAN_HOI_Minh.md`.
+3. ~~Người dùng gắn tag~~ **Xong 2026-10-10**: `kg-v1.0` = `c19cf7d`, đã push (gắn trước khi Minh trả lời, theo quyết định của Phúc).
 4. Sau đó mới làm **R2** (`Huong_dan_viet_paper_KG_v3/02_R2_Script_lay_mau_va_sheet_cham.docx`). Lưu ý cho R2:
    - Chỉ bắt đầu khi `git describe` = `kg-v1.0` và working tree sạch ở các đường dẫn dữ liệu (R2 ghi commit hash vào `sampling_log.json`).
    - Kích thước tầng khác số trong docx R2 (số đó là trước R1): THAM_CHIEU liên VB 70, QUY_DINH_CHI_TIET 62, unresolved "không tồn tại" 2 → tổng ≈ 420 dòng chấm (docx ước 370). Thiếu giờ thì giảm THAM_CHIEU cùng VB 150 → 120, không cắt tầng chấm toàn bộ.
