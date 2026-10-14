@@ -1,0 +1,245 @@
+{
+  "truoc_R1": {
+    "commit": "9cff513",
+    "QUY_DINH_CHI_TIET": 18,
+    "QUY_DINH_CHI_TIET_toi_L91": 0,
+    "diem_trong_hai_luat": 35,
+    "tong_tu_dong": {
+      "CO_DAN_CHIEU": 7,
+      "CHUA_LIEN_KET": 17,
+      "DA_QDCT": 10,
+      "MOT_PHAN": 1
+    },
+    "theo_van_ban_tu_dong": {
+      "L91_2025": {
+        "CO_DAN_CHIEU": 6,
+        "CHUA_LIEN_KET": 12
+      },
+      "L116_2025": {
+        "DA_QDCT": 10,
+        "CHUA_LIEN_KET": 5,
+        "CO_DAN_CHIEU": 1,
+        "MOT_PHAN": 1
+      }
+    },
+    "tong_tay": {
+      "DA_QDCT": 32,
+      "CHUA_LIEN_KET": 1,
+      "MOT_PHAN": 2
+    }
+  },
+  "sau_thay_doi_2": {
+    "commit": "59187b8",
+    "QUY_DINH_CHI_TIET": 18,
+    "QUY_DINH_CHI_TIET_toi_L91": 0,
+    "diem_trong_hai_luat": 35,
+    "tong_tu_dong": {
+      "CO_DAN_CHIEU": 7,
+      "CHUA_LIEN_KET": 17,
+      "DA_QDCT": 10,
+      "MOT_PHAN": 1
+    },
+    "theo_van_ban_tu_dong": {
+      "L91_2025": {
+        "CO_DAN_CHIEU": 6,
+        "CHUA_LIEN_KET": 12
+      },
+      "L116_2025": {
+        "DA_QDCT": 10,
+        "CHUA_LIEN_KET": 5,
+        "CO_DAN_CHIEU": 1,
+        "MOT_PHAN": 1
+      }
+    },
+    "tong_tay": {
+      "DA_QDCT": 32,
+      "CHUA_LIEN_KET": 1,
+      "MOT_PHAN": 2
+    }
+  },
+  "kg-v1.0": {
+    "commit": "kg-v1.0",
+    "QUY_DINH_CHI_TIET": 62,
+    "QUY_DINH_CHI_TIET_toi_L91": 16,
+    "diem_trong_hai_luat": 35,
+    "tong_tu_dong": {
+      "DA_QDCT": 31,
+      "CHUA_LIEN_KET": 4
+    },
+    "theo_van_ban_tu_dong": {
+      "L91_2025": {
+        "DA_QDCT": 17,
+        "CHUA_LIEN_KET": 1
+      },
+      "L116_2025": {
+        "DA_QDCT": 14,
+        "CHUA_LIEN_KET": 3
+      }
+    },
+    "tong_tay": {
+      "DA_QDCT": 32,
+      "CHUA_LIEN_KET": 1,
+      "MOT_PHAN": 2
+    }
+  },
+  "doi_trang_thai_tu_dong_truoc_R1_sang_kg_v1": {
+    "so_diem": 21,
+    "theo_kieu": {
+      "CHUA_LIEN_KET -> DA_QDCT": 13,
+      "CO_DAN_CHIEU -> DA_QDCT": 7,
+      "MOT_PHAN -> DA_QDCT": 1
+    },
+    "diem": [
+      {
+        "diem": "L116_2025.D22.K4",
+        "truoc_R1": "CHUA_LIEN_KET",
+        "kg-v1.0": "DA_QDCT",
+        "tay": "DA_QDCT"
+      },
+      {
+        "diem": "L116_2025.D26.K3",
+        "truoc_R1": "CHUA_LIEN_KET",
+        "kg-v1.0": "DA_QDCT",
+        "tay": "DA_QDCT"
+      },
+      {
+        "diem": "L116_2025.D30.K2",
+        "truoc_R1": "CO_DAN_CHIEU",
+        "kg-v1.0": "DA_QDCT",
+        "tay": "DA_QDCT"
+      },
+      {
+        "diem": "L116_2025.D5.K2",
+        "truoc_R1": "MOT_PHAN",
+        "kg-v1.0": "DA_QDCT",
+        "tay": "DA_QDCT"
+      },
+      {
+        "diem": "L91_2025.D17.K3",
+        "truoc_R1": "CO_DAN_CHIEU",
+        "kg-v1.0": "DA_QDCT",
+        "tay": "DA_QDCT"
+      },
+      {
+        "diem": "L91_2025.D2.K2",
+        "truoc_R1": "CHUA_LIEN_KET",
+        "kg-v1.0": "DA_QDCT",
+        "tay": "DA_QDCT"
+      },
+      {
+        "diem": "L91_2025.D2.K3",
+        "truoc_R1": "CHUA_LIEN_KET",
+        "kg-v1.0": "DA_QDCT",
+        "tay": "DA_QDCT"
+      },
+      {
+        "diem": "L91_2025.D20.K6.Pd",
+        "truoc_R1": "CHUA_LIEN_KET",
+        "kg-v1.0": "DA_QDCT",
+        "tay": "DA_QDCT"
+      },
+      {
+        "diem": "L91_2025.D20.K7",
+        "truoc_R1": "CO_DAN_CHIEU",
+        "kg-v1.0": "DA_QDCT",
+        "tay": "DA_QDCT"
+      },
+      {
+        "diem": "L91_2025.D21.K7",
+        "truoc_R1": "CO_DAN_CHIEU",
+        "kg-v1.0": "DA_QDCT",
+        "tay": "DA_QDCT"
+      },
+      {
+        "diem": "L91_2025.D22.K4",
+        "truoc_R1": "CO_DAN_CHIEU",
+        "kg-v1.0": "DA_QDCT",
+        "tay": "DA_QDCT"
+      },
+      {
+        "diem": "L91_2025.D23.K5",
+        "truoc_R1": "CHUA_LIEN_KET",
+        "kg-v1.0": "DA_QDCT",
+        "tay": "DA_QDCT"
+      },
+      {
+        "diem": "L91_2025.D27.K3",
+        "truoc_R1": "CHUA_LIEN_KET",
+        "kg-v1.0": "DA_QDCT",
+        "tay": "DA_QDCT"
+      },
+      {
+        "diem": "L91_2025.D30.K6",
+        "truoc_R1": "CHUA_LIEN_KET",
+        "kg-v1.0": "DA_QDCT",
+        "tay": "DA_QDCT"
+      },
+      {
+        "diem": "L91_2025.D31.K4.Pb",
+        "truoc_R1": "CHUA_LIEN_KET",
+        "kg-v1.0": "DA_QDCT",
+        "tay": "DA_QDCT"
+      },
+      {
+        "diem": "L91_2025.D33.K3",
+        "truoc_R1": "CHUA_LIEN_KET",
+        "kg-v1.0": "DA_QDCT",
+        "tay": "DA_QDCT"
+      },
+      {
+        "diem": "L91_2025.D35",
+        "truoc_R1": "CHUA_LIEN_KET",
+        "kg-v1.0": "DA_QDCT",
+        "tay": "DA_QDCT"
+      },
+      {
+        "diem": "L91_2025.D38.K4",
+        "truoc_R1": "CO_DAN_CHIEU",
+        "kg-v1.0": "DA_QDCT",
+        "tay": "DA_QDCT"
+      },
+      {
+        "diem": "L91_2025.D4.K5",
+        "truoc_R1": "CHUA_LIEN_KET",
+        "kg-v1.0": "DA_QDCT",
+        "tay": "DA_QDCT"
+      },
+      {
+        "diem": "L91_2025.D6.K3",
+        "truoc_R1": "CHUA_LIEN_KET",
+        "kg-v1.0": "DA_QDCT",
+        "tay": "DA_QDCT"
+      },
+      {
+        "diem": "L91_2025.D9.K5",
+        "truoc_R1": "CO_DAN_CHIEU",
+        "kg-v1.0": "DA_QDCT",
+        "tay": "DA_QDCT"
+      }
+    ]
+  },
+  "khop_tu_dong_va_tay": {
+    "truoc_R1": 20,
+    "sau_thay_doi_2": 20,
+    "kg-v1.0": 41
+  },
+  "so_diem_trong_bang": 44,
+  "con_lech_tay_o_kg_v1": [
+    {
+      "diem": "L116_2025.D27.K5",
+      "tu_dong": "CHUA_LIEN_KET",
+      "tay": "MOT_PHAN"
+    },
+    {
+      "diem": "L116_2025.D31.K2",
+      "tu_dong": "CHUA_LIEN_KET",
+      "tay": "MOT_PHAN"
+    },
+    {
+      "diem": "L91_2025.D8.K7",
+      "tu_dong": "CHUA_LIEN_KET",
+      "tay": "DA_QDCT"
+    }
+  ],
+  "goi_r6": "reports\\phanhoi\\R6_phan_tich_v4"
+}
