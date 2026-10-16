@@ -3,7 +3,9 @@
 nap_neo4j.py - Nap do thi kg-v1.0 vao Neo4j de XEM / DEMO. Nguon chinh van la CSV trong data/graph (tag kg-v1.0);
 khong sua du lieu trong Neo4j.
 
-- Doc nodes.csv, edges.csv, refs.csv, kg_stats.json TRUC TIEP tu tag (git show <tag>:...), khong doc working tree.
+- Mac dinh doc nodes.csv, edges.csv, refs.csv, kg_stats.json TRUC TIEP tu tag (git show <tag>:...), khong doc working
+  tree. --thu-muc <dir>: doc 4 file do tu mot thu muc thuong (khong can git; vd goi zip gui ra ngoai); tag / commit
+  lay tu <dir>/phien_ban.json neu co.
 - Node: nhan theo cot `nhan` (VanBan, Chuong, Muc, Dieu, Khoan, Diem, KhaiNiem, CoQuan) + nhan chung `Nut`;
   Chuong..Diem them nhan `DonVi`; VanBan them thuoc tinh `doc_id` (khop src/graph_api.py Neo4jGraph).
 - Canh: kieu quan he = cot `loai`; thuoc tinh `cum_goc`; canh do bo trich sinh them `rule_id`, `cap_dich` (tu refs.csv).
@@ -12,6 +14,7 @@ khong sua du lieu trong Neo4j.
 - Sau khi nap: so node theo nhan, canh theo loai phai khop kg_stats.json cua tag (sai -> thoat ma 1).
 Ket noi doc tu bien moi truong / .env: NEO4J_URI, NEO4J_USER, NEO4J_PASSWORD, NEO4J_DATABASE (mac dinh neo4j).
 Chay: python scripts/nap_neo4j.py [--tag kg-v1.0] [--xoa]
+      python scripts/nap_neo4j.py --thu-muc data --xoa
 """
 import argparse
 import csv
@@ -29,23 +32,52 @@ NHAN = ("VanBan", "Chuong", "Muc", "Dieu", "Khoan", "Diem", "KhaiNiem", "CoQuan"
 LO = 1000
 
 
+class Nguon:
+    """Doc file du lieu tu tag git (mac dinh) hoac tu mot thu muc thuong (--thu-muc)."""
+
+    def __init__(self, tag, thu_muc=None):
+        self.tag, self.dir = tag, Path(thu_muc) if thu_muc else None
+        if self.dir:
+            pb = self.dir / "phien_ban.json"
+            meta = json.loads(pb.read_text(encoding="utf-8")) if pb.exists() else {}
+            self.tag = meta.get("tag", tag)
+            self.commit = meta.get("commit", "khong ro (doc tu thu muc)")
+        else:
+            self.commit = subprocess.run(["git", "-C", str(ROOT), "rev-list", "-n", "1", tag],
+                                         capture_output=True, text=True).stdout.strip()
+
+    def bytes(self, path):
+        if self.dir:
+            return (self.dir / Path(path).name).read_bytes()
+        return git_show(self.tag, path)
+
+    def csv(self, path):
+        return list(csv.DictReader(io.StringIO(self.bytes(path).decode("utf-8-sig"))))
+
+
 def git_show(tag, path):
     return subprocess.run(["git", "-C", str(ROOT), "show", f"{tag}:{path}"], capture_output=True, check=True).stdout
-
-
-def doc_csv(tag, path):
-    return list(csv.DictReader(io.StringIO(git_show(tag, path).decode("utf-8-sig"))))
 
 
 def ket_noi():
     try:
         from dotenv import load_dotenv
         load_dotenv(ROOT / ".env")                       # khong ghi de bien moi truong da dat
+        load_dotenv(Path.cwd() / ".env")
     except ImportError:
         pass
     from neo4j import GraphDatabase
+    from neo4j.exceptions import AuthError, ServiceUnavailable
+    thieu = [k for k in ("NEO4J_URI", "NEO4J_USER", "NEO4J_PASSWORD") if not os.environ.get(k)]
+    if thieu:
+        sys.exit(f"Thieu {', '.join(thieu)}: tao file .env (xem .env.mau / docs/neo4j_demo.md)")
     d = GraphDatabase.driver(os.environ["NEO4J_URI"], auth=(os.environ["NEO4J_USER"], os.environ["NEO4J_PASSWORD"]))
-    d.verify_connectivity()
+    try:
+        d.verify_connectivity()
+    except ServiceUnavailable:
+        sys.exit(f"Khong ket noi duoc Neo4j o {os.environ['NEO4J_URI']}: instance da Start chua? dung cong 7687 chua?")
+    except AuthError:
+        sys.exit("Sai NEO4J_USER / NEO4J_PASSWORD trong .env")
     return d, os.environ.get("NEO4J_DATABASE") or "neo4j"
 
 
@@ -63,12 +95,13 @@ def chuan_node(r):
     return p
 
 
-def nap(tag, xoa):
-    nodes = doc_csv(tag, "data/graph/nodes.csv")
-    edges = doc_csv(tag, "data/graph/edges.csv")
-    refs = {(r["nguon"], r["dich"], r["loai"]): r for r in doc_csv(tag, "data/graph/refs.csv")}
-    stats = json.loads(git_show(tag, "data/graph/kg_stats.json"))
-    commit = subprocess.run(["git", "-C", str(ROOT), "rev-list", "-n", "1", tag], capture_output=True, text=True).stdout.strip()
+def nap(tag, xoa, thu_muc=None):
+    ng = Nguon(tag, thu_muc)
+    tag, commit = ng.tag, ng.commit
+    nodes = ng.csv("data/graph/nodes.csv")
+    edges = ng.csv("data/graph/edges.csv")
+    refs = {(r["nguon"], r["dich"], r["loai"]): r for r in ng.csv("data/graph/refs.csv")}
+    stats = json.loads(ng.bytes("data/graph/kg_stats.json"))
     d, db = ket_noi()
     q = lambda cy, **p: d.execute_query(cy, p, database_=db)[0]
     co = q("MATCH (n) RETURN count(n) AS n")[0]["n"]
@@ -119,7 +152,8 @@ def nap(tag, xoa):
     if tong_n != stats["node"]["tong"] or tong_e != stats["canh"]["tong"]:
         loi.append(f"tong: Neo4j {tong_n} node / {tong_e} canh != kg_stats {stats['node']['tong']} / {stats['canh']['tong']}")
     d.close()
-    print(f"Da nap {tag} ({commit[:7]}) vao '{db}': {tong_n} node, {tong_e} canh")
+    print(f"Da nap {tag} ({commit[:7]}{', tu thu muc ' + str(thu_muc) if thu_muc else ''}) vao '{db}': "
+          f"{tong_n} node, {tong_e} canh")
     print("  node:", dict(sorted(n_nhan.items())))
     print("  canh:", dict(sorted(n_loai.items())))
     if loi:
@@ -133,5 +167,6 @@ if __name__ == "__main__":
     ap = argparse.ArgumentParser()
     ap.add_argument("--tag", default="kg-v1.0")
     ap.add_argument("--xoa", action="store_true", help="xoa sach database dich truoc khi nap")
+    ap.add_argument("--thu-muc", help="doc nodes.csv, edges.csv, refs.csv, kg_stats.json tu thu muc nay (khong dung git)")
     a = ap.parse_args()
-    nap(a.tag, a.xoa)
+    nap(a.tag, a.xoa, a.thu_muc)

@@ -16,6 +16,7 @@ NEO4J_DATABASE=neo4j
 ```
 python scripts/nap_neo4j.py           # database đích phải trống
 python scripts/nap_neo4j.py --xoa     # xoá sạch database đích rồi nạp lại
+python scripts/nap_neo4j.py --thu-muc <thư mục> --xoa   # đọc 4 file CSV/JSON từ thư mục thường, không cần git
 python -m pytest -q tests/test_neo4j_khop.py
 ```
 - Script đọc CSV **trực tiếp từ tag** (`git show kg-v1.0:...`), không đọc working tree. Nạp xong, script so số node theo nhãn và số cạnh theo loại với `kg_stats.json` của tag; nếu lệch thì thoát với mã lỗi 1.
