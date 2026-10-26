@@ -7,6 +7,7 @@ Cau hinh qua dict CONFIG; moi lan tra loi ghi 1 dong vao logs/qa_log.jsonl.
 
 DAU RA (dict, xem BAO_CAO_PHUONG_PHAP.md muc 3 - dac ta dau ra):
   trang_thai   : "tra_loi" (LLM, da qua kiem tra) | "du_phong" (trich nguyen van) | "tu_choi"
+                 (check.tu_choi_mot_phan = True: tra loi mot phan co trich dan + cau tu choi cho phan con lai -> van la "tra_loi")
   answer       : cau tra loi, moi cau khang dinh co [ma] ; them dong mien tru o cuoi (tru khi tu choi)
   citations    : [{id, vi_tri, van_ban, text, status, hieu_luc_tu, nguon, ly_do}] - nguyen van doan duoc trich
   check        : {dat, loi, canh_bao, trich_dan} cua cau tra loi CUOI CUNG
@@ -35,12 +36,36 @@ CONFIG = {
     "generator": "extractive",        # "llm" khi co API key / may chu mo hinh mo
     "model": "ollama:qwen3.5:4b",     # dang <cong>:<ten> (xem llm_backends.py); LLM-B: "ollama:qwen3.5:2b"
     "max_tokens": 600,
-    "dense_model": None,              # duong dan retriever Chuong 15; None = chi BM25
+    "dense_model": None,              # duong dan retriever Chuong 15 (vd finetune/models/F1-D2-s42); None = chi BM25
+    "dense_index": None,              # chi muc FAISS dung san (data/index/F1-D2-s42, Ch.16); None = ma hoa lai moi lan mo
+    "bm25": None,                     # "finetune/ket_qua/bm25_tham_so.json" = k1, b da chinh tren dev (Ch.13); None = mac dinh 1,5 / 0,75
+                                      # (giu None de cac so da bao cao o BAO_CAO_PHUONG_PHAP khong doi; cau hinh cuoi dat o Ch.16)
+    "rrf_k": 60, "rrf_n": 50, "rrf_w": 1.0,        # RRF(BM25, bi-encoder): k, so ung vien moi ben, trong so phia vector (Ch.16)
     "m": 5, "e": 3, "n_seed": 3,      # ngu canh: 5 passage tang 1 + toi da 3 passage mo rong do thi
+    "do_thi": {},                     # tham so mo rong do thi them cho build_context (loai canh, buoc, anh_em, ...; Ch.18)
     "only_valid": True,               # loc van ban KHONG co hieu luc tai ngay ap dung (as_of)
     "regenerate": True,               # sinh lai 1 lan neu khong qua kiem tra
     "log": str(ROOT / "logs" / "qa_log.jsonl"),
 }
+
+
+def cau_hinh_phan_iv(mo_hinh="F1-D2-s42"):
+    """Cau hinh "truy hoi Phan IV" (Chuong 16) = tang 1 dung chung cho RAG truyen thong va GraphRAG (Ch.18, 21).
+    Doc tu finetune/ket_qua/ch16/chon_rrf.json (chon tren DEV theo docs/ch16/quy_tac_chon.md, NB5 14/10/2026) - khong
+    go tay so. BM25 dung k1, b da chinh tren dev (bm25_tham_so.json), DUNG nhu luc chay luoi RRF.
+    Khong doi CONFIG mac dinh: cac so da bao cao truoc Ch.16 van tai lap duoc."""
+    chon = json.loads((ROOT / "finetune" / "ket_qua" / "ch16" / "chon_rrf.json").read_text(encoding="utf-8"))["chon"]
+    cfg = {"dense_model": str(ROOT / "finetune" / "models" / mo_hinh), "dense_index": str(ROOT / "data" / "index" / mo_hinh),
+           "bm25": "finetune/ket_qua/bm25_tham_so.json"}
+    if chon["loai"] == "rrf":
+        cfg.update(rrf_k=chon["k"], rrf_n=chon["n"], rrf_w=chon["w"])
+    elif chon["loai"] == "bm25":
+        cfg.update(dense_model=None, dense_index=None)
+    else:                                   # he vector don: RRF voi trong so BM25 = 0 tuong duong; dung truc tiep
+        cfg.update(chi_vector=True)
+    return cfg
+
+
 STRICT = "\n(Lưu ý: CHỈ trích mã có trong ĐOẠN LUẬT; chép đúng con số và giữ nguyên chữ \"không\"/ngoại lệ như đoạn luật.)"
 
 
@@ -75,9 +100,15 @@ class LegalQA:
         self.short = {k: d["short_title"] for k, d in self.docs.items()}
         self._status_t = {}
         self.ids = set(self.text)
-        self.bm25 = BM25Retriever().index(self.P)
+        ts = ROOT / self.cfg["bm25"] if self.cfg.get("bm25") else None
+        k1b = json.loads(ts.read_text(encoding="utf-8")) if ts and ts.exists() else {"k1": 1.5, "b": 0.75}
+        self.bm25 = BM25Retriever(k1=k1b["k1"], b=k1b["b"]).index(self.P)
         self.dense = None
-        if self.cfg["dense_model"]:
+        if self.cfg["dense_model"] and self.cfg.get("dense_index"):
+            from retrievers import IndexedDenseRetriever
+            self.dense = IndexedDenseRetriever(self.cfg["dense_model"], self.cfg["dense_index"])
+            assert self.dense.vi.meta["ids"] == [p["id"] for p in self.P], "chi muc khong khop corpus hien tai: dung lai ch16_rrf_dev.py"
+        elif self.cfg["dense_model"]:
             from retrievers import DenseRetriever
             self.dense = DenseRetriever(self.cfg["dense_model"]).index(self.P)
         self.g = graph or NxGraph()
@@ -109,7 +140,11 @@ class LegalQA:
     def first_stage(self, q, k=50):
         if not self.dense:
             return self.bm25.search(q, k)
-        return rrf([self.bm25.search(q, k), self.dense.search(q, k)], top=k)
+        if self.cfg.get("chi_vector"):      # "RAG thuan vector" (dong bo sung cho dung chu proposal)
+            return self.dense.search(q, k)
+        n = self.cfg["rrf_n"]
+        return rrf([self.bm25.search(q, n), self.dense.search(q, n)], k=self.cfg["rrf_k"], top=k,
+                   weights=[1.0, self.cfg["rrf_w"]])
 
     def _generate(self, question, ctx, as_of, strict=False):
         """-> (text, usage | None)"""
@@ -125,9 +160,11 @@ class LegalQA:
         if as_of:
             info["as_of"] = as_of
         status = self.status_at(info["as_of"]) if self.cfg["only_valid"] else self.status
-        ctx_ids = build_context(info["text_norm"], self.first_stage, self.g, self.ids, status, info["refs"],
+        # 17.1 (15/10/2026): tang 1 nhan cau hoi CHI chuan hoa (khong mo rong viet tat), giong NB5/NB3
+        ctx_ids = build_context(info["text_truy_hoi"], self.first_stage, self.g, self.ids, status, info["refs"],
                                 m=self.cfg["m"], e=self.cfg["e"], n_seed=self.cfg["n_seed"],
-                                cfg={"only_valid": self.cfg["only_valid"]})
+                                cfg={"only_valid": self.cfg["only_valid"], **self.cfg.get("do_thi", {})},
+                                entities=info.get("entities", ()))
         return info, ctx_ids, [{**c, "text": self.text[c["id"]]} for c in ctx_ids]
 
     def answer(self, question, as_of=None):
@@ -146,7 +183,7 @@ class LegalQA:
                 usage["in_tok"] += u["in_tok"]
                 usage["out_tok"] += u["out_tok"]
                 usage["lan_goi"].append(u)
-            return text, check(text, cset, self.g, self.vt, hl)
+            return text, check(text, cset, self.g, self.vt, hl, cau_hoi=question)
 
         if ctx:
             ans, rep = gen()
@@ -160,10 +197,10 @@ class LegalQA:
         fallback = False
         if not rep["dat"]:
             ans = generate_extractive(question, ctx)
-            rep = check(ans, cset, self.g, self.vt, hl)
+            rep = check(ans, cset, self.g, self.vt, hl, cau_hoi=question)
             fallback = True
         luu_y = self.luu_y_hieu_luc(info)
-        refused = REFUSAL in ans
+        refused = rep.get("tu_choi", False)      # chi tu choi khi KHONG con noi dung co trich dan (citation_check, 20/10/2026)
         trang_thai = "tu_choi" if refused else ("du_phong" if fallback or self.cfg["generator"] != "llm" else "tra_loi")
         nguon = {c["id"]: c for c in ctx_ids}
         cits = []

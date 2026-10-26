@@ -28,7 +28,7 @@ def defined_term(text):
     m = re.match(r"^(.{3,80}?)\s+là\s+", text)
     if not m or len(m.group(1).split()) > 12:
         return None
-    return m.group(1).strip()
+    return re.sub(r"\s+được hiểu$", "", m.group(1).strip())   # "X được hiểu là ..." -> "X" (sua 14/10/2026)
 
 
 def build():

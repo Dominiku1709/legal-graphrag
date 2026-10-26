@@ -1,0 +1,7 @@
+ollama version is 0.40.6
+NAME          ID              SIZE      MODIFIED       
+qwen3.5:2b    0689d44085e0    2.7 GB    5 seconds ago     
+qwen3.5:4b    d8b0f5e9760c    3.3 GB    30 seconds ago    
+name, memory.total [MiB]
+Tesla T4, 15360 MiB
+Tesla T4, 15360 MiB

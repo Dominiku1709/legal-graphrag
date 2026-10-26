@@ -1,0 +1,1 @@
+Anh chup 24/10/2026 voi LLM GIA LAP va tang 1 chi BM25 (chua co PhoBERT) - chi de kiem tra bo cuc giao dien, KHONG phai ket qua. Anh cho bao cao (nhiem vu 20.2) phai chup tren may demo voi Qwen that.

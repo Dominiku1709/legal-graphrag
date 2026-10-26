@@ -109,10 +109,26 @@ class DenseRetriever:
         return [(self.ids[i], float(sc[i])) for i in top]
 
 
-def rrf(rankings, k=60, top=50):
-    """Reciprocal Rank Fusion: diem(d) = sum 1/(k + hang(d)). rankings: list cac list [(id, diem)]."""
+class IndexedDenseRetriever:
+    """Bi-encoder + chi muc FAISS DUNG SAN (Chuong 16): chi ma hoa CAU HOI, khong ma hoa lai 4.056 doan.
+    index_dir do finetune/ch16_rrf_dev.py tao (faiss.index + meta.json, info.encoder = ten mo hinh)."""
+
+    def __init__(self, model_name, index_dir, segment_input=True, max_len=256, only_valid=False):
+        from build_index import VectorIndex
+        self.enc = DenseRetriever(model_name, segment_input=segment_input, max_len=max_len)
+        self.vi = VectorIndex.load(index_dir)
+        self.only_valid = only_valid      # loc hieu luc lam o pipeline theo ngay ap dung, khong lam o day
+
+    def search(self, q, k=50):
+        return self.vi.search(self.enc.encode([q], self.enc.qp)[0], k=k, only_valid=self.only_valid)
+
+
+def rrf(rankings, k=60, top=50, weights=None):
+    """Reciprocal Rank Fusion: diem(d) = sum w_he / (k + hang(d)). rankings: list cac list [(id, diem)].
+    weights: trong so tung he thong (Chuong 16.3, "RRF co trong so"); None = moi he thong 1."""
     s = {}
-    for r in rankings:
+    weights = weights or [1.0] * len(rankings)
+    for r, w in zip(rankings, weights):
         for rank, (d, _) in enumerate(r, start=1):
-            s[d] = s.get(d, 0.0) + 1.0 / (k + rank)
+            s[d] = s.get(d, 0.0) + w / (k + rank)
     return sorted(s.items(), key=lambda x: -x[1])[:top]

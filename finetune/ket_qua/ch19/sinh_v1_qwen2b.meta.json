@@ -1,0 +1,20 @@
+{
+ "model": "ollama:qwen3.5:2b",
+ "prompt_version": "v1",
+ "sha_system": "d1507528c541",
+ "sha_strict": "3536eae5321e",
+ "cau_hinh": {
+  "m": 5,
+  "e": 3,
+  "n_seed": 3,
+  "rrf_k": 10,
+  "rrf_n": 50,
+  "rrf_w": 2.0,
+  "max_tokens": 600,
+  "regenerate": true,
+  "only_valid": true
+ },
+ "python": "3.13.15",
+ "bat_dau": "2026-10-20 07:25:18",
+ "ket_thuc": "2026-10-20 07:35:17"
+}

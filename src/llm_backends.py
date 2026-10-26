@@ -142,20 +142,31 @@ def _ollama(name, system, user, max_tokens):
     base = os.environ.get("OLLAMA_HOST", "http://localhost:11434").rstrip("/")
     if not base.startswith("http"):
         base = "http://" + base
-    opts = {"temperature": 0, "num_predict": max_tokens, "num_ctx": int(os.environ.get("OLLAMA_NUM_CTX", 8192))}
+    opts = {"temperature": 0, "num_predict": max_tokens, "num_ctx": int(os.environ.get("OLLAMA_NUM_CTX", 8192)),
+            # Qwen3.5 tren Ollama mac dinh presence_penalty 1.5 (log NB9 16/10/2026): phat token da xuat hien -> lam lech
+            # viec chep lai ma [L91_2025...] va con so. Dat ro 0 / 1.0 de cau tra loi chi phu thuoc greedy.
+            "presence_penalty": 0.0, "frequency_penalty": 0.0, "repeat_penalty": 1.0}
     seed = os.environ.get("LLM_SEED")
     if seed:
         opts["seed"] = int(seed)
     body = {"model": name, "stream": False, "think": False, "options": opts,
             "messages": [{"role": "system", "content": system}, {"role": "user", "content": user}]}
+    # NB9 19/10/2026: cung prompt, temperature 0 ma ban nhap khac nhau 9/10 cau; log cho thay may chu dung lai bo nho dem
+    # prompt (cached n_tokens, restored context checkpoint) giua cac cau. OLLAMA_REQ_KEEP_ALIVE=0 -> go mo hinh sau moi
+    # lan goi, lan sau tinh lai tu dau (khong dung bo nho dem). Mac dinh khong dat = hanh vi cu.
+    ka = os.environ.get("OLLAMA_REQ_KEEP_ALIVE")
+    if ka is not None:
+        body["keep_alive"] = int(ka) if ka.lstrip("-").isdigit() else ka
     req = urllib.request.Request(base + "/api/chat", data=json.dumps(body).encode(), headers={"Content-Type": "application/json"})
     with urllib.request.urlopen(req, timeout=float(os.environ.get("OLLAMA_TIMEOUT", 600))) as f:
         r = json.loads(f.read())
     msg = r.get("message", {})
-    ts = {"temperature": 0, "think": False, "num_ctx": opts["num_ctx"], **({"seed": opts["seed"]} if seed else {})}
+    ts = {"temperature": 0, "think": False, "num_ctx": opts["num_ctx"], "presence_penalty": 0.0, "repeat_penalty": 1.0, **({"seed": opts["seed"]} if seed else {})}
     if msg.get("thinking"):
         ts["canh_bao"] = "mo hinh van tra 'thinking' du da gui think=false"
     ev, evd = r.get("eval_count", 0), r.get("eval_duration", 0)
+    if ka is not None:
+        ts["keep_alive"] = body["keep_alive"]
     ts["toc_do_sinh"] = round(ev / (evd / 1e9), 1) if evd else None             # token/giay tren may dang chay
     pe, ped = r.get("prompt_eval_count", 0), r.get("prompt_eval_duration", 0)
     ts["toc_do_doc_prompt"] = round(pe / (ped / 1e9), 1) if ped else None

@@ -1,0 +1,1 @@
+NB9 ban 6 (20/10/2026 chieu; prompt v2 + kiem tra K1-K4): Chuong 19 - Qwen3.5 qua Ollama, prompt v2, chi DEV (khong co qa_test)

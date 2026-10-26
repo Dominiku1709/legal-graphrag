@@ -6,6 +6,10 @@ Loai khoi ung vien am cac don vi co the la "am gia" (thuc ra cung dung):
   - don vi co canh THAM_CHIEU toi/tu dap an (thuong cung noi dung)
   - dap an khac cua CUNG cau hoi
 Chay: python src/mine_negatives.py data/train/train_pairs.jsonl --n 3 --top 30
+
+Ban goc: tai lieu Chuong 14 (giu nguyen thuat toan). THICH NGHI 10/10/2026:
+  [T1] In 20 mau ngau nhien ra docs/ch14/mau_hard_negative_<ten file>.md (nhiem vu 14.4: "in 20 mau hard negative
+       de ca nhom doc", tieu chi "khong co am gia trong 20 mau").
 """
 import argparse
 import csv
@@ -63,6 +67,16 @@ def main():
     dst = Path(a.pairs).with_name(Path(a.pairs).stem + "_hn.jsonl")
     dst.write_text("\n".join(json.dumps(o, ensure_ascii=False) for o in out) + "\n", encoding="utf-8")
     print(f"{len(out)} cap -> {dst} | ung vien bi loai: {dict(why)}")
+    import random
+    mau = random.Random(42).sample(out, min(20, len(out)))
+    md = [f"# 20 mẫu hard negative ({Path(a.pairs).name}) – nhiệm vụ 14.4", "",
+          "Đọc từng mẫu: đoạn 'sai' có thật sự KHÔNG trả lời câu hỏi không? Nếu có đoạn trả lời được (âm giả), ghi lại.", ""]
+    for i, o in enumerate(mau, 1):
+        md += [f"## {i}. {o['query']}", f"- ĐÚNG `{o['pos']}`: {o['pos_text'][:300]}"]
+        md += [f"- SAI `{n}`: {t[:300]}" for n, t in zip(o["negs"], o["neg_texts"])] + [""]
+    d = ROOT / "docs" / "ch14"
+    d.mkdir(parents=True, exist_ok=True)
+    (d / f"mau_hard_negative_{Path(a.pairs).stem}.md").write_text("\n".join(md) + "\n", encoding="utf-8")
 
 
 if __name__ == "__main__":

@@ -16,8 +16,12 @@ GRAPH = ROOT / "data" / "graph"
 
 
 def main():
-    nodes = {r["id"]: r for r in csv.DictReader(open(GRAPH / "nodes.csv", encoding="utf-8-sig"))}
-    edges = list(csv.DictReader(open(GRAPH / "edges.csv", encoding="utf-8-sig")))
+    import argparse
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--graph", default=str(GRAPH), help="thu muc chua nodes.csv, edges.csv")
+    g = Path(ap.parse_args().graph)
+    nodes = {r["id"]: r for r in csv.DictReader(open(g / "nodes.csv", encoding="utf-8-sig"))}
+    edges = list(csv.DictReader(open(g / "edges.csv", encoding="utf-8-sig")))
     errs = []
     for nid, r in nodes.items():
         spec = ONTO["nodes"].get(r["nhan"])

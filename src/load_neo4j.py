@@ -4,6 +4,7 @@ load_neo4j.py - Nap data/graph/nodes.csv, edges.csv vao Neo4j (Chuong 12).
   python src/load_neo4j.py --dry-run          # chi in cau lenh + so dong, KHONG ket noi (kiem tra truoc)
   python src/load_neo4j.py --wipe             # xoa sach roi nap lai (doc NEO4J_URI/USER/PASSWORD tu .env)
 Nap theo lo (UNWIND ... MERGE), idempotent: chay lai khong tao trung.
+Ban sao tu repo tai lieu; sua duy nhat: them CAN_CU vao ALLOWED_TYPES (ontology 1.1). Danh sach trang doi chieu voi ontology/ontology.yaml.
 """
 import argparse
 import csv
@@ -16,7 +17,8 @@ GRAPH = ROOT / "data" / "graph"
 DONVI = {"Chuong", "Muc", "Dieu", "Khoan", "Diem"}
 ALLOWED_LABELS = DONVI | {"VanBan", "CoQuan", "KhaiNiem", "ChuThe"}
 ALLOWED_TYPES = {"THUOC", "KE_TIEP", "THAM_CHIEU", "THAM_CHIEU_VB", "UY_QUYEN", "BAN_HANH", "HUONG_DAN",
-                 "THAY_THE", "DINH_NGHIA", "DE_CAP", "AP_DUNG_CHO", "QUY_DINH_CHI_TIET"}
+                 "THAY_THE", "DINH_NGHIA", "DE_CAP", "AP_DUNG_CHO", "QUY_DINH_CHI_TIET",
+                 "CAN_CU"}   # CAN_CU: ontology 1.1 (Chuong 9, 14/10/2026)
 BATCH = 500
 
 CONSTRAINTS = [

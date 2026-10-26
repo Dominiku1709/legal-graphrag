@@ -26,6 +26,28 @@ from answer_gen import DISCLAIMER, REFUSAL  # noqa: E402
 from text_norm import normalize_text  # noqa: E402
 
 CITE = re.compile(r"\[([A-Za-z0-9_]+(?:\.[A-Za-z0-9]+)+)\]")
+# K1 (19.3, 20/10/2026): Qwen co luc viet nhieu ma trong mot ngoac "[A; B]" (Q179 dev) -> truoc day khong nhan ra ma nao.
+NGOAC = re.compile(r"\[([^\[\]]{3,400})\]")
+MA = re.compile(r"^[A-Za-z0-9_]+(?:\.[A-Za-z0-9]+)+$")
+# K2: cau tu choi Qwen tu viet (khong dung cau chuan REFUSAL), vd "Khong tim thay can cu ... ve viec mua bao hiem ..."
+TU_CHOI_TU_VIET = re.compile(r"^(không tìm thấy căn cứ|không có quy định|không có căn cứ)")
+# K3: che tai hinh su / tu ma doan duoc trich khong co (Q098 dev: "bi truy cuu trach nhiem hinh su" bia them)
+CHE_TAI = ("trách nhiệm hình sự", "truy cứu", "phạt tù", "tù có thời hạn", "tù chung thân", "tử hình")
+
+
+def ma_trich(s):
+    """Moi ma trich dan trong chuoi, ke ca dang nhieu ma trong mot ngoac: [A][B], [A; B], [A, B]."""
+    out = []
+    for grp in NGOAC.findall(s):
+        toks = [t for t in re.split(r"[;,\s]+", grp.strip()) if t]
+        if toks and all(MA.match(t) for t in toks):
+            out += toks
+    return out
+
+
+def bo_ma(s):
+    """Xoa cac ngoac chua ma trich dan."""
+    return NGOAC.sub(lambda m: " " if ma_trich(m.group(0)) else m.group(0), s)
 STOP = set("là và của các có được thì cho theo trong không những một này khi đối với tại hoặc từ phải bị đã sẽ".split())
 NEG = ("không", "chưa", "chẳng", "cấm")
 MODAL_1 = ("bị", "được")                 # "không bị phạt tiền" -> xet ca "phạt tiền"
@@ -47,7 +69,7 @@ CHU_THE_RX = re.compile(r"\b(" + "|".join(re.escape(x) for x in CHU_THE) + r")\b
 
 def actors(s):
     """Chu the / co quan trong chuoi (khop dai nhat truoc, khong chong lan)."""
-    return {m.group(1) for m in CHU_THE_RX.finditer(normalize_text(CITE.sub(" ", s), lower=True))}
+    return {m.group(1) for m in CHU_THE_RX.finditer(normalize_text(bo_ma(s), lower=True))}
 
 
 # con so co don vi -> gia tri chuan (de "5 triệu đồng" khop "5.000.000 đồng")
@@ -85,7 +107,7 @@ def numbers(s):
 
 
 def words(s):
-    return re.findall(r"\w+", normalize_text(CITE.sub("", s), lower=True))
+    return re.findall(r"\w+", normalize_text(bo_ma(s), lower=True))
 
 
 def support(sent, cited_texts):
@@ -96,7 +118,7 @@ def support(sent, cited_texts):
 
 def clauses(s):
     """Tach thanh cac menh de (theo dau cau) -> list cac list tu. Phu dinh chi xet trong cung menh de."""
-    s = normalize_text(CITE.sub(" ", s), lower=True)
+    s = normalize_text(bo_ma(s), lower=True)
     s = KHONG_GHEP.sub(r"không_\1", s)                  # "không gian", "không quân"... khong phai phu dinh
     return [re.findall(r"\w+", c) for c in re.split(r"[,;:.()!?\[\]\n]|\s-\s", s) if c.strip()]
 
@@ -185,15 +207,35 @@ def sentences(text):
     return [p for p in parts if p.strip()]
 
 
-def check(answer, context_ids, g, texts, hieu_luc=None):
+def check(answer, context_ids, g, texts, hieu_luc=None, cau_hoi=None):
     """g: graph_api; texts: {id: van ban doi chieu} (nen dung unit_texts). context_ids=None -> bo qua E2 (baseline B0).
     hieu_luc: ham ma -> True/False "co hieu luc tai ngay ap dung" (pipeline truyen vao theo as_of). Khong truyen ->
-    dung trang thai tinh trong do thi (status == het_hieu_luc)."""
-    if REFUSAL in answer:
-        return {"tu_choi": True, "loi": [], "canh_bao": [], "trich_dan": [], "dat": True}
+    dung trang thai tinh trong do thi (status == het_hieu_luc).
+    cau_hoi: (K4) chu the xuat hien trong cau hoi khong bi tinh E7 (cau tra loi nhac lai chu cua nguoi hoi)."""
+    mot_phan = tu_viet = False
+    # NB9 20/10/2026: Qwen hay viet vai cau CO trich dan roi them cau tu choi o cuoi (8/11 "tu choi" cua 4B), hoac tu viet
+    # cau tu choi khac cau chuan (K2). Ban cu coi ca cau tra loi la tu choi va BO QUA kiem tra. Nay: bo cac cau tu choi
+    # (chuan hoac tu viet, khong co ma); neu khong con ma trich dan nao -> tu choi; con ma -> "tu choi mot phan", kiem tra phan con lai.
+    giu, co_tu_choi = [], False
+    for s0 in sentences(answer.replace(REFUSAL, " " + REFUSAL + " ")):
+        low = normalize_text(s0, lower=True).strip()
+        if REFUSAL in s0 and not ma_trich(s0.replace(REFUSAL, "")):
+            co_tu_choi = True
+            continue
+        if TU_CHOI_TU_VIET.match(low) and not ma_trich(s0):
+            co_tu_choi = tu_viet = True
+            continue
+        giu.append(s0)
+    if co_tu_choi:
+        con_lai = " ".join(giu)
+        if not ma_trich(con_lai):
+            return {"tu_choi": True, "tu_choi_mot_phan": False, "tu_choi_tu_viet": tu_viet, "loi": [], "canh_bao": [],
+                    "trich_dan": [], "dat": True}
+        answer, mot_phan = con_lai, True
+    q_actors = actors(cau_hoi) if cau_hoi else set()
     errs, warns, cited_all = [], [], []
     for i, s in enumerate(sentences(answer), start=1):
-        ids = CITE.findall(s)
+        ids = ma_trich(s)
         cited_all += ids
         if not ids:
             short = len(words(s)) <= 4                       # "Có." / "Không." / "Theo các quy định:" dung rieng
@@ -220,21 +262,28 @@ def check(answer, context_ids, g, texts, hieu_luc=None):
             for f in negation_flips(s, cited):
                 errs.append(("E5", i, f, "phu dinh lech so voi doan duoc trich"))
             cited_low = normalize_text(cited, lower=True)
-            for a in sorted(actors(s)):
+            for a in sorted(actors(s) - q_actors):
                 if a not in cited_low:
                     errs.append(("E7", i, a, "chu the/co quan khong co trong doan duoc trich"))
+            s_low = normalize_text(bo_ma(s), lower=True)
+            for ct in CHE_TAI:
+                if ct in s_low and ct not in cited_low:
+                    errs.append(("E8", i, ct, "che tai khong co trong doan duoc trich"))
             sp = support(s, valid_texts)
             if sp < NGUONG_E6:
                 errs.append(("E6", i, round(sp, 2), "noi dung gan nhu khong co trong doan duoc trich"))
             elif sp < 0.5:
                 warns.append(("W2", i, round(sp, 2), "ho tro tu vung thap"))
-    body = normalize_text(CITE.sub("", answer), lower=True)
+    if tu_viet:
+        warns.append(("W4", 0, "cau tu choi tu viet", "khong dung cau tu choi chuan"))
+    body = normalize_text(bo_ma(answer), lower=True)
     for cid in sorted(set(cited_all)):
         own = texts.get(cid, "")
         if NGOAI_LE.search(normalize_text(own, lower=True)) and not NHAC_NGOAI_LE.search(body):
             warns.append(("W3", 0, cid, "doan trich co ngoai le nhung cau tra loi khong nhac"))
             break
-    return {"tu_choi": False, "loi": errs, "canh_bao": warns, "trich_dan": sorted(set(cited_all)), "dat": not errs}
+    return {"tu_choi": False, "tu_choi_mot_phan": mot_phan, "tu_choi_tu_viet": tu_viet, "loi": errs, "canh_bao": warns, "trich_dan": sorted(set(cited_all)),
+            "dat": not errs}
 
 
 def citation_prf(cited, gold):

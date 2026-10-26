@@ -1,40 +1,53 @@
-# Moi truong
-.venv/
-venv/
-env/
+# --- Python ---
 __pycache__/
-*.pyc
-*.pyo
-.ipynb_checkpoints/
-.env
-.env.local
-.pytest_cache/
-.mypy_cache/
-.ruff_cache/
+*.py[cod]
 *.egg-info/
 build/
 dist/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
 
-# IDE / OS
+# --- Moi truong ao ---
+.venv/
+venv/
+env/
+
+# --- Bi mat / cau hinh ca nhan (mau: .env.example) ---
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# --- Nhat ky nguoi dung (Ch.20, muc 20.4: khong dua nhat ky that len GitHub) ---
+logs/
+
+# --- Du lieu trung gian, cong cu ngoai ---
+data/interim/*
+!data/interim/.gitkeep
+vncorenlp/
+neo4j/
+
+# --- Trong so mo hinh (model.safetensors 515 MB > gioi han 100 MB cua GitHub) ---
+models/*
+!models/.gitkeep
+finetune/models/
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.ckpt
+*.gguf
+*.onnx
+
+# --- Theo doi huan luyen ---
+wandb/
+
+# --- IDE / he dieu hanh ---
+.vscode/
 .idea/
 *.swp
 .DS_Store
 Thumbs.db
-
-# Du lieu sinh ra va mo hinh (khong dua len Git)
-data/interim/*
-!data/interim/.gitkeep
-models/*
-!models/.gitkeep
-*.faiss
-*.bin
-*.safetensors
-*.pt
-*.pth
-*.ckpt
-vncorenlp/
-neo4j/
-logs/
-data/runs/
-data/index/
-*.log
+desktop.ini

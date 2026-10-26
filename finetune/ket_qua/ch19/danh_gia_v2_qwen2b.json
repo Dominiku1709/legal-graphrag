@@ -1,0 +1,80 @@
+{
+ "so_cau": 50,
+ "so_cau_co_can_cu": 48,
+ "truoc": {
+  "co_loi_E1_E4": 3,
+  "co_loi_bat_ky": 10,
+  "co_loi_do_thi": 0,
+  "E1": 0,
+  "E2": 1,
+  "E3": 0,
+  "E4": 3,
+  "E5": 2,
+  "E6": 7,
+  "E7": 0,
+  "E8": 0,
+  "W1": 15,
+  "W2": 3,
+  "W3": 0,
+  "W4": 1
+ },
+ "sau": {
+  "co_loi_E1_E4": 0,
+  "co_loi_bat_ky": 0,
+  "co_loi_do_thi": 0,
+  "E1": 0,
+  "E2": 0,
+  "E3": 0,
+  "E4": 0,
+  "E5": 0,
+  "E6": 0,
+  "E7": 0,
+  "E8": 0,
+  "W1": 12,
+  "W2": 1,
+  "W3": 0,
+  "W4": 0
+ },
+ "chinh_sach": {
+  "dat_ngay_lan_1": 40,
+  "sinh_lai": 10,
+  "sinh_lai_thanh_cong": 6,
+  "du_phong": 4,
+  "trang_thai": {
+   "tra_loi": 32,
+   "du_phong": 4,
+   "tu_choi": 14
+  }
+ },
+ "tu_choi": {
+  "dung_ngoai_pham_vi": 1,
+  "so_ngoai_pham_vi": 2,
+  "nham_trong_pham_vi": 13,
+  "so_trong_pham_vi": 48,
+  "lan_1_dung_ngoai_pham_vi": 1,
+  "lan_1_nham_trong_pham_vi": 12
+ },
+ "tu_choi_mot_phan": {
+  "truoc": 1,
+  "sau": 0
+ },
+ "trich_dan_truoc": {
+  "P": 0.29756944444444444,
+  "R": 0.4652777777777778,
+  "so_cau_khong_trich": 16
+ },
+ "trich_dan_sau": {
+  "P": 0.28368055555555555,
+  "R": 0.4652777777777778,
+  "so_cau_khong_trich": 18
+ },
+ "token_vao_tb": 1411.7,
+ "token_ra_tb": 140.86,
+ "giay_tb": 11.022492,
+ "model": [
+  "ollama:qwen3.5:2b"
+ ],
+ "prompt_version": [
+  "v2"
+ ]
+}

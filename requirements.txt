@@ -1,31 +1,46 @@
-# Loi du lieu
-python-docx>=1.1
-pdfplumber>=0.11
-pymupdf>=1.24
-beautifulsoup4>=4.12
-pandas>=2.0
-openpyxl>=3.1
-# NLP
-pyvi>=0.1.1
-py_vncorenlp>=0.1.4
-rank_bm25>=0.2.2
-# Hoc sau (tren Colab da co san torch)
-transformers>=4.40
-sentence-transformers>=3.0
-peft>=0.11
-faiss-cpu>=1.8
-# Do thi
-networkx>=3.2
-neo4j>=5.20
-# OCR (Chuong 6)
-pytesseract>=0.3.10
-# Tien ich
-python-dotenv>=1.0
-pytest>=8.0
-pyyaml
-seqeval
-# label-studio   (cai rieng: pip install label-studio)
-scikit-learn
-datasets
-anthropic   # tuy chon: sinh cau hoi bang LLM (Chuong 14)
-streamlit   # giao dien chatbot (Chuong 20)
+# --- Loi he thong: tien xu ly, BM25, do thi (ngu canh khop Kaggle 50/50 cau dev voi cac ban nay tren Python 3.13) ---
+pyvi==0.1.1
+rank-bm25==0.2.2
+numpy==2.5.3
+networkx==3.7
+pyyaml==6.0.3
+scikit-learn==1.7.2
+
+# --- PhoBERT F1-D2-s42 + chi muc FAISS (transformers / sentence-transformers giong Kaggle NB2) ---
+torch==2.9.1
+transformers==5.16.1
+sentence-transformers==5.7.0
+faiss-cpu==1.15.1
+
+# --- Chatbot (Ch.20) va test ---
+streamlit==1.66.1
+pytest==9.1.1
+
+# --- Goi LLM qua API (llm_backends.py; Ch.19 dung Ollama, khong can cac goi nay tru khi doi backend) ---
+anthropic==2.3.0
+openai==3.37.0
+google-genai==2.33.0
+
+# --- Xu ly corpus: PDF, DOCX, OCR, doi chieu (Ch.2-7) ---
+pdfplumber==0.11.10
+pymupdf==1.28.2
+python-docx==1.2.0
+beautifulsoup4==4.15.0
+rapidfuzz==3.14.5
+pillow==12.3.0
+pytesseract==0.3.13
+py_vncorenlp==0.1.4
+
+# --- Do thi Neo4j (Ch.10-12) ---
+neo4j==6.4.1
+python-dotenv==1.2.4
+
+# --- Huan luyen va theo doi (chay tren Kaggle: Ch.11, 15) ---
+datasets==5.1.0
+peft==0.21.2
+seqeval==1.2.2
+wandb==0.31.0
+
+# --- Bang tinh, hinh ve bao cao ---
+openpyxl==3.1.5
+matplotlib==3.10.9
