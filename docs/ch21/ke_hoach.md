@@ -14,7 +14,7 @@ Kế hoạch phải được cả nhóm và GVHD duyệt, commit lên Git **trư
 
 | # | Việc | Trạng thái |
 |---|---|---|
-| 1 | Quyết định ngữ cảnh v1/v2 cho `answer_gen.py` theo quy tắc `docs/ch19/bien_ban_ngu_canh_v2.md` (chạy NB9c trên dev) | ⟨chưa⟩ |
+| 1 | Quyết định ngữ cảnh v1/v2 cho `answer_gen.py` theo quy tắc `docs/ch19/bien_ban_ngu_canh_v2.md` (chạy NB9c trên dev) | Xong 26/10: ngữ cảnh **v1**, trích nguyên văn **v2** (NB9c không đạt tiêu chí 3; biên bản mục 6) |
 | 2 | Xác nhận 20 câu "nháp" không thuộc `qa_test.jsonl`; tập test cố định ⟨N⟩ câu (⟨N1⟩ có căn cứ, ⟨N2⟩ ngoài phạm vi) | ⟨chưa⟩ |
 | 3 | NER (Ch.11) theo phương án A – không đổi đồ thị v1.2 | ⟨chưa⟩ |
 | 4 | Mô hình PhoBERT F1-D2-s42 bản V2 (10/10/2026): `train_log.json` có phut 6,0 và dev MRR@10 0,5329019579648675 | ⟨đã tìm lại 25/10, chưa ghi mã băm⟩ |
@@ -73,7 +73,7 @@ Báo cáo kèm cỡ mẫu, KTC, p cho mọi so sánh; không báo độ đo đơ
 - Lệnh: `python finetune/ch21_chay.py --chuan_bi_m2` (chỉ mục A2), rồi `python finetune/ch21_chay.py --tap test --he P B1 B1v A1 A2 A3 B0 --ke_hoach docs/ch21/ke_hoach.md`, rồi `ch21_thong_ke.py --tap test`.
 - Ước lượng: khoảng 13 giây mỗi lần gọi LLM trên T4 (Ch.19) → ⟨N⟩ câu × khoảng 5 hệ gọi LLM thật (B1, A3 phần lớn dùng lại P) × ~1,2 lần gọi; cộng ~10 phút mã hóa M2. Nếu vượt 12 giờ/phiên Kaggle: chia hai phiên theo hệ (P trước), ghi biên bản.
 - Sự cố kỹ thuật giữa chừng (mất phiên, hết giờ – không phải do đã xem kết quả): chạy lại **toàn bộ** hệ bị ngắt một lần, ghi biên bản kèm log Kaggle. Không chạy lại hệ đã chạy xong.
-- Ollama trên Kaggle cài bản mới nhất lúc chạy (Ch.19 dùng 0.40.6): ghi phiên bản vào meta; ⟨ghim 0.40.6 nếu cài được⟩.
+- Ollama trên Kaggle cài bản mới nhất lúc chạy (Ch.19 NB9: 0.40.6; NB9c 26/10: 0.40.11). Đổi phiên bản làm câu chữ thay đổi (NB9c: chỉ 11/27 bản nháp giống khi prompt giống hệt), nên mọi hệ của Ch.21 chạy cùng một phiên và cùng một phiên bản; phiên bản ghi vào meta và báo cáo. Kết quả Ch.21 không so trực tiếp với số dev của Ch.19.
 
 ## 7. Chi phí và thời gian (mục 21.5)
 

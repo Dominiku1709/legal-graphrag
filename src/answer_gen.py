@@ -15,7 +15,7 @@ PROMPT_VERSION = "v2"   # Ch.19: tang moi lan sua SYSTEM/STRICT; ghi lai bien ba
 #       (diem / khoan) theo thu tu; trich nguyen van giu cau dan cua cap cha khi trich diem. Ly do: doan chi co cau dan
 #       ("Biện pháp khắc phục hậu quả:") khien LLM suy dien sai Dieu va cau trich nguyen van mat nghia / mat muc phat.
 #       Bien ban: docs/ch19/bien_ban_ngu_canh_v2.md
-NGU_CANH_VERSION = "v2"      # doan luat dua cho LLM (build_prompt)
+NGU_CANH_VERSION = "v1"      # doan luat dua cho LLM (build_prompt). Chot v1 26/10/2026: NB9c (v2) khong dat tieu chi 3 - docs/ch19/bien_ban_ngu_canh_v2.md
 TRICH_VERSION = "v2"         # cau tra loi trich nguyen van (generate_extractive) - tach rieng: sua loi nay khong phu thuoc LLM
 MAX_KY_TU_CON = 3000    # gioi han phan muc con ghep them cho moi doan (doan lon nhat corpus ~5.100 ky tu: L116_2025.D2)
 

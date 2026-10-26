@@ -17,8 +17,10 @@ Giai đoạn G1 (Chương 19). Đọc CLAUDE.md và docs/ch19/bien_ban_ngu_canh_
 File kết quả Kaggle: ket_qua_nb9c_ngu_canh_v2.zip trong Downloads.
 
 1. Mở zip, liệt kê nội dung. Chép các file sinh_v2nc_qwen4b*.jsonl, sinh_v2nc_qwen4b*.meta.json, danh_gia_v2nc_qwen4b*.json/.md,
-   log_nb9c.txt, ollama_serve.log vào finetune/ket_qua/ch19/. KHÔNG ghi đè file v1 có sẵn (sinh_v2_qwen4b.jsonl,
-   danh_gia_v2_qwen4b.*). Nếu file trong zip trùng tên file v1 thì DỪNG và báo tôi.
+   log_nb9c.txt, moi_truong_nb9c.txt, ollama_serve.log vào finetune/ket_qua/ch19/.
+   Zip cũng chứa các file v1 cùng tên (sinh_v2_qwen4b*.jsonl, danh_gia_v2_qwen4b.*): KHÔNG chép đè. Chỉ so:
+   sinh_v2_qwen4b.jsonl phải giống hệt bản trong repo (đây là đầu vào NB9c mang theo). danh_gia_v2_qwen4b.* được NB9c
+   tính lại không có phần "lặp", nên chỉ được khác ở phần "lap"; các số khác phải trùng. Lệch ở chỗ khác thì DỪNG và báo.
 2. Kiểm tra meta: model qwen3.5:4b, prompt v2, ngu_canh v2, trich v2, 50 câu, keep_alive 0. Báo phiên bản Ollama trên Kaggle.
 3. python finetune/ch19_quyet_dinh_v2.py kiem
    In bảng 3 tiêu chí tự động (v2 so với v1) và số câu có câu trả lời khác nhau. Script tạo docs/ch19/phieu_doc_v2.xlsx

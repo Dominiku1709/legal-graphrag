@@ -7,7 +7,7 @@ Hai lần chạy ma trận 17 mô hình của NB2 (cùng code, dữ liệu, tham
 | `v2_10_10/notebook2_version1.ipynb` | Notebook Kaggle V2 kèm toàn bộ output: lệnh train từng mô hình, loss (2 điểm/lần chạy, là loss trung bình mỗi khoảng ~500 bước), điểm dev cặp sau mỗi epoch, bảng chọn mô hình |
 | `v2_10_10/ket_qua_nb2_nhe.zip` | Output V2: `eval_dev_*.json` (48 câu dev QA), `chon_mo_hinh.json`, `experiments.csv`, tham số BM25 |
 | `v2_10_10/train_logs_v2.rar` | `train_log.json` của 17 mô hình V2 (file ngày 10/10) |
-| `v2_10_10/ket_qua_nb3_test.zip` | Output NB3 – test RQ1 chạy một lần 11/10 (chứa `train_logs/F1-D2-s42.json` trùng V2) |
+| `v2_10_10/ket_qua_nb3_test.zip` | Output NB3 – test RQ1 chạy một lần 11/10 (chứa `train_logs/F1-D2-s42.json` trùng V2). **Không lên GitHub** (có xếp hạng từng câu test): bản gốc lưu riêng của nhóm, kiểm bằng mã băm trong `SHA256SUMS` |
 | `v2_5_11_10/notebook2v5.ipynb`, `ket_qua_nb2_v5.zip`, `train_logs_v2_5.rar` | Lần chạy lại V2_5 |
 | `v2_5_11_10/wandb_*.csv`, `wandb_export.zip` | Xuất từ project W&B `legal-graphrag` (có thêm một lần chạy thứ ba không có output – xem báo cáo so sánh mục 6) |
 | `SHA256SUMS` | Mã băm SHA-256 các file trên – kiểm tra: `sha256sum -c SHA256SUMS` (Windows: `certutil -hashfile <file> SHA256`) |

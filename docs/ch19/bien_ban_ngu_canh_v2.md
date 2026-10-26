@@ -45,3 +45,28 @@ Không đạt → giữ ngữ cảnh v1 cho Qwen, ghi lỗi "áp dụng nhầm �
 1. Nhóm duyệt mục 4.
 2. Tạo dataset Kaggle `legal-graphrag-nb9c` từ `kaggle_nb9c.zip`, chạy `notebooks/nb9c_ngu_canh_v2.ipynb`, gửi `ket_qua_nb9c_ngu_canh_v2.zip`.
 3. Cập nhật số liệu Ch.19 và báo cáo theo quyết định; ghi mã băm mới của `src/answer_gen.py` vào `docs/ch19/chot_cau_hinh.md` trước Ch.21.
+
+## 6. Kết quả NB9c và quyết định (26/10/2026)
+
+NB9c chạy trên Kaggle ngày 26/10/2026 (10:22–10:32 UTC). Môi trường: GPU T4, Python 3.13.15, **Ollama 0.40.11**, qwen3.5:4b digest `d8b0f5e9760c`. File: `finetune/ket_qua/ch19/sinh_v2nc_qwen4b*.jsonl`, `danh_gia_v2nc_qwen4b.json`, `log_nb9c.txt`, `moi_truong_nb9c.txt`. Kiểm tra tự động: `finetune/ch19_quyet_dinh_v2.py kiem` → `docs/ch19/quyet_dinh_v2_tu_dong.json`.
+
+| Tiêu chí (mục 4) | v2 (NB9c) | v1 (NB9 bản 6, 20/10) | Đạt |
+|---|---|---|---|
+| 1. Lỗi E1–E8 ở câu cuối | 0/50 | 0/50 | Đạt |
+| 2. Từ chối nhầm ≤ 3/48 | 3/48 | 2/48 | Đạt |
+| 3. Độ chính xác trích dẫn sau kiểm tra ≥ 0,49 | 0,4833 | 0,5128 | **Không đạt** |
+| 4. Người đọc | không đọc (tiêu chí 3 đã không đạt) | | – |
+
+Thông tin thêm (không thuộc quy tắc):
+- Lặp 10 câu: 10/10 giống nhau.
+- Từ chối đúng câu ngoài phạm vi: 2/2 (v1: 1/2). Dự phòng: 4/50 (v1: 5/50).
+- **Phiên bản Ollama khác nhau:** NB9 dùng 0.40.6, NB9c dùng 0.40.11. Trên 27 câu có prompt giống hệt nhau giữa v1 và v2, chỉ 11/27 câu có bản nháp đầu giống nhau. Độ chính xác trích dẫn ở 26 câu có căn cứ trong nhóm này: 0,460 → 0,435. Ở 22 câu mà prompt bị v2 thay đổi: 0,576 → 0,541. Phần chênh lệch chủ yếu do môi trường. Ảnh hưởng riêng của ngữ cảnh v2 ước khoảng −0,01; con số này chỉ để mô tả, không dùng cho quyết định.
+
+**Quyết định** (theo quy tắc mục 4, chốt trước khi chạy): ngữ cảnh đưa cho Qwen **giữ v1**; trích nguyên văn khi dự phòng dùng **v2**.
+- Nhóm chốt ngày 26/10/2026. Người quyết: ⟨nhóm ghi⟩.
+- `src/answer_gen.py`: `NGU_CANH_VERSION = "v1"`, `TRICH_VERSION = "v2"`, SHA-1 (git hash-object) `11de9b593a572601eff6310a89ede11a989b6252`.
+
+Hệ quả:
+- Số liệu Ch.19 trên dev (v1, Ollama 0.40.6) giữ nguyên trong báo cáo.
+- Lỗi "áp dụng nhầm Điều" khi đoạn luật chỉ có câu dẫn được ghi vào hạn chế và hướng phát triển (Ch.22).
+- Ch.21 (NB10) cài Ollama bản mới nhất lúc chạy. Bảy hệ chạy cùng một phiên nên so sánh giữa các hệ vẫn công bằng; phiên bản Ollama được ghi vào meta và vào báo cáo.

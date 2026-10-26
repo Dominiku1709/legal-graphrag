@@ -1,0 +1,146 @@
+{"model": "ollama:qwen3.5:4b", "prompt_version": "v2", "ngu_canh_version": "v2", "trich_version": "v2", "sha_system": "b1907aa72cee", "sha_strict": "3536eae5321e", "cau_hinh": {"m": 5, "e": 3, "n_seed": 3, "rrf_k": 10, "rrf_n": 50, "rrf_w": 2.0, "max_tokens": 600, "regenerate": true, "only_valid": true}, "python": "3.13.15", "bat_dau": "2026-10-26 10:22:17"}
+50 cau can chay (0 cau da co trong sinh_v2nc_qwen4b.jsonl)
+[1/50] Q021 tra_loi  lan=1 loi_lan1=[] 2.1s
+[2/50] Q025 tra_loi  lan=1 loi_lan1=[] 12.0s
+[3/50] Q032 tra_loi  lan=1 loi_lan1=[] 8.2s
+[4/50] Q034 du_phong lan=2 loi_lan1=['E5'] 27.1s
+[5/50] Q035 du_phong lan=2 loi_lan1=['E6'] 25.6s
+[6/50] Q037 du_phong lan=2 loi_lan1=['E5'] 27.0s
+[7/50] Q046 tra_loi  lan=1 loi_lan1=[] 8.2s
+[8/50] Q072 tra_loi  lan=1 loi_lan1=[] 13.7s
+[9/50] Q076 tra_loi  lan=1 loi_lan1=[] 9.0s
+[10/50] Q082 tu_choi  lan=1 loi_lan1=[] 8.8s
+[11/50] Q085 tra_loi  lan=1 loi_lan1=[] 10.0s
+[12/50] Q092 tra_loi  lan=1 loi_lan1=[] 8.6s
+[13/50] Q098 tra_loi  lan=1 loi_lan1=[] 13.2s
+[14/50] Q105 tra_loi  lan=2 loi_lan1=['E1'] 29.0s
+[15/50] Q107 tra_loi  lan=1 loi_lan1=[] 15.3s
+[16/50] Q108 tra_loi  lan=1 loi_lan1=[] 11.5s
+[17/50] Q110 tra_loi  lan=1 loi_lan1=[] 8.7s
+[18/50] Q116 tra_loi  lan=1 loi_lan1=[] 12.4s
+[19/50] Q122 tra_loi  lan=1 loi_lan1=[] 16.0s
+[20/50] Q125 tra_loi  lan=1 loi_lan1=[] 9.4s
+[21/50] Q132 tra_loi  lan=1 loi_lan1=[] 13.8s
+[22/50] Q133 tra_loi  lan=1 loi_lan1=[] 10.5s
+[23/50] Q135 tu_choi  lan=1 loi_lan1=[] 8.0s
+[24/50] Q137 tra_loi  lan=1 loi_lan1=[] 8.5s
+[25/50] Q143 tra_loi  lan=1 loi_lan1=[] 11.4s
+[26/50] Q151 tra_loi  lan=1 loi_lan1=[] 8.3s
+[27/50] Q152 tra_loi  lan=1 loi_lan1=[] 8.5s
+[28/50] Q156 tra_loi  lan=1 loi_lan1=[] 10.5s
+[29/50] Q163 tra_loi  lan=1 loi_lan1=[] 10.5s
+[30/50] Q164 tra_loi  lan=1 loi_lan1=[] 9.1s
+[31/50] Q169 tra_loi  lan=1 loi_lan1=[] 9.3s
+[32/50] Q171 du_phong lan=2 loi_lan1=['E5'] 18.3s
+[33/50] Q179 tra_loi  lan=2 loi_lan1=['E7'] 26.4s
+[34/50] Q183 tra_loi  lan=1 loi_lan1=[] 13.3s
+[35/50] Q184 tra_loi  lan=1 loi_lan1=[] 13.9s
+[36/50] Q185 tra_loi  lan=1 loi_lan1=[] 9.3s
+[37/50] Q192 tra_loi  lan=1 loi_lan1=[] 14.7s
+[38/50] Q194 tra_loi  lan=1 loi_lan1=[] 13.2s
+[39/50] Q199 tu_choi  lan=1 loi_lan1=[] 8.2s
+[40/50] Q204 tra_loi  lan=1 loi_lan1=[] 9.0s
+[41/50] Q205 tra_loi  lan=1 loi_lan1=[] 12.3s
+[42/50] Q209 tra_loi  lan=1 loi_lan1=[] 12.3s
+[43/50] Q215 tra_loi  lan=1 loi_lan1=[] 9.9s
+[44/50] Q218 tra_loi  lan=1 loi_lan1=[] 10.7s
+[45/50] Q220 tra_loi  lan=1 loi_lan1=[] 9.7s
+[46/50] Q222 tra_loi  lan=1 loi_lan1=[] 17.1s
+[47/50] Q224 tu_choi  lan=1 loi_lan1=[] 8.1s
+[48/50] Q226 tu_choi  lan=1 loi_lan1=[] 7.9s
+[49/50] Q228 tra_loi  lan=2 loi_lan1=['E5'] 24.9s
+[50/50] Q232 tra_loi  lan=1 loi_lan1=[] 9.0s
+{"model": "ollama:qwen3.5:4b", "prompt_version": "v2", "ngu_canh_version": "v2", "trich_version": "v2", "sha_system": "b1907aa72cee", "sha_strict": "3536eae5321e", "cau_hinh": {"m": 5, "e": 3, "n_seed": 3, "rrf_k": 10, "rrf_n": 50, "rrf_w": 2.0, "max_tokens": 600, "regenerate": true, "only_valid": true}, "python": "3.13.15", "bat_dau": "2026-10-26 10:32:57"}
+10 cau can chay (0 cau da co trong sinh_v2nc_qwen4b_lap.jsonl)
+[1/10] Q021 tra_loi  lan=1 loi_lan1=[] 7.4s
+[2/10] Q025 tra_loi  lan=1 loi_lan1=[] 12.8s
+[3/10] Q032 tra_loi  lan=1 loi_lan1=[] 8.4s
+[4/10] Q034 du_phong lan=2 loi_lan1=['E5'] 29.2s
+[5/10] Q035 du_phong lan=2 loi_lan1=['E6'] 26.2s
+[6/10] Q037 du_phong lan=2 loi_lan1=['E5'] 27.1s
+[7/10] Q046 tra_loi  lan=1 loi_lan1=[] 8.3s
+[8/10] Q072 tra_loi  lan=1 loi_lan1=[] 13.5s
+[9/10] Q076 tra_loi  lan=1 loi_lan1=[] 8.8s
+[10/10] Q082 tu_choi  lan=1 loi_lan1=[] 9.0s
+# Bảng 19.2 – Lỗi trích dẫn trên DEV (sinh_v2nc_qwen4b)
+
+Mô hình ollama:qwen3.5:4b; prompt v2; 50 câu dev. Sinh bởi `finetune/ch19_danh_gia.py`. Chỉ dev, đã được nhìn khi soạn prompt → lạc quan; RQ3 lấy từ test ở Chương 21.
+
+| Chỉ số | Trước kiểm tra (bản nháp 1) | Sau chính sách 19.4 |
+|---|---|---|
+| Câu có lỗi E1–E4 | 1/50 (2%) | 0/50 (0%) |
+| Câu có lỗi bất kỳ (E1–E8) | 7/50 (14%) | 0/50 (0%) |
+| Câu có lỗi bắt bằng đồ thị (E1, E3) | 1/50 (2%) | 0/50 (0%) |
+| E1 mã không tồn tại | 1/50 (2%) | 0/50 (0%) |
+| E2 mã ngoài ngữ cảnh | 0/50 (0%) | 0/50 (0%) |
+| E3 văn bản hết hiệu lực | 0/50 (0%) | 0/50 (0%) |
+| E4 con số sai | 0/50 (0%) | 0/50 (0%) |
+| E5 phủ định lệch | 4/50 (8%) | 0/50 (0%) |
+| E6 nội dung không có trong đoạn | 1/50 (2%) | 0/50 (0%) |
+| E7 chủ thể sai | 1/50 (2%) | 0/50 (0%) |
+| E8 chế tài không có trong đoạn (mới) | 0/50 (0%) | 0/50 (0%) |
+| W1 câu không trích dẫn | 4/50 (8%) | 4/50 (8%) |
+| W2 hỗ trợ từ vựng thấp | 2/50 (4%) | 1/50 (2%) |
+| W3 bỏ ngoại lệ | 0/50 (0%) | 0/50 (0%) |
+| W4 câu từ chối tự viết (mới) | 1/50 (2%) | 0/50 (0%) |
+
+| Chính sách 19.4 | Số câu |
+|---|---|
+| Đạt ngay lần 1 | 43/50 (86%) |
+| Phải sinh lại | 7/50 (14%) |
+| Sinh lại thì đạt | 3/7 |
+| Dùng dự phòng (trích nguyên văn) | 4/50 (8%) |
+| Trạng thái cuối: trả lời / dự phòng / từ chối | 41 / 4 / 5 |
+| Trả lời một phần + câu từ chối (vẫn được kiểm tra), trước / sau | 1 / 0 |
+
+| So với đáp án (câu có căn cứ) | Trước | Sau |
+|---|---|---|
+| Độ chính xác trích dẫn | 0.471 | 0.483 |
+| Độ phủ trích dẫn | 0.726 | 0.726 |
+| Câu không trích mã nào | 3 | 3 |
+
+Từ chối đúng (ngoài phạm vi): 2/2; từ chối nhầm (trong phạm vi): 3/48. Dev chỉ có 2 câu ngoài phạm vi nên tỉ lệ từ chối đúng chưa có ý nghĩa thống kê.
+Token trung bình mỗi câu (cộng mọi lần gọi): vào 1479, ra 198; thời gian trung bình 12.7 s/câu.
+
+Lặp lại (cùng mô hình, temperature 0): 10/10 câu có bản nháp 1 giống hệt.
+
+# Bảng 19.2 – Lỗi trích dẫn trên DEV (sinh_v2_qwen4b)
+
+Mô hình ollama:qwen3.5:4b; prompt v2; 50 câu dev. Sinh bởi `finetune/ch19_danh_gia.py`. Chỉ dev, đã được nhìn khi soạn prompt → lạc quan; RQ3 lấy từ test ở Chương 21.
+
+| Chỉ số | Trước kiểm tra (bản nháp 1) | Sau chính sách 19.4 |
+|---|---|---|
+| Câu có lỗi E1–E4 | 1/50 (2%) | 0/50 (0%) |
+| Câu có lỗi bất kỳ (E1–E8) | 8/50 (16%) | 0/50 (0%) |
+| Câu có lỗi bắt bằng đồ thị (E1, E3) | 1/50 (2%) | 0/50 (0%) |
+| E1 mã không tồn tại | 1/50 (2%) | 0/50 (0%) |
+| E2 mã ngoài ngữ cảnh | 0/50 (0%) | 0/50 (0%) |
+| E3 văn bản hết hiệu lực | 0/50 (0%) | 0/50 (0%) |
+| E4 con số sai | 0/50 (0%) | 0/50 (0%) |
+| E5 phủ định lệch | 6/50 (12%) | 0/50 (0%) |
+| E6 nội dung không có trong đoạn | 2/50 (4%) | 0/50 (0%) |
+| E7 chủ thể sai | 0/50 (0%) | 0/50 (0%) |
+| E8 chế tài không có trong đoạn (mới) | 0/50 (0%) | 0/50 (0%) |
+| W1 câu không trích dẫn | 8/50 (16%) | 6/50 (12%) |
+| W2 hỗ trợ từ vựng thấp | 0/50 (0%) | 0/50 (0%) |
+| W3 bỏ ngoại lệ | 0/50 (0%) | 0/50 (0%) |
+| W4 câu từ chối tự viết (mới) | 1/50 (2%) | 1/50 (2%) |
+
+| Chính sách 19.4 | Số câu |
+|---|---|
+| Đạt ngay lần 1 | 42/50 (84%) |
+| Phải sinh lại | 8/50 (16%) |
+| Sinh lại thì đạt | 3/8 |
+| Dùng dự phòng (trích nguyên văn) | 5/50 (10%) |
+| Trạng thái cuối: trả lời / dự phòng / từ chối | 42 / 5 / 3 |
+| Trả lời một phần + câu từ chối (vẫn được kiểm tra), trước / sau | 2 / 2 |
+
+| So với đáp án (câu có căn cứ) | Trước | Sau |
+|---|---|---|
+| Độ chính xác trích dẫn | 0.498 | 0.513 |
+| Độ phủ trích dẫn | 0.733 | 0.726 |
+| Câu không trích mã nào | 2 | 2 |
+
+Từ chối đúng (ngoài phạm vi): 1/2; từ chối nhầm (trong phạm vi): 2/48. Dev chỉ có 2 câu ngoài phạm vi nên tỉ lệ từ chối đúng chưa có ý nghĩa thống kê.
+Token trung bình mỗi câu (cộng mọi lần gọi): vào 1365, ra 210; thời gian trung bình 14.6 s/câu.
+

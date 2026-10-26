@@ -23,9 +23,16 @@ def ctx(he):
 
 
 @pytest.fixture(autouse=True)
-def tra_ve_v2():
+def tra_ve_mac_dinh():
+    cu = (answer_gen.NGU_CANH_VERSION, answer_gen.TRICH_VERSION)
+    answer_gen.TRICH_VERSION = "v2"
     yield
-    answer_gen.NGU_CANH_VERSION = answer_gen.TRICH_VERSION = "v2"
+    answer_gen.NGU_CANH_VERSION, answer_gen.TRICH_VERSION = cu
+
+
+def test_mac_dinh_theo_quyet_dinh_26_10():
+    """Bien ban Ch.19 (NB9c 26/10/2026): ngu canh dua LLM = v1, trich nguyen van = v2."""
+    assert (answer_gen.NGU_CANH_VERSION, answer_gen.TRICH_VERSION) == ("v1", "v2")
 
 
 def test_v1_giu_nguyen_hanh_vi_cu(ctx):
