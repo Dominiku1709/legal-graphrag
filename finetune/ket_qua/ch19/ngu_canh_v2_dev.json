@@ -1,0 +1,683 @@
+{
+ "so_cau": 50,
+ "v1_prompt_khop_kaggle": "50/50",
+ "v2_so_cau_prompt_doi": 23,
+ "cau_prompt_doi": [
+  "Q025",
+  "Q032",
+  "Q082",
+  "Q085",
+  "Q092",
+  "Q108",
+  "Q110",
+  "Q132",
+  "Q133",
+  "Q135",
+  "Q137",
+  "Q143",
+  "Q156",
+  "Q169",
+  "Q183",
+  "Q192",
+  "Q194",
+  "Q199",
+  "Q204",
+  "Q218",
+  "Q220",
+  "Q226",
+  "Q228"
+ ],
+ "ky_tu_prompt_v1_max": 4851,
+ "ky_tu_prompt_v2_max": 7189,
+ "ky_tu_tang_tb_cau_doi": 1031,
+ "du_phong": {
+  "Q034": {
+   "v1_khop_kaggle": true,
+   "v1_dat": true,
+   "v2_dat": true,
+   "v2_loi": [],
+   "v2_canh_bao": []
+  },
+  "Q037": {
+   "v1_khop_kaggle": true,
+   "v1_dat": true,
+   "v2_dat": true,
+   "v2_loi": [],
+   "v2_canh_bao": []
+  },
+  "Q105": {
+   "v1_khop_kaggle": true,
+   "v1_dat": true,
+   "v2_dat": true,
+   "v2_loi": [],
+   "v2_canh_bao": []
+  },
+  "Q171": {
+   "v1_khop_kaggle": true,
+   "v1_dat": true,
+   "v2_dat": true,
+   "v2_loi": [],
+   "v2_canh_bao": []
+  },
+  "Q192": {
+   "v1_khop_kaggle": true,
+   "v1_dat": true,
+   "v2_dat": true,
+   "v2_loi": [],
+   "v2_canh_bao": []
+  }
+ },
+ "chi_tiet": [
+  {
+   "qid": "Q021",
+   "sha_v1": "d7f8a70c339f",
+   "ky_tu_v1": 1674,
+   "sha_v2": "d7f8a70c339f",
+   "ky_tu_v2": 1674,
+   "doan_chi_cau_dan": [],
+   "v1_khop_kaggle": true
+  },
+  {
+   "qid": "Q025",
+   "sha_v1": "e300268591ef",
+   "ky_tu_v1": 1721,
+   "sha_v2": "98227ef1e647",
+   "ky_tu_v2": 2310,
+   "doan_chi_cau_dan": [
+    "ND330_2026.D50.K1"
+   ],
+   "v1_khop_kaggle": true
+  },
+  {
+   "qid": "Q032",
+   "sha_v1": "2c000fbb2e4e",
+   "ky_tu_v1": 1979,
+   "sha_v2": "23edec164fa7",
+   "ky_tu_v2": 2365,
+   "doan_chi_cau_dan": [
+    "L91_2025.D25.K2"
+   ],
+   "v1_khop_kaggle": true
+  },
+  {
+   "qid": "Q034",
+   "sha_v1": "feeaec9e5459",
+   "ky_tu_v1": 2425,
+   "du_phong_v1": {
+    "cau_tra_loi": "Theo các quy định liên quan: Trường hợp doanh nghiệp kinh doanh tái bảo hiểm, nhượng tái bảo hiểm và có chuyển dữ liệu cá nhân cho đối tác cần được nêu rõ trong hợp đồng với khách hàng [L91_2025.D26.K4]. Trong quá trình kinh doanh bảo hiểm, tái bảo hiểm, nhượng tái bảo hiểm, tiến hành chuyển giao dữ liệu cá nhân của khách hàng cho đối tác nhưng không quy định rõ ràng, minh bạch trong hợp đồng đã giao kết với khách hàng [ND330_2026.D62.K1.Pa].",
+    "dat": true,
+    "loi": [],
+    "canh_bao": [],
+    "trich_dan": [
+     "L91_2025.D26.K4",
+     "ND330_2026.D62.K1.Pa"
+    ]
+   },
+   "sha_v2": "feeaec9e5459",
+   "ky_tu_v2": 2425,
+   "du_phong_v2": {
+    "cau_tra_loi": "Theo các quy định liên quan: Trường hợp doanh nghiệp kinh doanh tái bảo hiểm, nhượng tái bảo hiểm và có chuyển dữ liệu cá nhân cho đối tác cần được nêu rõ trong hợp đồng với khách hàng [L91_2025.D26.K4]. Phạt tiền từ 50.000.000 đồng đến 70.000.000 đồng đối với một trong các hành vi sau đây: Trong quá trình kinh doanh bảo hiểm, tái bảo hiểm, nhượng tái bảo hiểm, tiến hành chuyển giao dữ liệu cá nhân của khách hàng cho đối tác nhưng không quy định rõ ràng, minh bạch trong hợp đồng đã giao kết với khách hàng [ND330_2026.D62.K1.Pa].",
+    "dat": true,
+    "loi": [],
+    "canh_bao": [],
+    "trich_dan": [
+     "L91_2025.D26.K4",
+     "ND330_2026.D62.K1.Pa"
+    ]
+   },
+   "doan_chi_cau_dan": [],
+   "v1_khop_kaggle": true,
+   "v1_du_phong_khop_kaggle": true
+  },
+  {
+   "qid": "Q035",
+   "sha_v1": "6a8178ec29de",
+   "ky_tu_v1": 1698,
+   "sha_v2": "6a8178ec29de",
+   "ky_tu_v2": 1698,
+   "doan_chi_cau_dan": [],
+   "v1_khop_kaggle": true
+  },
+  {
+   "qid": "Q037",
+   "sha_v1": "fbc051cff47d",
+   "ky_tu_v1": 2345,
+   "du_phong_v1": {
+    "cau_tra_loi": "Theo các quy định liên quan: Áp dụng biện pháp công nghệ, kỹ thuật để thu thập dữ liệu cá nhân của người lao động mà không bảo đảm người lao động biết rõ về biện pháp đó, bao gồm hành vi lắp đặt phần mềm theo dõi thiết bị, camera giám sát hoặc thiết bị thu thập dữ liệu khác tại môi trường làm việc mà không thông báo cho người lao động [ND330_2026.D61.K2.Pc]. Sử dụng dữ liệu cá nhân, hình ảnh, giọng nói thu được từ hệ thống camera giám sát công cộng vào các mục đích thương mại, phân tích hành vi, hoặc nhận diện khuôn mặt tự động để lập hồ sơ cá nhân mà không có sự đồng ý hợp pháp của chủ thể dữ liệu cá nhân [ND330_2026.D71.K2.Pa].",
+    "dat": true,
+    "loi": [],
+    "canh_bao": [],
+    "trich_dan": [
+     "ND330_2026.D61.K2.Pc",
+     "ND330_2026.D71.K2.Pa"
+    ]
+   },
+   "sha_v2": "fbc051cff47d",
+   "ky_tu_v2": 2345,
+   "du_phong_v2": {
+    "cau_tra_loi": "Theo các quy định liên quan: Phạt tiền từ 50.000.000 đồng đến 70.000.000 đồng đối với một trong các hành vi sau: Áp dụng biện pháp công nghệ, kỹ thuật để thu thập dữ liệu cá nhân của người lao động mà không bảo đảm người lao động biết rõ về biện pháp đó, bao gồm hành vi lắp đặt phần mềm theo dõi thiết bị, camera giám sát hoặc thiết bị thu thập dữ liệu khác tại môi trường làm việc mà không thông báo cho người lao động [ND330_2026.D61.K2.Pc]. Phạt tiền từ 30.000.000 đồng đến 50.000.000 đồng đối với một trong các hành vi sau: Sử dụng dữ liệu cá nhân, hình ảnh, giọng nói thu được từ hệ thống camera giám sát công cộng vào các mục đích thương mại, phân tích hành vi, hoặc nhận diện khuôn mặt tự động để lập hồ sơ cá nhân mà không có sự đồng ý hợp pháp của chủ thể dữ liệu cá nhân [ND330_2026.D71.K2.Pa].",
+    "dat": true,
+    "loi": [],
+    "canh_bao": [],
+    "trich_dan": [
+     "ND330_2026.D61.K2.Pc",
+     "ND330_2026.D71.K2.Pa"
+    ]
+   },
+   "doan_chi_cau_dan": [],
+   "v1_khop_kaggle": true,
+   "v1_du_phong_khop_kaggle": true
+  },
+  {
+   "qid": "Q046",
+   "sha_v1": "3004a4622b40",
+   "ky_tu_v1": 2114,
+   "sha_v2": "3004a4622b40",
+   "ky_tu_v2": 2114,
+   "doan_chi_cau_dan": [],
+   "v1_khop_kaggle": true
+  },
+  {
+   "qid": "Q072",
+   "sha_v1": "35d99ba0efc0",
+   "ky_tu_v1": 2583,
+   "sha_v2": "35d99ba0efc0",
+   "ky_tu_v2": 2583,
+   "doan_chi_cau_dan": [],
+   "v1_khop_kaggle": true
+  },
+  {
+   "qid": "Q076",
+   "sha_v1": "3fcb66859846",
+   "ky_tu_v1": 2077,
+   "sha_v2": "3fcb66859846",
+   "ky_tu_v2": 2077,
+   "doan_chi_cau_dan": [],
+   "v1_khop_kaggle": true
+  },
+  {
+   "qid": "Q082",
+   "sha_v1": "05702b1230ba",
+   "ky_tu_v1": 1884,
+   "sha_v2": "7d779d09ab6e",
+   "ky_tu_v2": 2462,
+   "doan_chi_cau_dan": [
+    "ND330_2026.D62.K4"
+   ],
+   "v1_khop_kaggle": true
+  },
+  {
+   "qid": "Q085",
+   "sha_v1": "320c804319e3",
+   "ky_tu_v1": 2705,
+   "sha_v2": "202438f4cbc3",
+   "ky_tu_v2": 3187,
+   "doan_chi_cau_dan": [
+    "ND330_2026.D10.K2"
+   ],
+   "v1_khop_kaggle": true
+  },
+  {
+   "qid": "Q092",
+   "sha_v1": "497e15eec1ad",
+   "ky_tu_v1": 2527,
+   "sha_v2": "47bb82b3bb07",
+   "ky_tu_v2": 3416,
+   "doan_chi_cau_dan": [
+    "ND330_2026.D81.K2"
+   ],
+   "v1_khop_kaggle": true
+  },
+  {
+   "qid": "Q098",
+   "sha_v1": "bb9f9e29a969",
+   "ky_tu_v1": 3625,
+   "sha_v2": "bb9f9e29a969",
+   "ky_tu_v2": 3625,
+   "doan_chi_cau_dan": [],
+   "v1_khop_kaggle": true
+  },
+  {
+   "qid": "Q105",
+   "sha_v1": "f78f4d88e727",
+   "ky_tu_v1": 2572,
+   "du_phong_v1": {
+    "cau_tra_loi": "Theo các quy định liên quan: Bên kiểm soát dữ liệu cá nhân, Bên kiểm soát và xử lý dữ liệu cá nhân, Bên xử lý dữ liệu cá nhân thực hiện báo cáo vi phạm sự cố rò rỉ dữ liệu cho cơ quan chuyên trách bảo vệ dữ liệu cá nhân nhưng cố ý che giấu, cung cấp thông tin sai lệch về tính chất sự cố, quy mô, các loại dữ liệu cá nhân và số lượng chủ thể dữ liệu bị ảnh hưởng [ND330_2026.D54.K1.Pc]. Cập nhật thông tin về đầu mối ứng cứu sự cố không đúng thời gian quy định khi có thay đổi [ND330_2026.D21.K1.Pc].",
+    "dat": true,
+    "loi": [],
+    "canh_bao": [],
+    "trich_dan": [
+     "ND330_2026.D21.K1.Pc",
+     "ND330_2026.D54.K1.Pc"
+    ]
+   },
+   "sha_v2": "f78f4d88e727",
+   "ky_tu_v2": 2572,
+   "du_phong_v2": {
+    "cau_tra_loi": "Theo các quy định liên quan: Phạt tiền từ 10.000.000 đồng đến 20.000.000 đồng đối với một trong các hành vi sau đây: Bên kiểm soát dữ liệu cá nhân, Bên kiểm soát và xử lý dữ liệu cá nhân, Bên xử lý dữ liệu cá nhân thực hiện báo cáo vi phạm sự cố rò rỉ dữ liệu cho cơ quan chuyên trách bảo vệ dữ liệu cá nhân nhưng cố ý che giấu, cung cấp thông tin sai lệch về tính chất sự cố, quy mô, các loại dữ liệu cá nhân và số lượng chủ thể dữ liệu bị ảnh hưởng [ND330_2026.D54.K1.Pc]. Phạt tiền từ 10.000.000 đồng đến 20.000.000 đồng đối với một trong các hành vi sau: Cập nhật thông tin về đầu mối ứng cứu sự cố không đúng thời gian quy định khi có thay đổi [ND330_2026.D21.K1.Pc].",
+    "dat": true,
+    "loi": [],
+    "canh_bao": [],
+    "trich_dan": [
+     "ND330_2026.D21.K1.Pc",
+     "ND330_2026.D54.K1.Pc"
+    ]
+   },
+   "doan_chi_cau_dan": [],
+   "v1_khop_kaggle": true,
+   "v1_du_phong_khop_kaggle": true
+  },
+  {
+   "qid": "Q107",
+   "sha_v1": "e44ad3a21d6b",
+   "ky_tu_v1": 2730,
+   "sha_v2": "e44ad3a21d6b",
+   "ky_tu_v2": 2730,
+   "doan_chi_cau_dan": [],
+   "v1_khop_kaggle": true
+  },
+  {
+   "qid": "Q108",
+   "sha_v1": "d2335b73e031",
+   "ky_tu_v1": 2550,
+   "sha_v2": "dd397b5f41db",
+   "ky_tu_v2": 2902,
+   "doan_chi_cau_dan": [
+    "ND356_2025.D15.K2"
+   ],
+   "v1_khop_kaggle": true
+  },
+  {
+   "qid": "Q110",
+   "sha_v1": "279998e0cd69",
+   "ky_tu_v1": 2122,
+   "sha_v2": "d707a9324763",
+   "ky_tu_v2": 2485,
+   "doan_chi_cau_dan": [
+    "ND331_2026.D13.K2"
+   ],
+   "v1_khop_kaggle": true
+  },
+  {
+   "qid": "Q116",
+   "sha_v1": "4b20cb21e1fb",
+   "ky_tu_v1": 2013,
+   "sha_v2": "4b20cb21e1fb",
+   "ky_tu_v2": 2013,
+   "doan_chi_cau_dan": [],
+   "v1_khop_kaggle": true
+  },
+  {
+   "qid": "Q122",
+   "sha_v1": "12997ed4f8f3",
+   "ky_tu_v1": 1942,
+   "sha_v2": "12997ed4f8f3",
+   "ky_tu_v2": 1942,
+   "doan_chi_cau_dan": [],
+   "v1_khop_kaggle": true
+  },
+  {
+   "qid": "Q125",
+   "sha_v1": "3dea5b1c254f",
+   "ky_tu_v1": 2114,
+   "sha_v2": "3dea5b1c254f",
+   "ky_tu_v2": 2114,
+   "doan_chi_cau_dan": [],
+   "v1_khop_kaggle": true
+  },
+  {
+   "qid": "Q132",
+   "sha_v1": "13b3b1c98d62",
+   "ky_tu_v1": 4851,
+   "sha_v2": "247caa9d38dd",
+   "ky_tu_v2": 7189,
+   "doan_chi_cau_dan": [
+    "ND330_2026.D12.K1",
+    "ND330_2026.D12.K2",
+    "ND330_2026.D12.K3"
+   ],
+   "v1_khop_kaggle": true
+  },
+  {
+   "qid": "Q133",
+   "sha_v1": "634b11058fcb",
+   "ky_tu_v1": 3829,
+   "sha_v2": "89c4f3a9134d",
+   "ky_tu_v2": 4471,
+   "doan_chi_cau_dan": [
+    "ND333_2026.D19.K6"
+   ],
+   "v1_khop_kaggle": true
+  },
+  {
+   "qid": "Q135",
+   "sha_v1": "fb80e6ce2742",
+   "ky_tu_v1": 1524,
+   "sha_v2": "e4038fca64e6",
+   "ky_tu_v2": 2250,
+   "doan_chi_cau_dan": [
+    "ND330_2026.D62.K4",
+    "L116_2025.D43.K4"
+   ],
+   "v1_khop_kaggle": true
+  },
+  {
+   "qid": "Q137",
+   "sha_v1": "6f73e4afc7de",
+   "ky_tu_v1": 3033,
+   "sha_v2": "54ea769dde1a",
+   "ky_tu_v2": 3960,
+   "doan_chi_cau_dan": [
+    "ND333_2026.D23.K2"
+   ],
+   "v1_khop_kaggle": true
+  },
+  {
+   "qid": "Q143",
+   "sha_v1": "0e6a8d68addf",
+   "ky_tu_v1": 2912,
+   "sha_v2": "de15dcfe046d",
+   "ky_tu_v2": 4079,
+   "doan_chi_cau_dan": [
+    "ND332_2026.D9.K4"
+   ],
+   "v1_khop_kaggle": true
+  },
+  {
+   "qid": "Q151",
+   "sha_v1": "daed8518c441",
+   "ky_tu_v1": 1900,
+   "sha_v2": "daed8518c441",
+   "ky_tu_v2": 1900,
+   "doan_chi_cau_dan": [],
+   "v1_khop_kaggle": true
+  },
+  {
+   "qid": "Q152",
+   "sha_v1": "7f95e455e1eb",
+   "ky_tu_v1": 1704,
+   "sha_v2": "7f95e455e1eb",
+   "ky_tu_v2": 1704,
+   "doan_chi_cau_dan": [],
+   "v1_khop_kaggle": true
+  },
+  {
+   "qid": "Q156",
+   "sha_v1": "8be9cc7846f8",
+   "ky_tu_v1": 2812,
+   "sha_v2": "97429c6bcda6",
+   "ky_tu_v2": 3979,
+   "doan_chi_cau_dan": [
+    "ND332_2026.D9.K4"
+   ],
+   "v1_khop_kaggle": true
+  },
+  {
+   "qid": "Q163",
+   "sha_v1": "84eb8cd5956b",
+   "ky_tu_v1": 2049,
+   "sha_v2": "84eb8cd5956b",
+   "ky_tu_v2": 2049,
+   "doan_chi_cau_dan": [],
+   "v1_khop_kaggle": true
+  },
+  {
+   "qid": "Q164",
+   "sha_v1": "34392b6e2a0c",
+   "ky_tu_v1": 2512,
+   "sha_v2": "34392b6e2a0c",
+   "ky_tu_v2": 2512,
+   "doan_chi_cau_dan": [],
+   "v1_khop_kaggle": true
+  },
+  {
+   "qid": "Q169",
+   "sha_v1": "88371a2dc473",
+   "ky_tu_v1": 2232,
+   "sha_v2": "84e559ea14da",
+   "ky_tu_v2": 4174,
+   "doan_chi_cau_dan": [
+    "ND341_2026.D8.K2",
+    "ND341_2026.D11.K1"
+   ],
+   "v1_khop_kaggle": true
+  },
+  {
+   "qid": "Q171",
+   "sha_v1": "22034276038d",
+   "ky_tu_v1": 3689,
+   "du_phong_v1": {
+    "cau_tra_loi": "Theo các quy định liên quan: Hồ sơ đề nghị cấp mới, sửa đổi, bổ sung Giấy phép đã được Ban Cơ yếu Chính phủ tiếp nhận trước ngày 01 tháng 7 năm 2026, nhưng chưa được giải quyết và từ ngày 01 tháng 7 năm 2026 đến trước ngày Nghị định này có hiệu lực thi hành, thực hiện quy trình, thủ tục, điều kiện theo quy định tại Nghị định này [ND341_2026.D18.K2]. Hồ sơ đề nghị thẩm định an ninh mạng, hồ sơ đề nghị đánh giá điều kiện an ninh mạng đã được cơ quan có thẩm quyền tiếp nhận hợp lệ theo quy định của Nghị định số 53/2022/NĐ-CP trước ngày Nghị định này có hiệu lực thi hành mà chưa có kết quả giải quyết thì tiếp tục được giải quyết theo quy định của Nghị định số 53/2022/NĐ-CP [ND333_2026.D31].",
+    "dat": true,
+    "loi": [],
+    "canh_bao": [],
+    "trich_dan": [
+     "ND333_2026.D31",
+     "ND341_2026.D18.K2"
+    ]
+   },
+   "sha_v2": "22034276038d",
+   "ky_tu_v2": 3689,
+   "du_phong_v2": {
+    "cau_tra_loi": "Theo các quy định liên quan: Hồ sơ đề nghị cấp mới, sửa đổi, bổ sung Giấy phép đã được Ban Cơ yếu Chính phủ tiếp nhận trước ngày 01 tháng 7 năm 2026, nhưng chưa được giải quyết và từ ngày 01 tháng 7 năm 2026 đến trước ngày Nghị định này có hiệu lực thi hành, thực hiện quy trình, thủ tục, điều kiện theo quy định tại Nghị định này [ND341_2026.D18.K2]. Hồ sơ đề nghị thẩm định an ninh mạng, hồ sơ đề nghị đánh giá điều kiện an ninh mạng đã được cơ quan có thẩm quyền tiếp nhận hợp lệ theo quy định của Nghị định số 53/2022/NĐ-CP trước ngày Nghị định này có hiệu lực thi hành mà chưa có kết quả giải quyết thì tiếp tục được giải quyết theo quy định của Nghị định số 53/2022/NĐ-CP [ND333_2026.D31].",
+    "dat": true,
+    "loi": [],
+    "canh_bao": [],
+    "trich_dan": [
+     "ND333_2026.D31",
+     "ND341_2026.D18.K2"
+    ]
+   },
+   "doan_chi_cau_dan": [],
+   "v1_khop_kaggle": true,
+   "v1_du_phong_khop_kaggle": true
+  },
+  {
+   "qid": "Q179",
+   "sha_v1": "24b9187df74a",
+   "ky_tu_v1": 2268,
+   "sha_v2": "24b9187df74a",
+   "ky_tu_v2": 2268,
+   "doan_chi_cau_dan": [],
+   "v1_khop_kaggle": true
+  },
+  {
+   "qid": "Q183",
+   "sha_v1": "0025e50f5e2c",
+   "ky_tu_v1": 1529,
+   "sha_v2": "294eb15f23e8",
+   "ky_tu_v2": 2890,
+   "doan_chi_cau_dan": [
+    "L116_2025.D31.K3",
+    "L116_2025.D11.K1"
+   ],
+   "v1_khop_kaggle": true
+  },
+  {
+   "qid": "Q184",
+   "sha_v1": "bb8fb02eac15",
+   "ky_tu_v1": 2501,
+   "sha_v2": "bb8fb02eac15",
+   "ky_tu_v2": 2501,
+   "doan_chi_cau_dan": [],
+   "v1_khop_kaggle": true
+  },
+  {
+   "qid": "Q185",
+   "sha_v1": "37e0f21d13c4",
+   "ky_tu_v1": 1746,
+   "sha_v2": "37e0f21d13c4",
+   "ky_tu_v2": 1746,
+   "doan_chi_cau_dan": [],
+   "v1_khop_kaggle": true
+  },
+  {
+   "qid": "Q192",
+   "sha_v1": "1153cc80d621",
+   "ky_tu_v1": 2348,
+   "du_phong_v1": {
+    "cau_tra_loi": "Theo các quy định liên quan: Sử dụng trí tuệ nhân tạo hoặc công nghệ mới để giả mạo video, hình ảnh, giọng nói của người khác trái quy định của pháp luật; tạo lập, đăng tải, phát tán thông tin quy định tại khoản 1 Điều này [L116_2025.D7.K2.Pg]. Không được sử dụng công nghệ thông tin, phương tiện điện tử, trí tuệ nhân tạo, phần mềm, công cụ kỹ thuật để giả mạo, xuyên tạc, lừa đảo, kích động, dụ dỗ, xúi giục, hướng dẫn hoặc tiếp tay cho hành vi vi phạm pháp luật [ND327_2026.D10.K3].",
+    "dat": true,
+    "loi": [],
+    "canh_bao": [],
+    "trich_dan": [
+     "L116_2025.D7.K2.Pg",
+     "ND327_2026.D10.K3"
+    ]
+   },
+   "sha_v2": "a44144a105aa",
+   "ky_tu_v2": 3549,
+   "du_phong_v2": {
+    "cau_tra_loi": "Theo các quy định liên quan: Thực hiện hành vi sau trên không gian mạng: Sử dụng trí tuệ nhân tạo hoặc công nghệ mới để giả mạo video, hình ảnh, giọng nói của người khác trái quy định của pháp luật; tạo lập, đăng tải, phát tán thông tin quy định tại khoản 1 Điều này [L116_2025.D7.K2.Pg]. Không được sử dụng công nghệ thông tin, phương tiện điện tử, trí tuệ nhân tạo, phần mềm, công cụ kỹ thuật để giả mạo, xuyên tạc, lừa đảo, kích động, dụ dỗ, xúi giục, hướng dẫn hoặc tiếp tay cho hành vi vi phạm pháp luật [ND327_2026.D10.K3].",
+    "dat": true,
+    "loi": [],
+    "canh_bao": [],
+    "trich_dan": [
+     "L116_2025.D7.K2.Pg",
+     "ND327_2026.D10.K3"
+    ]
+   },
+   "doan_chi_cau_dan": [
+    "L116_2025.D7.K1"
+   ],
+   "v1_khop_kaggle": true,
+   "v1_du_phong_khop_kaggle": true
+  },
+  {
+   "qid": "Q194",
+   "sha_v1": "60cc1ad08b62",
+   "ky_tu_v1": 1654,
+   "sha_v2": "96f82d887dfb",
+   "ky_tu_v2": 1938,
+   "doan_chi_cau_dan": [
+    "L116_2025.D27.K4"
+   ],
+   "v1_khop_kaggle": true
+  },
+  {
+   "qid": "Q199",
+   "sha_v1": "9ad655a93efb",
+   "ky_tu_v1": 1408,
+   "sha_v2": "60aa9df7e36f",
+   "ky_tu_v2": 2699,
+   "doan_chi_cau_dan": [
+    "ND330_2026.D62.K4",
+    "L91_2025.D26.K1",
+    "ND330_2026.D62.K1"
+   ],
+   "v1_khop_kaggle": true
+  },
+  {
+   "qid": "Q204",
+   "sha_v1": "c33918dd955a",
+   "ky_tu_v1": 1699,
+   "sha_v2": "516acf2943fb",
+   "ky_tu_v2": 2019,
+   "doan_chi_cau_dan": [
+    "ND331_2026.D8.K1"
+   ],
+   "v1_khop_kaggle": true
+  },
+  {
+   "qid": "Q205",
+   "sha_v1": "3d4910f2cca8",
+   "ky_tu_v1": 1859,
+   "sha_v2": "3d4910f2cca8",
+   "ky_tu_v2": 1859,
+   "doan_chi_cau_dan": [],
+   "v1_khop_kaggle": true
+  },
+  {
+   "qid": "Q209",
+   "sha_v1": "c78e8a5b0452",
+   "ky_tu_v1": 1862,
+   "sha_v2": "c78e8a5b0452",
+   "ky_tu_v2": 1862,
+   "doan_chi_cau_dan": [],
+   "v1_khop_kaggle": true
+  },
+  {
+   "qid": "Q215",
+   "sha_v1": "8ecb8c0d0359",
+   "ky_tu_v1": 2762,
+   "sha_v2": "8ecb8c0d0359",
+   "ky_tu_v2": 2762,
+   "doan_chi_cau_dan": [],
+   "v1_khop_kaggle": true
+  },
+  {
+   "qid": "Q218",
+   "sha_v1": "454dd7df489f",
+   "ky_tu_v1": 1909,
+   "sha_v2": "690c98961b83",
+   "ky_tu_v2": 3294,
+   "doan_chi_cau_dan": [
+    "L116_2025.D5.K1"
+   ],
+   "v1_khop_kaggle": true
+  },
+  {
+   "qid": "Q220",
+   "sha_v1": "f0ea557ff69a",
+   "ky_tu_v1": 2268,
+   "sha_v2": "90aeaec1e15a",
+   "ky_tu_v2": 3427,
+   "doan_chi_cau_dan": [
+    "ND330_2026.D53.K3"
+   ],
+   "v1_khop_kaggle": true
+  },
+  {
+   "qid": "Q222",
+   "sha_v1": "1570866925f8",
+   "ky_tu_v1": 2623,
+   "sha_v2": "1570866925f8",
+   "ky_tu_v2": 2623,
+   "doan_chi_cau_dan": [],
+   "v1_khop_kaggle": true
+  },
+  {
+   "qid": "Q224",
+   "sha_v1": "9d9223fbc3ff",
+   "ky_tu_v1": 1546,
+   "sha_v2": "9d9223fbc3ff",
+   "ky_tu_v2": 1546,
+   "doan_chi_cau_dan": [],
+   "v1_khop_kaggle": true
+  },
+  {
+   "qid": "Q226",
+   "sha_v1": "1a912e4de17a",
+   "ky_tu_v1": 1030,
+   "sha_v2": "c896614e9d0d",
+   "ky_tu_v2": 3294,
+   "doan_chi_cau_dan": [
+    "L116_2025.D29.K2",
+    "ND332_2026.D4"
+   ],
+   "v1_khop_kaggle": true
+  },
+  {
+   "qid": "Q228",
+   "sha_v1": "edd14bd7dec6",
+   "ky_tu_v1": 3862,
+   "sha_v2": "9be5cf1e9e92",
+   "ky_tu_v2": 5768,
+   "doan_chi_cau_dan": [
+    "L91_2025.D14.K1",
+    "L91_2025.D19.K1",
+    "L91_2025.D19.K2"
+   ],
+   "v1_khop_kaggle": true
+  },
+  {
+   "qid": "Q232",
+   "sha_v1": "ab1b90d251a7",
+   "ky_tu_v1": 3050,
+   "sha_v2": "ab1b90d251a7",
+   "ky_tu_v2": 3050,
+   "doan_chi_cau_dan": [],
+   "v1_khop_kaggle": true
+  }
+ ]
+}

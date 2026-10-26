@@ -1,0 +1,88 @@
+# Kế hoạch đánh giá chính thức – Chương 21 (BẢN NHÁP, chờ duyệt)
+
+Soạn nháp: Claude, 26/10/2026; danh sách hệ nhóm chốt 26/10/2026, theo tài liệu hướng dẫn Chương 21 (mục 21.1–21.7). Các chỗ ⟨…⟩ nhóm điền khi chốt.
+Kế hoạch phải được cả nhóm và GVHD duyệt, commit lên Git **trước** khi chạy tập test. Script `finetune/ch21_chay.py --tap test` từ chối chạy nếu file này chưa có dòng `DA DUYET:` ở cuối.
+
+## 1. Nguyên tắc (mục 21.1)
+
+1. Chốt trước, chạy sau: hệ thống, độ đo, kiểm định ghi ở đây; không thêm cấu hình sau khi thấy kết quả test.
+2. Tập test chạy **một lần** cho mọi hệ, cùng ngày, cùng corpus, cùng mô hình LLM.
+3. Mỗi so sánh cho một RQ chỉ khác **một yếu tố**.
+4. Lưu mọi thứ: file kết quả từng câu `data/runs/e2e_<hệ>_test.jsonl` + `.meta.json` (commit hash, phiên bản prompt/ngữ cảnh, tham số LLM), mã băm `docs/ch21/ma_bam_chot.txt`, log Kaggle.
+
+## 2. Điều kiện trước khi chạy test
+
+| # | Việc | Trạng thái |
+|---|---|---|
+| 1 | Quyết định ngữ cảnh v1/v2 cho `answer_gen.py` theo quy tắc `docs/ch19/bien_ban_ngu_canh_v2.md` (chạy NB9c trên dev) | ⟨chưa⟩ |
+| 2 | Xác nhận 20 câu "nháp" không thuộc `qa_test.jsonl`; tập test cố định ⟨N⟩ câu (⟨N1⟩ có căn cứ, ⟨N2⟩ ngoài phạm vi) | ⟨chưa⟩ |
+| 3 | NER (Ch.11) theo phương án A – không đổi đồ thị v1.2 | ⟨chưa⟩ |
+| 4 | Mô hình PhoBERT F1-D2-s42 bản V2 (10/10/2026): `train_log.json` có phut 6,0 và dev MRR@10 0,5329019579648675 | ⟨đã tìm lại 25/10, chưa ghi mã băm⟩ |
+| 5 | Chọn mẫu chấm người **trước** khi chạy: `python finetune/ch21_chon_mau.py --n 100` → `docs/ch21/mau_cham_nguoi.txt`, commit | ⟨chưa⟩ |
+| 6 | Ghi mã băm: `python scripts/ma_bam_chot.py --ghi` (code, corpus, đồ thị, chỉ mục, mô hình, bộ câu hỏi), commit, đẩy GitHub, tag `ch21-chot` | ⟨chưa⟩ |
+
+## 3. Hệ thống được đánh giá
+
+Cùng LLM Qwen3.5-4B (Ollama, digest `d8b0f5e9760c`), prompt hệ thống v2 (SHA-1 `b1907aa72cee`), temperature 0, seed 42, num_ctx 8192, max_tokens 600, nạp lại mô hình mỗi lần gọi (keep_alive 0) như Ch.19; cùng bộ kiểm tra trích dẫn E1–E8 và chính sách 19.4 (sinh lại 1 lần, rồi trích nguyên văn).
+
+Nhóm chốt 7 hệ, chạy cùng một phiên trên tập test (26/10/2026). Các hệ A1–A3 là thí nghiệm loại bỏ cho Chương 22 (mục 22.3) – phải chạy cùng lần với P vì tập test chỉ chạy một lần.
+
+| Hệ | Mô tả | Khác P ở | Dùng cho |
+|---|---|---|---|
+| **P** | Tầng 1 RRF(BM25 k1 0,9 b 0,3 + PhoBERT F1-D2-s42; k 10, n 50, w 2) 5 đoạn + đính kèm đồ thị ≤ 3 đoạn (cấu hình chốt Ch.18) | – | RQ2, RQ3, Ch.22 |
+| **B1** | RAG **cùng ngân sách**: không đồ thị, lấy từ tầng 1 đúng số đoạn mà P dùng cho câu đó (như Ch.18) | chỉ đồ thị | RQ2 |
+| **B1v** | RAG chỉ vector (PhoBERT F1-D2-s42, không BM25, không đồ thị), cùng ngân sách P – "RAG truyền thống vector" của proposal | đồ thị + BM25 | đối chiếu proposal |
+| **A1** | Bỏ BM25: tầng 1 chỉ PhoBERT F1-D2-s42, vẫn đính kèm đồ thị (m 5, e 3) | BM25 | Ch.22 |
+| **A2** | Bỏ fine-tune: thay F1-D2-s42 bằng M2 = `intfloat/multilingual-e5-base` (bi-encoder có sẵn tốt nhất Ch.13; tiền tố "query: "/"passage: ", không tách từ, max_len 512); chỉ mục riêng `data/index/M2-e5` tạo trên Kaggle trước test; dừng nếu R@5 dev của M2 lệch Ch.13 (0,6146) quá 1/48 | mô hình vector | Ch.22 (bổ sung RQ1 ở mức đầu cuối) |
+| **A3** | Tắt tiền xử lý câu hỏi Ch.17: chỉ chuẩn hóa NFC – không mở rộng viết tắt, không dẫn chiếu thẳng, không văn bản gợi ý, không thực thể | tiền xử lý | Ch.22 |
+| **B0** | Hỏi thẳng LLM, không truy hồi (`build_prompt_closed`); trích dẫn kiểm với toàn bộ mã trong corpus; dự phòng = câu từ chối | toàn bộ truy hồi | mốc sàn |
+
+Không chạy:
+- **B1_5** (RAG 5 đoạn): khác P hai yếu tố, không phục vụ RQ nào – bỏ.
+- **B2** (Microsoft GraphRAG, có trong proposal): chưa có mã, chi phí dựng đồ thị cộng đồng bằng LLM vượt khung thời gian – **lệch proposal, cần GVHD đồng ý**; ghi vào mục hạn chế của báo cáo. ⟨GVHD xác nhận⟩
+
+**Dùng lại kết quả P (B1, A3).** Câu nào có prompt đưa LLM giống hệt P (B1: cùng danh sách đoạn; A3: tắt Ch.17 không đổi câu hỏi, tầng 1, dẫn chiếu, văn bản gợi ý) thì chép kết quả P (cờ `dung_lai_tu_P`) thay vì gọi LLM lại. Hợp lệ vì LLM tất định (temperature 0, seed 42, keep_alive 0; NB9b: 50/50 câu dev trùng giữa hai phiên). Trên dev (chạy thử với LLM giả): B1 dùng lại 43 câu; A3 chỉ 3 câu khác (Q035, Q072, Q133) – nghĩa là Ch.17 tác động tới ít câu; kết quả A3 phải báo kèm số câu thực sự khác. Có thể tắt bằng `--khong_dung_lai`.
+
+**Bảng loại bỏ (Ch.22):** mỗi hệ so với P (hệ − P), bootstrap ghép cặp 2.000 lần, KTC 95%: độ phủ đầy đủ (toàn bộ và nhóm mục tiêu), độ chính xác / độ phủ trích dẫn, tỉ lệ câu còn lỗi E1–E8 ở bản cuối. Dòng "− kiểm tra trích dẫn" = RQ3.
+
+RQ3 lấy trong P: bản nháp đầu (= hệ không kiểm tra) so với bản cuối (sau 19.4), cùng một lần chạy, nên khác đúng một yếu tố.
+
+## 4. Câu hỏi nghiên cứu, độ đo, kiểm định (mục 21.4; RQ4 đã lược)
+
+| RQ | So sánh | Độ đo chính | Độ đo phụ | Kiểm định |
+|---|---|---|---|---|
+| RQ1 – Fine-tune | Đã chạy ở Ch.15 (test 11/10, một lần) – chỉ đưa vào bảng | R@5, MRR@10, nDCG@10 | – | bootstrap ghép cặp, 3 seed (Ch.15) |
+| RQ2 – Đồ thị | P vs B1 | Độ phủ căn cứ đầy đủ (gold + support) trong ngữ cảnh, **nhóm mục tiêu** (needs_graph hoặc hops ≥ 2) | độ phủ toàn bộ câu; độ phủ chính; độ chính xác / độ phủ trích dẫn; điểm người chấm ở câu nhiều bước | bootstrap ghép cặp 2.000 lần (seed 42): chênh, KTC 95%, p một phía |
+| RQ3 – Kiểm tra trích dẫn | P nháp vs P cuối | Tỉ lệ câu có lỗi E1–E8 | độ chính xác trích dẫn; điểm "trích dẫn hỗ trợ" của người chấm | McNemar chính xác (nhị thức, hai phía); bootstrap ghép cặp |
+
+Báo cáo kèm cỡ mẫu, KTC, p cho mọi so sánh; không báo độ đo đơn lẻ. Tỉ lệ từ chối báo riêng: từ chối đúng (câu ngoài phạm vi) và từ chối nhầm (câu có căn cứ); câu ngoài phạm vi không tính vào độ phủ. Mức ý nghĩa 0,05. Không hiệu chỉnh đa so sánh cho bảng loại bỏ (mô tả, báo KTC); RQ2 và RQ3 là hai kiểm định chính.
+
+## 5. Đánh giá bằng người (mục 21.3)
+
+- Mẫu: 100 câu test chọn ngẫu nhiên phân tầng theo loại câu hỏi (`ch21_chon_mau.py`, seed 2026), chọn **trước** khi chạy hệ.
+- Hệ được chấm: chỉ P và B1 (200 phiếu); các hệ khác chỉ đánh giá tự động.
+- Phiếu ẩn tên hệ, trộn thứ tự (`ch21_phieu_cham.py` → `human_eval.py make`); khóa lưu riêng, người chấm không xem. Sheet "Can_cu" có nguyên văn đầy đủ từng căn cứ.
+- 4 tiêu chí, thang 0–2: đúng nội dung; giữ điều kiện/ngoại lệ/con số; trích dẫn hỗ trợ; trả lời đúng trọng tâm.
+- Người chấm (bảng nhiệm vụ 21.7): ⟨Phúc⟩, ⟨Bắc⟩, ⟨người ngoài nhóm nếu có⟩ – chấm độc lập, không trao đổi.
+- Đồng thuận: kappa có trọng số bậc hai từng tiêu chí; tiêu chí nào < 0,6 → họp thống nhất cách hiểu, chấm lại một mẫu nhỏ (⟨20⟩ phiếu) rồi mới dùng điểm. Báo kappa cạnh điểm.
+
+## 6. Chạy
+
+- Nơi chạy: Kaggle GPU T4, notebook `notebooks/nb10_ch21_test.ipynb`; dataset gồm repo đã chốt + `qa_test.jsonl`; mô hình V2 gắn làm Input.
+- Trước test, notebook kiểm (dừng nếu sai): mã băm khớp `ma_bam_chot.txt`; digest Qwen `d8b0f5e9760c`; truy hồi bằng PhoBERT thật trên dev cho ngữ cảnh giống Ch.19 ≥ ⟨49⟩/50 câu.
+- Lệnh: `python finetune/ch21_chay.py --chuan_bi_m2` (chỉ mục A2), rồi `python finetune/ch21_chay.py --tap test --he P B1 B1v A1 A2 A3 B0 --ke_hoach docs/ch21/ke_hoach.md`, rồi `ch21_thong_ke.py --tap test`.
+- Ước lượng: khoảng 13 giây mỗi lần gọi LLM trên T4 (Ch.19) → ⟨N⟩ câu × khoảng 5 hệ gọi LLM thật (B1, A3 phần lớn dùng lại P) × ~1,2 lần gọi; cộng ~10 phút mã hóa M2. Nếu vượt 12 giờ/phiên Kaggle: chia hai phiên theo hệ (P trước), ghi biên bản.
+- Sự cố kỹ thuật giữa chừng (mất phiên, hết giờ – không phải do đã xem kết quả): chạy lại **toàn bộ** hệ bị ngắt một lần, ghi biên bản kèm log Kaggle. Không chạy lại hệ đã chạy xong.
+- Ollama trên Kaggle cài bản mới nhất lúc chạy (Ch.19 dùng 0.40.6): ghi phiên bản vào meta; ⟨ghim 0.40.6 nếu cài được⟩.
+
+## 7. Chi phí và thời gian (mục 21.5)
+
+Từ file kết quả: thời gian trả lời trung bình và p95 (tách truy hồi / sinh), số token vào/ra mỗi câu, tỉ lệ sinh lại và dự phòng; chi phí huấn luyện lấy từ `train_log.json` (Ch.15).
+
+## 8. Đầu ra
+
+`docs/ch21/ket_qua_test.md` (bảng RQ1–RQ3 kèm KTC, kiểm định, cỡ mẫu), kết quả chấm người + kappa, file kết quả từng câu cho Chương 22.
+
+---
+Duyệt (điền sau khi cả nhóm và GVHD đồng ý; script chỉ chạy test khi có dòng này):
+(chưa duyệt – khi duyệt, thêm một dòng mới bắt đầu bằng chữ in hoa không dấu D-A-␣-D-U-Y-E-T và dấu hai chấm, kèm tên người duyệt và ngày)

@@ -6,7 +6,8 @@ keep_alive 0 nhu NB9) tren mot so cau DEV, roi:
   1. ghi moi truong: Windows/Python, GPU + driver, phien ban Ollama, ID mo hinh (phai la d8b0f5e9760c nhu Kaggle);
   2. do VRAM cao nhat trong luc chay (nvidia-smi, 0,5 giay/lan) va mo hinh co nam 100% tren GPU khong (ollama ps);
   3. so voi ket qua Kaggle (finetune/ket_qua/ch19/sinh_v2_qwen4b.jsonl):
-       - prompt giong het?  (kiem tra truy hoi + GraphRAG tren Windows ra dung ngu canh nhu Kaggle)
+       - ngu canh (danh sach ma doan luat) giong het?  (kiem tra truy hoi + GraphRAG tren Windows nhu Kaggle; so MA thay
+         vi prompt vi tu 25/10/2026 answer_gen.NGU_CANH_VERSION v2 doi cach trinh bay doan luat trong prompt)
        - ban nhap / ban cuoi giong het?  (khac GPU nen co the lech vai cau - chi ghi nhan, khong sua gi)
        - trang thai (tra loi / tu choi / du phong) giong?
   4. thoi gian moi cau.
@@ -105,7 +106,7 @@ def kiem_thu_vien():
             thieu.append(m)
     if thieu:
         sys.exit(f"Dung: Python dang chay ({sys.executable}) thieu thu vien {thieu}.\n"
-                 f"Chay: \"{sys.executable}\" -m pip install -r requirements_demo.txt  roi chay lai.")
+                 f"Chay: \"{sys.executable}\" -m pip install -r requirements.txt  roi chay lai.")
 
 
 def main():
@@ -170,7 +171,7 @@ def main():
     for q in qids:
         m, k = may[q], kaggle[q]
         d = {"qid": q,
-             "prompt_giong": m["prompt_user_sha"] == k["prompt_user_sha"],
+             "prompt_giong": [c["id"] for c in m["context"]] == [c["id"] for c in k["context"]],
              "nhap_giong": m["first"]["answer"] == k["first"]["answer"] if isinstance(m["first"], dict) and "answer" in m["first"] else m["first"] == k["first"],
              "cuoi_giong": m["final_answer"] == k["final_answer"],
              "trang_thai_giong": m["trang_thai"] == k["trang_thai"],

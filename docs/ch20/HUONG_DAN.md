@@ -3,10 +3,11 @@
 ## Chạy (Windows, trong thư mục legal-graphrag)
 
 ```
-.venv\Scripts\activate
-python -m pip install -r requirements_app.txt
+conda create -n legal python=3.13 -y   # một lần
+conda activate legal
+python -m pip install -r requirements.txt
 ollama pull qwen3.5:4b            # một lần; mở Ollama trước khi chạy app
-streamlit run app/app.py          # mở http://localhost:8501
+python -m streamlit run app/app.py   # mở http://localhost:8501 (dùng python -m để chắc chắn chạy trong môi trường legal)
 ```
 
 Cần `finetune/models/F1-D2-s42/` (PhoBERT, bản NB2 Version 1 ngày 10/10/2026) và `data/index/F1-D2-s42/` (chỉ mục FAISS NB5, đã có). Thiếu mô hình → app vẫn chạy nhưng tầng 1 chỉ BM25 và thanh bên báo vàng (KHÁC cấu hình đã chốt, chỉ để thử giao diện).

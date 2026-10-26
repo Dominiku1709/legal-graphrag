@@ -74,6 +74,36 @@ def ollama_san_sang(model=MO_HINH_LLM, timeout=3):
     return True, f"Ollama sẵn sàng ({can})"
 
 
+# ---- can cu day du de hien thi (Ch.20, sua 25/10/2026) -----------------------------------------------------------
+_DON_VI = None
+
+
+def can_cu_day_du(uid):
+    """Hien thi mot can cu KHONG mat nghia: {dieu: ten Dieu, cau_dan: [cau dan cac cap cha (khoan) neu la diem],
+    noi_dung: van ban chinh no, muc_con: [cac diem / khoan con neu doan chi co cau dan]}."""
+    global _DON_VI
+    if _DON_VI is None:
+        from passages import load_units
+        _DON_VI = {u["id"]: u for u in load_units()}
+    import answer_gen
+    u = _DON_VI.get(uid)
+    if not u:
+        return {"dieu": "", "cau_dan": [], "noi_dung": "", "muc_con": []}
+    dieu, cau_dan, p = "", [], u.get("parent_id")
+    if u.get("level") == "dieu":
+        dieu = u.get("heading") or ""
+    while p in _DON_VI:
+        cha = _DON_VI[p]
+        if cha.get("level") == "dieu":
+            dieu = cha.get("heading") or dieu
+        elif cha.get("lead"):
+            cau_dan.insert(0, cha["lead"])
+        p = cha.get("parent_id")
+    noi_dung = (u.get("text") or u.get("lead") or "").strip()
+    con = answer_gen.cac_muc_con(uid, gioi_han=100000) if answer_gen.chi_co_cau_dan(noi_dung) else []
+    return {"dieu": dieu, "cau_dan": cau_dan, "noi_dung": noi_dung, "muc_con": con}
+
+
 # ---- chatbot -----------------------------------------------------------------------------------------------------
 class ChatBot:
     def __init__(self, log_dir=LOG_DIR, ghi_log=True):
@@ -117,6 +147,7 @@ class ChatBot:
         r["bo_sinh"] = bo_sinh
         r["canh_bao_he_thong"] = canh_bao
         r["hieu_luc"] = {c["id"]: self.he.valid_at(c["id"], r["as_of"]) for c in r["citations"]}
+        r["can_cu_day_du"] = {c["id"]: can_cu_day_du(c["id"]) for c in r["citations"]}
         if self.ghi_log:
             self._ghi("qa_log.jsonl", {
                 "id": r["id"], "thoi_gian": datetime.now().isoformat(timespec="seconds"),

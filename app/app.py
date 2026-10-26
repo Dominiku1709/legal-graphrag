@@ -105,7 +105,17 @@ def ve_tra_loi(r):
         hl = NHAN_HIEU_LUC[r["hieu_luc"].get(c["id"], True)]
         with st.expander(f"{c['vi_tri']}  ·  {hl}"):
             st.caption(f"{c['van_ban']} · hiệu lực từ {c.get('hieu_luc_tu') or '?'} · mã `{c['id']}`")
-            st.write(c["text"])
+            dd = r.get("can_cu_day_du", {}).get(c["id"])
+            if dd and dd["noi_dung"]:
+                if dd["dieu"]:
+                    st.markdown(f"**{dd['dieu']}**")
+                for cd in dd["cau_dan"]:                       # cau dan cua khoan cha (muc phat, chu the...)
+                    st.write(cd)
+                st.write(dd["noi_dung"])
+                for mc in dd["muc_con"]:                       # doan chi co cau dan: cac diem / khoan con
+                    st.markdown(f"&nbsp;&nbsp;&nbsp;&nbsp;{mc}")
+            else:
+                st.write(c["text"])
             if c.get("nguon"):
                 st.caption("Đưa vào ngữ cảnh do: " + NHAN_NGUON.get(c["nguon"], c["nguon"])
                            + (f" – {mo_ta_ly_do(c['ly_do'])}" if c.get("ly_do") else ""))

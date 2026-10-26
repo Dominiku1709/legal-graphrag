@@ -1,3 +1,13 @@
+# requirements.txt - legal-graphrag (GFA26AI20), MOT file cho toan bo du an.
+# Python 3.13 (Kaggle chay NB2 va Ch.19 bang 3.13.15), Windows 11. Cai trong moi truong rieng:
+#     conda create -n legal python=3.13 -y
+#     conda activate legal
+#     pip install -r requirements.txt
+# Kiem tra 25/10/2026: uv giai duoc toan bo phu thuoc cho Python 3.13 + Windows; moi goi co ban cai san cho Windows
+# (rieng seqeval, py_vncorenlp la ma nguon Python thuan, cai duoc). torch 2.9.1 tren PyPI cho Windows la ban CPU.
+# Mot so phan can them CHUONG TRINH NGOAI pip (chi khi dung phan do): Ollama + "ollama pull qwen3.5:4b" (sinh cau tra loi),
+# Tesseract OCR (ocr_pdf.py, soat_anh.py), Java (py_vncorenlp), Neo4j (graph_api Neo4jGraph, load_neo4j.py).
+
 # --- Loi he thong: tien xu ly, BM25, do thi (ngu canh khop Kaggle 50/50 cau dev voi cac ban nay tren Python 3.13) ---
 pyvi==0.1.1
 rank-bm25==0.2.2

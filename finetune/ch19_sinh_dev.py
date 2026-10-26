@@ -63,7 +63,13 @@ def main():
     ap.add_argument("--ra", help="ten file ra (mac dinh: theo model)")
     ap.add_argument("--prompt", choices=("v1", "v2"), default=answer_gen.PROMPT_VERSION,
                     help="phien ban SYSTEM prompt (mac dinh = PROMPT_VERSION trong answer_gen.py)")
+    ap.add_argument("--ngu_canh", choices=("v1", "v2"), default=answer_gen.NGU_CANH_VERSION,
+                    help="cach trinh bay doan luat (answer_gen.NGU_CANH_VERSION; v1 = nhu Ch.19 20/10, v2 = 25/10)")
+    ap.add_argument("--trich", choices=("v1", "v2"), default=answer_gen.TRICH_VERSION,
+                    help="cach trich nguyen van khi du phong (answer_gen.TRICH_VERSION; v1 = nhu 20/10)")
     a = ap.parse_args()
+    answer_gen.NGU_CANH_VERSION = a.ngu_canh
+    answer_gen.TRICH_VERSION = a.trich
     answer_gen.SYSTEM = {"v1": answer_gen.SYSTEM_V1, "v2": answer_gen.SYSTEM_V2}[a.prompt]   # build_prompt doc bien toan cuc nay
     answer_gen.PROMPT_VERSION = a.prompt
     llm_backends.call = call_co_gia                       # pipeline goi llm_backends.call -> cho phep backend gia
@@ -76,7 +82,8 @@ def main():
     assert he.cfg["m"] == 5 and he.cfg["e"] == 3 and he.cfg["n_seed"] == 3 and he.cfg["regenerate"] and he.cfg["only_valid"]
     da_co = {json.loads(x)["qid"] for x in open(out, encoding="utf-8")} if out.exists() else set()
     chon = [q for q in qa if (not a.qid or q["qid"] in a.qid) and q["qid"] not in da_co]
-    meta = {"model": a.model, "prompt_version": answer_gen.PROMPT_VERSION, "sha_system": sha(answer_gen.SYSTEM),
+    meta = {"model": a.model, "prompt_version": answer_gen.PROMPT_VERSION, "ngu_canh_version": answer_gen.NGU_CANH_VERSION,
+            "trich_version": answer_gen.TRICH_VERSION, "sha_system": sha(answer_gen.SYSTEM),
             "sha_strict": sha(pipeline.STRICT), "cau_hinh": {k: he.cfg[k] for k in ("m", "e", "n_seed", "rrf_k", "rrf_n",
                                                                                    "rrf_w", "max_tokens", "regenerate", "only_valid")},
             "python": platform.python_version(), "bat_dau": time.strftime("%Y-%m-%d %H:%M:%S")}
@@ -91,7 +98,8 @@ def main():
                    "context": [{"id": c["id"], "nguon": c.get("nguon")} for c in r["context"]],
                    "prompt_user_sha": sha(user_p), "first": r["first"], "final_answer": r["answer"], "check": r["check"],
                    "trang_thai": r["trang_thai"], "tries": r["tries"], "fallback": r["fallback"], "usage": r["usage"],
-                   "ms": r["ms"], "prompt_version": answer_gen.PROMPT_VERSION, "model": a.model}
+                   "ms": r["ms"], "prompt_version": answer_gen.PROMPT_VERSION, "ngu_canh_version": answer_gen.NGU_CANH_VERSION,
+                   "model": a.model}
             f.write(json.dumps(rec, ensure_ascii=False) + "\n")
             f.flush()
             loi = sorted({e[0] for e in r["first"]["check"]["loi"]})

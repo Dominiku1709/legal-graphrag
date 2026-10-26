@@ -1,53 +1,19 @@
-# --- Python ---
-__pycache__/
-*.py[cod]
-*.egg-info/
-build/
-dist/
-.pytest_cache/
-.mypy_cache/
-.ruff_cache/
-.ipynb_checkpoints/
-
-# --- Moi truong ao ---
-.venv/
-venv/
-env/
-
-# --- Bi mat / cau hinh ca nhan (mau: .env.example) ---
+*.pyc
 .env
-.env.*
-!.env.example
-.streamlit/secrets.toml
-
-# --- Nhat ky nguoi dung (Ch.20, muc 20.4: khong dua nhat ky that len GitHub) ---
-logs/
-
-# --- Du lieu trung gian, cong cu ngoai ---
-data/interim/*
-!data/interim/.gitkeep
-vncorenlp/
-neo4j/
-
-# --- Trong so mo hinh (model.safetensors 515 MB > gioi han 100 MB cua GitHub) ---
-models/*
-!models/.gitkeep
+__pycache__/
+data/runs/*_dev.*
 finetune/models/
-*.safetensors
-*.bin
-*.pt
-*.pth
-*.ckpt
-*.gguf
-*.onnx
-
-# --- Theo doi huan luyen ---
-wandb/
-
-# --- IDE / he dieu hanh ---
-.vscode/
-.idea/
-*.swp
-.DS_Store
-Thumbs.db
-desktop.ini
+kaggle_nb10.zip
+kaggle_nb9c.zip
+logs/
+# --- Tap test va moi file chua cau hoi / cau tra loi tren test: KHONG dua len GitHub (repo cong khai).
+# Chung minh khong sua sau khi chay: ma bam SHA-256 cua cac file nay duoc commit
+# (docs/ch21/ma_bam_chot.txt cho qa_test; docs/ch21/ma_bam_tep_rieng.txt cho ket qua) - scripts/bam_tep_rieng.py.
+data/qa/qa_test.jsonl
+data/runs/*_test.*
+data/runs/TEST_DA_CHAY_*
+docs/ch21/phieu_cham*
+docs/ch22/*_test.csv
+docs/ch22/vi_du_test.md
+# Output NB3 (test RQ1, 11/10): chua eval_test_test.json va data/runs/ft_test_*.json
+docs/ch15/bang_chung/v2_10_10/ket_qua_nb3_test.zip
