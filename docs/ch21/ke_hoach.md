@@ -15,7 +15,7 @@ Kế hoạch phải được cả nhóm và GVHD duyệt, commit lên Git **trư
 | # | Việc | Trạng thái |
 |---|---|---|
 | 1 | Quyết định ngữ cảnh v1/v2 cho `answer_gen.py` theo quy tắc `docs/ch19/bien_ban_ngu_canh_v2.md` (chạy NB9c trên dev) | Xong 26/10: ngữ cảnh **v1**, trích nguyên văn **v2** (NB9c không đạt tiêu chí 3; biên bản mục 6) |
-| 2 | Xác nhận 20 câu "nháp" không thuộc `qa_test.jsonl`; tập test cố định 177 câu (168 có căn cứ, 9 ngoài phạm vi) | Xong 28/10/2026. Bản 12/10 có 157 câu AI gợi ý chưa duyệt: Claude rà soát đối chiếu nguyên văn, Bắc xác nhận (giữ 145, sửa 12 – đổi căn cứ chính 1 câu Q038; loại 0). RQ1 chấm lại từ xếp hạng NB3 đã lưu (`docs/ch15/rq1_sau_duyet_test.md`) |
+| 2 | Xác nhận 20 câu "nháp" không thuộc `qa_test.jsonl`; tập test cố định 177 câu (168 có căn cứ, 9 ngoài phạm vi) | Xong 28/10/2026. Bản 12/10 có 157 câu AI gợi ý chưa duyệt: Claude rà soát đối chiếu nguyên văn, Phúc, Minh, Bắc xác nhận (giữ 145, sửa 12 – đổi căn cứ chính 1 câu Q038; loại 0). RQ1 chấm lại từ xếp hạng NB3 đã lưu (`docs/ch15/rq1_sau_duyet_test.md`) |
 | 3 | NER (Ch.11) theo phương án A – không đổi đồ thị v1.2 | Xong (phương án A, đồ thị v1.2 không đổi) |
 | 4 | Mô hình PhoBERT F1-D2-s42 bản V2 (10/10/2026): `train_log.json` có phut 6,0 và dev MRR@10 0,5329019579648675 | Đã tìm lại 25/10; mã băm ghi ở G3 |
 | 5 | Chọn mẫu chấm người **trước** khi chạy: `python finetune/ch21_chon_mau.py --n 100` → `docs/ch21/mau_cham_nguoi.txt`, commit | Chưa – làm trước G3 |
