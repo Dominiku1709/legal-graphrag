@@ -63,7 +63,7 @@ Thông tin thêm (không thuộc quy tắc):
 - **Phiên bản Ollama khác nhau:** NB9 dùng 0.40.6, NB9c dùng 0.40.11. Trên 27 câu có prompt giống hệt nhau giữa v1 và v2, chỉ 11/27 câu có bản nháp đầu giống nhau. Độ chính xác trích dẫn ở 26 câu có căn cứ trong nhóm này: 0,460 → 0,435. Ở 22 câu mà prompt bị v2 thay đổi: 0,576 → 0,541. Phần chênh lệch chủ yếu do môi trường. Ảnh hưởng riêng của ngữ cảnh v2 ước khoảng −0,01; con số này chỉ để mô tả, không dùng cho quyết định.
 
 **Quyết định** (theo quy tắc mục 4, chốt trước khi chạy): ngữ cảnh đưa cho Qwen **giữ v1**; trích nguyên văn khi dự phòng dùng **v2**.
-- Nhóm chốt ngày 26/10/2026. Người quyết: ⟨nhóm ghi⟩.
+- Nhóm chốt ngày 26/10/2026. Người quyết:Trần Hoàng Phúc, Lê Cao Đăng Minh, Nguyễn Lê Hoài Bắc.
 - `src/answer_gen.py`: `NGU_CANH_VERSION = "v1"`, `TRICH_VERSION = "v2"`, SHA-1 (git hash-object) `11de9b593a572601eff6310a89ede11a989b6252`.
 
 Hệ quả:
