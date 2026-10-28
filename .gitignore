@@ -24,3 +24,5 @@ data/runs/BO_SUNG_DA_CHAY_*
 data/qa/phieu_duyet_test*
 data/qa/qa_test_duyet*
 data/qa/qa_test_goc*
+data/runs/log_nb10.txt
+data/runs/ollama_serve.log
