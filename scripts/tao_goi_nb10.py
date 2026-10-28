@@ -10,7 +10,7 @@ import zipfile
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-GOM = ["src", "data/corpus", "data/graph", "data/qa", "data/index/F1-D2-s42", "docs/ch21", "scripts/ma_bam_chot.py",
+GOM = ["src", "data/corpus", "data/graph", "data/qa/qa_dev.jsonl", "data/qa/qa_test.jsonl", "data/index/F1-D2-s42", "docs/ch21", "scripts/ma_bam_chot.py",
        "finetune/ch18_graphrag_dev.py", "finetune/ch19_sinh_dev.py", "finetune/ch20_kiem_tra_ai.py", "finetune/ch21_chay.py",
        "finetune/ch21_thong_ke.py", "finetune/ch21_chon_mau.py", "finetune/ch21_phieu_cham.py",
        "finetune/ket_qua/bm25_tham_so.json", "finetune/ket_qua/ch16", "finetune/ket_qua/ch18",
