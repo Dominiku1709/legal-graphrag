@@ -29,6 +29,11 @@ do thanh phan duoc tat. Tiet kiem phan lon thoi gian cua B1 va A3.
   python finetune/ch21_chay.py --tap test --he P B1 B1v A1 A2 A3 B0 --ke_hoach docs/ch21/ke_hoach.md
 TEST: chi chay khi (1) ke_hoach.md co dong "DA DUYET:" va (2) scripts/ma_bam_chot.py --kiem dat; moi he chi chay test
 MOT lan (ghi data/runs/TEST_DA_CHAY_<he>.json; lan sau bi chan).
+BO_SUNG (bo danh gia bo sung, data/qa_bo_sung/qa_moi.jsonl - 88 cau AI luat VN, them 28/10/2026): giu kin nhu TEST
+(cung dieu kien DA DUYET + ma bam chot, chay MOT lan -> data/runs/BO_SUNG_DA_CHAY_<he>.json), them: moi cau phai
+trang_thai da_duyet co nguoi duyet, va file phai co trong docs/ch21/ma_bam_chot.txt. Cot gold_equiv (can cu tuong duong)
+chi dung cho chi so phu cov_chinh_td / cite_p_td; chi so chinh van tinh theo gold.
+  python finetune/ch21_chay.py --tap bo_sung --he P B1 --ke_hoach docs/ch21/ke_hoach.md
 """
 import argparse
 import hashlib
@@ -50,6 +55,9 @@ from citation_check import check, citation_prf  # noqa: E402
 from evaluate_retrieval import covers  # noqa: E402
 
 RUNS = ROOT / "data" / "runs"
+GIU_KIN = ("test", "bo_sung")                            # tap held-out: chay MOT lan, can ke hoach da duyet + ma bam chot
+QA_FILE = {"dev": ROOT / "data/qa/qa_dev.jsonl", "test": ROOT / "data/qa/qa_test.jsonl",
+           "bo_sung": ROOT / "data/qa_bo_sung/qa_moi.jsonl"}
 HE = ("P", "B1", "B1_5", "B1v", "A1", "A2", "A3", "B0")
 M2 = dict(name="intfloat/multilingual-e5-base", segment_input=False, q_prefix="query: ", p_prefix="passage: ", max_len=512)
 M2_DIR = ROOT / "data" / "index" / "M2-e5"
@@ -200,9 +208,21 @@ def b0(he, q, docs):
             "ms": {"retrieval": 0.0, "total": round((time.perf_counter() - t0) * 1000, 1)}}
 
 
+def phu_td(ctx, gold, td):
+    """Do phu can cu chinh khi chap nhan can cu tuong duong (khoan trung nguyen van o van ban khac) thay cho gold."""
+    if not gold:
+        return None
+    return sum(any(covers(c, g) for c in ctx) or any(covers(c, t) for c in ctx for t in td) for g in gold) / len(gold)
+
+
+def dau_marker(tap):
+    return "TEST_DA_CHAY" if tap == "test" else tap.upper() + "_DA_CHAY"
+
+
 def dong(he_ten, q, r):
     ctx = [c["id"] for c in r["context"]]
     gold, day = q["gold"], q["gold"] + q.get("support", [])
+    td = q.get("gold_equiv") or []
     p, rc = citation_prf(r["check"]["trich_dan"], gold) if gold else (None, None)
     p1, r1 = citation_prf(r["first"]["check"]["trich_dan"], gold) if gold else (None, None)
     return {"qid": q["qid"], "he": he_ten, "question": q["question"], "type": q["type"], "hops": q.get("hops"),
@@ -210,6 +230,9 @@ def dong(he_ten, q, r):
             "context": [{"id": c["id"], "nguon": c.get("nguon")} for c in r["context"]], "n_ctx": len(ctx),
             "cov_chinh": phu(ctx, gold) if ctx else (0.0 if gold else None),
             "cov_day_du": phu(ctx, day) if ctx else (0.0 if gold else None),
+            "gold_equiv": td,
+            "cov_chinh_td": (phu_td(ctx, gold, td) if ctx else (0.0 if gold else None)) if td else None,
+            "cite_p_td": (citation_prf(r["check"]["trich_dan"], gold + td)[0] if gold else None) if td else None,
             "first": {"answer": r["first"]["answer"], "loi": loi_set(r["first"]["check"]), "dat": r["first"]["check"]["dat"],
                       "cited": r["first"]["check"]["trich_dan"], "cite_p": p1, "cite_r": r1,
                       "tu_choi": bool(r["first"]["check"].get("tu_choi"))},
@@ -227,14 +250,32 @@ def kiem_dieu_kien_test(a):
     if rc != 0:
         sys.exit("DUNG: ma bam khac ban chot (scripts/ma_bam_chot.py --kiem) - code/du lieu da doi sau khi chot.")
     for h in a.he:
-        if (RUNS / f"TEST_DA_CHAY_{h}.json").exists():
-            sys.exit(f"DUNG: he {h} da chay TEST (data/runs/TEST_DA_CHAY_{h}.json). Test chi chay MOT lan.")
+        mk = f"{dau_marker(a.tap)}_{h}.json"
+        if (RUNS / mk).exists():
+            sys.exit(f"DUNG: he {h} da chay {a.tap.upper()} (data/runs/{mk}). Tap giu kin chi chay MOT lan.")
+    if a.tap == "bo_sung":
+        kiem_bo_sung()
     return sha(kh.read_text(encoding="utf-8"))
+
+
+def kiem_bo_sung():
+    """Bo bo sung: file co trong ma bam chot + moi cau da duoc NGUOI duyet (khong phai ban nhap Claude)."""
+    f = QA_FILE["bo_sung"]
+    if not f.exists():
+        sys.exit(f"DUNG: chua co {f.as_posix()} (xuat bang src/validate_qa.py tu file xlsx da duyet)")
+    chot = ROOT / "docs" / "ch21" / "ma_bam_chot.txt"
+    if not chot.exists() or "data/qa_bo_sung/qa_moi.jsonl" not in chot.read_text(encoding="utf-8"):
+        sys.exit("DUNG: data/qa_bo_sung/qa_moi.jsonl chua co trong docs/ch21/ma_bam_chot.txt (chay ma_bam_chot.py --ghi sau khi duyet)")
+    qa = [json.loads(x) for x in open(f, encoding="utf-8") if x.strip()]
+    chua = [q["qid"] for q in qa if q.get("status") != "da_duyet" or not q.get("reviewer")
+            or q.get("reviewer") == q.get("author")]
+    if chua:
+        sys.exit(f"DUNG: {len(chua)} cau bo sung chua duoc nguoi duyet (status da_duyet + reviewer khac author): {chua[:10]}")
 
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--tap", choices=("dev", "test"))
+    ap.add_argument("--tap", choices=("dev", "test", "bo_sung"))
     ap.add_argument("--he", nargs="+", choices=HE)
     ap.add_argument("--model", default="ollama:qwen3.5:4b")
     ap.add_argument("--gia_vector", action="store_true", help="vector tu xep hang NB5 (chi dev; thu duong ong)")
@@ -248,13 +289,15 @@ def main():
         return
     if not a.tap or not a.he:
         ap.error("can --tap va --he (hoac --chuan_bi_m2)")
-    if a.tap == "test" and a.gia_vector:
+    if a.tap in GIU_KIN and a.gia_vector:
         sys.exit("--gia_vector chi dung cho dev")
-    sha_kh = kiem_dieu_kien_test(a) if a.tap == "test" else None
+    if a.tap in GIU_KIN and a.qid:
+        sys.exit("--qid khong dung voi tap giu kin (phai chay ca bo mot lan)")
+    sha_kh = kiem_dieu_kien_test(a) if a.tap in GIU_KIN else None
     if a.model.startswith("gia:"):
         from ch19_sinh_dev import call_co_gia
         llm_backends.call = call_co_gia
-    qf = ROOT / "data" / "qa" / f"qa_{a.tap}.jsonl"
+    qf = QA_FILE[a.tap]
     qa = [json.loads(x) for x in open(qf, encoding="utf-8") if x.strip()]
     if a.qid:
         qa = [q for q in qa if q["qid"] in a.qid]
@@ -273,7 +316,7 @@ def main():
             "sha_system": sha(answer_gen.SYSTEM), "sha_strict": sha(pipeline.STRICT), "gia_vector": a.gia_vector,
             "cau_hinh": {k: he.cfg[k] for k in ("m", "e", "n_seed", "rrf_k", "rrf_n", "rrf_w", "max_tokens", "only_valid")},
             "ollama_keep_alive": os.environ.get("OLLAMA_REQ_KEEP_ALIVE"), "llm_seed": os.environ.get("LLM_SEED"),
-            "python": platform.python_version(), "ke_hoach_sha": sha_kh, "bat_dau": time.strftime("%Y-%m-%d %H:%M:%S")}
+            "python": platform.python_version(), "ke_hoach_sha": sha_kh, "qa_file": qf.relative_to(ROOT).as_posix(), "qa_sha": sha(qf.read_text(encoding="utf-8")), "bat_dau": time.strftime("%Y-%m-%d %H:%M:%S")}
     try:
         meta["git_commit"] = subprocess.run(["git", "-C", str(ROOT), "rev-parse", "HEAD"], capture_output=True, text=True).stdout.strip()
     except Exception:  # noqa: BLE001
@@ -291,7 +334,7 @@ def main():
         dong_p = {json.loads(x)["qid"]: json.loads(x) for x in open(fp, encoding="utf-8") if x.strip()}
     for h in a.he:
         out = RUNS / f"e2e_{h}_{a.tap}.jsonl"
-        if a.tap == "test" and out.exists():
+        if a.tap in GIU_KIN and out.exists():
             sys.exit(f"DUNG: {out} da ton tai")
         with open(out, "w", encoding="utf-8") as f:
             for i, q in enumerate(qa, 1):
@@ -340,8 +383,8 @@ def main():
                       flush=True)
         m = {**meta, "he": h, "ket_thuc": time.strftime("%Y-%m-%d %H:%M:%S")}
         (RUNS / f"e2e_{h}_{a.tap}.meta.json").write_text(json.dumps(m, ensure_ascii=False, indent=1), encoding="utf-8")
-        if a.tap == "test":
-            (RUNS / f"TEST_DA_CHAY_{h}.json").write_text(json.dumps(m, ensure_ascii=False, indent=1), encoding="utf-8")
+        if a.tap in GIU_KIN:
+            (RUNS / f"{dau_marker(a.tap)}_{h}.json").write_text(json.dumps(m, ensure_ascii=False, indent=1), encoding="utf-8")
 
 
 if __name__ == "__main__":

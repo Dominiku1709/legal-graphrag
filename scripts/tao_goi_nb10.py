@@ -28,6 +28,12 @@ def main():
         loi.append("chua chon mau cham nguoi (finetune/ch21_chon_mau.py)")
     if subprocess.run([sys.executable, str(ROOT / "scripts/ma_bam_chot.py"), "--kiem"], capture_output=True).returncode:
         loi.append("ma bam khac ban chot / chua ghi (scripts/ma_bam_chot.py)")
+    bs = ROOT / "data/qa_bo_sung/qa_moi.jsonl"                 # bo danh gia bo sung (tuy chon, ke hoach muc 'Danh gia bo sung')
+    if bs.exists():
+        chot = (ROOT / "docs/ch21/ma_bam_chot.txt")
+        if not chot.exists() or "data/qa_bo_sung/qa_moi.jsonl" not in chot.read_text(encoding="utf-8"):
+            loi.append("co data/qa_bo_sung/qa_moi.jsonl nhung chua nam trong ma bam chot (ma_bam_chot.py --ghi)")
+        GOM.append("data/qa_bo_sung/qa_moi.jsonl")
     if loi:
         sys.exit("CHUA DONG GOI DUOC:\n- " + "\n- ".join(loi))
     out = ROOT / "kaggle_nb10.zip"

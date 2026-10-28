@@ -80,8 +80,17 @@ cells = [
     md("## F – Bảng kết quả + phiếu chấm người (ẩn danh)"),
     code("chay('python finetune/ch21_thong_ke.py --tap test --he ' + ' '.join(HE))\n"
          "chay('python finetune/ch21_phieu_cham.py --tap test --he P B1 --mau docs/ch21/mau_cham_nguoi.txt --out docs/ch21/phieu_cham.xlsx')"),
+    md("## E2 – Bộ đánh giá bổ sung (88 câu AI luật VN) – chỉ chạy nếu gói có `data/qa_bo_sung/qa_moi.jsonl`\n\n"
+       "Giữ kín như test, chạy MỘT lần (`BO_SUNG_DA_CHAY_<hệ>.json`). `ch21_chay.py` tự DỪNG nếu file không nằm trong mã băm chốt "
+       "hoặc còn câu chưa được người duyệt. Hệ chạy phải khớp mục 'Đánh giá bổ sung' của kế hoạch."),
+    code("HE_BO_SUNG = ['P', 'B1']   # PHAI KHOP ke hoach muc 'Danh gia bo sung'\n"
+         "if os.path.exists('data/qa_bo_sung/qa_moi.jsonl'):\n"
+         "    chay('python finetune/ch21_chay.py --tap bo_sung --ke_hoach docs/ch21/ke_hoach.md --he ' + ' '.join(HE_BO_SUNG))\n"
+         "    chay('python finetune/ch21_thong_ke.py --tap bo_sung --he ' + ' '.join(HE_BO_SUNG))\n"
+         "else:\n"
+         "    print('Khong co bo bo sung trong goi -> bo qua')"),
     md("## G – Nén: `ket_qua_nb10_test.zip` (tab Output). Gửi `phieu_cham.xlsx` cho người chấm; `phieu_cham_khoa.json` giữ riêng."),
-    code("nen()\n!ls -la /kaggle/working/ket_qua_nb10_test.zip; wc -l data/runs/e2e_*_test.jsonl"),
+    code("nen()\n!ls -la /kaggle/working/ket_qua_nb10_test.zip; wc -l data/runs/e2e_*.jsonl"),
 ]
 nb = dict(nb9)
 nb["cells"] = cells

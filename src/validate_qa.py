@@ -60,11 +60,13 @@ def main():
               "answer": normalize_text(d["tra_loi"] or ""), "as_of": str(d["ngay_ap_dung"] or "")[:10],
               "author": d["nguoi_soan"], "reviewer": d["nguoi_duyet"], "status": d["trang_thai"],
               "source": d.get("nguon_cau_hoi")}
+        if "can_cu_tuong_duong" in d:                     # bo bo sung (28/10): khoan trung nguyen van o van ban khac
+            it["gold_equiv"] = ids(d["can_cu_tuong_duong"])
         if it["type"] not in LOAI:
             err.append(f"{qid}: loai '{it['type']}' khong hop le")
         if it["type"] != "ngoai_pham_vi" and not it["gold"]:
             err.append(f"{qid}: thieu can_cu_chinh")
-        for u in it["gold"] + it["support"]:
+        for u in it["gold"] + it["support"] + it.get("gold_equiv", []):
             if u not in units:
                 err.append(f"{qid}: ma '{u}' khong co trong corpus")
         cited = set(CITE.findall(it["answer"]))

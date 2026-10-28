@@ -83,6 +83,17 @@ Từ file kết quả: thời gian trả lời trung bình và p95 (tách truy h
 
 `docs/ch21/ket_qua_test.md` (bảng RQ1–RQ3 kèm KTC, kiểm định, cỡ mẫu), kết quả chấm người + kappa, file kết quả từng câu cho Chương 22.
 
+## 9. Đánh giá bổ sung – bộ 88 câu AI luật VN (NHÁP – Claude soạn 28/10/2026, chờ nhóm duyệt)
+
+Mục đích: đo thêm trên bộ câu hỏi **thu thập từ người dùng thật** (bộ câu hỏi–đáp của AI luật VN), độc lập với cách nhóm soạn DEV/TEST, để kiểm tra kết quả RQ2/RQ3 có giữ được ngoài tập test hay không. Đây là đánh giá **phụ**: không thay RQ1–RQ3 trên test, không dùng để chọn hay chỉnh gì.
+
+- Bộ câu hỏi: `data/qa_bo_sung/qa_moi.jsonl`, 88 câu (⟨80⟩ có căn cứ, ⟨8⟩ ngoài phạm vi), xuất bằng `src/validate_qa.py` từ `QA_bo_moi.xlsx` đã duyệt. Câu hỏi giữ nguyên văn từ AI luật VN (29 câu bộ 40 câu, 59 câu bộ 84 câu); đã kiểm trùng với DEV + TEST (`scripts/kiem_trung_bo_moi.py`, 28/10: bỏ 1 câu trùng TEST, nhóm xác nhận 25 câu "xem lại" không trùng ý). Căn cứ và đáp án viết từ nguyên văn corpus, **không** lấy từ câu trả lời của AI luật VN.
+- Điều kiện chạy (script tự kiểm, dừng nếu thiếu): mọi câu `trang_thai = da_duyet`, `nguoi_duyet` khác `nguoi_soan`; file nằm trong `docs/ch21/ma_bam_chot.txt` (ghi mã băm **sau** khi duyệt bộ này, **trước** khi chạy); kế hoạch có dòng duyệt. Giữ kín như test: không lên GitHub, chạy **một lần** (`data/runs/BO_SUNG_DA_CHAY_<hệ>.json`).
+- Hệ chạy: **P và B1** (⟨nhóm chốt; thêm hệ khác thì ghi ở đây trước khi chạy⟩). Lệnh (NB10, mục E2, sau khi chạy xong test): `python finetune/ch21_chay.py --tap bo_sung --he P B1 --ke_hoach docs/ch21/ke_hoach.md`, rồi `python finetune/ch21_thong_ke.py --tap bo_sung --he P B1` → `docs/ch21/ket_qua_bo_sung.md`.
+- Độ đo: như mục 4 (RQ2: độ phủ căn cứ đầy đủ P − B1, nhóm mục tiêu = needs_graph hoặc hops ≥ 2; RQ3: lỗi E1–E8 nháp vs cuối, McNemar); thêm truy hồi tầng 1 R@5 / R@10 / MRR@10 trên chính bộ này (từ `tang1_top50`, cùng định nghĩa Ch.13/15). Chỉ số phụ `phu_chinh_td`: chấp nhận "căn cứ tương đương" (khoản trùng nguyên văn ở văn bản khác, cột `can_cu_tuong_duong`, 2 câu) – chỉ báo cạnh chỉ số chính, không thay.
+- Hạn chế phải ghi trong báo cáo: bộ nhỏ (80 câu có căn cứ, KTC rộng); chỉ ⟨4⟩ câu `needs_graph`, nhóm mục tiêu chủ yếu do hops ≥ 2 ⟨46 câu⟩; căn cứ do Claude gợi ý rồi nhóm duyệt (khai báo dùng AI, mục 23.5); câu hỏi của một nguồn (AI luật VN), phân bố loại câu khác TEST.
+- Không chấm người trên bộ này (⟨nhóm quyết định khác thì ghi ở đây⟩). Thời gian thêm: 88 câu × khoảng 2 hệ (B1 phần lớn dùng lại P) × ~13 giây × ~1,2 ≈ ⟨40–60⟩ phút trên T4 – ước lượng, số thật lấy từ meta.
+
 ---
 Duyệt (điền sau khi cả nhóm và GVHD đồng ý; script chỉ chạy test khi có dòng này):
 (chưa duyệt – khi duyệt, thêm một dòng mới bắt đầu bằng chữ in hoa không dấu D-A-␣-D-U-Y-E-T và dấu hai chấm, kèm tên người duyệt và ngày)

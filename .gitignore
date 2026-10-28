@@ -16,4 +16,7 @@ docs/ch21/phieu_cham*
 docs/ch22/*_test.csv
 docs/ch22/vi_du_test.md
 docs/ch15/bang_chung/v2_10_10/ket_qua_nb3_test.zip
+# Bo danh gia bo sung / cau hoi AI luat (co the chua cau TEST): khong len GitHub
 data/qa_bo_sung/
+data/runs/*_bo_sung.*
+data/runs/BO_SUNG_DA_CHAY_*

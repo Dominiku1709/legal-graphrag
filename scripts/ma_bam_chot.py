@@ -26,6 +26,8 @@ DANH_SACH = [
     # bo cau hoi
     "data/qa/qa_dev.jsonl", "data/qa/qa_test.jsonl",
 ]
+# Bam them NEU co luc --ghi: bo danh gia bo sung (88 cau AI luat VN, da duyet). ch21_chay --tap bo_sung doi file nay co trong ma bam.
+TUY_CHON = ["data/qa_bo_sung/qa_moi.jsonl"]
 
 
 def bam(p):
@@ -47,8 +49,10 @@ def main():
         if thieu:
             sys.exit("Thieu file, chua ghi duoc: " + ", ".join(thieu))
         FILE.parent.mkdir(parents=True, exist_ok=True)
-        FILE.write_text("".join(f"{bam(ROOT / f)}  {f}\n" for f in DANH_SACH), encoding="utf-8")
-        print(f"Da ghi {len(DANH_SACH)} ma bam -> {FILE.relative_to(ROOT)}")
+        ds = DANH_SACH + [f for f in TUY_CHON if (ROOT / f).exists()]
+        FILE.write_text("".join(f"{bam(ROOT / f)}  {f}\n" for f in ds), encoding="utf-8")
+        print(f"Da ghi {len(ds)} ma bam -> {FILE.relative_to(ROOT)}"
+              + ("" if len(ds) > len(DANH_SACH) else " (CHUA co bo bo sung data/qa_bo_sung/qa_moi.jsonl)"))
         return
     if not FILE.exists():
         sys.exit("Chua co docs/ch21/ma_bam_chot.txt (chay --ghi sau khi chot)")

@@ -103,3 +103,42 @@ def test_ch22_quy_loi_thu_tu_cong_doan():
 def test_ch21_cham_nguoi_ten_he():
     from ch21_cham_nguoi import ten_he
     assert ten_he("/tmp/x/e2e_P_test.jsonl") == "P" and ten_he("e2e_B1_test.jsonl") == "B1" and ten_he("e2e_B1_5_dev.jsonl") == "B1_5"
+
+
+def test_bo_sung_chan_khi_chua_nguoi_duyet(tmp_path, monkeypatch):
+    """Tap bo_sung: co DA DUYET + ma bam van phai chan neu cau chua duoc NGUOI duyet."""
+    import ch21_chay
+    f = tmp_path / "qa_moi.jsonl"
+    f.write_text(json.dumps({"qid": "N001", "question": "?", "gold": ["L.D1"], "status": "claude_ra_soat_2_lan",
+                             "author": "Claude (nháp)", "reviewer": None}) + "\n", encoding="utf-8")
+    monkeypatch.setitem(ch21_chay.QA_FILE, "bo_sung", f)
+    with pytest.raises(SystemExit):
+        ch21_chay.kiem_bo_sung()
+
+
+def test_bo_sung_chua_bam_thi_chan(tmp_path, monkeypatch):
+    import ch21_chay
+    monkeypatch.setitem(ch21_chay.QA_FILE, "bo_sung", tmp_path / "khong_co.jsonl")
+    with pytest.raises(SystemExit) as e:
+        ch21_chay.kiem_bo_sung()
+    assert "chua co" in str(e.value)
+
+
+def test_phu_tuong_duong_chi_la_chi_so_phu():
+    from ch21_chay import phu, phu_td
+    ctx = ["ND330_2026.D2.K4"]
+    assert phu(ctx, ["ND327_2026.D4.K6"]) == 0.0
+    assert phu_td(ctx, ["ND327_2026.D4.K6"], ["ND330_2026.D2.K4"]) == 1.0
+    assert phu_td(ctx, ["ND327_2026.D4.K6"], []) == 0.0
+
+
+def test_marker_bo_sung_khac_test():
+    from ch21_chay import dau_marker
+    assert dau_marker("test") == "TEST_DA_CHAY" and dau_marker("bo_sung") == "BO_SUNG_DA_CHAY"
+
+
+def test_tang1_dung_dinh_nghia_r5():
+    from ch21_thong_ke import tang1
+    r = {"gold": ["A.D1", "A.D2"], "tang1_top50": ["A.D1.K1", "X", "X2", "X3", "X4", "A.D2"]}
+    t = tang1([r])
+    assert t["tang1_R@5"] == 0.5 and t["tang1_R@10"] == 1.0 and t["tang1_MRR@10"] == 1.0

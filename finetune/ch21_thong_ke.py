@@ -10,6 +10,7 @@
   RQ1 lay tu Ch.15 (khong tinh lai). Diem nguoi cham: src/human_eval.py score.
 
   python finetune/ch21_thong_ke.py --tap dev [--he P B1 B1_5 B1v B0]
+  python finetune/ch21_thong_ke.py --tap bo_sung --he P B1     # bo danh gia bo sung (88 cau AI luat VN)
 -> docs/ch21/ket_qua_<tap>.json + .md
 """
 import argparse
@@ -22,7 +23,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "src"))
-from evaluate_retrieval import paired_bootstrap  # noqa: E402
+from evaluate_retrieval import paired_bootstrap, per_query  # noqa: E402
 
 RUNS = ROOT / "data" / "runs"
 OUT = ROOT / "docs" / "ch21"
@@ -96,12 +97,24 @@ def tom_tat(R):
         "du_phong": sum(bool(r["fallback"]) for r in rows),
         "tu_choi_dung": f"{sum(r['refused'] for r in oos)}/{len(oos)}", "tu_choi_nham": f"{sum(r['refused'] for r in ans)}/{len(ans)}",
         "giay_tb": round(tb([r["ms"] for r in rows]) / 1000, 2), "giay_p95": round(p95([r["ms"] for r in rows]) / 1000, 2),
+        # chi so phu (chi co khi bo cau hoi co gold_equiv, vd bo bo_sung): chap nhan can cu tuong duong
+        "phu_chinh_td": tb([r["cov_chinh_td"] if r.get("cov_chinh_td") is not None else r["cov_chinh"] for r in ans])
+        if any(r.get("gold_equiv") for r in ans) else None,
+        # truy hoi tang 1 (RRF BM25 + F1-D2-s42) tren chinh bo cau nay, tu tang1_top50 (P, B1): cung dinh nghia Ch.13/15
+        **tang1(ans),
     }
+
+
+def tang1(ans):
+    rr = [per_query(r["tang1_top50"], r["gold"]) for r in ans if r.get("tang1_top50") is not None]
+    if not rr:
+        return {"tang1_R@5": None, "tang1_R@10": None, "tang1_MRR@10": None}
+    return {f"tang1_{k}": tb([x[k] for x in rr]) for k in ("R@5", "R@10", "MRR@10")}
 
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--tap", choices=("dev", "test"), required=True)
+    ap.add_argument("--tap", choices=("dev", "test", "bo_sung"), required=True)
     ap.add_argument("--he", nargs="+", default=["P", "B1", "B1v", "A1", "A2", "A3", "B0", "B1_5"])
     a = ap.parse_args()
     R = {h: doc(h, a.tap) for h in a.he}
@@ -150,7 +163,8 @@ def main():
          "| Chỉ số | " + " | ".join(R) + " |", "|---|" + "---|" * len(R)]
     for k in ("so_cau", "co_can_cu", "nhom_muc_tieu", "doan_tb", "phu_chinh", "phu_day_du", "phu_day_du_muc_tieu",
               "trich_dan_P_nhap", "trich_dan_P", "trich_dan_R_nhap", "trich_dan_R", "co_loi_nhap", "co_loi_cuoi",
-              "dat_kiem_tra", "sinh_lai", "du_phong", "tu_choi_dung", "tu_choi_nham", "giay_tb", "giay_p95"):
+              "dat_kiem_tra", "sinh_lai", "du_phong", "tu_choi_dung", "tu_choi_nham", "giay_tb", "giay_p95",
+              "phu_chinh_td", "tang1_R@5", "tang1_R@10", "tang1_MRR@10"):
         L.append(f"| {k} | " + " | ".join(f(kq['tom_tat'][h][k]) for h in R) + " |")
     if kq["rq2"]:
         L += ["", "## RQ2 – P (GraphRAG) so với B1 (RAG cùng ngân sách)", "",
