@@ -1,6 +1,6 @@
-# Kế hoạch đánh giá chính thức – Chương 21 (BẢN NHÁP, chờ duyệt)
+# Kế hoạch đánh giá chính thức – Chương 21 (Claude soạn nháp, nhóm và GVHD đã duyệt)
 
-Soạn nháp: Claude, 26/10/2026; danh sách hệ nhóm chốt 26/10/2026, theo tài liệu hướng dẫn Chương 21 (mục 21.1–21.7). Các chỗ ⟨…⟩ nhóm điền khi chốt.
+Soạn nháp: Claude, 26/10/2026; danh sách hệ nhóm chốt 26/10/2026, theo tài liệu hướng dẫn Chương 21 (mục 21.1–21.7). Nhóm điền và chốt các mục còn trống ngày 28/10/2026.
 Kế hoạch phải được cả nhóm và GVHD duyệt, commit lên Git **trước** khi chạy tập test. Script `finetune/ch21_chay.py --tap test` từ chối chạy nếu file này chưa có dòng `DA DUYET:` ở cuối.
 
 ## 1. Nguyên tắc (mục 21.1)
@@ -15,11 +15,11 @@ Kế hoạch phải được cả nhóm và GVHD duyệt, commit lên Git **trư
 | # | Việc | Trạng thái |
 |---|---|---|
 | 1 | Quyết định ngữ cảnh v1/v2 cho `answer_gen.py` theo quy tắc `docs/ch19/bien_ban_ngu_canh_v2.md` (chạy NB9c trên dev) | Xong 26/10: ngữ cảnh **v1**, trích nguyên văn **v2** (NB9c không đạt tiêu chí 3; biên bản mục 6) |
-| 2 | Xác nhận 20 câu "nháp" không thuộc `qa_test.jsonl`; tập test cố định ⟨N⟩ câu (⟨N1⟩ có căn cứ, ⟨N2⟩ ngoài phạm vi) | ⟨chưa⟩ |
-| 3 | NER (Ch.11) theo phương án A – không đổi đồ thị v1.2 | ⟨chưa⟩ |
-| 4 | Mô hình PhoBERT F1-D2-s42 bản V2 (10/10/2026): `train_log.json` có phut 6,0 và dev MRR@10 0,5329019579648675 | ⟨đã tìm lại 25/10, chưa ghi mã băm⟩ |
-| 5 | Chọn mẫu chấm người **trước** khi chạy: `python finetune/ch21_chon_mau.py --n 100` → `docs/ch21/mau_cham_nguoi.txt`, commit | ⟨chưa⟩ |
-| 6 | Ghi mã băm: `python scripts/ma_bam_chot.py --ghi` (code, corpus, đồ thị, chỉ mục, mô hình, bộ câu hỏi), commit, đẩy GitHub, tag `ch21-chot` | ⟨chưa⟩ |
+| 2 | Xác nhận 20 câu "nháp" không thuộc `qa_test.jsonl`; tập test cố định 177 câu (168 có căn cứ, 9 ngoài phạm vi) | Xong 28/10/2026 |
+| 3 | NER (Ch.11) theo phương án A – không đổi đồ thị v1.2 | Xong (phương án A, đồ thị v1.2 không đổi) |
+| 4 | Mô hình PhoBERT F1-D2-s42 bản V2 (10/10/2026): `train_log.json` có phut 6,0 và dev MRR@10 0,5329019579648675 | Đã tìm lại 25/10; mã băm ghi ở G3 |
+| 5 | Chọn mẫu chấm người **trước** khi chạy: `python finetune/ch21_chon_mau.py --n 100` → `docs/ch21/mau_cham_nguoi.txt`, commit | Chưa – làm trước G3 |
+| 6 | Ghi mã băm: `python scripts/ma_bam_chot.py --ghi` (code, corpus, đồ thị, chỉ mục, mô hình, bộ câu hỏi), commit, đẩy GitHub, tag `ch21-chot` | Chưa – G3 |
 
 ## 3. Hệ thống được đánh giá
 
@@ -39,7 +39,7 @@ Nhóm chốt 7 hệ, chạy cùng một phiên trên tập test (26/10/2026). C�
 
 Không chạy:
 - **B1_5** (RAG 5 đoạn): khác P hai yếu tố, không phục vụ RQ nào – bỏ.
-- **B2** (Microsoft GraphRAG, có trong proposal): chưa có mã, chi phí dựng đồ thị cộng đồng bằng LLM vượt khung thời gian – **lệch proposal, cần GVHD đồng ý**; ghi vào mục hạn chế của báo cáo. ⟨GVHD xác nhận⟩
+- **B2** (Microsoft GraphRAG, có trong proposal): chưa có mã, chi phí dựng đồ thị cộng đồng bằng LLM vượt khung thời gian – **lệch proposal, cần GVHD đồng ý**; ghi vào mục hạn chế của báo cáo. GVHD đồng ý ngày 28/10/2026.
 
 **Dùng lại kết quả P (B1, A3).** Câu nào có prompt đưa LLM giống hệt P (B1: cùng danh sách đoạn; A3: tắt Ch.17 không đổi câu hỏi, tầng 1, dẫn chiếu, văn bản gợi ý) thì chép kết quả P (cờ `dung_lai_tu_P`) thay vì gọi LLM lại. Hợp lệ vì LLM tất định (temperature 0, seed 42, keep_alive 0; NB9b: 50/50 câu dev trùng giữa hai phiên). Trên dev (chạy thử với LLM giả): B1 dùng lại 43 câu; A3 chỉ 3 câu khác (Q035, Q072, Q133) – nghĩa là Ch.17 tác động tới ít câu; kết quả A3 phải báo kèm số câu thực sự khác. Có thể tắt bằng `--khong_dung_lai`.
 
@@ -63,15 +63,15 @@ Báo cáo kèm cỡ mẫu, KTC, p cho mọi so sánh; không báo độ đo đơ
 - Hệ được chấm: chỉ P và B1 (200 phiếu); các hệ khác chỉ đánh giá tự động.
 - Phiếu ẩn tên hệ, trộn thứ tự (`ch21_phieu_cham.py` → `human_eval.py make`); khóa lưu riêng, người chấm không xem. Sheet "Can_cu" có nguyên văn đầy đủ từng căn cứ.
 - 4 tiêu chí, thang 0–2: đúng nội dung; giữ điều kiện/ngoại lệ/con số; trích dẫn hỗ trợ; trả lời đúng trọng tâm.
-- Người chấm (bảng nhiệm vụ 21.7): ⟨Phúc⟩, ⟨Bắc⟩, ⟨người ngoài nhóm nếu có⟩ – chấm độc lập, không trao đổi.
-- Đồng thuận: kappa có trọng số bậc hai từng tiêu chí; tiêu chí nào < 0,6 → họp thống nhất cách hiểu, chấm lại một mẫu nhỏ (⟨20⟩ phiếu) rồi mới dùng điểm. Báo kappa cạnh điểm.
+- Người chấm (bảng nhiệm vụ 21.7): Trần Hoàng Phúc, Nguyễn Lê Hoài Bắc – chấm độc lập, không trao đổi.
+- Đồng thuận: kappa có trọng số bậc hai từng tiêu chí; tiêu chí nào < 0,6 → họp thống nhất cách hiểu, chấm lại một mẫu nhỏ (20 phiếu) rồi mới dùng điểm. Báo kappa cạnh điểm.
 
 ## 6. Chạy
 
 - Nơi chạy: Kaggle GPU T4, notebook `notebooks/nb10_ch21_test.ipynb`; dataset gồm repo đã chốt + `qa_test.jsonl`; mô hình V2 gắn làm Input.
-- Trước test, notebook kiểm (dừng nếu sai): mã băm khớp `ma_bam_chot.txt`; digest Qwen `d8b0f5e9760c`; truy hồi bằng PhoBERT thật trên dev cho ngữ cảnh giống Ch.19 ≥ ⟨49⟩/50 câu.
+- Trước test, notebook kiểm (dừng nếu sai): mã băm khớp `ma_bam_chot.txt`; digest Qwen `d8b0f5e9760c`; truy hồi bằng PhoBERT thật trên dev cho ngữ cảnh giống Ch.19 ≥ 49/50 câu.
 - Lệnh: `python finetune/ch21_chay.py --chuan_bi_m2` (chỉ mục A2), rồi `python finetune/ch21_chay.py --tap test --he P B1 B1v A1 A2 A3 B0 --ke_hoach docs/ch21/ke_hoach.md`, rồi `ch21_thong_ke.py --tap test`.
-- Ước lượng: khoảng 13 giây mỗi lần gọi LLM trên T4 (Ch.19) → ⟨N⟩ câu × khoảng 5 hệ gọi LLM thật (B1, A3 phần lớn dùng lại P) × ~1,2 lần gọi; cộng ~10 phút mã hóa M2. Nếu vượt 12 giờ/phiên Kaggle: chia hai phiên theo hệ (P trước), ghi biên bản.
+- Ước lượng: khoảng 13 giây mỗi lần gọi LLM trên T4 (Ch.19) → 177 câu × khoảng 5 hệ gọi LLM thật (B1, A3 phần lớn dùng lại P) × ~1,2 lần gọi; cộng ~10 phút mã hóa M2. Nếu vượt 12 giờ/phiên Kaggle: chia hai phiên theo hệ (P trước), ghi biên bản.
 - Sự cố kỹ thuật giữa chừng (mất phiên, hết giờ – không phải do đã xem kết quả): chạy lại **toàn bộ** hệ bị ngắt một lần, ghi biên bản kèm log Kaggle. Không chạy lại hệ đã chạy xong.
 - Ollama trên Kaggle cài bản mới nhất lúc chạy (Ch.19 NB9: 0.40.6; NB9c 26/10: 0.40.11). Đổi phiên bản làm câu chữ thay đổi (NB9c: chỉ 11/27 bản nháp giống khi prompt giống hệt), nên mọi hệ của Ch.21 chạy cùng một phiên và cùng một phiên bản; phiên bản ghi vào meta và báo cáo. Kết quả Ch.21 không so trực tiếp với số dev của Ch.19.
 
@@ -83,17 +83,16 @@ Từ file kết quả: thời gian trả lời trung bình và p95 (tách truy h
 
 `docs/ch21/ket_qua_test.md` (bảng RQ1–RQ3 kèm KTC, kiểm định, cỡ mẫu), kết quả chấm người + kappa, file kết quả từng câu cho Chương 22.
 
-## 9. Đánh giá bổ sung – bộ 88 câu AI luật VN (NHÁP – Claude soạn 28/10/2026, chờ nhóm duyệt)
+## 9. Đánh giá bổ sung – bộ 88 câu AI luật VN (Claude soạn nháp 28/10/2026, nhóm đã duyệt)
 
 Mục đích: đo thêm trên bộ câu hỏi **thu thập từ người dùng thật** (bộ câu hỏi–đáp của AI luật VN), độc lập với cách nhóm soạn DEV/TEST, để kiểm tra kết quả RQ2/RQ3 có giữ được ngoài tập test hay không. Đây là đánh giá **phụ**: không thay RQ1–RQ3 trên test, không dùng để chọn hay chỉnh gì.
 
-- Bộ câu hỏi: `data/qa_bo_sung/qa_moi.jsonl`, 88 câu (⟨80⟩ có căn cứ, ⟨8⟩ ngoài phạm vi), xuất bằng `src/validate_qa.py` từ `QA_bo_moi.xlsx` đã duyệt. Câu hỏi giữ nguyên văn từ AI luật VN (29 câu bộ 40 câu, 59 câu bộ 84 câu); đã kiểm trùng với DEV + TEST (`scripts/kiem_trung_bo_moi.py`, 28/10: bỏ 1 câu trùng TEST, nhóm xác nhận 25 câu "xem lại" không trùng ý). Căn cứ và đáp án viết từ nguyên văn corpus, **không** lấy từ câu trả lời của AI luật VN.
+- Bộ câu hỏi: `data/qa_bo_sung/qa_moi.jsonl`, 88 câu (80 có căn cứ, 8 ngoài phạm vi), xuất bằng `src/validate_qa.py` từ `QA_bo_moi.xlsx` đã duyệt. Câu hỏi giữ nguyên văn từ AI luật VN (29 câu bộ 40 câu, 59 câu bộ 84 câu); đã kiểm trùng với DEV + TEST (`scripts/kiem_trung_bo_moi.py`, 28/10: bỏ 1 câu trùng TEST, nhóm xác nhận 25 câu "xem lại" không trùng ý). Căn cứ và đáp án viết từ nguyên văn corpus, **không** lấy từ câu trả lời của AI luật VN.
 - Điều kiện chạy (script tự kiểm, dừng nếu thiếu): mọi câu `trang_thai = da_duyet`, `nguoi_duyet` khác `nguoi_soan`; file nằm trong `docs/ch21/ma_bam_chot.txt` (ghi mã băm **sau** khi duyệt bộ này, **trước** khi chạy); kế hoạch có dòng duyệt. Giữ kín như test: không lên GitHub, chạy **một lần** (`data/runs/BO_SUNG_DA_CHAY_<hệ>.json`).
-- Hệ chạy: **P và B1** (⟨nhóm chốt; thêm hệ khác thì ghi ở đây trước khi chạy⟩). Lệnh (NB10, mục E2, sau khi chạy xong test): `python finetune/ch21_chay.py --tap bo_sung --he P B1 --ke_hoach docs/ch21/ke_hoach.md`, rồi `python finetune/ch21_thong_ke.py --tap bo_sung --he P B1` → `docs/ch21/ket_qua_bo_sung.md`.
+- Hệ chạy: **P và B1**. Lệnh (NB10, mục E2, sau khi chạy xong test): `python finetune/ch21_chay.py --tap bo_sung --he P B1 --ke_hoach docs/ch21/ke_hoach.md`, rồi `python finetune/ch21_thong_ke.py --tap bo_sung --he P B1` → `docs/ch21/ket_qua_bo_sung.md`.
 - Độ đo: như mục 4 (RQ2: độ phủ căn cứ đầy đủ P − B1, nhóm mục tiêu = needs_graph hoặc hops ≥ 2; RQ3: lỗi E1–E8 nháp vs cuối, McNemar); thêm truy hồi tầng 1 R@5 / R@10 / MRR@10 trên chính bộ này (từ `tang1_top50`, cùng định nghĩa Ch.13/15). Chỉ số phụ `phu_chinh_td`: chấp nhận "căn cứ tương đương" (khoản trùng nguyên văn ở văn bản khác, cột `can_cu_tuong_duong`, 2 câu) – chỉ báo cạnh chỉ số chính, không thay.
-- Hạn chế phải ghi trong báo cáo: bộ nhỏ (80 câu có căn cứ, KTC rộng); chỉ ⟨4⟩ câu `needs_graph`, nhóm mục tiêu chủ yếu do hops ≥ 2 ⟨46 câu⟩; căn cứ do Claude gợi ý rồi nhóm duyệt (khai báo dùng AI, mục 23.5); câu hỏi của một nguồn (AI luật VN), phân bố loại câu khác TEST.
-- Không chấm người trên bộ này (⟨nhóm quyết định khác thì ghi ở đây⟩). Thời gian thêm: 88 câu × khoảng 2 hệ (B1 phần lớn dùng lại P) × ~13 giây × ~1,2 ≈ ⟨40–60⟩ phút trên T4 – ước lượng, số thật lấy từ meta.
+- Hạn chế phải ghi trong báo cáo: bộ nhỏ (80 câu có căn cứ, KTC rộng); chỉ 4 câu `needs_graph`, nhóm mục tiêu chủ yếu do hops ≥ 2 (46 câu); căn cứ do Claude gợi ý rồi nhóm duyệt (khai báo dùng AI, mục 23.5); câu hỏi của một nguồn (AI luật VN), phân bố loại câu khác TEST.
+- Bộ câu do một người duyệt (Nguyễn Lê Hoài Bắc), không đo đồng thuận. Không chấm người trên bộ này. Thời gian thêm: 88 câu × khoảng 2 hệ (B1 phần lớn dùng lại P) × ~13 giây × ~1,2 ≈ 40–60 phút trên T4 – ước lượng, số thật lấy từ meta.
 
 ---
-Duyệt (điền sau khi cả nhóm và GVHD đồng ý; script chỉ chạy test khi có dòng này):
-(chưa duyệt – khi duyệt, thêm một dòng mới bắt đầu bằng chữ in hoa không dấu D-A-␣-D-U-Y-E-T và dấu hai chấm, kèm tên người duyệt và ngày)
+DA DUYET: Trần Hoàng Phúc, Lê Cao Đăng Minh, Nguyễn Lê Hoài Bắc, GVHD Lê Nhật Tùng, 28/10/2026
