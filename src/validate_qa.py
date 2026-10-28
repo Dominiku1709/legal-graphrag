@@ -41,6 +41,8 @@ def main():
     ap.add_argument("xlsx")
     ap.add_argument("--corpus", default="data/corpus/units.jsonl")
     ap.add_argument("--out")
+    ap.add_argument("--cho_phep_llm", metavar="LY_DO",
+                    help="ha loi 'cau hoi tu LLM goi y > 30%%' thanh canh bao, kem ly do (vd tap test 12/10 duoc nguoi duyet lai)")
     a = ap.parse_args()
     units = {json.loads(x)["id"]: json.loads(x) for x in Path(a.corpus).read_text(encoding="utf-8").splitlines()}
     ws = load_workbook(a.xlsx, data_only=True)["QA"]
@@ -92,7 +94,8 @@ def main():
     print(f"Can do thi: {sum(i['needs_graph'] for i in items)}/{n}")
     llm = sum(i["source"] == "llm_goi_y" for i in items)
     if llm > 0.3 * n:
-        err.append(f"Cau hoi tu LLM goi y chiem {llm}/{n} (> 30%)")
+        (warn if a.cho_phep_llm else err).append(f"Cau hoi tu LLM goi y chiem {llm}/{n} (> 30%)"
+                                                 + (f" - cho phep: {a.cho_phep_llm}" if a.cho_phep_llm else ""))
     print(f"Do trung tu TB (cau hoi vs can cu): {sum(i['lexical_overlap'] for i in items) / max(n, 1):.2f}")
     for w in warn:
         print("[CANH BAO]", w)

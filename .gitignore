@@ -20,3 +20,7 @@ docs/ch15/bang_chung/v2_10_10/ket_qua_nb3_test.zip
 data/qa_bo_sung/
 data/runs/*_bo_sung.*
 data/runs/BO_SUNG_DA_CHAY_*
+# Duyet lai tap test (28/10): phieu va ban da duyet chua noi dung test
+data/qa/phieu_duyet_test*
+data/qa/qa_test_duyet*
+data/qa/qa_test_goc*
