@@ -3,3 +3,10 @@
 2b7df0829c6a4b5816691dad7b952ef4fd85aec60facb240cb130a9bd86ab555  data/qa_bo_sung/QA_bo_moi.xlsx  # 2026-10-28 13:07
 7b6e7b1dead5237fffee7147216970fff2423474bde3dc00cfb7071f1e13e55d  data/qa_bo_sung/QA_bo_moi_NHAP.xlsx  # 2026-10-28 13:07
 5380ae459ed36b37aced95934f43cad126d5b0727387f0b90bd70b5e4ed37c55  data/qa_bo_sung/qa_moi.jsonl  # 2026-10-28 13:07
+b52b5f3e75b7ae51337b56fc00bc1cf7cf0df67c4af6c615eeac4d5c5b90f42d  data/qa/phieu_duyet_test.xlsx  # 2026-10-28 15:43
+bfcad0f85cb3f5deaed0b1cae89e0868e3079d16bb1abdbcd806544bed0879a7  data/qa/qa_test.jsonl  # 2026-10-28 15:43
+bfcad0f85cb3f5deaed0b1cae89e0868e3079d16bb1abdbcd806544bed0879a7  data/qa/qa_test_duyet.jsonl  # 2026-10-28 15:43
+9d361975262caec494effe589fa0a25f91a680728d57f9f2449edee25106f124  data/qa/qa_test_duyet_tho.jsonl  # 2026-10-28 15:43
+27cb7b918be6e582310d86b0ee3185134df11e5d1abee1d7c252dff5c9ba7a3c  data/qa/qa_test_goc_12_10.jsonl  # 2026-10-28 15:43
+23f6c5a6ae8bfe5370f284bea700f7572ae6a83dc53d35a606fee7e858e20a17  data/qa_bo_sung/QA_bo_moi.xlsx  # 2026-10-28 15:43
+6317aae4143b7608d637d4fec3ffd251b7175627f311447feb017c6aece7181a  data/qa_bo_sung/qa_moi.jsonl  # 2026-10-28 15:43

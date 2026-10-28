@@ -1,0 +1,72 @@
+{
+ "so_cau_goc": 177,
+ "giu": 145,
+ "sua": 12,
+ "loai": 0,
+ "da_duyet_truoc": 20,
+ "nguoi_duyet": {
+  "Minh": 62,
+  "Bắc": 53,
+  "Phúc": 62
+ },
+ "sua_theo_truong": {
+  "gold": 1,
+  "answer": 12,
+  "support": 11
+ },
+ "sua_can_cu_chinh": [
+  "Q038"
+ ],
+ "ma_sua": {
+  "Q038": [
+   "gold",
+   "answer"
+  ],
+  "Q077": [
+   "support",
+   "answer"
+  ],
+  "Q078": [
+   "support",
+   "answer"
+  ],
+  "Q079": [
+   "support",
+   "answer"
+  ],
+  "Q080": [
+   "support",
+   "answer"
+  ],
+  "Q081": [
+   "support",
+   "answer"
+  ],
+  "Q084": [
+   "support",
+   "answer"
+  ],
+  "Q086": [
+   "support",
+   "answer"
+  ],
+  "Q186": [
+   "support",
+   "answer"
+  ],
+  "Q195": [
+   "support",
+   "answer"
+  ],
+  "Q196": [
+   "support",
+   "answer"
+  ],
+  "Q197": [
+   "support",
+   "answer"
+  ]
+ },
+ "ma_loai": [],
+ "so_cau_sau_duyet": 177
+}
