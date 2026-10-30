@@ -44,3 +44,7 @@ a777fede599ee898e5ea4fa2995cf49353281c1ada28dae002a7adae0876be99  docs/ch21/phie
 4854d721a3bfc1b79b3cd2d3e8f85d5053248a459e8b17391b39d8c83a3288a9  docs/ch21/phieu_cham_duyet_Bac.xlsx  # 2026-10-30 14:53
 b9515b1e501ba6a300c22edf9d143e18c714c2c5d60aa378cbe0b555df713bf2  docs/ch21/phieu_cham_duyet_Phuc.xlsx  # 2026-10-30 14:53
 e824dc7caab10e4aef42b818a858ebe381a80e5b9774c383f7c91d791f622d21  docs/ch21/phieu_cham_Phuc.xlsx  # 2026-10-30 14:53
+c6f57f7210da6494bf5122fd9408b7199c9e40b0c34adaed68c881e5a627a642  docs/ch21/phieu_cham_duyet_Bac.xlsx  # 2026-10-30 15:09
+c3d826dec797aa69e0174465da841a9307e76641bb711614358c2a4f40f6328e  docs/ch21/phieu_cham_duyet_Phuc.xlsx  # 2026-10-30 15:09
+f6a64fec962a2753b4f9819fb0cef5773577ee669ce20aa1feac539ae4fe6264  docs/ch21/phieu_cham_duyet_Bac.xlsx  # 2026-10-30 15:13
+93efb3f504be8ec5536a3a46907f9b30008db14e836ec00c9498199bc732e1bd  docs/ch21/phieu_cham_ket_qua_duyet.json  # 2026-10-30 15:13
