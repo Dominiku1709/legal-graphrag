@@ -39,3 +39,8 @@ d99b0c11cebea2685fd6646256a9345178c175c58cf4c79a1e7745a8b757d5e5  data/runs/TEST
 555e28debf1de85ebd404fb469d7b2bd11e0c3b7145be2a332daeec51263f7ec  data/runs/TEST_DA_CHAY_P.json  # 2026-10-28 21:09
 e824dc7caab10e4aef42b818a858ebe381a80e5b9774c383f7c91d791f622d21  docs/ch21/phieu_cham.xlsx  # 2026-10-28 21:09
 b4de16b0ea7cc33229eb3b1fd16baa18de87c61c2101a2c91d915ca08bf1416c  docs/ch21/phieu_cham_khoa.json  # 2026-10-28 21:09
+e824dc7caab10e4aef42b818a858ebe381a80e5b9774c383f7c91d791f622d21  docs/ch21/phieu_cham_Bac.xlsx  # 2026-10-30 14:53
+a777fede599ee898e5ea4fa2995cf49353281c1ada28dae002a7adae0876be99  docs/ch21/phieu_cham_claude_de_xuat.jsonl  # 2026-10-30 14:53
+4854d721a3bfc1b79b3cd2d3e8f85d5053248a459e8b17391b39d8c83a3288a9  docs/ch21/phieu_cham_duyet_Bac.xlsx  # 2026-10-30 14:53
+b9515b1e501ba6a300c22edf9d143e18c714c2c5d60aa378cbe0b555df713bf2  docs/ch21/phieu_cham_duyet_Phuc.xlsx  # 2026-10-30 14:53
+e824dc7caab10e4aef42b818a858ebe381a80e5b9774c383f7c91d791f622d21  docs/ch21/phieu_cham_Phuc.xlsx  # 2026-10-30 14:53
