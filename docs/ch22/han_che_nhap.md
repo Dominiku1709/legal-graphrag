@@ -1,6 +1,5 @@
-NHÁP – Claude soạn, chờ nhóm duyệt
-
-# Hạn chế (Ch.22) – bản nháp
+# Hạn chế (Ch.22)
+Claude soạn từ số liệu, nhóm đã duyệt ngày 02/11/2026.
 
 Mỗi hạn chế kèm một số liệu và file nguồn. Số đếm trên tập test chỉ ghi qid, không chép câu hỏi hay câu trả lời.
 
@@ -27,3 +26,4 @@ Mỗi hạn chế kèm một số liệu và file nguồn. Số đếm trên t�
 13. **Đóng góp của tiền xử lý câu hỏi (A3) gần như không đo được.** Chỉ 18/177 câu có prompt khác P. Trong đó 10 câu có câu trả lời khác và 0 câu có ngữ cảnh khác (`docs/ch22/bang_loai_bo.md`, mục 2).
 14. **Một lần chạy, một tập test nhỏ.** 177 câu, trong đó 168 câu có căn cứ. Chạy một lần trên NB10, temperature 0, seed 42 (`docs/ch21/ket_qua_test.md`; `CLAUDE.md`, luật 2–3). Không có độ biến thiên giữa các lần chạy.
 15. **Độ trễ.** Thời gian trả lời của P trung bình 14,19 giây, p95 là 29,67 giây trong môi trường NB10 (`docs/ch21/ket_qua_test.md`). Chưa đo trên máy demo.
+16. **Bộ quy lỗi tự động có lúc gán sai công đoạn.** Ví dụ Q022: công đoạn ghi `truy_hoi_tang1` dù đồ thị đã đưa căn cứ L91_2025.D8.K5 vào ngữ cảnh và câu trả lời đúng (`docs/ch22/vi_du_test.md`). Nhóm con "lỗi độ đo / quy công đoạn" có 2 câu (`docs/ch22/nguyen_nhan_goc_test.md`).
