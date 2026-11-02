@@ -10,20 +10,24 @@ Claude gom ngày 02/11/2026; nhóm kiểm tra trước khi dùng. Chỉ chép s�
 
 | Số liệu | Giá trị | Nguồn (file + khóa/dòng) | Ngày |
 |---|---|---|---|
-| Số văn bản trong corpus | CHƯA CÓ – cần chạy script thống kê `data/corpus/documents.json` và lưu kết quả ra file | – | – |
-| Số đơn vị (Điều/khoản/điểm) trong corpus | CHƯA CÓ – cần script thống kê `data/corpus/units.jsonl` (theo cấp) và lưu ra file | – | – |
-| Số đoạn trong corpus (đơn vị đưa vào chỉ mục) | CHƯA CÓ – cần script thống kê `data/corpus/units.jsonl` / `data/index/F1-D2-s42/meta.json` | – | – |
+| Số văn bản trong corpus | 16 (Luật 4, Nghị định 11, Thông tư 1; layer chính 6, lịch sử 4, tùy chọn 6) | `docs/ch23/thong_ke_du_lieu.json` → `corpus.so_van_ban`, `corpus.van_ban_theo_loai`, `corpus.van_ban_theo_layer` | 02/11/2026 |
+| Số đơn vị trong corpus | 4.487 (chương 57, mục 16, Điều 411, khoản 1.680, điểm 2.323) | `thong_ke_du_lieu.json` → `corpus.so_don_vi`, `corpus.don_vi_theo_level` | 02/11/2026 |
+| Số đoạn dùng để truy hồi (chỉ mục F1-D2-s42) | 4.056 (điểm 2.323, khoản 1.680, Điều 53) | `thong_ke_du_lieu.json` → `corpus.so_doan_truy_hoi`, `corpus.so_doan_truy_hoi_theo_level`; khớp `data/index/F1-D2-s42/meta.json` → `info.so_doan` | 02/11/2026 |
 | Số đoạn chỉ có câu dẫn | 557 (531 khoản, 26 Điều; 12% corpus) | `docs/ch19/bien_ban_ngu_canh_v2.md`, dòng 7 | 26/10/2026 |
-| Số đỉnh đồ thị | CHƯA CÓ – cần script thống kê `data/graph/nodes.csv` theo loại đỉnh | – | – |
-| Số cạnh đồ thị | CHƯA CÓ – cần script thống kê `data/graph/edges.csv` theo loại cạnh (THAM_CHIEU, QUY_DINH_CHI_TIET…) | – | – |
-| Số câu QA dev (Ch.19) | 50 (48 trong phạm vi, 2 ngoài phạm vi) | `finetune/ket_qua/ch19/danh_gia_v2_qwen4b.md`, dòng 3 và dòng cuối ("từ chối nhầm 2/48", "ngoài phạm vi 1/2") | 26/10/2026 |
+| Số đỉnh đồ thị | 4.594 (Điểm 2.323, Khoản 1.680, Điều 411, KhaiNiem 62, Chương 57, ChuThe 23, Mục 16, VanBan 16, CoQuan 6) | `thong_ke_du_lieu.json` → `do_thi.so_dinh`, `do_thi.dinh_theo_nhan` | 02/11/2026 |
+| Số cạnh đồ thị | 10.804 (THUOC 4.487, KE_TIEP 3.452, DE_CAP 1.044, THAM_CHIEU 831, AP_DUNG_CHO 789, QUY_DINH_CHI_TIET 64, DINH_NGHIA 54, UY_QUYEN 47, BAN_HANH 16, HUONG_DAN 11, THAM_CHIEU_VB 4, THAY_THE 4, CAN_CU 1) | `thong_ke_du_lieu.json` → `do_thi.so_canh`, `do_thi.canh_theo_loai` | 02/11/2026 |
+| Số câu QA dev | 50 (có căn cứ 48, không có căn cứ 2) | `thong_ke_du_lieu.json` → `qa.dev.so_cau`, `qa.dev.co_can_cu`, `qa.dev.khong_can_cu` | 02/11/2026 |
+| Dev: phân bố loại câu | điều kiện 8, chế tài 7, quyền nghĩa vụ 7, định nghĩa 5, hiệu lực 5, so sánh 5, thời hạn/con số 5, hành vi cấm 3, tổng hợp 3, ngoài phạm vi 2 | `thong_ke_du_lieu.json` → `qa.dev.theo_type` | 02/11/2026 |
+| Dev: số bước (0/1/2/3) / cần đồ thị / độ khó (dễ/TB/khó) | 2/35/11/2; 11 câu; 11/26/13 | `thong_ke_du_lieu.json` → `qa.dev.theo_hops`, `theo_needs_graph`, `theo_difficulty` | 02/11/2026 |
 | Số câu dev dùng chấm truy hồi (Ch.15–16) | 48 | `docs/ch15/bang_chung/README.md`, dòng 8 và 18 | 26/10/2026 |
 | Số câu QA test | 177 | `docs/ch21/ket_qua_test.json` → `tom_tat.P.so_cau` | 28/10/2026 |
 | Test: câu có căn cứ / ngoài phạm vi | 168 / 9 | `docs/ch21/ket_qua_test.json` → `tom_tat.P.co_can_cu`, `tom_tat.P.ngoai_pham_vi` | 28/10/2026 |
 | Test: nhóm mục tiêu (cần đồ thị) | 67 | `docs/ch21/ket_qua_test.json` → `tom_tat.P.nhom_muc_tieu` | 28/10/2026 |
 | Test: duyệt bộ câu hỏi (giữ / sửa / loại) | 145 / 12 / 0 trên 177; 20 câu đã duyệt từ trước | `docs/ch21/duyet_test_tom_tat.json` → `giu`, `sua`, `loai`, `da_duyet_truoc` | 28/10/2026 |
 | Test: số câu sửa căn cứ chính | 1 (Q038) | `docs/ch21/duyet_test_tom_tat.json` → `sua_theo_truong.gold`, `sua_can_cu_chinh` | 28/10/2026 |
-| Phân bố loại câu (dev, test) | CHƯA CÓ – cần script đếm trường `type`/`hops` của `qa_dev.jsonl`, `qa_test.jsonl` và lưu ra file (chỉ số đếm) | – | – |
+| Test: số câu / có căn cứ / không có căn cứ | 177 / 168 / 9 (khớp `ket_qua_test.json`) | `thong_ke_du_lieu.json` → `qa.test.so_cau`, `co_can_cu`, `khong_can_cu` | 02/11/2026 |
+| Test: phân bố loại câu | điều kiện 30, chế tài 26, quyền nghĩa vụ 26, thời hạn/con số 18, định nghĩa 17, hiệu lực 17, so sánh 15, hành vi cấm 10, tổng hợp 9, ngoài phạm vi 9 | `thong_ke_du_lieu.json` → `qa.test.theo_type` | 02/11/2026 |
+| Test: số bước (0/1/2/3/4) / cần đồ thị / độ khó (dễ/TB/khó) | 9/111/49/7/1; 38 câu; 50/80/47 | `thong_ke_du_lieu.json` → `qa.test.theo_hops`, `theo_needs_graph`, `theo_difficulty` | 02/11/2026 |
 | Số cặp huấn luyện PhoBERT (F1-D2-s42) | 10.800 | `finetune/models/F1-D2-s42/train_log.json` → `n_train` (*riêng*) | 25/10/2026 |
 
 ## Chương 3 – Phương pháp (cấu hình chốt)
@@ -134,9 +138,14 @@ Ghi chú bắt buộc: **Claude chấm, nhóm không sửa; kappa không đo đ�
 | Phiên NB10 (7 hệ, chạy nối tiếp) | bắt đầu 2026-10-28 09:27:43; P xong 10:09:43; B0 (hệ cuối) xong 13:07:47 | `data/runs/e2e_P_test.meta.json`, `e2e_B0_test.meta.json` → `bat_dau`, `ket_thuc` (*riêng*) | 28/10/2026 |
 | Phần cứng NB10 | Tesla T4, 15.360 MiB (2 GPU được liệt kê) | `data/runs/moi_truong_nb10.txt`, dòng 4–6 | 28/10/2026 |
 | Huấn luyện F1-D2-s42 | 6,0 phút, Tesla T4 | `train_log.json` → `phut`, `gpu` (*riêng*) | 25/10/2026 |
-| Token vào / ra trên test | CHƯA CÓ – cần tổng hợp trường `usage` trong `data/runs/e2e_*_test.jsonl` và lưu ra file | – | – |
-| Chi phí tiền (GPU, API) | CHƯA CÓ – cần nhóm ghi giờ GPU Kaggle và chi phí thực tế đã dùng | – | – |
-| Thời gian trên máy demo (RTX 4050) | CHƯA CÓ – cần chạy G2 (`ch20_kiem_tra_ai`) trên máy có Ollama | – | – |
+| Token test P: tổng vào / ra; TB mỗi câu; số lần gọi LLM | 252.077 / 34.186; 1.424,2 / 193,1; 216 lần cho 177 câu | `thong_ke_du_lieu.json` → `token_test.P` | 02/11/2026 |
+| Token test B1: tổng vào / ra; TB mỗi câu | 246.091 / 33.436; 1.390,3 / 188,9 (133 câu chép từ P) | `token_test.B1` | 02/11/2026 |
+| Token test B1v / A1 / A2: TB vào mỗi câu | 1.373,4 / 1.350,8 / 1.560,3 | `token_test.B1v`, `token_test.A1`, `token_test.A2` (tb_in_tok_moi_cau) | 02/11/2026 |
+| Token test A3: TB vào / ra mỗi câu | 1.417,1 / 192,5 (159 câu chép từ P) | `token_test.A3` | 02/11/2026 |
+| Token test B0 (hỏi thẳng LLM): TB vào / ra mỗi câu | 895,4 / 230,3 | `token_test.B0` | 02/11/2026 |
+| Ghi chú token | Câu `dung_lai_tu_P` chép nguyên dòng của P, nên token B1, A3 gồm cả token của các câu đó (không gọi LLM lại) | `thong_ke_du_lieu.json` → `ghi_chu_token` | 02/11/2026 |
+| Chi phí GPU / tiền | CHƯA CÓ – cần nhóm đo trên máy demo (Ch.20) | – | – |
+| Thời gian trên máy demo | CHƯA CÓ – cần nhóm đo trên máy demo (Ch.20) | – | – |
 
 ## Chương 5 – Thảo luận
 
@@ -177,8 +186,21 @@ Ghi chú bắt buộc: **Claude đề xuất, nhóm chấp nhận.** Không có 
 
 ## Số xuất hiện ở hai nơi mà khác nhau
 
-1. **Số câu dev: 48 và 50.** `docs/ch15/bang_chung/README.md` (Ch.15–16, chấm truy hồi) ghi 48 câu dev. `finetune/ket_qua/ch19/danh_gia_v2_qwen4b.md` (Ch.19) ghi 50 câu dev. Hai số khớp nếu 48 là số câu trong phạm vi (Ch.19 ghi "từ chối nhầm 2/48", "ngoài phạm vi 1/2"), nhưng chưa có file nào ghi rõ điều này. Cần nhóm xác nhận và viết thống nhất trong báo cáo.
+1. **Số câu dev: 48 và 50 (đã giải thích, không mâu thuẫn).** `data/qa/qa_dev.jsonl` có 50 câu: 48 câu có `gold`, 2 câu `gold` rỗng (loại `ngoai_pham_vi`) (`thong_ke_du_lieu.json` → `qa.dev`).
+   - **48** là số câu dùng để chấm truy hồi. Code chấm truy hồi chỉ lấy câu có gold: `src/evaluate_retrieval.py` dòng 46 (`if q["gold"] and ...`). Các file dùng số này: `finetune/ket_qua/ch16/rrf_dev.md` dòng 1 ("DEV (48 cau co can cu)"), `docs/ch15/bang_chung/README.md` dòng 8 và 18.
+   - **50** là toàn bộ dev, dùng ở Ch.19 vì phải chấm cả câu từ chối: `finetune/ket_qua/ch19/danh_gia_v2_qwen4b.md` dòng 3 ("50 câu dev"). Trong file đó, "từ chối nhầm 2/48" là trên 48 câu có căn cứ, "từ chối đúng 1/2" là trên 2 câu ngoài phạm vi.
+   - Báo cáo nên viết: "dev 50 câu, trong đó 48 câu có căn cứ (dùng cho chỉ số truy hồi)".
 2. **R@5 trên test của truy hồi chọn: 0,7093 (RQ1) và 0,8041 (Ch.21).** `rq1_sau_duyet_test.json` ghi RRF(B1,F1-D2-s42) = 0,7093. `ket_qua_test.json` → `tom_tat.P.tang1_R@5` = 0,8041. Đây là hai cấu hình khác nhau: NB3 dùng B1 của Ch.15, còn Ch.21 dùng BM25 k1 0,9, b 0,3, có tiền xử lý câu hỏi và đầu vào `text_truy_hoi` (`docs/ch18/chot_cau_hinh.md`). Báo cáo phải ghi rõ số nào thuộc cấu hình nào.
 3. **Bi-encoder đơn so với RRF: thứ tự trên dev và test ngược nhau.** Trên dev, RRF 0,7917 > F1-D2-s42 0,7222 (`chon_rrf.json`). Trên test RQ1, F1-D2-s42 0,7569 > RRF(B1,F1-D2-s42) 0,7093 (`rq1_sau_duyet_test.json`). Hai số không mâu thuẫn, nhưng phải giải thích trong thảo luận.
 4. **Phiên bản Ollama khác nhau giữa các lần chạy:** NB9 0.40.6, NB9c 0.40.11 (`bien_ban_ngu_canh_v2.md`, mục 6), NB10 0.40.12 (`data/runs/moi_truong_nb10.txt`). Số Ch.19 (dev) và Ch.21 (test) không chạy cùng phiên bản.
-5. **File được nhắc tới nhưng không có trong repo:** `docs/ch18/chot_cau_hinh.md` liệt kê `finetune/ket_qua/ch18/chon_graphrag.json`. `finetune/ket_qua/ch16/chon_rrf.json` trỏ tới `docs/ch16/quy_tac_chon.md`. Cả hai file không có trong `git ls-files`, nên số liệu chọn GraphRAG (m, e, n_seed) và quy tắc chọn RRF chưa có file nguồn để trích. Cần nhóm tìm lại hoặc ghi rõ.
+5. **File được nhắc tới nhưng không có trong repo.** `git log --all` không có commit nào chứa các file sau (kiểm tra 02/11/2026):
+   - `finetune/ket_qua/ch18/chon_graphrag.json`, được nhắc trong `docs/ch18/chot_cau_hinh.md`;
+   - `docs/ch16/quy_tac_chon.md`, được nhắc trong `finetune/ket_qua/ch16/chon_rrf.json`;
+   - `docs/ch18/quy_tac_chon.md`, `finetune/ket_qua/ch18/graphrag_dev.json` và `graphrag_dev.md`, được nhắc trong `finetune/ch18_graphrag_dev.py` dòng 4 và 9.
+
+   Những gì đang có trong repo:
+   - **RRF:** kết quả lưới và các bước áp quy tắc chọn có trong `finetune/ket_qua/ch16/rrf_dev.md` (mục "Ap quy tac chon") và `chon_rrf.json` → `cac_buoc`. Ví dụ ngưỡng 0,0208, chênh +0,0903 so với mặc định.
+   - **GraphRAG:** cách áp quy tắc nằm trong code `finetune/ch18_graphrag_dev.py` dòng 124–150. Lưới n ∈ {1, 3, 5}, e ∈ {2, 3, 5}, cạnh a/b/c (dòng 28–30). Chọn cấu hình có phủ đầy đủ nhóm mục tiêu cao nhất, nhưng giữ mặc định (3, 3, b) nếu hơn không quá 1/số câu mục tiêu.
+   - **Cấu hình đã dùng** (m 5, e 3, n_seed 3) có trong `docs/ch18/chot_cau_hinh.md` dòng 7 và `finetune/ket_qua/ch19/sinh_v2_qwen4b.meta.json` → `cau_hinh`.
+
+   Hiện **không có file kết quả** nào ghi số liệu lưới GraphRAG trên dev (điểm từng cấu hình, các bước chọn). Mình không tạo lại các file này từ trí nhớ; nhóm cần tìm bản gốc (output NB/máy đã chạy) hoặc ghi rõ trong báo cáo là thiếu.

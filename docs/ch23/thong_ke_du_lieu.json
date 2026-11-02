@@ -1,0 +1,195 @@
+{
+ "ngay_tao": "2026-11-02 17:05",
+ "corpus": {
+  "so_van_ban": 16,
+  "van_ban_theo_loai": {
+   "Luật": 4,
+   "Nghị định": 11,
+   "Thông tư": 1
+  },
+  "van_ban_theo_layer": {
+   "chinh": 6,
+   "lich_su": 4,
+   "tuy_chon": 6
+  },
+  "so_don_vi": 4487,
+  "don_vi_theo_level": {
+   "chuong": 57,
+   "diem": 2323,
+   "dieu": 411,
+   "khoan": 1680,
+   "muc": 16
+  },
+  "so_doan_truy_hoi": 4056,
+  "so_doan_truy_hoi_theo_level": {
+   "diem": 2323,
+   "dieu": 53,
+   "khoan": 1680
+  },
+  "chi_muc": "data/index/F1-D2-s42/meta.json",
+  "chi_muc_info_so_doan": 4056
+ },
+ "do_thi": {
+  "so_dinh": 4594,
+  "dinh_theo_nhan": {
+   "ChuThe": 23,
+   "Chuong": 57,
+   "CoQuan": 6,
+   "Diem": 2323,
+   "Dieu": 411,
+   "KhaiNiem": 62,
+   "Khoan": 1680,
+   "Muc": 16,
+   "VanBan": 16
+  },
+  "so_canh": 10804,
+  "canh_theo_loai": {
+   "AP_DUNG_CHO": 789,
+   "BAN_HANH": 16,
+   "CAN_CU": 1,
+   "DE_CAP": 1044,
+   "DINH_NGHIA": 54,
+   "HUONG_DAN": 11,
+   "KE_TIEP": 3452,
+   "QUY_DINH_CHI_TIET": 64,
+   "THAM_CHIEU": 831,
+   "THAM_CHIEU_VB": 4,
+   "THAY_THE": 4,
+   "THUOC": 4487,
+   "UY_QUYEN": 47
+  }
+ },
+ "qa": {
+  "dev": {
+   "so_cau": 50,
+   "co_can_cu": 48,
+   "khong_can_cu": 2,
+   "theo_type": {
+    "che_tai": 7,
+    "dieu_kien": 8,
+    "dinh_nghia": 5,
+    "hanh_vi_cam": 3,
+    "hieu_luc": 5,
+    "ngoai_pham_vi": 2,
+    "quyen_nghia_vu": 7,
+    "so_sanh": 5,
+    "thoi_han_con_so": 5,
+    "tong_hop": 3
+   },
+   "theo_hops": {
+    "0": 2,
+    "1": 35,
+    "2": 11,
+    "3": 2
+   },
+   "theo_needs_graph": {
+    "False": 39,
+    "True": 11
+   },
+   "theo_difficulty": {
+    "de": 11,
+    "kho": 13,
+    "tb": 26
+   }
+  },
+  "test": {
+   "so_cau": 177,
+   "co_can_cu": 168,
+   "khong_can_cu": 9,
+   "theo_type": {
+    "che_tai": 26,
+    "dieu_kien": 30,
+    "dinh_nghia": 17,
+    "hanh_vi_cam": 10,
+    "hieu_luc": 17,
+    "ngoai_pham_vi": 9,
+    "quyen_nghia_vu": 26,
+    "so_sanh": 15,
+    "thoi_han_con_so": 18,
+    "tong_hop": 9
+   },
+   "theo_hops": {
+    "0": 9,
+    "1": 111,
+    "2": 49,
+    "3": 7,
+    "4": 1
+   },
+   "theo_needs_graph": {
+    "False": 139,
+    "True": 38
+   },
+   "theo_difficulty": {
+    "de": 50,
+    "kho": 47,
+    "tb": 80
+   }
+  }
+ },
+ "token_test": {
+  "P": {
+   "so_cau": 177,
+   "so_lan_goi_llm": 216,
+   "dung_lai_tu_P": 0,
+   "tong_in_tok": 252077,
+   "tong_out_tok": 34186,
+   "tb_in_tok_moi_cau": 1424.2,
+   "tb_out_tok_moi_cau": 193.1
+  },
+  "B1": {
+   "so_cau": 177,
+   "so_lan_goi_llm": 211,
+   "dung_lai_tu_P": 133,
+   "tong_in_tok": 246091,
+   "tong_out_tok": 33436,
+   "tb_in_tok_moi_cau": 1390.3,
+   "tb_out_tok_moi_cau": 188.9
+  },
+  "B1v": {
+   "so_cau": 177,
+   "so_lan_goi_llm": 213,
+   "dung_lai_tu_P": 0,
+   "tong_in_tok": 243083,
+   "tong_out_tok": 33000,
+   "tb_in_tok_moi_cau": 1373.4,
+   "tb_out_tok_moi_cau": 186.4
+  },
+  "A1": {
+   "so_cau": 177,
+   "so_lan_goi_llm": 210,
+   "dung_lai_tu_P": 0,
+   "tong_in_tok": 239093,
+   "tong_out_tok": 32252,
+   "tb_in_tok_moi_cau": 1350.8,
+   "tb_out_tok_moi_cau": 182.2
+  },
+  "A2": {
+   "so_cau": 177,
+   "so_lan_goi_llm": 205,
+   "dung_lai_tu_P": 0,
+   "tong_in_tok": 276173,
+   "tong_out_tok": 31339,
+   "tb_in_tok_moi_cau": 1560.3,
+   "tb_out_tok_moi_cau": 177.1
+  },
+  "A3": {
+   "so_cau": 177,
+   "so_lan_goi_llm": 215,
+   "dung_lai_tu_P": 159,
+   "tong_in_tok": 250819,
+   "tong_out_tok": 34069,
+   "tb_in_tok_moi_cau": 1417.1,
+   "tb_out_tok_moi_cau": 192.5
+  },
+  "B0": {
+   "so_cau": 177,
+   "so_lan_goi_llm": 177,
+   "dung_lai_tu_P": 0,
+   "tong_in_tok": 158494,
+   "tong_out_tok": 40771,
+   "tb_in_tok_moi_cau": 895.4,
+   "tb_out_tok_moi_cau": 230.3
+  }
+ },
+ "ghi_chu_token": "usage cong moi lan goi LLM cua cau; cau dung_lai_tu_P chep nguyen dong P nen usage la cua P"
+}
