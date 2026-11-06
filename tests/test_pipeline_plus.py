@@ -1,0 +1,127 @@
+# -*- coding: utf-8 -*-
+"""Test P+ (pipeline_plus.LegalQAPlus) voi LLM gia, khong can GPU/Ollama.
+  - Co tat (mac dinh): ngu canh va prompt GIONG HET LegalQA da chot tren 5 cau dev dau (chi de kiem tra code, khong bao cao).
+  - Co bat: gop ngu canh theo thu tu cau con, bo trung, toi da toi_da_doan; prompt nhan cau hoi goc + SYSTEM_V3;
+    cat theo num_ctx khong cat doan tang 1 cua cau con 1."""
+import json
+import re
+import sys
+from pathlib import Path
+
+import pytest
+
+ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / "src"))
+import llm_backends  # noqa: E402
+import pipeline  # noqa: E402
+import pipeline_plus  # noqa: E402
+from query_rewrite import SYSTEM_TACH  # noqa: E402
+
+DEV5 = [json.loads(x) for x in open(ROOT / "data/qa/qa_dev.jsonl", encoding="utf-8") if x.strip()][:5]
+CFG = {**pipeline.cau_hinh_phan_iv("F1-D2-s42"), "dense_model": None, "dense_index": None, "generator": "llm", "log": None}
+Q2 = "Công ty bị lộ dữ liệu khách hàng thì phải báo cho ai, và bị phạt bao nhiêu?"
+CAU_CON = ["Thông báo vi phạm bảo vệ dữ liệu cá nhân cho cơ quan nào?", "Mức phạt hành vi làm lộ dữ liệu cá nhân?"]
+
+
+@pytest.fixture(scope="module")
+def he():
+    return pipeline.LegalQA(CFG)          # BM25 (khong can PhoBERT) - du de so sanh hai lop tren cung chi muc
+
+
+def llm_gia(ghi):
+    """Ghi lai (system, user) moi lan goi; tach cau -> JSON 2 cau con; sinh -> trich ma dau tien trong ngu canh."""
+    def call(model, system, user, max_tokens=600):
+        ghi.append((system, user))
+        if system == SYSTEM_TACH:
+            t = json.dumps({"cau_con": CAU_CON}, ensure_ascii=False)
+        else:
+            m = re.search(r"^\[([A-Za-z0-9_.]+)\]", user.split("ĐOẠN LUẬT:", 1)[-1].strip(), re.M)
+            t = f"Có [{m.group(1)}]." if m else "Không tìm thấy."
+        return {"text": t, "in_tok": len(user) // 3, "out_tok": 5, "ms": 1.0, "tham_so": {"gia": True}}
+    return call
+
+
+def test_co_tat_giong_het_legalqa(he, monkeypatch):
+    plus = pipeline_plus.LegalQAPlus.tu(he)
+    assert plus.cfg["tach_cau"] is False and plus.cfg["prompt"] == "v2"
+    for q in DEV5:
+        a, b = [], []
+        monkeypatch.setattr(llm_backends, "call", llm_gia(a))
+        ra = he.answer(q["question"], as_of=q.get("as_of"))
+        monkeypatch.setattr(llm_backends, "call", llm_gia(b))
+        rb = plus.answer(q["question"], as_of=q.get("as_of"))
+        assert ra["context"] == rb["context"], q["qid"]
+        assert a == b and a, q["qid"]                             # prompt (system, user) moi lan goi giong het
+        assert ra["answer"] == rb["answer"] and "p_plus" not in rb
+
+
+def test_khoi_tao_rieng_co_tat_giong_het(he):
+    plus = pipeline_plus.LegalQAPlus(CFG)
+    for q in DEV5:
+        assert he.retrieve(q["question"], q.get("as_of"))[1] == plus.retrieve(q["question"], q.get("as_of"))[1], q["qid"]
+
+
+def test_co_bat_gop_ngu_canh_va_prompt_cau_goc(he, monkeypatch):
+    ghi = []
+    monkeypatch.setattr(llm_backends, "call", llm_gia(ghi))
+    plus = pipeline_plus.LegalQAPlus.tu(he, tach_cau=True, prompt="v3")
+    r = plus.answer(Q2)
+    pp = r["p_plus"]
+    assert pp["cau_con"] == CAU_CON and (pp["m"], pp["e"]) == (3, 2)
+    ids = [c["id"] for c in r["context"]]
+    assert len(ids) == len(set(ids)) <= 12
+    so = [c["cau_con"] for c in r["context"]]
+    assert so == sorted(so) and so[0] == 1                         # theo thu tu cau con
+    # ngu canh cua tung cau con = build_context(m=3, e=2) cua cau con do, bo doan da co o cau truoc
+    ky_vong, da_co = [], set()
+    for i, cq in enumerate(CAU_CON, start=1):
+        ii = pipeline.analyze(cq)
+        for c in pipeline.build_context(ii["text_truy_hoi"], he.first_stage, he.g, he.ids, he.status_at(r["as_of"]),
+                                        ii["refs"] + ([x for x in pipeline.analyze(Q2)["refs"] if x not in ii["refs"]] if i == 1 else []),
+                                        m=3, e=2, n_seed=he.cfg["n_seed"], cfg={"only_valid": True, **he.cfg.get("do_thi", {})},
+                                        entities=ii.get("entities", ())):
+            if c["id"] not in da_co:
+                da_co.add(c["id"])
+                ky_vong.append(c["id"])
+    assert ids == ky_vong[:12]
+    sinh = [(s, u) for s, u in ghi if s != SYSTEM_TACH]
+    assert sinh and sinh[0][0] == pipeline_plus.SYSTEM_V3
+    assert pipeline.analyze(Q2)["text_norm"] in sinh[0][1]          # prompt sinh nhan cau hoi GOC
+    assert all(cq not in sinh[0][1] for cq in CAU_CON)
+    lan = r["usage"]["lan_goi"][0]
+    assert lan["ky_tu_prompt"] == len(sinh[0][0]) + len(sinh[0][1]) and lan["token_uoc_luong"] > 0
+
+
+def test_toi_da_doan(he, monkeypatch):
+    monkeypatch.setattr(llm_backends, "call", llm_gia([]))
+    r = pipeline_plus.LegalQAPlus.tu(he, tach_cau=True, toi_da_doan=4).answer(Q2)
+    assert len(r["context"]) == 4
+
+
+def test_cat_theo_num_ctx_giu_tang1_cau_con_dau(he, monkeypatch):
+    monkeypatch.setattr(llm_backends, "call", llm_gia([]))
+    day_du = pipeline_plus.LegalQAPlus.tu(he, tach_cau=True).retrieve(Q2)[1]
+    monkeypatch.setenv("OLLAMA_NUM_CTX", "1200")                 # ngan sach rat nho -> phai cat
+    info, ctx_ids, _ = pipeline_plus.LegalQAPlus.tu(he, tach_cau=True).retrieve(Q2)
+    giu = [c["id"] for c in ctx_ids]
+    bi_cat = info["p_plus"]["doan_bi_cat"]
+    assert bi_cat and set(giu) | set(bi_cat) == {c["id"] for c in day_du}
+    assert all(c["id"] in giu for c in day_du if c["cau_con"] == 1 and c["nguon"] == "tang1")
+    vt = {c["id"]: i for i, c in enumerate(day_du)}
+    assert [vt[x] for x in bi_cat] == sorted((vt[x] for x in bi_cat), reverse=True)   # cat tu cuoi danh sach
+
+
+def test_mau_khong_quy_dinh():
+    t = "Phải báo trong 72 giờ [L91_2025.D23.K1]. Các văn bản không quy định về bồi thường cho khách hàng."
+    assert pipeline_plus.cau_khong_quy_dinh(t) == ["Các văn bản không quy định về bồi thường cho khách hàng."]
+    assert pipeline_plus.MAU_KHONG_QUY_DINH in pipeline_plus.SYSTEM_V3
+
+
+@pytest.mark.skipif(not (ROOT / "finetune/models/F1-D2-s42/model.safetensors").exists()
+                    or not (ROOT / "data/qa_bo_sung/qa_moi.jsonl").exists(),
+                    reason="may khong co mo hinh / tep rieng trong danh sach chot")
+def test_khong_sua_file_da_chot():
+    import subprocess
+    r = subprocess.run([sys.executable, "-s", str(ROOT / "scripts/ma_bam_chot.py"), "--kiem"], capture_output=True, text=True,
+                       encoding="utf-8", cwd=ROOT)
+    assert r.returncode == 0, r.stdout[-500:]

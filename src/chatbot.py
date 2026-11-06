@@ -110,16 +110,26 @@ class ChatBot:
         import pipeline
         self.cfg, self.ghi_chu = cau_hinh_demo()
         self.he = pipeline.LegalQA(self.cfg)
+        self._he_plus = None              # P+ (thu nghiem): tao khi can, dung chung chi muc / do thi / mo hinh voi self.he
         self.log_dir = Path(log_dir)
         self.ghi_log = ghi_log
+
+    @property
+    def he_plus(self):
+        if self._he_plus is None:
+            from pipeline_plus import LegalQAPlus
+            self._he_plus = LegalQAPlus.tu(self.he, tach_cau=True, prompt="v3")
+        return self._he_plus
 
     @property
     def dung_phobert(self):
         return self.he.dense is not None
 
-    def hoi(self, cau_hoi, bo_sinh="llm"):
+    def hoi(self, cau_hoi, bo_sinh="llm", p_plus=False):
         """-> dict ket qua cua LegalQA.answer + {id, bo_sinh, canh_bao_he_thong, hieu_luc (theo ngay ap dung)}.
-        bo_sinh: "llm" (Qwen) | "extractive" (trich nguyen van, khong can GPU)."""
+        bo_sinh: "llm" (Qwen) | "extractive" (trich nguyen van, khong can GPU).
+        p_plus: True -> LegalQAPlus (tach cau + prompt v3, thu nghiem); False (mac dinh) -> LegalQA da chot."""
+        he = self.he_plus if p_plus else self.he
         cau_hoi = (cau_hoi or "").strip()
         if not cau_hoi:
             return {"loi_dau_vao": "Câu hỏi trống. Hãy nhập câu hỏi về Luật Bảo vệ dữ liệu cá nhân hoặc An ninh mạng."}
@@ -131,18 +141,18 @@ class ChatBot:
             if not ok:
                 bo_sinh = "extractive"
                 canh_bao.append(tb + " → đang dùng chế độ trích nguyên văn.")
-        self.he.cfg["generator"] = bo_sinh
+        he.cfg["generator"] = bo_sinh
         try:
-            r = self.he.answer(cau_hoi)
+            r = he.answer(cau_hoi)
         except Exception as e:  # noqa: BLE001  (LLM loi giua chung: het thoi gian, mat ket noi...)
             if bo_sinh != "llm":
                 raise
             canh_bao.append(f"Lỗi khi gọi mô hình ngôn ngữ ({type(e).__name__}) → đang dùng chế độ trích nguyên văn.")
             bo_sinh = "extractive"
-            self.he.cfg["generator"] = "extractive"
-            r = self.he.answer(cau_hoi)
+            he.cfg["generator"] = "extractive"
+            r = he.answer(cau_hoi)
         finally:
-            self.he.cfg["generator"] = "llm"
+            he.cfg["generator"] = "llm"
         r["id"] = uuid.uuid4().hex[:12]
         r["bo_sinh"] = bo_sinh
         r["canh_bao_he_thong"] = canh_bao
@@ -154,7 +164,7 @@ class ChatBot:
                 "cau_hoi": che_thong_tin(cau_hoi), "cau_tra_loi": che_thong_tin(r["answer"]),
                 "ma_can_cu": r["check"]["trich_dan"], "trang_thai": r["trang_thai"], "bo_sinh": bo_sinh,
                 "tries": r["tries"], "fallback": r["fallback"], "loi_kiem_tra": sorted({e[0] for e in r["check"]["loi"]}),
-                "ms": r["ms"], "keep_alive": os.environ.get("OLLAMA_REQ_KEEP_ALIVE"),
+                "ms": r["ms"], "keep_alive": os.environ.get("OLLAMA_REQ_KEEP_ALIVE"), **({"p_plus": True} if p_plus else {}),
                 "tang1": "RRF(BM25,PhoBERT)" if self.dung_phobert else "BM25"})
         return r
 

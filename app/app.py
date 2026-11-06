@@ -74,6 +74,9 @@ with st.sidebar:
     for g in bot.ghi_chu:
         st.warning(g)
     go_loi = st.toggle("Chế độ gỡ lỗi (ngữ cảnh, kiểm tra trích dẫn, thời gian)", value=False)
+    p_plus = st.toggle("Chế độ câu hỏi tự nhiên (P+, thử nghiệm)", value=False,
+                       help="Tách câu hỏi nhiều ý thành tối đa 3 câu con để tìm điều luật, prompt v3. "
+                            "Khác hệ đã đánh giá ở Ch.21; tắt = cấu hình đã chốt.")
     if st.button("Xoá hội thoại"):
         ss.lich_su, ss.phan_hoi = [], {}
         st.rerun()
@@ -137,8 +140,19 @@ def ve_tra_loi(r):
             st.write(f"Trạng thái: `{r['trang_thai']}` · bộ sinh: `{r['bo_sinh']}` · số lần sinh: {r['tries']} · "
                      f"dự phòng: {r['fallback']} · thời gian: truy hồi {r['ms']['retrieval']} ms, tổng {r['ms']['total']} ms · "
                      f"ngày áp dụng: {r['as_of']}")
+            pp = r.get("p_plus")
+            if pp:
+                st.markdown(f"**P+ (prompt {pp.get('prompt')}) – câu con:**")
+                for i, cc in enumerate(pp.get("cau_con", []), start=1):
+                    st.write(f"{i}. {cc}")
+                st.caption(f"m = {pp.get('m')}, e = {pp.get('e')} mỗi câu con · token ước lượng (gồm STRICT): "
+                           f"{pp.get('token_uoc_luong')} · đoạn bị cắt vì num_ctx: {pp.get('doan_bi_cat') or 'không'}"
+                           + (" · ⚠️ vẫn vượt num_ctx" if pp.get("van_vuot_num_ctx") else ""))
+                if pp.get("cau_khong_quy_dinh"):
+                    st.caption("Câu \"không quy định\": " + " | ".join(pp["cau_khong_quy_dinh"]))
             st.markdown("**Ngữ cảnh đưa cho mô hình:**")
-            st.dataframe([{"mã": c["id"], "nguồn": NHAN_NGUON.get(c.get("nguon"), c.get("nguon")), "lý do": mo_ta_ly_do(c.get("ly_do"))}
+            st.dataframe([{"mã": c["id"], "nguồn": NHAN_NGUON.get(c.get("nguon"), c.get("nguon")), "lý do": mo_ta_ly_do(c.get("ly_do")),
+                           **({"câu con": c["cau_con"]} if "cau_con" in c else {})}
                           for c in r["context"]], width="stretch", hide_index=True)
             st.markdown("**Kiểm tra trích dẫn (bản cuối):**")
             st.json({k: r["check"][k] for k in ("dat", "loi", "canh_bao", "trich_dan")})
@@ -167,6 +181,6 @@ if q:
         st.markdown(q)
     with st.chat_message("assistant"):
         with st.spinner("Đang tra cứu và kiểm tra trích dẫn..."):
-            r = bot.hoi(q, bo_sinh)
+            r = bot.hoi(q, bo_sinh, p_plus=p_plus)
         ve_tra_loi(r)
     ss.lich_su.append({"role": "assistant", "content": r.get("answer", ""), "r": r})
