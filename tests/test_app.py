@@ -50,6 +50,16 @@ def test_hoi_xem_can_cu_go_loi_phan_hoi(at):
     assert len([b for b in at.button if b.key and b.key.startswith("len_")]) == 2
 
 
+def test_p_plus_go_loi_hien_ke_hoach_va_kiem(at):
+    at.toggle[0].set_value(True).run()                      # go loi
+    at.toggle[1].set_value(True).run()                      # P+ (LLM gia khong tra JSON -> ke hoach du phong)
+    at.chat_input[0].set_value("Thông tin sức khỏe của tôi có được bảo vệ riêng không, bên nào được phép dùng?").run()
+    assert not at.exception, at.exception
+    cap = " ".join(c.value for c in at.caption)
+    assert "K1 đủ ý" in cap and "số lần gọi LLM" in cap
+    assert any("kế hoạch dự phòng" in m.value for m in at.markdown)
+
+
 def test_dau_vao_rong_va_qua_dai(at):
     at.chat_input[0].set_value("   ").run()
     at.chat_input[0].set_value("x" * (chatbot.MAX_KY_TU + 5)).run()

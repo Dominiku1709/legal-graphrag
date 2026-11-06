@@ -1,34 +1,62 @@
 # -*- coding: utf-8 -*-
-"""query_rewrite.py - P+ (thu nghiem, sau ch21-chot): tach cau hoi tu nhien nhieu y thanh toi da 3 cau con,
-moi cau mot y, viet lai bang cach noi cua van ban luat. KHONG dung trong he P da chot (pipeline.py khong goi file nay).
+"""query_rewrite.py - P+ buoc B1 "HIEU" (docs/p_plus/dac_ta.md muc 2). KHONG dung trong he P da chot.
 
-  rewrite(question, llm) -> list[str]
-    llm(system, user) -> str   (pipeline_plus dung llm_backends.call: cung mo hinh Qwen, temperature 0, seed 42)
-    LLM tra JSON {"cau_con": [...]}. JSON loi / rong / > 3 cau / LLM loi -> [question] (quay ve cau goc).
+  hieu(question, llm, max_y=4, max_truy_van=2) -> (ke_hoach, ke_hoach_du_phong)
+    llm(system, user) -> str   (pipeline_plus dung llm_backends.call: cung Qwen, temperature 0, seed 42)
+    ke_hoach = {"pham_vi", "y": [{"y_id", "noi_dung", "truy_van", "loai", "trong_luat"}]}
+    JSON loi / khong hop le (hop_le_ke_hoach) / LLM loi -> ke_hoach_du_phong(cau goc), co = True.
+PROMPT_HIEU dung nguyen van dac ta muc 2.2; phan truoc "Câu hỏi: {cau_hoi}" la system, phan sau la user.
 """
 import json
 import re
 
-TOI_DA_CAU_CON = 3
+LOAI = ("cam", "phat", "quyen", "nghia_vu", "thu_tuc", "dinh_nghia", "khac")
+PHAM_VI = ("trong", "mot_phan", "ngoai")
+MAX_KY_TU_TRUY_VAN = 200
 
-# Hai vi du mau do Claude tu viet (06/11/2026), KHONG lay tu dev/test/bo bo sung (tests/test_query_rewrite.py kiem voi dev).
-SYSTEM_TACH = """Bạn giúp tra cứu pháp luật Việt Nam về bảo vệ dữ liệu cá nhân và an ninh mạng.
-Nhiệm vụ: tách câu hỏi của người dùng thành các câu hỏi con để tìm điều luật.
-QUY TẮC:
-1. Mỗi câu con chỉ hỏi MỘT ý. Tối đa 3 câu con. Câu hỏi chỉ có một ý thì trả đúng 1 câu con.
-2. Mỗi câu con hỏi về MỘT quy định pháp luật cụ thể, dùng chữ của văn bản luật: hành vi bị cấm, mức phạt, quyền hoặc nghĩa vụ của chủ thể dữ liệu, trách nhiệm của bên xử lý dữ liệu. Ví dụ "bị lộ thông tin" -> "làm lộ dữ liệu cá nhân". Không chép lại câu của người hỏi.
-3. KHÔNG thêm chủ thể, đối tượng hay lĩnh vực mà câu hỏi không nhắc tới. Giữ nguyên con số, thời điểm và tình huống trong câu hỏi. Không thêm ý mới, không trả lời câu hỏi.
-4. Chỉ trả về JSON đúng dạng: {"cau_con": ["...", "..."]}
+PROMPT_HIEU = """Bạn phân tích câu hỏi của người dân về pháp luật Việt Nam (bảo vệ dữ liệu cá nhân, an ninh mạng)
+để tra cứu văn bản luật. KHÔNG trả lời câu hỏi. Chỉ trả về JSON đúng mẫu, không viết gì khác.
 
-VÍ DỤ:
-CÂU HỎI: Công ty gọi điện quảng cáo dù tôi không đăng ký thì có phạt được không?
-JSON: {"cau_con": ["Sử dụng dữ liệu cá nhân để quảng cáo khi chưa có sự đồng ý của chủ thể dữ liệu có phải hành vi bị cấm không?", "Mức phạt đối với công ty sử dụng dữ liệu cá nhân để quảng cáo khi chưa có sự đồng ý của chủ thể dữ liệu?"]}
-CÂU HỎI: Bạn tôi đăng ảnh tôi lên mạng không xin phép thì sao?
-JSON: {"cau_con": ["Công khai hình ảnh của cá nhân trên mạng khi chưa có sự đồng ý của người đó có phải hành vi bị cấm không?", "Quyền của chủ thể dữ liệu khi hình ảnh của mình bị công khai mà không có sự đồng ý?"]}"""
+Quy tắc:
+1. Tách câu hỏi thành các Ý mà người hỏi cần biết (tối đa 4). Mỗi ý chỉ hỏi về một quy định.
+2. Không thêm người, tổ chức, lĩnh vực hay tình tiết mà câu hỏi không nhắc tới.
+3. Với mỗi ý, viết 1–2 "truy_van" bằng cách nói của văn bản luật: dùng các cụm như
+   "hành vi bị nghiêm cấm", "xử phạt vi phạm hành chính", "mức phạt tiền", "quyền của chủ thể dữ liệu",
+   "nghĩa vụ của bên kiểm soát dữ liệu", "sự đồng ý của chủ thể dữ liệu", "làm lộ, mất dữ liệu cá nhân".
+   Không chép lại nguyên câu của người hỏi; sửa chữ không dấu, viết tắt thành chữ đầy đủ.
+4. "loai": cam (hành vi bị cấm), phat (mức phạt, hình thức xử lý), quyen, nghia_vu, thu_tuc (trình tự, hồ sơ, thời hạn),
+   dinh_nghia, khac.
+5. "trong_luat": false nếu ý hỏi về kỹ thuật, khả năng xảy ra, lời khuyên thực tế, hoặc ngoài lĩnh vực trên.
+   Vẫn giữ ý đó trong danh sách.
+6. Người hỏi kể tình huống: tách thành ý "hành vi trong tình huống có vi phạm quy định không" và,
+   nếu họ hỏi hậu quả, ý "bị xử lý thế nào".
+
+Ví dụ 1
+Câu hỏi: cty cứ gọi điện quảng cáo dù tôi ko đăng ký, có phạt đc ko
+JSON: {"pham_vi":"trong","y":[
+ {"noi_dung":"Gửi quảng cáo khi chưa có sự đồng ý của người nhận có vi phạm không","truy_van":["quảng cáo, tiếp thị khi chưa có sự đồng ý của chủ thể dữ liệu","gọi điện thoại quảng cáo không được sự đồng ý"],"loai":"cam","trong_luat":true},
+ {"noi_dung":"Mức phạt đối với hành vi gửi quảng cáo không có sự đồng ý","truy_van":["xử phạt hành vi xử lý dữ liệu cá nhân để quảng cáo, tiếp thị không có sự đồng ý"],"loai":"phat","trong_luat":true}]}
+
+Ví dụ 2
+Câu hỏi: bạn tôi đăng ảnh tôi lên facebook ko xin phép, tôi làm gì được, mà ảnh đó có xóa vĩnh viễn được không
+JSON: {"pham_vi":"mot_phan","y":[
+ {"noi_dung":"Đăng ảnh cá nhân của người khác khi chưa được đồng ý có vi phạm không","truy_van":["xử lý dữ liệu cá nhân của người khác khi chưa có sự đồng ý","hình ảnh cá nhân là dữ liệu cá nhân"],"loai":"cam","trong_luat":true},
+ {"noi_dung":"Người bị đăng ảnh có quyền yêu cầu gì","truy_van":["quyền của chủ thể dữ liệu yêu cầu xóa dữ liệu cá nhân"],"loai":"quyen","trong_luat":true},
+ {"noi_dung":"Ảnh đã đăng có xóa vĩnh viễn khỏi mạng được không","truy_van":["xóa vĩnh viễn hình ảnh trên mạng xã hội"],"loai":"khac","trong_luat":false}]}
+
+Câu hỏi: {cau_hoi}
+JSON:"""
+
+SYSTEM_HIEU, _MAU_USER = PROMPT_HIEU.rsplit("\n\nCâu hỏi: {cau_hoi}", 1)
+_MAU_USER = "Câu hỏi: {cau_hoi}" + _MAU_USER
+
+
+def user_hieu(question):
+    return _MAU_USER.replace("{cau_hoi}", question)
 
 
 def _json(text):
-    """Lay doi tuong JSON dau tien trong text (Qwen co the boc trong ```json ... ```)."""
+    """Doi tuong JSON dau tien trong text (Qwen co the boc trong ```json ... ```)."""
     m = re.search(r"\{.*\}", text or "", re.S)
     if not m:
         return None
@@ -38,15 +66,35 @@ def _json(text):
         return None
 
 
-def rewrite(question, llm):
+def ke_hoach_du_phong(question):
+    return {"pham_vi": "trong", "y": [{"y_id": "1", "noi_dung": question, "truy_van": [question], "loai": "khac",
+                                       "trong_luat": True}]}
+
+
+def hop_le_ke_hoach(d, max_y=4, max_truy_van=2):
+    """-> ke hoach da chuan hoa (y_id, truy van cat <= max_truy_van cau, moi cau <= 200 ky tu) hoac None neu khong hop le:
+    sai khoa / kieu, pham_vi la, 0 hoac > max_y y, loai la, y khong co truy van khong rong."""
+    if not isinstance(d, dict) or d.get("pham_vi") not in PHAM_VI or not isinstance(d.get("y"), list):
+        return None
+    if not 1 <= len(d["y"]) <= max_y:
+        return None
+    ys = []
+    for i, y in enumerate(d["y"], start=1):
+        if not isinstance(y, dict):
+            return None
+        nd, tv, loai, tl = y.get("noi_dung"), y.get("truy_van"), y.get("loai"), y.get("trong_luat")
+        if not isinstance(nd, str) or not nd.strip() or not isinstance(tv, list) or loai not in LOAI or not isinstance(tl, bool):
+            return None
+        tv = [t.strip()[:MAX_KY_TU_TRUY_VAN] for t in tv if isinstance(t, str) and t.strip()][:max_truy_van]
+        if not tv:
+            return None
+        ys.append({"y_id": str(i), "noi_dung": nd.strip(), "truy_van": tv, "loai": loai, "trong_luat": tl})
+    return {"pham_vi": d["pham_vi"], "y": ys}
+
+
+def hieu(question, llm, max_y=4, max_truy_van=2):
     try:
-        d = _json(llm(SYSTEM_TACH, f"CÂU HỎI: {question}\n\nJSON:"))
-    except Exception:  # noqa: BLE001  (LLM loi / het thoi gian -> cau goc)
-        return [question]
-    cc = d.get("cau_con") if isinstance(d, dict) else None
-    if not isinstance(cc, list):
-        return [question]
-    cc = [c.strip() for c in cc if isinstance(c, str) and c.strip()]
-    if not cc or len(cc) > TOI_DA_CAU_CON:
-        return [question]
-    return cc
+        kh = hop_le_ke_hoach(_json(llm(SYSTEM_HIEU, user_hieu(question))), max_y, max_truy_van)
+    except Exception:  # noqa: BLE001  (LLM loi / het thoi gian -> du phong)
+        kh = None
+    return (kh, False) if kh else (ke_hoach_du_phong(question), True)

@@ -17,7 +17,8 @@ OUT = ROOT / "docs" / "ch21" / "ma_bam_tep_rieng.txt"
 MAU = ["data/qa/qa_test.jsonl", "data/runs/*_test.*", "data/runs/TEST_DA_CHAY_*", "docs/ch21/phieu_cham*",
        "docs/ch22/*_test.csv", "docs/ch22/vi_du_test.md",
        "data/qa_bo_sung/qa_moi.jsonl", "data/qa_bo_sung/QA_bo_moi*.xlsx", "data/runs/*_bo_sung.*", "data/runs/BO_SUNG_DA_CHAY_*",
-       "data/qa/phieu_duyet_test*.xlsx", "data/qa/qa_test_duyet*.jsonl", "data/qa/qa_test_goc*.jsonl"]
+       "data/qa/phieu_duyet_test*.xlsx", "data/qa/qa_test_duyet*.jsonl", "data/qa/qa_test_goc*.jsonl",
+       "data/qa_tu_nhien/*", "data/runs/*_tu_nhien*"]                       # P+ (docs/p_plus/ke_hoach.md muc 9)
 
 
 def sha256(p):

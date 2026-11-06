@@ -34,6 +34,8 @@ def mo_ta_ly_do(ld):
         return str(ld)
     chieu, hg, qua = ld.get("chieu") or "", ld.get("hat_giong"), ld.get("qua")
     goc = chieu.replace("_buoc2", "")
+    if chieu == "vao_phat" and hg:                     # P+: quy dinh xu phat dan chieu toi doan tang 1
+        return f"quy định xử phạt dẫn chiếu tới {hg} (P+, chiều vào)"
     buoc = " (2 bước)" if chieu.endswith("_buoc2") else ""
     if goc == "ra" and hg:
         s = f"được {hg} dẫn chiếu tới{buoc}"
@@ -141,23 +143,26 @@ def ve_tra_loi(r):
                      f"dự phòng: {r['fallback']} · thời gian: truy hồi {r['ms']['retrieval']} ms, tổng {r['ms']['total']} ms · "
                      f"ngày áp dụng: {r['as_of']}")
             pp = r.get("p_plus")
-            if pp:
-                st.markdown(f"**P+ (prompt {pp.get('prompt')}) – câu con:**")
-                for i, cc in enumerate(pp.get("cau_con", []), start=1):
-                    st.write(f"{i}. {cc}")
-                st.caption(f"m = {pp.get('m')}, e = {pp.get('e')} mỗi câu con · token ước lượng (gồm STRICT): "
-                           f"{pp.get('token_uoc_luong')} · đoạn bị cắt vì num_ctx: {pp.get('doan_bi_cat') or 'không'}"
-                           + (" · ⚠️ vẫn vượt num_ctx" if pp.get("van_vuot_num_ctx") else "")
-                           + f" · max_tokens: {pp.get('max_tokens')}"
-                           + (" · ⚠️ câu trả lời bị cắt do chạm max_tokens" if pp.get("bi_cat_max_tokens") else "")
-                           + ((" · ⚠️ bản đầu không trích mã dù có ngữ cảnh → đã sinh lại, "
-                               + ("bản sau có mã" if pp.get("sinh_lai_co_ma") else "vẫn 0 mã (giữ bản đầu)"))
-                              if pp.get("khong_trich_khi_co_ngu_canh") else ""))
-                if pp.get("cau_khong_quy_dinh"):
-                    st.caption("Câu \"không quy định\": " + " | ".join(pp["cau_khong_quy_dinh"]))
+            if pp and pp.get("ke_hoach"):
+                kh = pp["ke_hoach"]
+                st.markdown(f"**P+ – kế hoạch (phạm vi: {kh.get('pham_vi')})**"
+                            + (" · ⚠️ kế hoạch dự phòng (JSON lỗi → 1 ý = câu gốc)" if pp.get("ke_hoach_du_phong") else ""))
+                st.dataframe([{"ý": y["y_id"], "nội dung": y["noi_dung"], "loại": y["loai"], "trong luật": y["trong_luat"],
+                               "truy vấn đã dùng": " | ".join(pp.get("truy_van_da_dung", {}).get(y["y_id"], []))}
+                              for y in kh["y"]], width="stretch", hide_index=True)
+                kq = pp.get("kiem", {})
+                st.caption(f"K1 đủ ý: {kq.get('K1')} · K2 ý thiếu căn cứ: {kq.get('K2_y_thieu') or 'không'} · "
+                           f"K3 có mã khi có ngữ cảnh: {kq.get('K3')} · tìm lại: {pp.get('tim_lai') or 'không'} · "
+                           f"sinh lại chặt: {pp.get('sinh_lai_chat')} · số lần gọi LLM: {pp.get('so_lan_goi_llm')}")
+                st.caption("Thời gian (ms): " + ", ".join(f"{k}: {v}" for k, v in pp.get("thoi_gian_ms", {}).items())
+                           + f" · max_tokens: {pp.get('max_tokens')} · token ước lượng: {pp.get('token_uoc_luong')}"
+                           + f" · đoạn bị cắt vì num_ctx: {pp.get('doan_bi_cat_num_ctx') or 'không'}"
+                           + (" · ⚠️ câu trả lời bị cắt do chạm max_tokens" if pp.get("bi_cat_max_tokens") else ""))
+            elif pp:
+                st.caption("P+: " + str(pp.get("ly_do", "")))
             st.markdown("**Ngữ cảnh đưa cho mô hình:**")
             st.dataframe([{"mã": c["id"], "nguồn": NHAN_NGUON.get(c.get("nguon"), c.get("nguon")), "lý do": mo_ta_ly_do(c.get("ly_do")),
-                           **({"câu con": c["cau_con"]} if "cau_con" in c else {})}
+                           **({"ý": ", ".join([c["y_id"]] + c.get("y_phu", []))} if "y_id" in c else {})}
                           for c in r["context"]], width="stretch", hide_index=True)
             st.markdown("**Kiểm tra trích dẫn (bản cuối):**")
             st.json({k: r["check"][k] for k in ("dat", "loi", "canh_bao", "trich_dan")})
