@@ -26,3 +26,6 @@ data/qa/qa_test_duyet*
 data/qa/qa_test_goc*
 data/runs/log_nb10.txt
 data/runs/ollama_serve.log
+# P+ cau hoi tu nhien (docs/p_plus/ke_hoach.md): bo cau hoi va ket qua tung cau khong len GitHub
+data/qa_tu_nhien/
+data/runs/*_tu_nhien*
