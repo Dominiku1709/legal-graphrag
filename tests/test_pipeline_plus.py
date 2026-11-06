@@ -86,8 +86,9 @@ def test_co_bat_gop_ngu_canh_va_prompt_cau_goc(he, monkeypatch):
     assert ids == ky_vong[:12]
     sinh = [(s, u) for s, u in ghi if s != SYSTEM_TACH]
     assert sinh and sinh[0][0] == pipeline_plus.SYSTEM_V3
-    assert pipeline.analyze(Q2)["text_norm"] in sinh[0][1]          # prompt sinh nhan cau hoi GOC
-    assert all(cq not in sinh[0][1] for cq in CAU_CON)
+    assert "CÂU HỎI: " + pipeline.analyze(Q2)["text_norm"] in sinh[0][1]     # prompt sinh nhan cau hoi GOC
+    khoi = "CÁC Ý CẦN TRẢ LỜI:\n" + "\n".join(f"{k}. {y}" for k, y in enumerate(CAU_CON, start=1))
+    assert khoi + "\n\nCÂU HỎI: " in sinh[0][1]                       # khoi cac y, ngay truoc CÂU HỎI, dung thu tu
     lan = r["usage"]["lan_goi"][0]
     assert lan["ky_tu_prompt"] == len(sinh[0][0]) + len(sinh[0][1]) and lan["token_uoc_luong"] > 0
 
@@ -145,6 +146,69 @@ def test_co_bi_cat_max_tokens(he, monkeypatch, stop, out_tok, ky_vong):
     r = pipeline_plus.LegalQAPlus.tu(he, tach_cau=True, prompt="v3").answer(Q2)
     assert r["usage"]["bi_cat_max_tokens"] is ky_vong and r["p_plus"]["bi_cat_max_tokens"] is ky_vong
     assert r["usage"]["lan_goi"][0]["bi_cat_max_tokens"] is ky_vong
+
+
+def test_v3_khong_tach_cau_khong_co_khoi_cac_y(he, monkeypatch):
+    ghi = []
+    monkeypatch.setattr(llm_backends, "call", llm_gia(ghi))
+    pipeline_plus.LegalQAPlus.tu(he, prompt="v3").answer(Q2)
+    assert ghi and all("CÁC Ý CẦN TRẢ LỜI" not in u for _, u in ghi)
+
+
+def llm_sinh(tra_loi_dau, tra_loi_lai, ghi):
+    """LLM gia: tach cau -> CAU_CON; sinh lan thuong -> tra_loi_dau; prompt co GHI_CHU_CO_NGU_CANH -> tra_loi_lai.
+    "{ma}" duoc thay bang ma doan dau tien trong ngu canh."""
+    def call(model, system, user, max_tokens=600):
+        if system == SYSTEM_TACH:
+            t = json.dumps({"cau_con": CAU_CON}, ensure_ascii=False)
+        else:
+            ghi.append(user)
+            ma = re.search(r"^\[([A-Za-z0-9_.]+)\]", user.split("ĐOẠN LUẬT:", 1)[-1].strip(), re.M).group(1)
+            t = (tra_loi_lai if pipeline_plus.GHI_CHU_CO_NGU_CANH in user else tra_loi_dau).replace("{ma}", ma)
+        return {"text": t, "in_tok": 100, "out_tok": 10, "ms": 1.0, "tham_so": {"gia": True}}
+    return call
+
+
+KQD = "Các văn bản không quy định về thông báo khi làm lộ dữ liệu."
+
+
+def test_khong_trich_khi_co_ngu_canh_sinh_lai_co_ma(he, monkeypatch):
+    ghi = []
+    monkeypatch.setattr(llm_backends, "call", llm_sinh(KQD, "Có, phải thông báo [{ma}].", ghi))
+    r = pipeline_plus.LegalQAPlus.tu(he, tach_cau=True, prompt="v3").answer(Q2)
+    assert len(ghi) == 2 and pipeline_plus.GHI_CHU_CO_NGU_CANH not in ghi[0] and pipeline_plus.GHI_CHU_CO_NGU_CANH in ghi[1]
+    assert r["trang_thai"] == "tra_loi" and r["check"]["trich_dan"] and r["tries"] == 2
+    assert r["first"]["answer"] == KQD                                # ban nhap dau van giu de doi chieu
+    assert r["p_plus"]["khong_trich_khi_co_ngu_canh"] and r["p_plus"]["sinh_lai_co_ma"]
+    assert len(r["usage"]["lan_goi"]) == 2 and r["usage"]["in_tok"] == 200
+    assert r["usage"]["lan_goi"][1]["ghi_chu_co_ngu_canh"] is True
+    assert all(c[0] != pipeline_plus.CANH_BAO_KHONG_TRICH for c in r["check"]["canh_bao"])
+
+
+def test_khong_trich_sinh_lai_van_khong_co_ma(he, monkeypatch):
+    ghi = []
+    monkeypatch.setattr(llm_backends, "call", llm_sinh(KQD, KQD, ghi))
+    r = pipeline_plus.LegalQAPlus.tu(he, tach_cau=True, prompt="v3").answer(Q2)
+    assert len(ghi) == 2 and r["context"]
+    assert r["trang_thai"] == "tu_choi" and not r["check"]["trich_dan"]
+    assert r["answer"].startswith(KQD) and r["tries"] == 1               # giu ket qua lan dau
+    assert any(c[0] == pipeline_plus.CANH_BAO_KHONG_TRICH for c in r["check"]["canh_bao"])
+    assert r["p_plus"]["khong_trich_khi_co_ngu_canh"] and not r["p_plus"]["sinh_lai_co_ma"]
+    assert len(r["usage"]["lan_goi"]) == 2
+
+
+def test_co_ma_va_cau_khong_quy_dinh_la_tra_loi_khong_sinh_lai(he, monkeypatch):
+    ghi = []
+    monkeypatch.setattr(llm_backends, "call", llm_sinh("Có, phải thông báo [{ma}]. " + KQD, "khong dung", ghi))
+    r = pipeline_plus.LegalQAPlus.tu(he, tach_cau=True, prompt="v3").answer(Q2)
+    assert len(ghi) == 1 and r["trang_thai"] == "tra_loi"
+    assert not r["p_plus"]["khong_trich_khi_co_ngu_canh"] and r["p_plus"]["cau_khong_quy_dinh"] == [KQD]
+
+
+def test_system_v3_chi_dung_cau_khong_quy_dinh_cho_tung_y():
+    assert "CHỈ dùng cho từng ý không có đoạn luật nào liên quan" in pipeline_plus.SYSTEM_V3
+    assert "Không dùng câu này để kết luận cho cả câu hỏi" in pipeline_plus.SYSTEM_V3
+    assert "PHẢI nêu quy định đó kèm mã" in pipeline_plus.SYSTEM_V3
 
 
 def test_system_v3_gioi_han_so_cau():

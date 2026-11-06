@@ -36,6 +36,25 @@ def test_json_hong_rong_qua_3_ve_cau_goc(text):
     assert rewrite(Q, gia(text)) == [Q]
 
 
+def test_prompt_cam_them_chu_the_va_co_hai_vi_du():
+    from query_rewrite import SYSTEM_TACH
+    assert "KHÔNG thêm chủ thể, đối tượng hay lĩnh vực mà câu hỏi không nhắc tới" in SYSTEM_TACH
+    assert "MỘT quy định pháp luật cụ thể" in SYSTEM_TACH and "Không chép lại câu của người hỏi" in SYSTEM_TACH
+    assert "tổ chức, doanh nghiệp" not in SYSTEM_TACH                       # vi du cu goi y them chu the -> da bo
+    vd = SYSTEM_TACH.split("VÍ DỤ:")[1]
+    assert vd.count("CÂU HỎI:") == 2 and vd.count('JSON: {"cau_con"') == 2
+
+
+def test_vi_du_mau_khong_lay_tu_dev():
+    import json
+    from query_rewrite import SYSTEM_TACH
+    vd = SYSTEM_TACH.split("VÍ DỤ:")[1]
+    for x in open(ROOT / "data/qa/qa_dev.jsonl", encoding="utf-8"):
+        if x.strip():
+            q = json.loads(x)["question"]
+            assert not any(q[i:i + 25] in vd for i in range(0, max(1, len(q) - 25), 5) if len(q[i:i + 25]) == 25)
+
+
 def test_llm_loi_ve_cau_goc():
     def loi(system, user):
         raise TimeoutError("het thoi gian")

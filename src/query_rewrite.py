@@ -11,13 +11,20 @@ import re
 
 TOI_DA_CAU_CON = 3
 
+# Hai vi du mau do Claude tu viet (06/11/2026), KHONG lay tu dev/test/bo bo sung (tests/test_query_rewrite.py kiem voi dev).
 SYSTEM_TACH = """Bạn giúp tra cứu pháp luật Việt Nam về bảo vệ dữ liệu cá nhân và an ninh mạng.
 Nhiệm vụ: tách câu hỏi của người dùng thành các câu hỏi con để tìm điều luật.
 QUY TẮC:
 1. Mỗi câu con chỉ hỏi MỘT ý. Tối đa 3 câu con. Câu hỏi chỉ có một ý thì trả đúng 1 câu con.
-2. Viết lại bằng cách nói của văn bản luật, ví dụ "bị lộ thông tin" -> "làm lộ dữ liệu cá nhân", "công ty" -> "tổ chức, doanh nghiệp".
-3. Giữ nguyên con số, thời điểm, chủ thể và tình huống trong câu hỏi. Không thêm ý mới, không trả lời câu hỏi.
-4. Chỉ trả về JSON đúng dạng: {"cau_con": ["...", "..."]}"""
+2. Mỗi câu con hỏi về MỘT quy định pháp luật cụ thể, dùng chữ của văn bản luật: hành vi bị cấm, mức phạt, quyền hoặc nghĩa vụ của chủ thể dữ liệu, trách nhiệm của bên xử lý dữ liệu. Ví dụ "bị lộ thông tin" -> "làm lộ dữ liệu cá nhân". Không chép lại câu của người hỏi.
+3. KHÔNG thêm chủ thể, đối tượng hay lĩnh vực mà câu hỏi không nhắc tới. Giữ nguyên con số, thời điểm và tình huống trong câu hỏi. Không thêm ý mới, không trả lời câu hỏi.
+4. Chỉ trả về JSON đúng dạng: {"cau_con": ["...", "..."]}
+
+VÍ DỤ:
+CÂU HỎI: Công ty gọi điện quảng cáo dù tôi không đăng ký thì có phạt được không?
+JSON: {"cau_con": ["Sử dụng dữ liệu cá nhân để quảng cáo khi chưa có sự đồng ý của chủ thể dữ liệu có phải hành vi bị cấm không?", "Mức phạt đối với công ty sử dụng dữ liệu cá nhân để quảng cáo khi chưa có sự đồng ý của chủ thể dữ liệu?"]}
+CÂU HỎI: Bạn tôi đăng ảnh tôi lên mạng không xin phép thì sao?
+JSON: {"cau_con": ["Công khai hình ảnh của cá nhân trên mạng khi chưa có sự đồng ý của người đó có phải hành vi bị cấm không?", "Quyền của chủ thể dữ liệu khi hình ảnh của mình bị công khai mà không có sự đồng ý?"]}"""
 
 
 def _json(text):
