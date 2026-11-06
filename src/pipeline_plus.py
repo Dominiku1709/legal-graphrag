@@ -9,6 +9,8 @@ KHONG sua pipeline.py / answer_gen.py (da chot, ma bam trong docs/ch21/ma_bam_ch
     Moi doan ghi "cau_con" (so thu tu cau con mang doan ve); analysis["p_plus"] ghi danh sach cau con, doan bi cat.
   - Ngan sach num_ctx: uoc luong token = so ky tu prompt / KY_TU_MOI_TOKEN; vuot (num_ctx - max_tokens) thi cat doan
     cuoi cua cau con sau cung truoc; KHONG cat doan tang 1 cua cau con dau tien.
+  - P+ bat: sinh voi max_tokens_plus (900; P giu 600). usage ghi max_tokens thuc dung; cau tra loi dung vi cham
+    max_tokens (Ollama done_reason "length") -> co "bi_cat_max_tokens".
   - prompt = "v3": SYSTEM_V3 (duoi). Cau "khong quy dinh" theo DUNG mot mau (MAU_KHONG_QUY_DINH) de loc duoc; W1 cua cau
     nay (khong co ma) chap nhan.
 Danh gia P+: bo cau hoi tu nhien moi cua nhom (docs/p_plus/ke_hoach.md) - KHONG dung tap test Ch.21.
@@ -25,7 +27,8 @@ from pipeline import STRICT, LegalQA  # noqa: E402
 from query_preprocess import analyze  # noqa: E402
 from query_rewrite import rewrite  # noqa: E402
 
-CFG_PLUS = {"tach_cau": False, "prompt": "v2", "m_con": 3, "e_con": 2, "toi_da_doan": 12}
+CFG_PLUS = {"tach_cau": False, "prompt": "v2", "m_con": 3, "e_con": 2, "toi_da_doan": 12,
+            "max_tokens_plus": 900}      # chi khi P+ bat (cau tra loi nhieu y dai hon); P giu max_tokens 600 da chot
 # Ty le ky tu / token THAP NHAT tren 43 prompt dev Ch.19 dung lai dung nguyen van (khop prompt_user_sha,
 # finetune/ket_qua/ch19/sinh_v2_qwen4b.jsonl, in_tok lan goi dau; do 06/11/2026). Chi dung de cat ngu canh.
 KY_TU_MOI_TOKEN = 2.835
@@ -42,7 +45,7 @@ QUY TẮC BẮT BUỘC:
 6. Với câu hỏi so sánh, nêu quy định áp dụng cho từng trường hợp rồi mới so sánh.
 7. Ý nào các đoạn luật không đề cập: viết đúng một câu theo mẫu "{mau} <ý đó>." và không kèm mã.
 8. CHỈ khi không có đoạn luật nào liên quan tới bất kỳ ý nào của câu hỏi, viết đúng câu: "{refusal}" và không viết gì thêm.
-9. Trả lời bằng tiếng Việt, ngắn gọn. Không đưa lời khuyên ngoài nội dung văn bản.""".format(mau=MAU_KHONG_QUY_DINH, refusal=REFUSAL)
+9. Trả lời bằng tiếng Việt, ngắn gọn: mỗi ý tối đa 3 câu, toàn bộ câu trả lời tối đa 9 câu. Không đưa lời khuyên ngoài nội dung văn bản.""".format(mau=MAU_KHONG_QUY_DINH, refusal=REFUSAL)
 
 
 def build_prompt_v3(question, context, as_of=None):
@@ -85,14 +88,18 @@ class LegalQAPlus(LegalQA):
             return generate_extractive(question, ctx), None
         from llm_backends import call
         system, user = self._prompt(question, ctx, as_of, strict)
-        r = call(self.cfg["model"], system, user, self.cfg["max_tokens"])
-        return r["text"], {"in_tok": r["in_tok"], "out_tok": r["out_tok"], "ms": r["ms"], "tham_so": r["tham_so"],
-                           "ky_tu_prompt": len(system) + len(user), "token_uoc_luong": self._uoc_token(system, user)}
+        mt = self.cfg["max_tokens_plus"]
+        r = call(self.cfg["model"], system, user, mt)
+        stop = r.get("stop")
+        cat = stop in ("length", "max_tokens") if stop else r["out_tok"] >= mt   # Ollama: done_reason "length"
+        return r["text"], {"in_tok": r["in_tok"], "out_tok": r["out_tok"], "ms": r.get("ms"), "tham_so": r["tham_so"],
+                           "ky_tu_prompt": len(system) + len(user), "token_uoc_luong": self._uoc_token(system, user),
+                           "max_tokens": mt, "stop": stop, "bi_cat_max_tokens": cat}
 
     def _cat_theo_num_ctx(self, info, gop):
         """Bo doan tu cuoi danh sach (cau con sau cung truoc) cho toi khi prompt (ca STRICT) vua num_ctx - max_tokens.
         Doan tang 1 cua cau con 1 khong bao gio bi cat."""
-        ngan_sach = int(os.environ.get("OLLAMA_NUM_CTX", 8192)) - self.cfg["max_tokens"]
+        ngan_sach = int(os.environ.get("OLLAMA_NUM_CTX", 8192)) - self.cfg["max_tokens_plus"]
         bi_cat = []
         while True:
             s, u = self._prompt(info["text_norm"], [{**c, "text": self.text[c["id"]]} for c in gop], info["as_of"], strict=True)
@@ -142,6 +149,10 @@ class LegalQAPlus(LegalQA):
     def answer(self, question, as_of=None):
         r = super().answer(question, as_of)
         if self._bat():
+            cat = any(u.get("bi_cat_max_tokens") for u in r["usage"]["lan_goi"])
+            r["usage"]["max_tokens"] = self.cfg["max_tokens_plus"]
+            r["usage"]["bi_cat_max_tokens"] = cat
             r["p_plus"] = {**r["analysis"].get("p_plus", {}), "prompt": self.cfg.get("prompt", "v2"),
+                           "max_tokens": self.cfg["max_tokens_plus"], "bi_cat_max_tokens": cat,
                            "cau_khong_quy_dinh": cau_khong_quy_dinh(r["answer"])}
         return r

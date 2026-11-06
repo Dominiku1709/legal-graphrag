@@ -147,7 +147,9 @@ def ve_tra_loi(r):
                     st.write(f"{i}. {cc}")
                 st.caption(f"m = {pp.get('m')}, e = {pp.get('e')} mỗi câu con · token ước lượng (gồm STRICT): "
                            f"{pp.get('token_uoc_luong')} · đoạn bị cắt vì num_ctx: {pp.get('doan_bi_cat') or 'không'}"
-                           + (" · ⚠️ vẫn vượt num_ctx" if pp.get("van_vuot_num_ctx") else ""))
+                           + (" · ⚠️ vẫn vượt num_ctx" if pp.get("van_vuot_num_ctx") else "")
+                           + f" · max_tokens: {pp.get('max_tokens')}"
+                           + (" · ⚠️ câu trả lời bị cắt do chạm max_tokens" if pp.get("bi_cat_max_tokens") else ""))
                 if pp.get("cau_khong_quy_dinh"):
                     st.caption("Câu \"không quy định\": " + " | ".join(pp["cau_khong_quy_dinh"]))
             st.markdown("**Ngữ cảnh đưa cho mô hình:**")

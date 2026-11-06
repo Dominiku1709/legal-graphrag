@@ -19,7 +19,7 @@ from query_rewrite import SYSTEM_TACH  # noqa: E402
 
 DEV5 = [json.loads(x) for x in open(ROOT / "data/qa/qa_dev.jsonl", encoding="utf-8") if x.strip()][:5]
 CFG = {**pipeline.cau_hinh_phan_iv("F1-D2-s42"), "dense_model": None, "dense_index": None, "generator": "llm", "log": None}
-Q2 = "Công ty bị lộ dữ liệu khách hàng thì phải báo cho ai, và bị phạt bao nhiêu?"
+Q2 = "Doanh nghiệp để rò rỉ dữ liệu người dùng thì báo cơ quan nào, mức xử phạt ra sao?"
 CAU_CON = ["Thông báo vi phạm bảo vệ dữ liệu cá nhân cho cơ quan nào?", "Mức phạt hành vi làm lộ dữ liệu cá nhân?"]
 
 
@@ -109,6 +109,46 @@ def test_cat_theo_num_ctx_giu_tang1_cau_con_dau(he, monkeypatch):
     assert all(c["id"] in giu for c in day_du if c["cau_con"] == 1 and c["nguon"] == "tang1")
     vt = {c["id"]: i for i, c in enumerate(day_du)}
     assert [vt[x] for x in bi_cat] == sorted((vt[x] for x in bi_cat), reverse=True)   # cat tu cuoi danh sach
+
+
+def llm_mt(ghi, stop=None, out_tok=5):
+    """LLM gia ghi max_tokens moi lan goi sinh (khong tinh lan tach cau); stop / out_tok gia lap ly do dung."""
+    goc = llm_gia([])
+
+    def call(model, system, user, max_tokens=600):
+        r = goc(model, system, user, max_tokens)
+        if system != SYSTEM_TACH:
+            ghi.append(max_tokens)
+            r = {**r, "out_tok": out_tok, **({"stop": stop} if stop is not None else {})}
+        return r
+    return call
+
+
+def test_max_tokens_p_600_p_plus_900(he, monkeypatch):
+    p, tat, bat = [], [], []
+    monkeypatch.setattr(llm_backends, "call", llm_mt(p))
+    he.answer(Q2)
+    monkeypatch.setattr(llm_backends, "call", llm_mt(tat))
+    r_tat = pipeline_plus.LegalQAPlus.tu(he).answer(Q2)
+    monkeypatch.setattr(llm_backends, "call", llm_mt(bat))
+    r = pipeline_plus.LegalQAPlus.tu(he, tach_cau=True, prompt="v3").answer(Q2)
+    assert set(p) == set(tat) == {600} and set(bat) == {900}
+    assert "max_tokens" not in r_tat["usage"]                       # co tat: usage giong het P
+    assert r["usage"]["max_tokens"] == 900 and r["p_plus"]["max_tokens"] == 900
+    assert all(u["max_tokens"] == 900 for u in r["usage"]["lan_goi"])
+
+
+@pytest.mark.parametrize("stop, out_tok, ky_vong", [("length", 900, True), ("stop", 120, False),
+                                                    (None, 900, True), (None, 120, False)])
+def test_co_bi_cat_max_tokens(he, monkeypatch, stop, out_tok, ky_vong):
+    monkeypatch.setattr(llm_backends, "call", llm_mt([], stop=stop, out_tok=out_tok))
+    r = pipeline_plus.LegalQAPlus.tu(he, tach_cau=True, prompt="v3").answer(Q2)
+    assert r["usage"]["bi_cat_max_tokens"] is ky_vong and r["p_plus"]["bi_cat_max_tokens"] is ky_vong
+    assert r["usage"]["lan_goi"][0]["bi_cat_max_tokens"] is ky_vong
+
+
+def test_system_v3_gioi_han_so_cau():
+    assert "mỗi ý tối đa 3 câu, toàn bộ câu trả lời tối đa 9 câu" in pipeline_plus.SYSTEM_V3
 
 
 def test_mau_khong_quy_dinh():
